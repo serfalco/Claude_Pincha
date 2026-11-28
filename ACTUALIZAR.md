@@ -1,6 +1,6 @@
 # Instrucciones de actualización automática
 
-Este archivo lo sigue la tarea programada que mantiene El Pincha Hoy. Corre tres veces por día, en hora argentina: **00:07** (pasa al día nuevo), **08:07** (lo de la mañana, antes del posteo de X de las 09:47) y **18:07** (lo de la tarde: prácticas, conferencias, parte médico).
+Este archivo lo sigue la tarea programada que mantiene El Pincha Hoy. Corre **una vez por día, a las 07:07** hora argentina (desde el 29/11/2026, con la temporada terminada): pasa al día nuevo y suma lo del día anterior y de la mañana, antes del posteo de X de las 09:47. Cuando vuelva la competencia se puede volver a varias corridas por día.
 Objetivo: que `data/home.json` y sus traducciones reflejen **cómo está hoy Estudiantes de La Plata**.
 
 ## Reglas de oro
@@ -9,7 +9,7 @@ Objetivo: que `data/home.json` y sus traducciones reflejen **cómo está hoy Est
 2. **Dos fuentes para lo crítico**: resultados, fechas y horarios de partidos. Si las fuentes no coinciden, no se cambia y se anota en el resumen.
 3. Horarios siempre en **hora argentina** (`-03:00`). Atención con páginas que muestran otra zona horaria.
 4. **Textos propios**, nunca copiados: titulares y bajadas reescritos, cortos, en tono de hincha pero informativo.
-5. Si no hay novedades, **no se hace commit**.
+5. Cada corrida pasa al día nuevo, así que siempre hay commit.
 
 ## Verificación (obligatoria antes de publicar)
 
