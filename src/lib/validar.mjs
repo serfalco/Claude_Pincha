@@ -31,7 +31,8 @@ export const validarHome = (data) => {
     if (!esFecha(n.hora) || !esTexto(n.texto)) errores.push(`hoy.linea[${i}] incompleta`);
   });
   const CONDICIONES = ['local', 'visitante', 'neutral'];
-  if (!data.proximos?.length) errores.push('proximos vacío');
+  // proximos puede quedar vacío (fin de temporada, sin partido confirmado): nunca se inventa uno.
+  if (!Array.isArray(data.proximos)) errores.push('proximos tiene que ser una lista');
   (data.proximos ?? []).forEach((p, i) => {
     if (!esTexto(p.rival) || !esFecha(p.fecha) || !esTexto(p.torneo) || !CONDICIONES.includes(p.condicion)) errores.push(`proximos[${i}] incompleto`);
   });

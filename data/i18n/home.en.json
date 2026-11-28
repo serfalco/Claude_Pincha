@@ -1,46 +1,67 @@
 {
   "hoy": {
-    "titular": "The day is here: the Pincha go for a fifth Libertadores",
+    "titular": "The fifth slips away: Palmeiras beat the Pincha in the final",
     "foto": {
       "alt": "Estudiantes fans fill the stand at the UNO."
     },
-    "resumen": "Estudiantes and Palmeiras decide the Cup today at 17:00 at the Centenario, with Fabricio Pérez replacing Baltasar Rodríguez. The coaches arrived overnight and more than 30,000 Pincha fans are expected in Montevideo.",
+    "resumen": "Palmeiras beat Estudiantes 1-0 in the Copa Libertadores final at the Centenario, with Ramón Sosa scoring six minutes into the second half. The Pincha chased an equaliser to the end, but Carlos Miguel denied Carrillo and Cetré their best chances.",
     "siete": [
       {
-        "titulo": "The day is here: the Pincha go for a fifth",
-        "texto": "Estudiantes and Palmeiras decide the Copa Libertadores in a one-off final at the Centenario, the same stadium and the same opponents as the 1968 final. If it is level, extra time and penalties; Jesús Valenzuela is the referee."
+        "titulo": "Palmeiras win the final 1-0",
+        "texto": "At the Centenario, the Verdão lifted the Copa Libertadores thanks to a Ramón Sosa goal six minutes into the second half: Arthur's cross, a flick-on from Jhon Arias and a finish past Muslera. The dream of a fifth will have to wait."
       },
       {
-        "titulo": "Medina: \"They are pure fuel\"",
-        "texto": "At his final press conference, the head coach thanked the fans for their support, which is \"pure fuel for these matches\", and said: \"I believe strongly in our team, in our players\". He singled out Palmeiras' individual quality, transitions and set pieces."
+        "titulo": "Carlos Miguel denies the Pincha an equaliser",
+        "texto": "The Palmeiras goalkeeper saved an overhead kick from Guido Carrillo and a header from Edwin Cetré in the second half. In the first, a ball that deflected off Rojo hit Muslera's post."
       },
       {
-        "titulo": "Pincha invasion in Montevideo",
-        "texto": "Fans from the 160 coaches arrived in the early hours after border delays: departure had been pushed back from 7:00 to 10:30 and most had only crossed by midnight. More than 30,000 Pincha fans are expected at the Centenario."
+        "titulo": "Palmeiras reach four Libertadores titles",
+        "texto": "With this title the São Paulo club have four Cups, the same as the Pincha (1968, 1969, 1970 and 2009). The final repeated the stadium and the opponents of 1968, which Estudiantes won that time."
       },
       {
-        "titulo": "Fabricio Pérez picked to fill Baltasar's place",
-        "texto": "In the last session in Montevideo, Medina lined up Muslera; Mancuso, Núñez, González Pírez and Rojo; Fabricio Pérez, Piovi, Castro and Tobio Burgos; Tiago Palacios and Carrillo. A back five with Gastón Benedetti remains an option, from the start or during the match."
+        "titulo": "A year of final after final",
+        "texto": "The Pincha arrived in Montevideo as Supercopa Argentina winners, after beating Independiente Rivadavia on 12 November, and having knocked Flamengo out at the Maracanã in the semi-final."
       },
       {
-        "titulo": "Carrillo answers Barboza",
-        "texto": "Alexander Barboza, Palmeiras' Argentine defender, had claimed the Verdão will be champions. The Pincha captain replied with irony from Montevideo: \"Congratulations on that...\""
+        "titulo": "The Centenario dressed in red and white",
+        "texto": "Thousands of Pincha fans, many of them on the 160-coach caravan, filled the Centenario stands from the moment the gates opened. Verón cheered from the stand."
       },
       {
-        "titulo": "Correa available, likely to start on the bench",
-        "texto": "Joaquín Correa trained alongside his team-mates after the tear he suffered against Flamengo and will be available to Medina as an option. He is expected to start the final among the substitutes."
+        "titulo": "An aerial camera delays kick-off",
+        "texto": "Before the opening whistle, a problem with the Spidercam above the pitch and an inflatable Cup from the ceremony delayed the start of the final by a few minutes."
       },
       {
-        "titulo": "Win the Cup, reach the 2029 Club World Cup",
-        "texto": "As well as a fifth star, the final hands out a place at the 2029 Club World Cup: beat Palmeiras and the Pincha seal their ticket as champions of South America."
+        "titulo": "The final, in La Plata too",
+        "texto": "Fans who could not travel followed the match in the city, and in Montevideo the Fan Fest followed the final live as well."
       }
     ],
     "linea": [
       {
-        "texto": "Almost USD 16 million in prize money so far, and how much more comes with the title."
+        "texto": "Palmeiras beat the Pincha and are champions of South America for the fourth time."
       },
       {
-        "texto": "Win the Libertadores and the Pincha seal a place at the 2029 Club World Cup."
+        "texto": "How the Libertadores roll of honour looks after Palmeiras' title."
+      },
+      {
+        "texto": "Minute by minute of the final the Pincha lost 1-0 at the Centenario."
+      },
+      {
+        "texto": "Carlos Miguel's save from Carrillo, who had the equaliser."
+      },
+      {
+        "texto": "The post saves the Pincha: Rojo almost scores an own goal in the first half."
+      },
+      {
+        "texto": "How the fans who stayed in La Plata lived the final."
+      },
+      {
+        "texto": "A problem with the Spidercam delayed the start of the final."
+      },
+      {
+        "texto": "The image of Verón cheering the Pincha from the Centenario stand."
+      },
+      {
+        "texto": "The Pincha at \"home\" at the Centenario: fans fill the stands."
       },
       {
         "texto": "Pincha invasion: fans from the 160 coaches reached Montevideo in the early hours."
@@ -55,38 +76,13 @@
         "texto": "Carrillo hits back at Barboza, who claimed Palmeiras will be champions."
       },
       {
-        "texto": "Hundreds of fans packed the Montevideo Fan Fest for a flag rally."
-      },
-      {
         "texto": "Medina: \"Obviously there is no pressure in matches like this\"."
-      },
-      {
-        "texto": "Pincha fans party on Pocitos beach."
-      },
-      {
-        "texto": "A packed Fan Fest and a chanting duel with Palmeiras fans."
-      },
-      {
-        "texto": "Palmeiras wrap up preparations with Murilo and Piquerez and settle two doubts."
-      },
-      {
-        "texto": "Same stadium, same opponents, 58 years on: the Pincha go for a fifth."
-      },
-      {
-        "texto": "The Pincha practised penalties with every scenario in mind, and goalkeeper Carlos Miguel."
-      },
-      {
-        "texto": "The first fans arrive and Montevideo starts turning red and white."
       }
     ]
   },
-  "proximos": [
-    {
-      "instancia": "Final"
-    }
-  ],
+  "proximos": [],
   "ultimo": {
-    "torneo": "Supercopa Argentina · Final (extra time)"
+    "torneo": "Copa Libertadores · Final"
   },
   "posiciones": [
     {

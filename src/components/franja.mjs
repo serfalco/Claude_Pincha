@@ -5,6 +5,7 @@ import { slugPartido } from '../lib/partido.mjs';
 
 // Franja "en un vistazo" debajo del titular: próximo partido + último resultado,
 // y cuenta regresiva al partido marcado como `destacado` (ej. la final).
+// Sin próximo partido confirmado (fin de temporada), solo se muestra el último resultado.
 const DIA = 86400e3;
 const diasHasta = (iso, desde, zona) => {
   // Diferencia en días de calendario en hora argentina.
@@ -19,13 +20,13 @@ export const franja = ({ proximos, ultimo: u }, { t, f, site, ruta }) => {
   const n = dest ? diasHasta(dest.fecha, new Date(), site.zonaHoraria) : null;
   return html`
 <div class="franja">
-  <a class="franja__item" href="${ruta(slugPartido(p))}">
+  ${p ? html`<a class="franja__item" href="${ruta(slugPartido(p))}">
     <span class="franja__label">${icono('calendario')}${t.proximo}</span>
     <span class="franja__rival">${t.vs} ${p.rival}</span>
     <span class="franja__dato"><time datetime="${p.fecha}">${f.corta(p.fecha)} · ${f.hora(p.fecha)}</time></span>
     <span class="franja__meta">${p.torneo}${p.instancia ? ` · ${p.instancia}` : ''}</span>
     ${p.estadio ? html`<span class="franja__meta">${p.estadio}</span>` : ''}
-  </a>
+  </a>` : ''}
   <a class="franja__item franja__item--ultimo" href="${ruta(slugPartido(u))}">
     <span class="franja__label">${icono('marcador')}${t.ultimo}</span>
     <span class="franja__rival">${t.vs} ${u.rival}</span>

@@ -1,62 +1,104 @@
 {
   "simulado": false,
-  "actualizado": "2026-11-28T08:07:00-03:00",
+  "actualizado": "2026-11-28T19:30:00-03:00",
   "hoy": {
-    "titular": "Llegó el día: el Pincha va por la quinta Libertadores",
+    "titular": "Se escapó la quinta: Palmeiras le ganó la final al Pincha",
     "foto": {
       "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
       "alt": "La hinchada de Estudiantes llena la tribuna del estadio UNO."
     },
-    "resumen": "Estudiantes y Palmeiras definen hoy a las 17 la Copa en el Centenario, con Fabricio Pérez como reemplazo de Baltasar Rodríguez. En la madrugada llegaron los micros y se esperan más de 30 mil pinchas en Montevideo.",
+    "resumen": "Palmeiras le ganó 1-0 a Estudiantes la final de la Copa Libertadores en el Centenario, con gol de Ramón Sosa a los 6 minutos del segundo tiempo. El Pincha buscó el empate hasta el final, pero Carlos Miguel le tapó las mejores a Carrillo y a Cetré.",
     "siete": [
       {
-        "tema": "final-dia",
-        "titulo": "Llegó el día: el Pincha va por la quinta",
-        "texto": "Estudiantes y Palmeiras definen la Copa Libertadores a partido único en el Centenario, el mismo estadio y el mismo rival de la final de 1968. Si hay empate, alargue y penales; arbitra Jesús Valenzuela."
+        "tema": "final-resultado",
+        "titulo": "Palmeiras ganó la final 1-0",
+        "texto": "En el Centenario, el Verdão se quedó con la Copa Libertadores con un gol de Ramón Sosa a los 6 minutos del segundo tiempo: centro de Arthur, peinada de Jhon Arias y definición ante Muslera. El sueño de la quinta tendrá que esperar."
       },
       {
-        "tema": "medina-previa-final",
-        "titulo": "Medina: \"Son combustible puro\"",
-        "texto": "En la última conferencia, el DT agradeció el aliento de los hinchas, que \"son combustible puro para estos partidos\", y avisó: \"Creo mucho en nuestro equipo, en nuestros futbolistas\". De Palmeiras destacó las individualidades, las transiciones y la pelota parada."
+        "tema": "final-carlos-miguel",
+        "titulo": "Carlos Miguel le negó el empate al Pincha",
+        "texto": "El arquero de Palmeiras le atajó una chilena a Guido Carrillo y un cabezazo a Edwin Cetré en el segundo tiempo. En el primero, una pelota que rebotó en Rojo dio en el palo del arco de Muslera."
+      },
+      {
+        "tema": "palmeiras-cuarta",
+        "titulo": "Palmeiras llegó a cuatro Libertadores",
+        "texto": "Con este título, el club paulista suma cuatro Copas, las mismas que el Pincha (1968, 1969, 1970 y 2009). La final repitió estadio y rival de la de 1968, que esa vez fue para Estudiantes."
+      },
+      {
+        "tema": "campania-2026",
+        "titulo": "Un año de final en final",
+        "texto": "El Pincha llegó a Montevideo como campeón de la Supercopa Argentina, ganada el 12 de noviembre ante Independiente Rivadavia, y después de eliminar a Flamengo en el Maracaná en la semifinal."
       },
       {
         "tema": "exodo-montevideo",
-        "titulo": "Invasión pincha en Montevideo",
-        "texto": "En la madrugada llegaron los hinchas de los 160 micros, demorados en la frontera: la salida se había corrido de las 7 a las 10.30 y recién a la medianoche la mayoría había cruzado. Se esperan más de 30 mil pinchas en el Centenario."
+        "titulo": "El Centenario se vistió de rojo y blanco",
+        "texto": "Miles de pinchas, muchos llegados en los 160 micros de la caravana, coparon las tribunas del Centenario desde la apertura de las puertas. Verón alentó desde la tribuna."
       },
       {
-        "tema": "equipo-sin-baltasar",
-        "titulo": "Fabricio Pérez, el elegido para el lugar de Baltasar",
-        "texto": "En la última práctica en Montevideo, Medina paró a Muslera; Mancuso, Núñez, González Pírez y Rojo; Fabricio Pérez, Piovi, Castro y Tobio Burgos; Tiago Palacios y Carrillo. La línea de cinco con Gastón Benedetti queda como variante, de entrada o durante el partido."
+        "tema": "final-demora",
+        "titulo": "Una cámara aérea demoró el arranque",
+        "texto": "Antes del pitazo inicial, un problema con la Spidercam que sobrevuela la cancha y una Copa inflable de la ceremonia obligaron a demorar unos minutos el comienzo de la final."
       },
       {
-        "tema": "carrillo-barboza",
-        "titulo": "Carrillo le contestó a Barboza",
-        "texto": "Alexander Barboza, defensor argentino de Palmeiras, había asegurado que el Verdão será campeón. El capitán del Pincha le respondió con ironía desde Montevideo: \"Felicitaciones por eso...\""
-      },
-      {
-        "tema": "correa-lesion",
-        "titulo": "Correa, disponible: arrancaría en el banco",
-        "texto": "Joaquín Correa se entrenó a la par de sus compañeros tras el desgarro sufrido ante Flamengo y estará a disposición de Medina como alternativa. La tendencia es que empiece la final entre los suplentes."
-      },
-      {
-        "tema": "mundial-clubes-2029",
-        "titulo": "Con la Copa, al Mundial de Clubes 2029",
-        "texto": "Además de la quinta estrella, la final reparte un lugar en el Mundial de Clubes 2029: si le gana a Palmeiras, el Pincha sella su boleto como campeón de América."
+        "tema": "hinchas-la-plata",
+        "titulo": "La final, también en La Plata",
+        "texto": "Los hinchas que no pudieron viajar siguieron el partido en la ciudad, y en Montevideo el Fan Fest también vivió la final en vivo."
       }
     ],
     "linea": [
       {
-        "hora": "2026-11-28T07:26:00-03:00",
-        "texto": "Casi 16 millones de dólares en premios acumulados, y cuánto más suma si sale campeón.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/los-millones-dolares-que-lleva-acumulados-estudiantes-la-copa-libertadores-y-cuantos-podria-ganar-n138133"
+        "hora": "2026-11-28T19:07:00-03:00",
+        "texto": "Palmeiras le ganó al Pincha y gritó campeón de América por cuarta vez.",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/"
       },
       {
-        "hora": "2026-11-28T03:35:00-03:00",
-        "texto": "Si gana la Libertadores, el Pincha sella su lugar en el Mundial de Clubes 2029.",
-        "fuente": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/11/28/como-esta-la-clasificacion-rumbo-al-mundial-de-clubes-2029-estudiantes-de-la-plata-sellara-su-boleto-si-gana-la-libertadores/"
+        "hora": "2026-11-28T19:06:00-03:00",
+        "texto": "Así quedó la tabla de campeones de la Libertadores tras el título de Palmeiras.",
+        "fuente": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-de-campeones-de-la-copa-libertadores-tras-el-titulo-de-palmeiras-nid28112026/"
+      },
+      {
+        "hora": "2026-11-28T18:52:00-03:00",
+        "texto": "El minuto a minuto de la final que el Pincha perdió 1-0 en el Centenario.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-vs-palmeiras-minuto-minuto-todo-la-final-la-copa-libertadores-n137753"
+      },
+      {
+        "hora": "2026-11-28T18:35:00-03:00",
+        "texto": "La tapada de Carlos Miguel a Carrillo, que tuvo el empate.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/de-no-creer-la-tremenda-tapada-de-miguel-a-carrillo-que-tuvo-el-empate-para-el-pincha"
+      },
+      {
+        "hora": "2026-11-28T18:14:00-03:00",
+        "texto": "El palo salvó al Pincha: Rojo casi la mete en contra en el primer tiempo.",
+        "fuente": "TyC Sports",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSlA4OTNYYVJpVDZnTGV3RXJaS2M1RjlRTHppQTNZVWRpTUwwRFZhU1ZjU3hMZUV0RG1XWjFhMXVMVWtwRGRKODYwUmZWQUJ1ZG9rckhQUkNHMElhdkZyRTRRWGJXMDVLR2FzNjhpX3RfbDlucXdjQjcyYmJQdkVnUnRLdGdDUzNubThQTml5dTdIaEJ3UUlJZnFkNWJpX3A2Wjc2N2VsRndEMWVmQzI2TW8zMFZQbzRnandMOTR0SU1GQS0wam1zalJvLTRCb1NyMGhYRHhoaTNSX1NocWx3cHdLQTZ1TmM?oc=5"
+      },
+      {
+        "hora": "2026-11-28T18:13:00-03:00",
+        "texto": "Cómo vivieron la final los hinchas que se quedaron en La Plata.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/asi-viven-la-final-la-libertadores-los-hinchas-estudiantes-que-se-quedaron-la-plata-n138217"
+      },
+      {
+        "hora": "2026-11-28T18:02:00-03:00",
+        "texto": "Un problema con la Spidercam demoró el inicio de la final.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/video-un-insolito-problema-con-la-spidercam-demoro-el-inicio-de-la-final-entre-estudiantes-y-palmeiras-deportes_1795899741"
+      },
+      {
+        "hora": "2026-11-28T17:33:00-03:00",
+        "texto": "La imagen de Verón alentando al Pincha desde la tribuna del Centenario.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/la-imagen-juan-sebastian-veron-alentando-estudiantes-la-tribuna-montevideo-n138213"
+      },
+      {
+        "hora": "2026-11-28T15:40:00-03:00",
+        "texto": "El Pincha, \"local\" en el Centenario: los hinchas coparon las tribunas.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/abrieron-las-puertas-del-centenario-y-las-tribunas-empiezan-a-vestir-los-colores-de-estudiantes-deportes_1795883640"
       },
       {
         "hora": "2026-11-28T02:11:00-03:00",
@@ -83,52 +125,10 @@
         "url": "https://www.infobae.com/deportes/2026/11/28/la-respuesta-de-carrillo-a-una-ex-figura-de-river-que-aseguro-que-palmeiras-le-va-a-ganar-la-copa-libertadores-a-estudiantes/"
       },
       {
-        "hora": "2026-11-27T21:15:00-03:00",
-        "texto": "Cientos de hinchas coparon el Fan Fest de Montevideo con un banderazo.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/cientos-hinchas-estudiantes-coparon-el-fan-fest-montevideo-un-banderazo-pura-ilusion-n138180"
-      },
-      {
         "hora": "2026-11-27T20:51:00-03:00",
         "texto": "Medina: \"Presión en este tipo de partidos obviamente que no hay\".",
         "fuente": "Perfil",
         "url": "https://442.perfil.com/noticias/futbol/copa-libertadores-alexander-medina-palpito-la-final-entre-estudiantes-y-palmeiras.phtml"
-      },
-      {
-        "hora": "2026-11-27T20:46:00-03:00",
-        "texto": "La fiesta de los hinchas del Pincha en la playa de Pocitos.",
-        "fuente": "Clarín",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnJPbF9Malh4RFI0MHlNX2lTcE9FRVhMUnh0dDNJaFYyRVNRbDdncnpkQTA0OEtjZDh1QU5RMFRjWHB6Z1RhVHpPNU5JWmU4cFFPbG9aRkV2WlVzR2VWakpBQldoWUlSTEJUVWJEeUJCWXRfLTJ6dnVneTVYRzhEY0xkZFNKMXJPclEyc0piLS16ODVCMk9CS2lIQmtEZXc0TTlnTXFNNDNQbTBlS24wZHZYaw?oc=5"
-      },
-      {
-        "hora": "2026-11-27T20:42:00-03:00",
-        "texto": "Fan Fest repleto y duelo de cantitos con los hinchas de Palmeiras.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdVo3RnQyWWJ4bVRyMmZOSWFHQ1Z1ODJaMlBTcHZMTjJyRmN5UmRPRDlwZXZFRjQ5VGRPRjd5c2RNb2FwS0xucGdnQy1LWjRoQlVTUy1xektqUUhvMHprNGE1RFV2Rnk2WWFwRDg1aWNwWmgwaHJzTExWN2NmeV9FWFd4Wm5iQzlZc2lMSmVTUWFZSXVrRzFHcTBYYmFJcWtGWG40QW1ueTYxUjZBM3Y0NGd1X3d5X0s3Yk00UzBBTGY3aGx4Q3ZFREl4Wm5wUldCY0hyMEJYVXdaQ2NvVHB6N0RQQVFaWTV5S2c?oc=5"
-      },
-      {
-        "hora": "2026-11-27T19:01:00-03:00",
-        "texto": "Palmeiras cerró la preparación con Murilo y Piquerez y define dos dudas.",
-        "fuente": "Gazeta Esportiva",
-        "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-encerra-preparacao-para-final-da-libertadores-com-dois-reforcos-veja-provavel-escalacao/"
-      },
-      {
-        "hora": "2026-11-27T17:49:00-03:00",
-        "texto": "Mismo estadio, mismo rival, 58 años después: el Pincha va por la quinta.",
-        "fuente": "Perfil",
-        "url": "https://www.perfil.com/deportes/el-mismo-estadio-el-mismo-rival-pero-58-anos-despues-estudiantes-va-por-su-quinta-copa-libertadores-a6V1m9d1"
-      },
-      {
-        "hora": "2026-11-27T16:47:00-03:00",
-        "texto": "El Pincha practicó penales pensando en todos los escenarios y en el arquero Carlos Miguel.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/estudiantes-practico-penales-pensando-en-todos-los-escenarios-de-la-final-y-en-el-gigante-carlos-miguel"
-      },
-      {
-        "hora": "2026-11-27T15:38:00-03:00",
-        "texto": "Llegan los primeros hinchas y Montevideo empieza a pintarse de rojo y blanco.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/montevideo-se-tine-de-rojo-y-blanco-los-primeros-hinchas-de-estudiantes-comienzan-a-llegar-a-uruguay-deportes_1795804702"
       }
     ]
   },
@@ -139,39 +139,15 @@
     "youtube": "e7vsoAj6gzQ",
     "instagram": "DezXyprRVX5"
   },
-  "proximos": [
-    {
-      "rival": "Palmeiras",
-      "condicion": "neutral",
-      "fecha": "2026-11-28T17:00:00-03:00",
-      "torneo": "Copa Libertadores",
-      "instancia": "Final",
-      "estadio": "Estadio Centenario, Montevideo",
-      "destacado": true
-    }
-  ],
+  "proximos": [],
   "ultimo": {
-    "rival": "Independiente Rivadavia",
-    "golesPropios": 3,
-    "golesRival": 2,
-    "fecha": "2026-11-12T20:00:00-03:00",
-    "torneo": "Supercopa Argentina · Final (alargue)",
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
     "condicion": "neutral",
-    "goles": [
-      {
-        "jugador": "Carrillo",
-        "min": "55"
-      },
-      {
-        "jugador": "Villalba",
-        "min": "68",
-        "ec": true
-      },
-      {
-        "jugador": "Alario",
-        "min": "96"
-      }
-    ]
+    "goles": []
   },
   "posiciones": [
     {
@@ -373,6 +349,14 @@
     }
   },
   "fuentes": [
+    "https://www.montevideo.com.uy/Deportes/Libertadores-Palmeiras-vencio-1-0-a-Estudiantes-en-el-Centenario-y-grito-fuerte-campeon-uc983795",
+    "https://www.diariouno.com.ar/ovacion/futbol/estudiantes-cayo-la-final-y-palmeiras-se-consagro-campeon-la-copa-libertadores-2026-n1620863",
+    "https://www.canal26.com/futbol/copa-libertadores/palmeiras-vs-estudiantes-en-vivo-hoy-resultado-goles-y-minuto-a-minuto-de-la-copa-libertadores-2026/",
+    "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/palmeiras-x-estudiantes-final-libertadores-2026-2/",
+    "https://www.infocielo.com/deportes/adios-al-sueno-de-la-quinta-estudiantes-peleo-hasta-la-ultima-pero-cayo-ante-palmeiras-en-la-final-de-la-libertadores",
+    "https://www.infobae.com/deportes/2026/11/28/el-blooper-con-la-camara-aerea-y-una-copa-libertadores-inflable-que-demoro-el-inicio-de-la-final-estudiantes-palmeiras/",
+    "https://www.0221.com.ar/estudiantes/el-inesperado-problema-un-drone-y-la-copa-que-demoro-el-inicio-estudiantes-y-palmeiras-n138214",
+    "https://www.0221.com.ar/estudiantes/el-color-los-hinchas-estudiantes-el-fan-fest-siguiendo-vivo-la-final-la-copa-libertadores-n138216",
     "https://www.puntocapitalnoticias.com/estudiantes-moviliza-a-miles-de-hinchas-rumbo-a-uruguay-casi-130-micros-parten-desde-uno-para-la-final-de-la-libertadores/",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjJNN0tMVDVrX3dBRWJ1Z09TTGlLeHJyR0RhQUo1aHpNVFd4YUpqb2U1bWJaemtLdlVaaHpWeTlSTWdZbXhyV0x6RktjcUM2M1pLUzJZZnZITHNweDRwSnRrOG5tN2NjNWs3Umh3NlkxZVlSN0cxX3ZSRUNJdDhITEtDb3JSdkt5RHpNZERZbVNiZ0hIeVJmY2Q3S1BrRnhjVHVIWVAzS2JpeWVlSGdqQUJ4QU1SUE03WnpwTjl2Ykd1QlZuX2xLZmE0bjBqcDBDNUZ4Z2d3?oc=5",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeXE4QjgtdG5WaXdKcmpSa2hLT3gyMDVhZ1pQUE53QzEwZll5Um5TemhwN0VJdzIzczk3Wm14em1VTTlOclpTT0U0RzIwVzFCWlZjamh5T1pZZ01fVFRPVkpPNVpIdi0zNmlFZG9HTVdoZUdBeGZ0UG1VNTRjWTR4TGNXTkZLSllpLUVLQ1U2VTJZS2FnVTNhMTh5RVMyeUo2N1RLckVia2dGaEtkbl8tcE9yYlRXVHgydHhIZEgwUWlRNTFxejBuOG1jQmdrUG0wYmFRT0hRWHhsb2l4cEdVU3Z6My0?oc=5",

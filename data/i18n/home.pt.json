@@ -1,46 +1,67 @@
 {
   "hoy": {
-    "titular": "Chegou o dia: o Pincha vai atrás da quinta Libertadores",
+    "titular": "A quinta escapou: o Palmeiras venceu o Pincha na final",
     "foto": {
       "alt": "A torcida do Estudiantes lota a arquibancada do UNO."
     },
-    "resumen": "Estudiantes e Palmeiras decidem hoje, às 17h, a Copa no Centenario, com Fabricio Pérez no lugar de Baltasar Rodríguez. Os ônibus chegaram de madrugada e mais de 30 mil torcedores do Pincha são esperados em Montevidéu.",
+    "resumen": "O Palmeiras venceu o Estudiantes por 1 a 0 na final da Copa Libertadores no Centenário, com gol de Ramón Sosa aos 6 minutos do segundo tempo. O Pincha buscou o empate até o fim, mas Carlos Miguel parou as melhores chances de Carrillo e Cetré.",
     "siete": [
       {
-        "titulo": "Chegou o dia: o Pincha vai atrás da quinta",
-        "texto": "Estudiantes e Palmeiras decidem a Copa Libertadores em jogo único no Centenario, o mesmo estádio e o mesmo adversário da final de 1968. Se houver empate, prorrogação e pênaltis; o árbitro é Jesús Valenzuela."
+        "titulo": "Palmeiras vence a final por 1 a 0",
+        "texto": "No Centenário, o Verdão ficou com a Copa Libertadores com gol de Ramón Sosa aos 6 minutos do segundo tempo: cruzamento de Arthur, desvio de cabeça de Jhon Arias e finalização diante de Muslera. O sonho da quinta vai ter que esperar."
       },
       {
-        "titulo": "Medina: \"São combustível puro\"",
-        "texto": "Na última coletiva, o técnico agradeceu o apoio dos torcedores, que é \"combustível puro para estes jogos\", e afirmou: \"Acredito muito no nosso time, nos nossos jogadores\". Do Palmeiras, destacou as individualidades, as transições e a bola parada."
+        "titulo": "Carlos Miguel nega o empate ao Pincha",
+        "texto": "O goleiro do Palmeiras defendeu uma bicicleta de Guido Carrillo e uma cabeçada de Edwin Cetré no segundo tempo. No primeiro, uma bola que desviou em Rojo bateu na trave de Muslera."
       },
       {
-        "titulo": "Invasão pincha em Montevidéu",
-        "texto": "De madrugada chegaram os torcedores dos 160 ônibus, atrasados na fronteira: a saída tinha passado das 7h para as 10h30 e só à meia-noite a maioria tinha cruzado. São esperados mais de 30 mil torcedores do Pincha no Centenario."
+        "titulo": "Palmeiras chega a quatro Libertadores",
+        "texto": "Com este título, o clube paulista soma quatro Copas, as mesmas do Pincha (1968, 1969, 1970 e 2009). A final repetiu o estádio e o adversário de 1968, que daquela vez ficou com o Estudiantes."
       },
       {
-        "titulo": "Fabricio Pérez, o escolhido para a vaga de Baltasar",
-        "texto": "No último treino em Montevidéu, Medina escalou Muslera; Mancuso, Núñez, González Pírez e Rojo; Fabricio Pérez, Piovi, Castro e Tobio Burgos; Tiago Palacios e Carrillo. A linha de cinco com Gastón Benedetti fica como alternativa, desde o início ou durante o jogo."
+        "titulo": "Um ano de final em final",
+        "texto": "O Pincha chegou a Montevidéu como campeão da Supercopa Argentina, conquistada em 12 de novembro contra o Independiente Rivadavia, e depois de eliminar o Flamengo no Maracanã na semifinal."
       },
       {
-        "titulo": "Carrillo responde a Barboza",
-        "texto": "Alexander Barboza, zagueiro argentino do Palmeiras, tinha garantido que o Verdão será campeão. O capitão do Pincha respondeu com ironia de Montevidéu: \"Parabéns por isso...\""
+        "titulo": "O Centenário se vestiu de vermelho e branco",
+        "texto": "Milhares de torcedores do Pincha, muitos vindos nos 160 ônibus da caravana, lotaram as arquibancadas do Centenário desde a abertura dos portões. Verón torceu da arquibancada."
       },
       {
-        "titulo": "Correa disponível: deve começar no banco",
-        "texto": "Joaquín Correa treinou com os companheiros depois da lesão muscular sofrida contra o Flamengo e estará à disposição de Medina como alternativa. A tendência é que comece a final entre os reservas."
+        "titulo": "Uma câmera aérea atrasou o início",
+        "texto": "Antes do apito inicial, um problema com a Spidercam que sobrevoa o campo e uma Copa inflável da cerimônia atrasaram em alguns minutos o começo da final."
       },
       {
-        "titulo": "Com a Copa, ao Mundial de Clubes 2029",
-        "texto": "Além da quinta estrela, a final vale uma vaga no Mundial de Clubes 2029: se vencer o Palmeiras, o Pincha garante seu lugar como campeão da América."
+        "titulo": "A final, também em La Plata",
+        "texto": "Os torcedores que não puderam viajar acompanharam o jogo na cidade, e em Montevidéu o Fan Fest também viveu a final ao vivo."
       }
     ],
     "linea": [
       {
-        "texto": "Quase 16 milhões de dólares em prêmios acumulados, e quanto mais soma se for campeão."
+        "texto": "O Palmeiras venceu o Pincha e é campeão da América pela quarta vez."
       },
       {
-        "texto": "Se ganhar a Libertadores, o Pincha garante vaga no Mundial de Clubes 2029."
+        "texto": "Como ficou a lista de campeões da Libertadores após o título do Palmeiras."
+      },
+      {
+        "texto": "O minuto a minuto da final que o Pincha perdeu por 1 a 0 no Centenário."
+      },
+      {
+        "texto": "A defesa de Carlos Miguel em Carrillo, que teve o empate."
+      },
+      {
+        "texto": "A trave salvou o Pincha: Rojo quase marcou contra no primeiro tempo."
+      },
+      {
+        "texto": "Como os torcedores que ficaram em La Plata viveram a final."
+      },
+      {
+        "texto": "Um problema com a Spidercam atrasou o início da final."
+      },
+      {
+        "texto": "A imagem de Verón torcendo pelo Pincha na arquibancada do Centenário."
+      },
+      {
+        "texto": "O Pincha \"mandante\" no Centenário: a torcida lotou as arquibancadas."
       },
       {
         "texto": "Invasão pincha: de madrugada chegaram a Montevidéu os torcedores dos 160 ônibus."
@@ -55,38 +76,13 @@
         "texto": "Carrillo responde a Barboza, que garantiu que o Palmeiras será campeão."
       },
       {
-        "texto": "Centenas de torcedores lotaram o Fan Fest de Montevidéu com um bandeiraço."
-      },
-      {
         "texto": "Medina: \"Pressão neste tipo de jogo obviamente não existe\"."
-      },
-      {
-        "texto": "A festa dos torcedores do Pincha na praia de Pocitos."
-      },
-      {
-        "texto": "Fan Fest lotado e duelo de cantos com a torcida do Palmeiras."
-      },
-      {
-        "texto": "Palmeiras encerra a preparação com Murilo e Piquerez e define duas dúvidas."
-      },
-      {
-        "texto": "Mesmo estádio, mesmo rival, 58 anos depois: o Pincha vai atrás da quinta."
-      },
-      {
-        "texto": "O Pincha treinou pênaltis pensando em todos os cenários e no goleiro Carlos Miguel."
-      },
-      {
-        "texto": "Chegam os primeiros torcedores e Montevidéu começa a se pintar de vermelho e branco."
       }
     ]
   },
-  "proximos": [
-    {
-      "instancia": "Final"
-    }
-  ],
+  "proximos": [],
   "ultimo": {
-    "torneo": "Supercopa Argentina · Final (prorrogação)"
+    "torneo": "Copa Libertadores · Final"
   },
   "posiciones": [
     {
