@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
+    "alt": {
+      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
+      "en": "Estudiantes fans fill the stand at the UNO.",
+      "pt": "A torcida do Estudiantes lota a arquibancada do UNO.",
+      "zh": "Estudiantes球迷坐满了el UNO的看台。",
+      "hi": "Estudiantes के प्रशंसकों से el UNO का स्टैंड भरा हुआ।"
+    }
+  },
   "siete": [
     {
       "tema": "final-resultado",
@@ -144,17 +154,103 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
-    "alt": {
-      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
-      "en": "Estudiantes fans fill the stand at the UNO.",
-      "pt": "A torcida do Estudiantes lota a arquibancada do UNO.",
-      "zh": "Estudiantes球迷坐满了el UNO的看台。",
-      "hi": "Estudiantes के प्रशंसकों से el UNO का स्टैंड भरा हुआ।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-11-28T21:56:00-03:00",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/deportes/cuanto-dinero-gano-estudiantes-por-ser-subcampeon-de-la-copa-libertadores-a2cos3A5DLua",
+      "texto": {
+        "es": "Cuánto cobró el Pincha en premios por ser subcampeón de América.",
+        "en": "How much the Pincha earned in prize money as South American runners-up.",
+        "pt": "Quanto o Pincha recebeu em prêmios como vice-campeão da América.",
+        "zh": "Pincha作为南美亚军获得了多少奖金。",
+        "hi": "दक्षिण अमेरिका का उपविजेता बनकर Pincha को कितनी इनामी राशि मिली।"
+      }
+    },
+    {
+      "hora": "2026-11-28T21:50:00-03:00",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/fernando-muslera-se-despidio-del-futbol-con-estudiantes-el-club-que-le-devolvio-las-ganas-de-nid28112026/",
+      "texto": {
+        "es": "Muslera se despidió del fútbol en el club que le devolvió las ganas de competir.",
+        "en": "Muslera bids farewell to football at the club that brought back his desire to compete.",
+        "pt": "Muslera se despede do futebol no clube que lhe devolveu a vontade de competir.",
+        "zh": "Muslera在让他重燃斗志的俱乐部告别足坛。",
+        "hi": "Muslera ने उस क्लब में फ़ुटबॉल को अलविदा कहा जिसने उनमें फिर से खेलने की चाह जगाई।"
+      }
+    },
+    {
+      "hora": "2026-11-28T21:07:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/11/28/el-frio-saludo-de-juan-sebastian-veron-y-claudio-tapia-durante-la-premiacion-de-estudiantes-como-subcampeon-de-la-libertadores/",
+      "texto": {
+        "es": "El frío saludo entre Verón y Tapia en la premiación.",
+        "en": "The frosty greeting between Verón and Tapia at the ceremony.",
+        "pt": "O cumprimento frio entre Verón e Tapia na premiação.",
+        "zh": "颁奖仪式上Verón与Tapia的冷淡握手。",
+        "hi": "समारोह में Verón और Tapia का ठंडा अभिवादन।"
+      }
+    },
+    {
+      "hora": "2026-11-28T20:47:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/hoy-se-termina-un-ciclo-alexander-medina-hablo-su-futuro-y-no-confirmo-su-continuidad-estudiantes-n138227",
+      "texto": {
+        "es": "Medina: \"Hoy se termina un ciclo\". No confirmó si sigue.",
+        "en": "Medina: \"A cycle ends today\". He did not confirm whether he stays.",
+        "pt": "Medina: \"Hoje termina um ciclo\". Não confirmou se fica.",
+        "zh": "Medina：“今天一个周期结束了”，未确认是否留任。",
+        "hi": "Medina: \"आज एक दौर ख़त्म होता है\"। बने रहने की पुष्टि नहीं की।"
+      }
+    },
+    {
+      "hora": "2026-11-28T20:43:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/quedo-a-la-orilla/",
+      "texto": {
+        "es": "La crónica oficial: el Pincha quedó a la orilla de la quinta.",
+        "en": "The official report: the Pincha fell just short of a fifth.",
+        "pt": "A crônica oficial: o Pincha ficou na beira do penta.",
+        "zh": "俱乐部官方战报：Pincha与第五冠擦肩而过。",
+        "hi": "आधिकारिक रिपोर्ट: Pincha पाँचवें ख़िताब से बस चूक गया।"
+      }
+    },
+    {
+      "hora": "2026-11-28T20:31:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/como-esta-estudiantes-la-clasificacion-rumbo-al-mundial-clubes-2029-n124858",
+      "texto": {
+        "es": "Cómo quedó el Pincha en la carrera al Mundial de Clubes 2029.",
+        "en": "Where the Pincha stand in the race for the 2029 Club World Cup.",
+        "pt": "Como ficou o Pincha na corrida pelo Mundial de Clubes 2029.",
+        "zh": "Pincha在2029年世俱杯资格竞争中的位置。",
+        "hi": "2029 क्लब वर्ल्ड कप की दौड़ में Pincha कहाँ खड़ा है।"
+      }
+    },
+    {
+      "hora": "2026-11-28T20:14:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/video-marcos-rojo-aseguro-estar-lleno-orgullo-perder-la-final-la-copa-libertadores-n138226",
+      "texto": {
+        "es": "Marcos Rojo: \"Lleno de orgullo\" pese a la final perdida.",
+        "en": "Marcos Rojo: \"Full of pride\" despite the lost final.",
+        "pt": "Marcos Rojo: \"Cheio de orgulho\" apesar da final perdida.",
+        "zh": "Marcos Rojo：虽然输掉决赛，但“满怀骄傲”。",
+        "hi": "Marcos Rojo: फ़ाइनल हारने के बावजूद \"गर्व से भरा हूँ\"।"
+      }
+    },
+    {
+      "hora": "2026-11-28T19:59:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-dejo-la-vida-y-cayo-ante-palmeiras-en-montevideo/",
+      "texto": {
+        "es": "El Pincha dejó la vida en Montevideo, con más de 30 mil hinchas.",
+        "en": "The Pincha gave everything in Montevideo, backed by more than 30,000 fans.",
+        "pt": "O Pincha deu a vida em Montevidéu, com mais de 30 mil torcedores.",
+        "zh": "Pincha在蒙得维的亚拼尽全力，三万多名球迷到场助威。",
+        "hi": "Pincha ने मोंटेवीडियो में 30,000 से ज़्यादा प्रशंसकों के साथ सब कुछ झोंक दिया।"
+      }
+    },
     {
       "hora": "2026-11-28T19:07:00-03:00",
       "fuente": "Infobae",

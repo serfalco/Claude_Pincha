@@ -1,51 +1,111 @@
 {
   "simulado": false,
-  "actualizado": "2026-11-28T19:30:00-03:00",
+  "actualizado": "2026-11-29T07:07:00-03:00",
   "hoy": {
-    "titular": "Se escapó la quinta: Palmeiras le ganó la final al Pincha",
+    "titular": "Se retira Muslera y Medina no confirma si sigue",
     "foto": {
-      "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
-      "alt": "La hinchada de Estudiantes llena la tribuna del estadio UNO."
+      "id": "2026-07-13_con-el-retorno-de-muslera_1",
+      "alt": "Fernando Muslera ataja una pelota en un entrenamiento de Estudiantes."
     },
-    "resumen": "Palmeiras le ganó 1-0 a Estudiantes la final de la Copa Libertadores en el Centenario, con gol de Ramón Sosa a los 6 minutos del segundo tiempo. El Pincha buscó el empate hasta el final, pero Carlos Miguel le tapó las mejores a Carrillo y a Cetré.",
+    "resumen": "El día después de la final perdida con Palmeiras, Fernando Muslera anunció su retiro y Alexander Medina dijo que «hoy se termina un ciclo», sin confirmar su continuidad. El Pincha cerró la Copa como subcampeón y con casi 16 millones de dólares en premios.",
     "siete": [
       {
+        "tema": "medina-futuro",
+        "titulo": "Medina dejó su futuro en el aire",
+        "texto": "Tras la final, el Cacique dijo que «hoy se termina un ciclo», les agradeció a los jugadores y a los hinchas, y no confirmó si seguirá al frente del equipo en 2027."
+      },
+      {
+        "tema": "muslera-retiro",
+        "titulo": "Muslera se retira del fútbol",
+        "texto": "A los 40 años, el arquero uruguayo anunció que la final fue su último partido, en el mismo Centenario donde había empezado su carrera. Les agradeció a sus compañeros y a la dirigencia del Pincha."
+      },
+      {
         "tema": "final-resultado",
-        "titulo": "Palmeiras ganó la final 1-0",
-        "texto": "En el Centenario, el Verdão se quedó con la Copa Libertadores con un gol de Ramón Sosa a los 6 minutos del segundo tiempo: centro de Arthur, peinada de Jhon Arias y definición ante Muslera. El sueño de la quinta tendrá que esperar."
+        "titulo": "Subcampeón de América",
+        "texto": "Palmeiras ganó 1-0 en el Centenario con un gol de Ramón Sosa al comienzo del segundo tiempo. Carlos Miguel le tapó el empate a Carrillo y a Cetré, y el sueño de la quinta tendrá que esperar."
       },
       {
-        "tema": "final-carlos-miguel",
-        "titulo": "Carlos Miguel le negó el empate al Pincha",
-        "texto": "El arquero de Palmeiras le atajó una chilena a Guido Carrillo y un cabezazo a Edwin Cetré en el segundo tiempo. En el primero, una pelota que rebotó en Rojo dio en el palo del arco de Muslera."
+        "tema": "veron-tapia",
+        "titulo": "Frío saludo entre Verón y Tapia",
+        "texto": "En la premiación de los subcampeones, el presidente del Pincha y el de la AFA apenas se saludaron: otra muestra de la relación tensa que vienen teniendo."
       },
       {
-        "tema": "palmeiras-cuarta",
-        "titulo": "Palmeiras llegó a cuatro Libertadores",
-        "texto": "Con este título, el club paulista suma cuatro Copas, las mismas que el Pincha (1968, 1969, 1970 y 2009). La final repitió estadio y rival de la de 1968, que esa vez fue para Estudiantes."
+        "tema": "premios-subcampeon",
+        "titulo": "Casi 16 millones de dólares en premios",
+        "texto": "El Pincha cerró su Libertadores con 15,93 millones de dólares en premios de la Conmebol, siete de ellos por jugar la final. Con el título habría llegado a casi 34 millones."
       },
       {
-        "tema": "campania-2026",
-        "titulo": "Un año de final en final",
-        "texto": "El Pincha llegó a Montevideo como campeón de la Supercopa Argentina, ganada el 12 de noviembre ante Independiente Rivadavia, y después de eliminar a Flamengo en el Maracaná en la semifinal."
+        "tema": "mundial-2029",
+        "titulo": "Mundial de Clubes 2029: sin pasaje directo",
+        "texto": "Con la final perdida, el Pincha no se clasificó como campeón, pero sigue siendo el equipo argentino mejor ubicado en el ranking rumbo al Mundial de Clubes 2029, aunque el año que viene no sumará puntos."
       },
       {
-        "tema": "exodo-montevideo",
-        "titulo": "El Centenario se vistió de rojo y blanco",
-        "texto": "Miles de pinchas, muchos llegados en los 160 micros de la caravana, coparon las tribunas del Centenario desde la apertura de las puertas. Verón alentó desde la tribuna."
-      },
-      {
-        "tema": "final-demora",
-        "titulo": "Una cámara aérea demoró el arranque",
-        "texto": "Antes del pitazo inicial, un problema con la Spidercam que sobrevuela la cancha y una Copa inflable de la ceremonia obligaron a demorar unos minutos el comienzo de la final."
-      },
-      {
-        "tema": "hinchas-la-plata",
-        "titulo": "La final, también en La Plata",
-        "texto": "Los hinchas que no pudieron viajar siguieron el partido en la ciudad, y en Montevideo el Fan Fest también vivió la final en vivo."
+        "tema": "plantel-orgullo",
+        "titulo": "Carrillo y Rojo, con la cabeza en alto",
+        "texto": "Después del partido, Marcos Rojo dijo estar «lleno de orgullo» y Guido Carrillo, emocionado, destacó el orgullo de haber «dado la cara» en la final."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-11-29T03:04:00-03:00",
+        "texto": "En una final de detalles, Palmeiras fue más efectivo y se llevó la Copa.",
+        "fuente": "Perfil",
+        "url": "https://www.perfil.com/deportes/en-una-final-de-detalles-palmeiras-supero-a-estudiantes-y-levanto-la-copa-afh0"
+      },
+      {
+        "hora": "2026-11-29T00:00:00-03:00",
+        "texto": "El mensaje de Medina que sonó a despedida del Pincha.",
+        "fuente": "Diario Hoy",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHZ3alRJaDFITWgtYjM2c2xDNDh2VHByaXU1a28zMEhfSWswNWJiQ0syb3lRRU9YckFUbExITHFVZmdJVDk2dVo2OUotZ3hwb0lneEFGOTVYazhFYkVJYXJ0Q29BV1g3OEJBbHRENDJXTkRWNmxSc0ZNbEpYSGlIN1BSbGNHeTRmZ2NWVGlNQWV4aTdEYURwSTRpNVNNcFlt0gGmAUFVX3lxTE1UelNLTmt0dFVPbUpQRlVxd09UWnJ6ZjNuMXJvUi1tWFZBbnFXeEtlanBBc3B0TEppdGVuQWt4UTV5Z2s0SnF5bkpPbmM2a0lGMkJ1RjR1T2YxaVJua3RpdzJjQ3dsMUVpc3JWc3p1TXlpWWp6clNZUFZxLUhpZFJxQlNXM0tpTWFqcU12U0RmOU9xZUVZZXVJWWQtaktfdC05aEhCX3c?oc=5"
+      },
+      {
+        "hora": "2026-11-28T21:56:00-03:00",
+        "texto": "Cuánto cobró el Pincha en premios por ser subcampeón de América.",
+        "fuente": "Perfil",
+        "url": "https://www.perfil.com/deportes/cuanto-dinero-gano-estudiantes-por-ser-subcampeon-de-la-copa-libertadores-a2cos3A5DLua"
+      },
+      {
+        "hora": "2026-11-28T21:50:00-03:00",
+        "texto": "Muslera se despidió del fútbol en el club que le devolvió las ganas de competir.",
+        "fuente": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/fernando-muslera-se-despidio-del-futbol-con-estudiantes-el-club-que-le-devolvio-las-ganas-de-nid28112026/"
+      },
+      {
+        "hora": "2026-11-28T21:07:00-03:00",
+        "texto": "El frío saludo entre Verón y Tapia en la premiación.",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/deportes/2026/11/28/el-frio-saludo-de-juan-sebastian-veron-y-claudio-tapia-durante-la-premiacion-de-estudiantes-como-subcampeon-de-la-libertadores/"
+      },
+      {
+        "hora": "2026-11-28T20:47:00-03:00",
+        "texto": "Medina: \"Hoy se termina un ciclo\". No confirmó si sigue.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/hoy-se-termina-un-ciclo-alexander-medina-hablo-su-futuro-y-no-confirmo-su-continuidad-estudiantes-n138227"
+      },
+      {
+        "hora": "2026-11-28T20:43:00-03:00",
+        "texto": "La crónica oficial: el Pincha quedó a la orilla de la quinta.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/quedo-a-la-orilla/"
+      },
+      {
+        "hora": "2026-11-28T20:31:00-03:00",
+        "texto": "Cómo quedó el Pincha en la carrera al Mundial de Clubes 2029.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/como-esta-estudiantes-la-clasificacion-rumbo-al-mundial-clubes-2029-n124858"
+      },
+      {
+        "hora": "2026-11-28T20:14:00-03:00",
+        "texto": "Marcos Rojo: \"Lleno de orgullo\" pese a la final perdida.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/video-marcos-rojo-aseguro-estar-lleno-orgullo-perder-la-final-la-copa-libertadores-n138226"
+      },
+      {
+        "hora": "2026-11-28T19:59:00-03:00",
+        "texto": "El Pincha dejó la vida en Montevideo, con más de 30 mil hinchas.",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/estudiantes-dejo-la-vida-y-cayo-ante-palmeiras-en-montevideo/"
+      },
       {
         "hora": "2026-11-28T19:07:00-03:00",
         "texto": "Palmeiras le ganó al Pincha y gritó campeón de América por cuarta vez.",
@@ -59,12 +119,6 @@
         "url": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-de-campeones-de-la-copa-libertadores-tras-el-titulo-de-palmeiras-nid28112026/"
       },
       {
-        "hora": "2026-11-28T18:52:00-03:00",
-        "texto": "El minuto a minuto de la final que el Pincha perdió 1-0 en el Centenario.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-vs-palmeiras-minuto-minuto-todo-la-final-la-copa-libertadores-n137753"
-      },
-      {
         "hora": "2026-11-28T18:35:00-03:00",
         "texto": "La tapada de Carlos Miguel a Carrillo, que tuvo el empate.",
         "fuente": "Infocielo",
@@ -75,60 +129,6 @@
         "texto": "El palo salvó al Pincha: Rojo casi la mete en contra en el primer tiempo.",
         "fuente": "TyC Sports",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSlA4OTNYYVJpVDZnTGV3RXJaS2M1RjlRTHppQTNZVWRpTUwwRFZhU1ZjU3hMZUV0RG1XWjFhMXVMVWtwRGRKODYwUmZWQUJ1ZG9rckhQUkNHMElhdkZyRTRRWGJXMDVLR2FzNjhpX3RfbDlucXdjQjcyYmJQdkVnUnRLdGdDUzNubThQTml5dTdIaEJ3UUlJZnFkNWJpX3A2Wjc2N2VsRndEMWVmQzI2TW8zMFZQbzRnandMOTR0SU1GQS0wam1zalJvLTRCb1NyMGhYRHhoaTNSX1NocWx3cHdLQTZ1TmM?oc=5"
-      },
-      {
-        "hora": "2026-11-28T18:13:00-03:00",
-        "texto": "Cómo vivieron la final los hinchas que se quedaron en La Plata.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/asi-viven-la-final-la-libertadores-los-hinchas-estudiantes-que-se-quedaron-la-plata-n138217"
-      },
-      {
-        "hora": "2026-11-28T18:02:00-03:00",
-        "texto": "Un problema con la Spidercam demoró el inicio de la final.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/video-un-insolito-problema-con-la-spidercam-demoro-el-inicio-de-la-final-entre-estudiantes-y-palmeiras-deportes_1795899741"
-      },
-      {
-        "hora": "2026-11-28T17:33:00-03:00",
-        "texto": "La imagen de Verón alentando al Pincha desde la tribuna del Centenario.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/la-imagen-juan-sebastian-veron-alentando-estudiantes-la-tribuna-montevideo-n138213"
-      },
-      {
-        "hora": "2026-11-28T15:40:00-03:00",
-        "texto": "El Pincha, \"local\" en el Centenario: los hinchas coparon las tribunas.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/abrieron-las-puertas-del-centenario-y-las-tribunas-empiezan-a-vestir-los-colores-de-estudiantes-deportes_1795883640"
-      },
-      {
-        "hora": "2026-11-28T02:11:00-03:00",
-        "texto": "Invasión pincha: en la madrugada llegaron a Montevideo los hinchas de los 160 micros.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/el-partido-de-sus-vidas-invasion-pincha-en-montevideo-deportes_1795842716"
-      },
-      {
-        "hora": "2026-11-28T00:00:00-03:00",
-        "texto": "Claudio Vivas, el que descubrió a Carrillo y a Rojo en las inferiores, alentará por el Pincha.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/claudio-vivas-el-descubridor-de-carrillo-y-rojo-alentara-por-estudiantes-290703"
-      },
-      {
-        "hora": "2026-11-27T23:41:00-03:00",
-        "texto": "Medina palpitó la final: \"Los mensajes de aliento son combustible puro\".",
-        "fuente": "Canal 26",
-        "url": "https://www.canal26.com/deportes/2026/11/28/alexander-medina-palpito-la-final-de-estudiantes-ante-palmeiras-y-dejo-una-frase-para-los-hinchas-son-combustible-puro/"
-      },
-      {
-        "hora": "2026-11-27T21:52:00-03:00",
-        "texto": "Carrillo le respondió a Barboza, que había asegurado que Palmeiras será campeón.",
-        "fuente": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/11/28/la-respuesta-de-carrillo-a-una-ex-figura-de-river-que-aseguro-que-palmeiras-le-va-a-ganar-la-copa-libertadores-a-estudiantes/"
-      },
-      {
-        "hora": "2026-11-27T20:51:00-03:00",
-        "texto": "Medina: \"Presión en este tipo de partidos obviamente que no hay\".",
-        "fuente": "Perfil",
-        "url": "https://442.perfil.com/noticias/futbol/copa-libertadores-alexander-medina-palpito-la-final-entre-estudiantes-y-palmeiras.phtml"
       }
     ]
   },
@@ -472,6 +472,11 @@
     "https://www.0221.com.ar/estudiantes/la-agenda-definitiva-estudiantes-la-final-la-copa-libertadores-n137680",
     "https://www.lance.com.br/palmeiras/titulo-esta-entregue-abel-comenta-disputa-com-o-flamengo-apos-derrota-do-palmeiras.html",
     "https://portaldopalestra.com.br/abel-ferreira-calendario-tres-dias-final-libertadores-chapecoense/",
-    "https://nossopalestra.com.br/noticias/palmeiras-vira-a-chave-e-concentra-forcas-nas-copas-apos-derrota-para-cruzeiro"
+    "https://nossopalestra.com.br/noticias/palmeiras-vira-a-chave-e-concentra-forcas-nas-copas-apos-derrota-para-cruzeiro",
+    "https://www.perfil.com/deportes/en-una-final-de-detalles-palmeiras-supero-a-estudiantes-y-levanto-la-copa-afh0",
+    "https://www.perfil.com/deportes/cuanto-dinero-gano-estudiantes-por-ser-subcampeon-de-la-copa-libertadores-a2cos3A5DLua",
+    "https://www.0221.com.ar/estudiantes/hoy-se-termina-un-ciclo-alexander-medina-hablo-su-futuro-y-no-confirmo-su-continuidad-estudiantes-n138227",
+    "https://estudiantesdelaplata.com/quedo-a-la-orilla/",
+    "https://www.0221.com.ar/estudiantes/como-esta-estudiantes-la-clasificacion-rumbo-al-mundial-clubes-2029-n124858"
   ]
 }

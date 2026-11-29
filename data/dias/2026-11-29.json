@@ -1,0 +1,183 @@
+{
+  "fecha": "2026-11-29",
+  "titular": {
+    "es": "Se retira Muslera y Medina no confirma si sigue",
+    "en": "Muslera retires and Medina won't confirm whether he stays",
+    "pt": "Muslera se aposenta e Medina não confirma se fica",
+    "zh": "Muslera宣布退役，Medina未确认是否留任",
+    "hi": "Muslera ने संन्यास लिया, Medina ने रुकने की पुष्टि नहीं की"
+  },
+  "resumen": {
+    "es": "El día después de la final perdida con Palmeiras, Fernando Muslera anunció su retiro y Alexander Medina dijo que «hoy se termina un ciclo», sin confirmar su continuidad. El Pincha cerró la Copa como subcampeón y con casi 16 millones de dólares en premios.",
+    "en": "The day after the final defeat to Palmeiras, Fernando Muslera announced his retirement and Alexander Medina said \"a cycle ends today\", without confirming whether he will stay on. The Pincha finished the Copa as runners-up, with almost US$16 million in prize money.",
+    "pt": "No dia seguinte à final perdida para o Palmeiras, Fernando Muslera anunciou a aposentadoria e Alexander Medina disse que \"hoje termina um ciclo\", sem confirmar sua permanência. O Pincha fechou a Copa como vice-campeão e com quase US$ 16 milhões em prêmios.",
+    "zh": "在决赛不敌帕尔梅拉斯（Palmeiras）的次日，Fernando Muslera宣布退役，Alexander Medina表示“今天一个周期结束了”，但没有确认是否留任。Pincha以亚军身份结束本届Copa Libertadores，奖金接近1600万美元。",
+    "hi": "Palmeiras से फ़ाइनल हारने के अगले दिन Fernando Muslera ने संन्यास की घोषणा की और Alexander Medina ने कहा कि \"आज एक दौर ख़त्म होता है\", लेकिन अपने बने रहने की पुष्टि नहीं की। Pincha ने Copa Libertadores उपविजेता के रूप में और लगभग 1.6 करोड़ डॉलर की इनामी राशि के साथ ख़त्म किया।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "medina-futuro",
+      "titulo": {
+        "es": "Medina dejó su futuro en el aire",
+        "en": "Medina leaves his future up in the air",
+        "pt": "Medina deixa o futuro em aberto",
+        "zh": "Medina前途未定",
+        "hi": "Medina का भविष्य अनिश्चित"
+      },
+      "texto": {
+        "es": "Tras la final, el Cacique dijo que «hoy se termina un ciclo», les agradeció a los jugadores y a los hinchas, y no confirmó si seguirá al frente del equipo en 2027.",
+        "en": "After the final, the Cacique said \"a cycle ends today\", thanked the players and the fans, and did not confirm whether he will remain in charge in 2027.",
+        "pt": "Depois da final, o Cacique disse que \"hoje termina um ciclo\", agradeceu aos jogadores e à torcida e não confirmou se seguirá no comando em 2027.",
+        "zh": "决赛后，Medina表示“今天一个周期结束了”，感谢球员和球迷，但没有确认2027年是否继续执教。",
+        "hi": "फ़ाइनल के बाद Medina ने कहा कि \"आज एक दौर ख़त्म होता है\", खिलाड़ियों और प्रशंसकों का धन्यवाद किया, और यह पुष्टि नहीं की कि वे 2027 में टीम के कोच बने रहेंगे या नहीं।"
+      }
+    },
+    {
+      "tema": "muslera-retiro",
+      "titulo": {
+        "es": "Muslera se retira del fútbol",
+        "en": "Muslera retires from football",
+        "pt": "Muslera se aposenta do futebol",
+        "zh": "Muslera宣布退役",
+        "hi": "Muslera ने फ़ुटबॉल से संन्यास लिया"
+      },
+      "texto": {
+        "es": "A los 40 años, el arquero uruguayo anunció que la final fue su último partido, en el mismo Centenario donde había empezado su carrera. Les agradeció a sus compañeros y a la dirigencia del Pincha.",
+        "en": "At 40, the Uruguayan goalkeeper announced that the final was his last match, at the same Centenario where his career began. He thanked his teammates and the Pincha board.",
+        "pt": "Aos 40 anos, o goleiro uruguaio anunciou que a final foi seu último jogo, no mesmo Centenario onde começou a carreira. Agradeceu aos companheiros e à diretoria do Pincha.",
+        "zh": "40岁的乌拉圭门将宣布，这场决赛是他职业生涯的最后一场比赛，地点正是他开始职业生涯的Centenario球场。他感谢了队友和Pincha俱乐部管理层。",
+        "hi": "40 साल के उरुग्वे के गोलकीपर ने बताया कि फ़ाइनल उनका आख़िरी मैच था, उसी Centenario में जहाँ उनका करियर शुरू हुआ था। उन्होंने साथियों और Pincha के प्रबंधन का धन्यवाद किया।"
+      }
+    },
+    {
+      "tema": "final-resultado",
+      "titulo": {
+        "es": "Subcampeón de América",
+        "en": "Runners-up of South America",
+        "pt": "Vice-campeão da América",
+        "zh": "南美亚军",
+        "hi": "दक्षिण अमेरिका का उपविजेता"
+      },
+      "texto": {
+        "es": "Palmeiras ganó 1-0 en el Centenario con un gol de Ramón Sosa al comienzo del segundo tiempo. Carlos Miguel le tapó el empate a Carrillo y a Cetré, y el sueño de la quinta tendrá que esperar.",
+        "en": "Palmeiras won 1-0 at the Centenario with a Ramón Sosa goal early in the second half. Carlos Miguel denied Carrillo and Cetré an equaliser, and the dream of a fifth will have to wait.",
+        "pt": "O Palmeiras venceu por 1 a 0 no Centenario com gol de Ramón Sosa no começo do segundo tempo. Carlos Miguel evitou o empate de Carrillo e de Cetré, e o sonho do penta vai ter que esperar.",
+        "zh": "Palmeiras在Centenario球场凭借Ramón Sosa下半场开局的进球1比0取胜。Carlos Miguel扑出了Carrillo和Cetré的扳平机会，第五座冠军的梦想只能再等等。",
+        "hi": "Palmeiras ने Centenario में दूसरे हाफ़ की शुरुआत में Ramón Sosa के गोल से 1-0 से जीत दर्ज की। Carlos Miguel ने Carrillo और Cetré के बराबरी के मौक़े रोके, और पाँचवें ख़िताब का सपना अभी इंतज़ार करेगा।"
+      }
+    },
+    {
+      "tema": "veron-tapia",
+      "titulo": {
+        "es": "Frío saludo entre Verón y Tapia",
+        "en": "A frosty greeting between Verón and Tapia",
+        "pt": "Cumprimento frio entre Verón e Tapia",
+        "zh": "Verón与Tapia冷淡握手",
+        "hi": "Verón और Tapia का ठंडा अभिवादन"
+      },
+      "texto": {
+        "es": "En la premiación de los subcampeones, el presidente del Pincha y el de la AFA apenas se saludaron: otra muestra de la relación tensa que vienen teniendo.",
+        "en": "At the runners-up ceremony, the Pincha president and the AFA president barely greeted each other: another sign of their strained relationship.",
+        "pt": "Na premiação dos vice-campeões, o presidente do Pincha e o da AFA mal se cumprimentaram: mais um sinal da relação tensa entre os dois.",
+        "zh": "在亚军颁奖仪式上，Pincha主席与阿根廷足协主席几乎没有寒暄，再次显示两人关系紧张。",
+        "hi": "उपविजेता समारोह में Pincha के अध्यक्ष और AFA के अध्यक्ष ने मुश्किल से एक-दूसरे का अभिवादन किया: दोनों के तनावपूर्ण रिश्ते का एक और संकेत।"
+      }
+    },
+    {
+      "tema": "premios-subcampeon",
+      "titulo": {
+        "es": "Casi 16 millones de dólares en premios",
+        "en": "Almost US$16 million in prize money",
+        "pt": "Quase US$ 16 milhões em prêmios",
+        "zh": "奖金近1600万美元",
+        "hi": "इनामी राशि लगभग 1.6 करोड़ डॉलर"
+      },
+      "texto": {
+        "es": "El Pincha cerró su Libertadores con 15,93 millones de dólares en premios de la Conmebol, siete de ellos por jugar la final. Con el título habría llegado a casi 34 millones.",
+        "en": "The Pincha ended their Libertadores with US$15.93 million in CONMEBOL prize money, seven million of it for reaching the final. The title would have taken it to almost 34 million.",
+        "pt": "O Pincha fechou sua Libertadores com US$ 15,93 milhões em prêmios da Conmebol, sete deles por disputar a final. Com o título, teria chegado a quase 34 milhões.",
+        "zh": "Pincha本届Copa Libertadores共获得南美足联1593万美元奖金，其中700万美元来自打进决赛。若夺冠，总额将接近3400万美元。",
+        "hi": "Pincha ने Copa Libertadores में CONMEBOL से 1.593 करोड़ डॉलर की इनामी राशि कमाई, जिसमें से 70 लाख डॉलर फ़ाइनल खेलने के लिए मिले। ख़िताब जीतने पर यह लगभग 3.4 करोड़ डॉलर तक पहुँच जाती।"
+      }
+    },
+    {
+      "tema": "mundial-2029",
+      "titulo": {
+        "es": "Mundial de Clubes 2029: sin pasaje directo",
+        "en": "2029 Club World Cup: no direct ticket",
+        "pt": "Mundial de Clubes 2029: sem vaga direta",
+        "zh": "2029年世俱杯：未能直接晋级",
+        "hi": "2029 क्लब वर्ल्ड कप: सीधी जगह नहीं"
+      },
+      "texto": {
+        "es": "Con la final perdida, el Pincha no se clasificó como campeón, pero sigue siendo el equipo argentino mejor ubicado en el ranking rumbo al Mundial de Clubes 2029, aunque el año que viene no sumará puntos.",
+        "en": "After losing the final, the Pincha did not qualify as champions, but they remain the best-placed Argentine side in the ranking for the 2029 Club World Cup, although they will not add points next year.",
+        "pt": "Com a final perdida, o Pincha não se classificou como campeão, mas segue como o time argentino mais bem colocado no ranking rumo ao Mundial de Clubes 2029, embora não vá somar pontos no ano que vem.",
+        "zh": "输掉决赛后，Pincha未能以冠军身份晋级，但在2029年世俱杯积分排名中仍是排名最高的阿根廷球队，不过明年将无法再积分。",
+        "hi": "फ़ाइनल हारने के बाद Pincha चैंपियन के रूप में क्वालिफ़ाई नहीं कर सका, लेकिन 2029 क्लब वर्ल्ड कप की रैंकिंग में वह सबसे ऊपर रखी अर्जेंटीनी टीम बना हुआ है, हालाँकि अगले साल वह अंक नहीं जोड़ पाएगा।"
+      }
+    },
+    {
+      "tema": "plantel-orgullo",
+      "titulo": {
+        "es": "Carrillo y Rojo, con la cabeza en alto",
+        "en": "Carrillo and Rojo, heads held high",
+        "pt": "Carrillo e Rojo, de cabeça erguida",
+        "zh": "Carrillo和Rojo：昂首离场",
+        "hi": "Carrillo और Rojo, सिर ऊँचा रखकर"
+      },
+      "texto": {
+        "es": "Después del partido, Marcos Rojo dijo estar «lleno de orgullo» y Guido Carrillo, emocionado, destacó el orgullo de haber «dado la cara» en la final.",
+        "en": "After the match, Marcos Rojo said he was \"full of pride\" and an emotional Guido Carrillo highlighted the pride of having \"stood up to be counted\" in the final.",
+        "pt": "Depois do jogo, Marcos Rojo disse estar \"cheio de orgulho\" e Guido Carrillo, emocionado, destacou o orgulho de ter \"dado a cara\" na final.",
+        "zh": "赛后，Marcos Rojo表示“满怀骄傲”，情绪激动的Guido Carrillo则强调在决赛中“勇于担当”的自豪。",
+        "hi": "मैच के बाद Marcos Rojo ने कहा कि वे \"गर्व से भरे हैं\", और भावुक Guido Carrillo ने फ़ाइनल में \"डटकर मुक़ाबला करने\" पर गर्व जताया।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-07-13_con-el-retorno-de-muslera_1",
+    "alt": {
+      "es": "Fernando Muslera ataja una pelota en un entrenamiento de Estudiantes.",
+      "en": "Fernando Muslera catches the ball during an Estudiantes training session.",
+      "pt": "Fernando Muslera segura a bola em um treino do Estudiantes.",
+      "zh": "Fernando Muslera在Estudiantes训练中扑救接球。",
+      "hi": "Estudiantes के अभ्यास सत्र में Fernando Muslera गेंद पकड़ते हुए।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-11-29T03:04:00-03:00",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/deportes/en-una-final-de-detalles-palmeiras-supero-a-estudiantes-y-levanto-la-copa-afh0",
+      "texto": {
+        "es": "En una final de detalles, Palmeiras fue más efectivo y se llevó la Copa.",
+        "en": "In a final of fine margins, Palmeiras were more clinical and took the Copa.",
+        "pt": "Numa final de detalhes, o Palmeiras foi mais eficiente e levou a Copa.",
+        "zh": "一场细节决定的决赛，Palmeiras更有效率，捧走奖杯。",
+        "hi": "बारीक़ियों वाले फ़ाइनल में Palmeiras ज़्यादा असरदार रहा और कप ले गया।"
+      }
+    },
+    {
+      "hora": "2026-11-29T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHZ3alRJaDFITWgtYjM2c2xDNDh2VHByaXU1a28zMEhfSWswNWJiQ0syb3lRRU9YckFUbExITHFVZmdJVDk2dVo2OUotZ3hwb0lneEFGOTVYazhFYkVJYXJ0Q29BV1g3OEJBbHRENDJXTkRWNmxSc0ZNbEpYSGlIN1BSbGNHeTRmZ2NWVGlNQWV4aTdEYURwSTRpNVNNcFlt0gGmAUFVX3lxTE1UelNLTmt0dFVPbUpQRlVxd09UWnJ6ZjNuMXJvUi1tWFZBbnFXeEtlanBBc3B0TEppdGVuQWt4UTV5Z2s0SnF5bkpPbmM2a0lGMkJ1RjR1T2YxaVJua3RpdzJjQ3dsMUVpc3JWc3p1TXlpWWp6clNZUFZxLUhpZFJxQlNXM0tpTWFqcU12U0RmOU9xZUVZZXVJWWQtaktfdC05aEhCX3c?oc=5",
+      "texto": {
+        "es": "El mensaje de Medina que sonó a despedida del Pincha.",
+        "en": "Medina's message that sounded like a farewell to the Pincha.",
+        "pt": "A mensagem de Medina que soou como despedida do Pincha.",
+        "zh": "Medina的讲话听起来像是向Pincha告别。",
+        "hi": "Medina का संदेश जो Pincha से विदाई जैसा लगा।"
+      }
+    }
+  ]
+}
