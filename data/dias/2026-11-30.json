@@ -1,0 +1,183 @@
+{
+  "fecha": "2026-11-30",
+  "titular": {
+    "es": "Vacaciones, Recopa en enero y Medina por definir",
+    "en": "Holidays, the Recopa in January and Medina's future to be decided",
+    "pt": "Férias, Recopa em janeiro e Medina por definir",
+    "zh": "放假、1月Recopa，Medina去留待定",
+    "hi": "छुट्टियाँ, जनवरी में Recopa और Medina का फ़ैसला बाकी"
+  },
+  "resumen": {
+    "es": "Después de la final perdida, el plantel salió de vacaciones y el club ya piensa en la Recopa de Campeones de enero. Verón prometió «vamos a volver» y en los próximos días se define si Medina sigue.",
+    "en": "After the final defeat, the squad went on holiday and the club is already thinking about January's Recopa de Campeones. Verón promised \"we will be back\" and Medina's future will be decided in the coming days.",
+    "pt": "Depois da final perdida, o elenco saiu de férias e o clube já pensa na Recopa de Campeones de janeiro. Verón prometeu \"vamos voltar\" e nos próximos dias se define se Medina continua.",
+    "zh": "决赛失利后，球队开始休假，俱乐部已着眼1月的Recopa de Campeones。Verón承诺“我们会回来的”，Medina的去留将在未来几天决定。",
+    "hi": "फ़ाइनल की हार के बाद खिलाड़ी छुट्टी पर गए और क्लब जनवरी की Recopa de Campeones की तैयारी सोच रहा है। Verón ने कहा \"हम लौटेंगे\" और अगले कुछ दिनों में तय होगा कि Medina बने रहेंगे या नहीं।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "pretemporada-recopa",
+      "titulo": {
+        "es": "Vacaciones, con la Recopa en la mira",
+        "en": "Holidays, with the Recopa in sight",
+        "pt": "Férias, com a Recopa na mira",
+        "zh": "放假了，目标瞄准Recopa",
+        "hi": "छुट्टियाँ, नज़र Recopa पर"
+      },
+      "texto": {
+        "es": "El plantel quedó liberado y todavía no tiene fecha de vuelta a los entrenamientos en City Bell. El primer objetivo de 2027 es la Recopa de Campeones, un triangular que se jugaría en la segunda semana de enero, aún sin fechas oficiales.",
+        "en": "The squad have been given time off and there is still no date for the return to training at City Bell. The first target of 2027 is the Recopa de Campeones, a three-team tournament expected in the second week of January, with no official dates yet.",
+        "pt": "O elenco foi liberado e ainda não tem data para voltar aos treinos em City Bell. O primeiro objetivo de 2027 é a Recopa de Campeones, um triangular que seria disputado na segunda semana de janeiro, ainda sem datas oficiais.",
+        "zh": "球队已经放假，回到City Bell训练的日期尚未确定。2027年的首个目标是Recopa de Campeones，这项三队赛预计在1月第二周进行，官方日期尚未公布。",
+        "hi": "खिलाड़ियों को छुट्टी दे दी गई है और City Bell में ट्रेनिंग पर लौटने की तारीख अभी तय नहीं है। 2027 का पहला लक्ष्य Recopa de Campeones है, एक त्रिकोणीय टूर्नामेंट जो जनवरी के दूसरे हफ़्ते में खेला जा सकता है; आधिकारिक तारीखें अभी नहीं आईं।"
+      }
+    },
+    {
+      "tema": "medina-futuro",
+      "titulo": {
+        "es": "Medina, entre seguir y Uruguay",
+        "en": "Medina, between staying and Uruguay",
+        "pt": "Medina, entre ficar e o Uruguai",
+        "zh": "Medina：留任还是执教乌拉圭",
+        "hi": "Medina: रुकें या Uruguay जाएँ"
+      },
+      "texto": {
+        "es": "Su contrato vence a fin de año con opción por 2027 y en los próximos días se reunirá con Verón para definir si sigue. La dirigencia quiere retenerlo, y su nombre también suena para la selección uruguaya.",
+        "en": "His contract runs out at the end of the year with an option for 2027, and in the coming days he will meet Verón to decide whether he stays. The board want to keep him, and his name is also being linked with the Uruguay national team.",
+        "pt": "O contrato dele vence no fim do ano com opção para 2027, e nos próximos dias ele vai se reunir com Verón para definir se continua. A diretoria quer mantê-lo, e o nome dele também é cogitado na seleção uruguaia.",
+        "zh": "他的合同年底到期，附带2027年的续约选项，未来几天将与Verón会面决定是否留任。俱乐部高层希望留住他，同时他也被传与乌拉圭国家队有关。",
+        "hi": "उनका अनुबंध साल के अंत में खत्म हो रहा है और 2027 का विकल्प है; अगले कुछ दिनों में वे Verón से मिलकर तय करेंगे कि बने रहेंगे या नहीं। प्रबंधन उन्हें रोकना चाहता है, और उनका नाम Uruguay की राष्ट्रीय टीम से भी जुड़ रहा है।"
+      }
+    },
+    {
+      "tema": "veron-volver",
+      "titulo": {
+        "es": "Verón: «Vamos a volver»",
+        "en": "Verón: \"We will be back\"",
+        "pt": "Verón: \"Vamos voltar\"",
+        "zh": "Verón：“我们会回来的”",
+        "hi": "Verón: \"हम लौटेंगे\""
+      },
+      "texto": {
+        "es": "El presidente agradeció al plantel y a los hinchas, pero avisó que no le gusta «ser romántico en la derrota» porque Estudiantes vive del triunfo. Y aseguró que el club volverá a estar en estas instancias.",
+        "en": "The president thanked the squad and the fans, but warned that he does not like \"being romantic in defeat\" because Estudiantes live on winning. And he insisted the club will reach this stage again.",
+        "pt": "O presidente agradeceu ao elenco e aos torcedores, mas avisou que não gosta de \"ser romântico na derrota\" porque o Estudiantes vive de vitórias. E garantiu que o clube voltará a estar nessas fases.",
+        "zh": "主席感谢了球队和球迷，但表示自己不喜欢“在失败中浪漫化”，因为Estudiantes靠胜利立足。他还保证俱乐部会重返这样的舞台。",
+        "hi": "अध्यक्ष ने खिलाड़ियों और समर्थकों का धन्यवाद किया, लेकिन कहा कि उन्हें \"हार में रोमांटिक होना\" पसंद नहीं क्योंकि Estudiantes जीत से जीता है। उन्होंने भरोसा दिलाया कि क्लब फिर इस मुकाम पर पहुँचेगा।"
+      }
+    },
+    {
+      "tema": "muslera-retiro",
+      "titulo": {
+        "es": "Sin Muslera, el arco queda abierto",
+        "en": "Without Muslera, the goal is up for grabs",
+        "pt": "Sem Muslera, o gol fica em aberto",
+        "zh": "Muslera退役，门将位置空缺",
+        "hi": "Muslera के बिना गोल खुला"
+      },
+      "texto": {
+        "es": "A los 40 años, el uruguayo anunció que la final fue su último partido. Su retiro deja abierta la discusión por el arco del Pincha para 2027.",
+        "en": "At 40, the Uruguayan announced that the final was his last match. His retirement leaves the Pincha's goalkeeping spot open for 2027.",
+        "pt": "Aos 40 anos, o uruguaio anunciou que a final foi seu último jogo. A aposentadoria deixa em aberto a disputa pelo gol do Pincha em 2027.",
+        "zh": "这位40岁的乌拉圭门将宣布决赛是他的最后一场比赛。他的退役让Pincha 2027年的门将人选悬而未决。",
+        "hi": "40 साल के उरुग्वे के गोलकीपर ने बताया कि फ़ाइनल उनका आख़िरी मैच था। उनके संन्यास से 2027 के लिए Pincha के गोल की जगह खुली है।"
+      }
+    },
+    {
+      "tema": "recopa-tercero",
+      "titulo": {
+        "es": "Boca o Platense, el tercero de la Recopa",
+        "en": "Boca or Platense to complete the Recopa",
+        "pt": "Boca ou Platense, o terceiro da Recopa",
+        "zh": "Recopa第三队：Boca或Platense",
+        "hi": "Recopa की तीसरी टीम: Boca या Platense"
+      },
+      "texto": {
+        "es": "El miércoles 2 de diciembre, en Santiago del Estero, Boca y Platense juegan la final de la Copa Argentina. El campeón completa el triangular de la Recopa con el Pincha y Rosario Central.",
+        "en": "On Wednesday 2 December in Santiago del Estero, Boca and Platense play the Copa Argentina final. The winners join the Pincha and Rosario Central in the Recopa.",
+        "pt": "Na quarta-feira, 2 de dezembro, em Santiago del Estero, Boca e Platense jogam a final da Copa Argentina. O campeão completa o triangular da Recopa com o Pincha e o Rosario Central.",
+        "zh": "12月2日周三，Boca与Platense将在Santiago del Estero进行Copa Argentina决赛。冠军将与Pincha和Rosario Central组成Recopa三队赛。",
+        "hi": "बुधवार 2 दिसंबर को Santiago del Estero में Boca और Platense Copa Argentina का फ़ाइनल खेलेंगे। विजेता Pincha और Rosario Central के साथ Recopa का त्रिकोणीय टूर्नामेंट पूरा करेगा।"
+      }
+    },
+    {
+      "tema": "bilardo-final",
+      "titulo": {
+        "es": "La foto de Bilardo que emocionó",
+        "en": "The Bilardo photo that moved fans",
+        "pt": "A foto de Bilardo que emocionou",
+        "zh": "Bilardo的照片感动球迷",
+        "hi": "Bilardo की तस्वीर ने भावुक किया"
+      },
+      "texto": {
+        "es": "Carlos Bilardo también siguió la final, y la imagen del Doctor alentando al Pincha emocionó a los hinchas.",
+        "en": "Carlos Bilardo also followed the final, and the image of the Doctor cheering on the Pincha moved the fans.",
+        "pt": "Carlos Bilardo também acompanhou a final, e a imagem do Doutor torcendo pelo Pincha emocionou os torcedores.",
+        "zh": "Carlos Bilardo也观看了决赛，这位“博士”为Pincha加油的画面令球迷动容。",
+        "hi": "Carlos Bilardo ने भी फ़ाइनल देखा, और Pincha का हौसला बढ़ाते 'डॉक्टर' की तस्वीर ने समर्थकों को भावुक कर दिया।"
+      }
+    },
+    {
+      "tema": "palacios-river",
+      "titulo": {
+        "es": "River sigue a Tomás Palacios",
+        "en": "River are tracking Tomás Palacios",
+        "pt": "River acompanha Tomás Palacios",
+        "zh": "River关注Tomás Palacios",
+        "hi": "River की नज़र Tomás Palacios पर"
+      },
+      "texto": {
+        "es": "El defensor, que jugó la final, figura en la lista de River para 2027, según publicaron varios medios. No hay nada oficial.",
+        "en": "The defender, who played in the final, is on River's list for 2027, according to several media outlets. Nothing is official.",
+        "pt": "O zagueiro, que jogou a final, está na lista do River para 2027, segundo vários veículos. Não há nada oficial.",
+        "zh": "据多家媒体报道，参加了决赛的后卫Tomás Palacios在River的2027年引援名单上。目前没有官方消息。",
+        "hi": "कई मीडिया रिपोर्टों के अनुसार फ़ाइनल खेलने वाले यह डिफ़ेंडर 2027 के लिए River की सूची में हैं। अभी कुछ भी आधिकारिक नहीं है।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina talks to the Estudiantes players during a training session.",
+      "pt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino.",
+      "zh": "Alexander Medina在训练中与Estudiantes球员交谈。",
+      "hi": "ट्रेनिंग के दौरान Alexander Medina, Estudiantes के खिलाड़ियों से बात करते हुए।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-11-30T03:29:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/el-pincha-comenzo-a-planificar-la-pretemporada-deportes_1796020152",
+      "texto": {
+        "es": "El Pincha empezó a planificar la pretemporada: la Recopa, primer objetivo.",
+        "en": "The Pincha have started planning pre-season: the Recopa is the first target.",
+        "pt": "O Pincha começou a planejar a pré-temporada: a Recopa é o primeiro objetivo.",
+        "zh": "Pincha已开始规划季前备战：Recopa是首要目标。",
+        "hi": "Pincha ने प्री-सीज़न की योजना शुरू की: Recopa पहला लक्ष्य।"
+      }
+    },
+    {
+      "hora": "2026-11-30T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/el-pincha-no-lo-suelta-y-quieren-que-siga-el-cacique-290764",
+      "texto": {
+        "es": "La dirigencia quiere que el Cacique siga.",
+        "en": "The board want the Cacique to stay.",
+        "pt": "A diretoria quer que o Cacique continue.",
+        "zh": "俱乐部高层希望Cacique留任。",
+        "hi": "क्लब प्रबंधन चाहता है कि Cacique बने रहें।"
+      }
+    }
+  ]
+}

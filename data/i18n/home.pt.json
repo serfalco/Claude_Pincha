@@ -1,82 +1,79 @@
 {
   "hoy": {
-    "titular": "Muslera se aposenta e Medina não confirma se fica",
+    "titular": "Férias, Recopa em janeiro e Medina por definir",
     "foto": {
-      "alt": "Fernando Muslera segura a bola em um treino do Estudiantes."
+      "alt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino."
     },
-    "resumen": "No dia seguinte à final perdida para o Palmeiras, Fernando Muslera anunciou a aposentadoria e Alexander Medina disse que \"hoje termina um ciclo\", sem confirmar sua permanência. O Pincha fechou a Copa como vice-campeão e com quase US$ 16 milhões em prêmios.",
+    "resumen": "Depois da final perdida, o elenco saiu de férias e o clube já pensa na Recopa de Campeones de janeiro. Verón prometeu \"vamos voltar\" e nos próximos dias se define se Medina continua.",
     "siete": [
       {
-        "titulo": "Medina deixa o futuro em aberto",
-        "texto": "Depois da final, o Cacique disse que \"hoje termina um ciclo\", agradeceu aos jogadores e à torcida e não confirmou se seguirá no comando em 2027."
+        "titulo": "Férias, com a Recopa na mira",
+        "texto": "O elenco foi liberado e ainda não tem data para voltar aos treinos em City Bell. O primeiro objetivo de 2027 é a Recopa de Campeones, um triangular que seria disputado na segunda semana de janeiro, ainda sem datas oficiais."
       },
       {
-        "titulo": "Muslera se aposenta do futebol",
-        "texto": "Aos 40 anos, o goleiro uruguaio anunciou que a final foi seu último jogo, no mesmo Centenario onde começou a carreira. Agradeceu aos companheiros e à diretoria do Pincha."
+        "titulo": "Medina, entre ficar e o Uruguai",
+        "texto": "O contrato dele vence no fim do ano com opção para 2027, e nos próximos dias ele vai se reunir com Verón para definir se continua. A diretoria quer mantê-lo, e o nome dele também é cogitado na seleção uruguaia."
       },
       {
-        "titulo": "Vice-campeão da América",
-        "texto": "O Palmeiras venceu por 1 a 0 no Centenario com gol de Ramón Sosa no começo do segundo tempo. Carlos Miguel evitou o empate de Carrillo e de Cetré, e o sonho do penta vai ter que esperar."
+        "titulo": "Verón: \"Vamos voltar\"",
+        "texto": "O presidente agradeceu ao elenco e aos torcedores, mas avisou que não gosta de \"ser romântico na derrota\" porque o Estudiantes vive de vitórias. E garantiu que o clube voltará a estar nessas fases."
       },
       {
-        "titulo": "Cumprimento frio entre Verón e Tapia",
-        "texto": "Na premiação dos vice-campeões, o presidente do Pincha e o da AFA mal se cumprimentaram: mais um sinal da relação tensa entre os dois."
+        "titulo": "Sem Muslera, o gol fica em aberto",
+        "texto": "Aos 40 anos, o uruguaio anunciou que a final foi seu último jogo. A aposentadoria deixa em aberto a disputa pelo gol do Pincha em 2027."
       },
       {
-        "titulo": "Quase US$ 16 milhões em prêmios",
-        "texto": "O Pincha fechou sua Libertadores com US$ 15,93 milhões em prêmios da Conmebol, sete deles por disputar a final. Com o título, teria chegado a quase 34 milhões."
+        "titulo": "Boca ou Platense, o terceiro da Recopa",
+        "texto": "Na quarta-feira, 2 de dezembro, em Santiago del Estero, Boca e Platense jogam a final da Copa Argentina. O campeão completa o triangular da Recopa com o Pincha e o Rosario Central."
       },
       {
-        "titulo": "Mundial de Clubes 2029: sem vaga direta",
-        "texto": "Com a final perdida, o Pincha não se classificou como campeão, mas segue como o time argentino mais bem colocado no ranking rumo ao Mundial de Clubes 2029, embora não vá somar pontos no ano que vem."
+        "titulo": "A foto de Bilardo que emocionou",
+        "texto": "Carlos Bilardo também acompanhou a final, e a imagem do Doutor torcendo pelo Pincha emocionou os torcedores."
       },
       {
-        "titulo": "Carrillo e Rojo, de cabeça erguida",
-        "texto": "Depois do jogo, Marcos Rojo disse estar \"cheio de orgulho\" e Guido Carrillo, emocionado, destacou o orgulho de ter \"dado a cara\" na final."
+        "titulo": "River acompanha Tomás Palacios",
+        "texto": "O zagueiro, que jogou a final, está na lista do River para 2027, segundo vários veículos. Não há nada oficial."
       }
     ],
     "linea": [
       {
+        "texto": "O Pincha começou a planejar a pré-temporada: a Recopa é o primeiro objetivo."
+      },
+      {
+        "texto": "A diretoria quer que o Cacique continue."
+      },
+      {
+        "texto": "Verón: \"Não gosto de ser romântico na derrota.\""
+      },
+      {
+        "texto": "A reunião que vai definir se Medina segue como técnico."
+      },
+      {
+        "texto": "A foto de Bilardo torcendo pelo Pincha na final."
+      },
+      {
+        "texto": "O Cacique vai embora? Os cenários que se abrem."
+      },
+      {
+        "texto": "Ramón Sosa, o ex-Gimnasia que deu a Copa ao Palmeiras."
+      },
+      {
+        "texto": "Depois da final, o Pincha já tem seu próximo objetivo."
+      },
+      {
+        "texto": "Como jogou a final Tomás Palacios, o zagueiro que o River quer."
+      },
+      {
         "texto": "Numa final de detalhes, o Palmeiras foi mais eficiente e levou a Copa."
       },
       {
-        "texto": "A mensagem de Medina que soou como despedida do Pincha."
+        "texto": "Rojo se emocionou: voltar ao Pincha era o fim sonhado da carreira."
       },
       {
         "texto": "Quanto o Pincha recebeu em prêmios como vice-campeão da América."
       },
       {
-        "texto": "Muslera se despede do futebol no clube que lhe devolveu a vontade de competir."
-      },
-      {
-        "texto": "O cumprimento frio entre Verón e Tapia na premiação."
-      },
-      {
-        "texto": "Medina: \"Hoje termina um ciclo\". Não confirmou se fica."
-      },
-      {
         "texto": "A crônica oficial: o Pincha ficou na beira do penta."
-      },
-      {
-        "texto": "Como ficou o Pincha na corrida pelo Mundial de Clubes 2029."
-      },
-      {
-        "texto": "Marcos Rojo: \"Cheio de orgulho\" apesar da final perdida."
-      },
-      {
-        "texto": "O Pincha deu a vida em Montevidéu, com mais de 30 mil torcedores."
-      },
-      {
-        "texto": "O Palmeiras venceu o Pincha e é campeão da América pela quarta vez."
-      },
-      {
-        "texto": "Como ficou a lista de campeões da Libertadores após o título do Palmeiras."
-      },
-      {
-        "texto": "A defesa de Carlos Miguel em Carrillo, que teve o empate."
-      },
-      {
-        "texto": "A trave salvou o Pincha: Rojo quase marcou contra no primeiro tempo."
       }
     ]
   },

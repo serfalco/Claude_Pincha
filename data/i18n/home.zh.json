@@ -1,82 +1,79 @@
 {
   "hoy": {
-    "titular": "Muslera宣布退役，Medina未确认是否留任",
+    "titular": "放假、1月Recopa，Medina去留待定",
     "foto": {
-      "alt": "Fernando Muslera在Estudiantes训练中扑救接球。"
+      "alt": "Alexander Medina在训练中与Estudiantes球员交谈。"
     },
-    "resumen": "在决赛不敌帕尔梅拉斯（Palmeiras）的次日，Fernando Muslera宣布退役，Alexander Medina表示“今天一个周期结束了”，但没有确认是否留任。Pincha以亚军身份结束本届Copa Libertadores，奖金接近1600万美元。",
+    "resumen": "决赛失利后，球队开始休假，俱乐部已着眼1月的Recopa de Campeones。Verón承诺“我们会回来的”，Medina的去留将在未来几天决定。",
     "siete": [
       {
-        "titulo": "Medina前途未定",
-        "texto": "决赛后，Medina表示“今天一个周期结束了”，感谢球员和球迷，但没有确认2027年是否继续执教。"
+        "titulo": "放假了，目标瞄准Recopa",
+        "texto": "球队已经放假，回到City Bell训练的日期尚未确定。2027年的首个目标是Recopa de Campeones，这项三队赛预计在1月第二周进行，官方日期尚未公布。"
       },
       {
-        "titulo": "Muslera宣布退役",
-        "texto": "40岁的乌拉圭门将宣布，这场决赛是他职业生涯的最后一场比赛，地点正是他开始职业生涯的Centenario球场。他感谢了队友和Pincha俱乐部管理层。"
+        "titulo": "Medina：留任还是执教乌拉圭",
+        "texto": "他的合同年底到期，附带2027年的续约选项，未来几天将与Verón会面决定是否留任。俱乐部高层希望留住他，同时他也被传与乌拉圭国家队有关。"
       },
       {
-        "titulo": "南美亚军",
-        "texto": "Palmeiras在Centenario球场凭借Ramón Sosa下半场开局的进球1比0取胜。Carlos Miguel扑出了Carrillo和Cetré的扳平机会，第五座冠军的梦想只能再等等。"
+        "titulo": "Verón：“我们会回来的”",
+        "texto": "主席感谢了球队和球迷，但表示自己不喜欢“在失败中浪漫化”，因为Estudiantes靠胜利立足。他还保证俱乐部会重返这样的舞台。"
       },
       {
-        "titulo": "Verón与Tapia冷淡握手",
-        "texto": "在亚军颁奖仪式上，Pincha主席与阿根廷足协主席几乎没有寒暄，再次显示两人关系紧张。"
+        "titulo": "Muslera退役，门将位置空缺",
+        "texto": "这位40岁的乌拉圭门将宣布决赛是他的最后一场比赛。他的退役让Pincha 2027年的门将人选悬而未决。"
       },
       {
-        "titulo": "奖金近1600万美元",
-        "texto": "Pincha本届Copa Libertadores共获得南美足联1593万美元奖金，其中700万美元来自打进决赛。若夺冠，总额将接近3400万美元。"
+        "titulo": "Recopa第三队：Boca或Platense",
+        "texto": "12月2日周三，Boca与Platense将在Santiago del Estero进行Copa Argentina决赛。冠军将与Pincha和Rosario Central组成Recopa三队赛。"
       },
       {
-        "titulo": "2029年世俱杯：未能直接晋级",
-        "texto": "输掉决赛后，Pincha未能以冠军身份晋级，但在2029年世俱杯积分排名中仍是排名最高的阿根廷球队，不过明年将无法再积分。"
+        "titulo": "Bilardo的照片感动球迷",
+        "texto": "Carlos Bilardo也观看了决赛，这位“博士”为Pincha加油的画面令球迷动容。"
       },
       {
-        "titulo": "Carrillo和Rojo：昂首离场",
-        "texto": "赛后，Marcos Rojo表示“满怀骄傲”，情绪激动的Guido Carrillo则强调在决赛中“勇于担当”的自豪。"
+        "titulo": "River关注Tomás Palacios",
+        "texto": "据多家媒体报道，参加了决赛的后卫Tomás Palacios在River的2027年引援名单上。目前没有官方消息。"
       }
     ],
     "linea": [
       {
+        "texto": "Pincha已开始规划季前备战：Recopa是首要目标。"
+      },
+      {
+        "texto": "俱乐部高层希望Cacique留任。"
+      },
+      {
+        "texto": "Verón：“我不喜欢在失败中浪漫化。”"
+      },
+      {
+        "texto": "决定Medina是否继续执教的会议。"
+      },
+      {
+        "texto": "Bilardo在决赛中为Pincha加油的照片。"
+      },
+      {
+        "texto": "Cacique会离开吗？摆在面前的几种可能。"
+      },
+      {
+        "texto": "Ramón Sosa：曾效力Gimnasia，为帕尔梅拉斯 (Palmeiras) 赢得冠军。"
+      },
+      {
+        "texto": "决赛过后，Pincha已确定下一个目标。"
+      },
+      {
+        "texto": "River看中的后卫Tomás Palacios决赛表现如何。"
+      },
+      {
         "texto": "一场细节决定的决赛，Palmeiras更有效率，捧走奖杯。"
       },
       {
-        "texto": "Medina的讲话听起来像是向Pincha告别。"
+        "texto": "Rojo情绪崩溃：回归Pincha是他梦想中的职业生涯终章。"
       },
       {
         "texto": "Pincha作为南美亚军获得了多少奖金。"
       },
       {
-        "texto": "Muslera在让他重燃斗志的俱乐部告别足坛。"
-      },
-      {
-        "texto": "颁奖仪式上Verón与Tapia的冷淡握手。"
-      },
-      {
-        "texto": "Medina：“今天一个周期结束了”，未确认是否留任。"
-      },
-      {
         "texto": "俱乐部官方战报：Pincha与第五冠擦肩而过。"
-      },
-      {
-        "texto": "Pincha在2029年世俱杯资格竞争中的位置。"
-      },
-      {
-        "texto": "Marcos Rojo：虽然输掉决赛，但“满怀骄傲”。"
-      },
-      {
-        "texto": "Pincha在蒙得维的亚拼尽全力，三万多名球迷到场助威。"
-      },
-      {
-        "texto": "Palmeiras击败Pincha，第四次成为南美冠军。"
-      },
-      {
-        "texto": "Palmeiras夺冠后的解放者杯冠军榜。"
-      },
-      {
-        "texto": "Carlos Miguel扑出Carrillo的扳平机会。"
-      },
-      {
-        "texto": "立柱救了Pincha：Rojo上半场险些乌龙。"
       }
     ]
   },

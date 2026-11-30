@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-07-13_con-el-retorno-de-muslera_1",
+    "alt": {
+      "es": "Fernando Muslera ataja una pelota en un entrenamiento de Estudiantes.",
+      "en": "Fernando Muslera catches the ball during an Estudiantes training session.",
+      "pt": "Fernando Muslera segura a bola em um treino do Estudiantes.",
+      "zh": "Fernando Muslera在Estudiantes训练中扑救接球。",
+      "hi": "Estudiantes के अभ्यास सत्र में Fernando Muslera गेंद पकड़ते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "medina-futuro",
@@ -144,17 +154,91 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-07-13_con-el-retorno-de-muslera_1",
-    "alt": {
-      "es": "Fernando Muslera ataja una pelota en un entrenamiento de Estudiantes.",
-      "en": "Fernando Muslera catches the ball during an Estudiantes training session.",
-      "pt": "Fernando Muslera segura a bola em um treino do Estudiantes.",
-      "zh": "Fernando Muslera在Estudiantes训练中扑救接球。",
-      "hi": "Estudiantes के अभ्यास सत्र में Fernando Muslera गेंद पकड़ते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-11-29T18:20:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/no-me-gusta-ser-romantico-la-derrota-la-reflexion-juan-sebastian-veron-la-final-estudiantes-n138250",
+      "texto": {
+        "es": "Verón: \"No me gusta ser romántico en la derrota\".",
+        "en": "Verón: \"I don't like being romantic in defeat.\"",
+        "pt": "Verón: \"Não gosto de ser romântico na derrota.\"",
+        "zh": "Verón：“我不喜欢在失败中浪漫化。”",
+        "hi": "Verón: \"हार में रोमांटिक होना मुझे पसंद नहीं।\""
+      }
+    },
+    {
+      "hora": "2026-11-29T18:16:00-03:00",
+      "fuente": "Olé",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2pka19ZMHlOUmZ0Y1pxakRTN0ZRQlNqV01GbGhUWkxGbVVGdFZLZGN5ZGktenFIS2FIZXBGOVI3c09uREJxSXBFT0NkV3hGaGtZOWc1WXJYOERLd0FScEF3SkhFdWpTWEtSSEMxR1hZVGg2T0xWR1lXdjZXSXFhRmpkMlB0OUVZNTF5M2xOVDdKcnlCN3ZxNThxNklzRERwazh5X2JzZjdvSmgyNU5CM3dqek1vYUHSAbwBQVVfeXFMTW5fbDMwcUpuTDA5MzVkekdwemEtWEVmbE11QjBSdm5EVjg2RmtwWnNVcFZpdVFjMFNrLVFpdFRGTlVRZkhvbzJuTTF5cE5QSmJnRkQzWUV2dmlxTjFKc1JOenZieElEUnF3WjBwTlgwVnNOUi1SY0x2cVZ6eGdNUEZoU05yQWZ3aHY4S2lsOVJ2eTdHZFY4U3ZRNTBoY0pFX2N2VTVmQTZzS2tObXJRbm9QbTNnUEhjb05CMkg?oc=5",
+      "texto": {
+        "es": "La reunión que definirá si Medina sigue como DT.",
+        "en": "The meeting that will decide whether Medina stays as manager.",
+        "pt": "A reunião que vai definir se Medina segue como técnico.",
+        "zh": "决定Medina是否继续执教的会议。",
+        "hi": "वह बैठक जो तय करेगी कि Medina कोच बने रहेंगे या नहीं।"
+      }
+    },
+    {
+      "hora": "2026-11-29T16:41:00-03:00",
+      "fuente": "Clarín",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZm1lQXNaNzl2MTFlWTdtNDc1QUxPTndXNnMxQnF0enFleVYtRXJLbFl5NlFOSnBSX3d1S1dtdGthWElSMFFoc25CQktQVk9YTWppSU9rTl9RYmU0RXE0eTFKM3YxSnlxZFRZQ1ZUNjRSOGxNSFFmbU42NHZrR04wdzJPS0d3RWZzUUNYN0R5ekJoQ1RsV1pVR3NxTXYtcnJaWTdJaVBmWTNRSWFERlVzLWZ1QVB5QjNLRWtaV05CQUo4QXNiMDdaaDJB?oc=5",
+      "texto": {
+        "es": "La foto de Bilardo alentando al Pincha en la final.",
+        "en": "The photo of Bilardo cheering on the Pincha in the final.",
+        "pt": "A foto de Bilardo torcendo pelo Pincha na final.",
+        "zh": "Bilardo在决赛中为Pincha加油的照片。",
+        "hi": "फ़ाइनल में Pincha का हौसला बढ़ाते Bilardo की तस्वीर।"
+      }
+    },
+    {
+      "hora": "2026-11-29T10:38:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkd4OUs3THhab0VMTHpyWmN5VC1OZkJwUVZ1ZDA3dEFfaUxTY3ZlUVFyYUpwY1BxSGFqbnRSVUtyamRzekJtRFhCcGVsVjYtMlRjdE5NbkZtZ0dBdVJSNlhodlJaYjZPTmJtRVYxVndTUmx0Y3NfVldGQnBrTnhnS2JhZnFwT3l5QjBtUG0tUTlfMGx4eGhBS3JR?oc=5",
+      "texto": {
+        "es": "¿Se va el Cacique? Los escenarios que se abren.",
+        "en": "Is the Cacique leaving? The scenarios ahead.",
+        "pt": "O Cacique vai embora? Os cenários que se abrem.",
+        "zh": "Cacique会离开吗？摆在面前的几种可能。",
+        "hi": "क्या Cacique जाएंगे? आगे के संभावित हालात।"
+      }
+    },
+    {
+      "hora": "2026-11-29T09:05:00-03:00",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/ramon-sosa-el-heroe-improbable-con-pasado-en-gimnasia-que-hizo-campeon-de-america-a-palmeiras-ante-nid29112026/",
+      "texto": {
+        "es": "Ramón Sosa, el ex Gimnasia que le dio la Copa a Palmeiras.",
+        "en": "Ramón Sosa, the former Gimnasia man who won the Copa for Palmeiras.",
+        "pt": "Ramón Sosa, o ex-Gimnasia que deu a Copa ao Palmeiras.",
+        "zh": "Ramón Sosa：曾效力Gimnasia，为帕尔梅拉斯 (Palmeiras) 赢得冠军。",
+        "hi": "Ramón Sosa, Gimnasia के पूर्व खिलाड़ी जिन्होंने Palmeiras को Copa दिलाया।"
+      }
+    },
+    {
+      "hora": "2026-11-29T08:42:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/tras-la-derrota-palmeiras-estudiantes-ya-tiene-el-horizonte-su-proximo-objetivo-n138233",
+      "texto": {
+        "es": "Tras la final, el Pincha ya tiene su próximo objetivo.",
+        "en": "After the final, the Pincha already have their next target.",
+        "pt": "Depois da final, o Pincha já tem seu próximo objetivo.",
+        "zh": "决赛过后，Pincha已确定下一个目标。",
+        "hi": "फ़ाइनल के बाद Pincha का अगला लक्ष्य तय।"
+      }
+    },
+    {
+      "hora": "2026-11-29T08:03:00-03:00",
+      "fuente": "TyC Sports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdjB4Rk9MeDVDMmh5VXF0dDJHOWJzR0s5aE5NeW9PMGdVdTFZaC1BTHdZMzlWNjhvU2p4YTFaTFo0RGdzTHlkQ09xV0JNaGtQZ1ZuN3hjSktFYWtuNjE1NUtSQ2FmZGhGQ3M3MnlHa2l4eWd2QUNlYUlqcW0zZXBDZmY1dy1BYzVpajJzRXBVemRzYm9fb01CVjBUbUM1X0E4ekx3STRrcWpUTDZleVhSeFJWVzdrei1zeUs0c2hRYVRUWnhSRkNrRUVGOFJaV3RKbG0yU2dTWGJnTGI1bmgxQjRSQlAwbmg4?oc=5",
+      "texto": {
+        "es": "Cómo jugó la final Tomás Palacios, el defensor que quiere River.",
+        "en": "How Tomás Palacios, the defender River want, played in the final.",
+        "pt": "Como jogou a final Tomás Palacios, o zagueiro que o River quer.",
+        "zh": "River看中的后卫Tomás Palacios决赛表现如何。",
+        "hi": "River जिन डिफ़ेंडर Tomás Palacios को चाहता है, उन्होंने फ़ाइनल में कैसा खेला।"
+      }
+    },
     {
       "hora": "2026-11-29T03:04:00-03:00",
       "fuente": "Perfil",
