@@ -1,41 +1,74 @@
 {
   "hoy": {
-    "titular": "Holidays, the Recopa in January and Medina's future to be decided",
+    "titular": "Back on 28 December, with the Recopa in La Plata",
     "foto": {
       "alt": "Alexander Medina talks to the Estudiantes players during a training session."
     },
-    "resumen": "After the final defeat, the squad went on holiday and the club is already thinking about January's Recopa de Campeones. Verón promised \"we will be back\" and Medina's future will be decided in the coming days.",
+    "resumen": "The squad are on holiday and return to training on 28 December to prepare for January's Recopa de Campeones, expected to be played in La Plata. Meanwhile, Medina's future, nine expiring contracts and who will keep goal without Muslera are still to be decided.",
     "siete": [
       {
-        "titulo": "Holidays, with the Recopa in sight",
-        "texto": "The squad have been given time off and there is still no date for the return to training at City Bell. The first target of 2027 is the Recopa de Campeones, a three-team tournament expected in the second week of January, with no official dates yet."
+        "titulo": "Back to training on 28 December",
+        "texto": "The squad are on leave and will return to training at City Bell on 28 December. The idea of coming back after New Year was dropped because of January's Recopa de Campeones."
       },
       {
-        "titulo": "Medina, between staying and Uruguay",
-        "texto": "His contract runs out at the end of the year with an option for 2027, and in the coming days he will meet Verón to decide whether he stays. The board want to keep him, and his name is also being linked with the Uruguay national team."
+        "titulo": "Boca or Platense: the third team is decided tomorrow",
+        "texto": "Tomorrow, Wednesday, Boca and Platense meet in Santiago del Estero in the Copa Argentina final, and the winners complete the three-team tournament with the Pincha and Rosario Central. The Recopa is expected between 10 and 16 January at the Estadio Único Diego Armando Maradona, still without official confirmation."
+      },
+      {
+        "titulo": "Medina, still no decision",
+        "texto": "His contract runs until 31 December with an option for one more year, and the club has not yet announced whether he stays. The board and the Cacique will sit down in the coming days to decide."
+      },
+      {
+        "titulo": "Nine contracts expire in December",
+        "texto": "The deals of Muslera, Sosa, Alario, Funes Mori, Borzone and Alexis Castro end, along with the loans with purchase options of Palacios, Aguirre and Mancuso. According to the La Plata press, Sosa, Alario, Palacios and Funes Mori would not stay."
+      },
+      {
+        "titulo": "Who goes in goal without Muslera?",
+        "texto": "Fabricio Iacovich is the first option and Matías Mansilla returns from his loan at Unión. Borzone and Van Der Tuin are also there, and youngster Martino Botti is set to sign his first contract."
+      },
+      {
+        "titulo": "The fans came home with heads held high",
+        "texto": "The Pincha fans who travelled to Montevideo came home proud of the team. On the ferry back there were rival chants with Palmeiras supporters."
       },
       {
         "titulo": "Verón: \"We will be back\"",
         "texto": "The president thanked the squad and the fans, but warned that he does not like \"being romantic in defeat\" because Estudiantes live on winning. And he insisted the club will reach this stage again."
-      },
-      {
-        "titulo": "Without Muslera, the goal is up for grabs",
-        "texto": "At 40, the Uruguayan announced that the final was his last match. His retirement leaves the Pincha's goalkeeping spot open for 2027."
-      },
-      {
-        "titulo": "Boca or Platense to complete the Recopa",
-        "texto": "On Wednesday 2 December in Santiago del Estero, Boca and Platense play the Copa Argentina final. The winners join the Pincha and Rosario Central in the Recopa."
-      },
-      {
-        "titulo": "The Bilardo photo that moved fans",
-        "texto": "Carlos Bilardo also followed the final, and the image of the Doctor cheering on the Pincha moved the fans."
-      },
-      {
-        "titulo": "River are tracking Tomás Palacios",
-        "texto": "The defender, who played in the final, is on River's list for 2027, according to several media outlets. Nothing is official."
       }
     ],
     "linea": [
+      {
+        "texto": "End of season: the issues the Pincha have to resolve."
+      },
+      {
+        "texto": "The Recopa de Campeones, the first challenge of 2027."
+      },
+      {
+        "texto": "Break time: Medina has given the squad leave until 28 December."
+      },
+      {
+        "texto": "The club confirmed the start of pre-season, with Medina present."
+      },
+      {
+        "texto": "The squad will resume training on 28 December."
+      },
+      {
+        "texto": "The goalkeeping options after Muslera's retirement."
+      },
+      {
+        "texto": "Heads held high: how the fans returned home."
+      },
+      {
+        "texto": "Rival chants with Palmeiras fans on the ferry home."
+      },
+      {
+        "texto": "Where the Pincha stand in the race for the 2029 Club World Cup."
+      },
+      {
+        "texto": "The players whose contracts end in December."
+      },
+      {
+        "texto": "The millions the Pincha earned by reaching the final."
+      },
       {
         "texto": "The Pincha have started planning pre-season: the Recopa is the first target."
       },
@@ -43,37 +76,7 @@
         "texto": "The board want the Cacique to stay."
       },
       {
-        "texto": "Verón: \"I don't like being romantic in defeat.\""
-      },
-      {
         "texto": "The meeting that will decide whether Medina stays as manager."
-      },
-      {
-        "texto": "The photo of Bilardo cheering on the Pincha in the final."
-      },
-      {
-        "texto": "Is the Cacique leaving? The scenarios ahead."
-      },
-      {
-        "texto": "Ramón Sosa, the former Gimnasia man who won the Copa for Palmeiras."
-      },
-      {
-        "texto": "After the final, the Pincha already have their next target."
-      },
-      {
-        "texto": "How Tomás Palacios, the defender River want, played in the final."
-      },
-      {
-        "texto": "In a final of fine margins, Palmeiras were more clinical and took the Copa."
-      },
-      {
-        "texto": "Rojo broke down: returning to the Pincha was his dream end to his career."
-      },
-      {
-        "texto": "How much the Pincha earned in prize money as South American runners-up."
-      },
-      {
-        "texto": "The official report: the Pincha fell just short of a fifth."
       }
     ]
   },

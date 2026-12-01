@@ -1,0 +1,196 @@
+{
+  "fecha": "2026-12-01",
+  "titular": {
+    "es": "Vuelta el 28 de diciembre y la Recopa en La Plata",
+    "en": "Back on 28 December, with the Recopa in La Plata",
+    "pt": "Volta em 28 de dezembro e a Recopa em La Plata",
+    "zh": "12月28日归队，Recopa在拉普拉塔举行",
+    "hi": "28 दिसंबर को वापसी, Recopa La Plata में"
+  },
+  "resumen": {
+    "es": "El plantel está de vacaciones y vuelve a entrenarse el 28 de diciembre para preparar la Recopa de Campeones de enero, que se jugaría en La Plata. Mientras tanto se define el futuro de Medina, nueve contratos que vencen y quién atajará sin Muslera.",
+    "en": "The squad are on holiday and return to training on 28 December to prepare for January's Recopa de Campeones, expected to be played in La Plata. Meanwhile, Medina's future, nine expiring contracts and who will keep goal without Muslera are still to be decided.",
+    "pt": "O elenco está de férias e volta aos treinos em 28 de dezembro para preparar a Recopa de Campeones de janeiro, que seria disputada em La Plata. Enquanto isso, seguem em aberto o futuro de Medina, nove contratos que vencem e quem será o goleiro sem Muslera.",
+    "zh": "球队正在休假，将于12月28日恢复训练，备战1月的Recopa de Campeones，比赛预计在拉普拉塔举行。与此同时，Medina的去留、九份到期合同以及Muslera退役后的门将人选仍待确定。",
+    "hi": "टीम छुट्टी पर है और 28 दिसंबर को ट्रेनिंग पर लौटेगी, ताकि जनवरी के Recopa de Campeones की तैयारी हो सके, जो La Plata में खेला जा सकता है। इस बीच Medina का भविष्य, ख़त्म हो रहे नौ कॉन्ट्रैक्ट और Muslera के बिना गोलकीपर कौन होगा, यह तय होना बाक़ी है।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "pretemporada-recopa",
+      "novedad": "El club fijó la vuelta a los entrenamientos para el 28 de diciembre",
+      "titulo": {
+        "es": "Vuelta a entrenar el 28 de diciembre",
+        "en": "Back to training on 28 December",
+        "pt": "Volta aos treinos em 28 de dezembro",
+        "zh": "12月28日恢复训练",
+        "hi": "28 दिसंबर को ट्रेनिंग पर वापसी"
+      },
+      "texto": {
+        "es": "El plantel está licenciado y vuelve a entrenarse el 28 de diciembre en City Bell. La idea de volver después de Año Nuevo quedó sin efecto por la Recopa de Campeones de enero.",
+        "en": "The squad are on leave and will return to training at City Bell on 28 December. The idea of coming back after New Year was dropped because of January's Recopa de Campeones.",
+        "pt": "O elenco está liberado e volta a treinar em 28 de dezembro, em City Bell. A ideia de voltar depois do Ano-Novo foi descartada por causa da Recopa de Campeones de janeiro.",
+        "zh": "球队目前放假，将于12月28日在City Bell恢复训练。由于1月要踢Recopa de Campeones，原本新年后再归队的计划已经取消。",
+        "hi": "टीम छुट्टी पर है और 28 दिसंबर को City Bell में ट्रेनिंग पर लौटेगी। जनवरी के Recopa de Campeones की वजह से नए साल के बाद लौटने का विचार छोड़ दिया गया।"
+      }
+    },
+    {
+      "tema": "recopa-tercero",
+      "titulo": {
+        "es": "Boca o Platense: mañana sale el tercero",
+        "en": "Boca or Platense: the third team is decided tomorrow",
+        "pt": "Boca ou Platense: o terceiro sai amanhã",
+        "zh": "Boca还是Platense：明天决出第三支球队",
+        "hi": "Boca या Platense: तीसरी टीम कल तय होगी"
+      },
+      "texto": {
+        "es": "Mañana, miércoles, Boca y Platense juegan en Santiago del Estero la final de la Copa Argentina, y el campeón completa el triangular con el Pincha y Rosario Central. La Recopa se jugaría entre el 10 y el 16 de enero en el Estadio Único Diego Armando Maradona, todavía sin confirmación oficial.",
+        "en": "Tomorrow, Wednesday, Boca and Platense meet in Santiago del Estero in the Copa Argentina final, and the winners complete the three-team tournament with the Pincha and Rosario Central. The Recopa is expected between 10 and 16 January at the Estadio Único Diego Armando Maradona, still without official confirmation.",
+        "pt": "Amanhã, quarta-feira, Boca e Platense jogam em Santiago del Estero a final da Copa Argentina, e o campeão completa o triangular com o Pincha e o Rosario Central. A Recopa seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem confirmação oficial.",
+        "zh": "明天（周三），Boca和Platense将在圣地亚哥-德尔埃斯特罗进行Copa Argentina决赛，冠军将与Pincha和Rosario Central组成三队赛。Recopa预计于1月10日至16日在Estadio Único Diego Armando Maradona举行，尚未获官方确认。",
+        "hi": "कल, बुधवार को Boca और Platense, Santiago del Estero में Copa Argentina का फ़ाइनल खेलेंगे, और विजेता Pincha तथा Rosario Central के साथ त्रिकोणीय टूर्नामेंट पूरा करेगा। Recopa 10 से 16 जनवरी के बीच Estadio Único Diego Armando Maradona में खेला जा सकता है, अभी आधिकारिक पुष्टि नहीं हुई है।"
+      }
+    },
+    {
+      "tema": "medina-futuro",
+      "titulo": {
+        "es": "Medina, todavía sin definición",
+        "en": "Medina, still no decision",
+        "pt": "Medina, ainda sem definição",
+        "zh": "Medina去留仍未确定",
+        "hi": "Medina पर अब भी फ़ैसला नहीं"
+      },
+      "texto": {
+        "es": "Su contrato vence el 31 de diciembre con opción por un año más, y el club todavía no comunicó si sigue. La dirigencia y el Cacique se sentarán en los próximos días a definirlo.",
+        "en": "His contract runs until 31 December with an option for one more year, and the club has not yet announced whether he stays. The board and the Cacique will sit down in the coming days to decide.",
+        "pt": "O contrato vai até 31 de dezembro, com opção por mais um ano, e o clube ainda não comunicou se ele segue. A diretoria e o Cacique vão se reunir nos próximos dias para definir.",
+        "zh": "他的合同到12月31日到期，附带续约一年的选项，俱乐部尚未宣布他是否留任。管理层将在未来几天与他坐下来商定。",
+        "hi": "उनका कॉन्ट्रैक्ट 31 दिसंबर तक है और एक साल बढ़ाने का विकल्प है; क्लब ने अभी नहीं बताया कि वे रहेंगे या नहीं। प्रबंधन और Medina आने वाले दिनों में बैठकर फ़ैसला करेंगे।"
+      }
+    },
+    {
+      "tema": "contratos-diciembre",
+      "titulo": {
+        "es": "Nueve contratos vencen en diciembre",
+        "en": "Nine contracts expire in December",
+        "pt": "Nove contratos vencem em dezembro",
+        "zh": "九份合同12月到期",
+        "hi": "दिसंबर में नौ कॉन्ट्रैक्ट ख़त्म"
+      },
+      "texto": {
+        "es": "Terminan los de Muslera, Sosa, Alario, Funes Mori, Borzone y Alexis Castro, y las cesiones con opción de compra de Palacios, Aguirre y Mancuso. Según la prensa platense, Sosa, Alario, Palacios y Funes Mori no seguirían.",
+        "en": "The deals of Muslera, Sosa, Alario, Funes Mori, Borzone and Alexis Castro end, along with the loans with purchase options of Palacios, Aguirre and Mancuso. According to the La Plata press, Sosa, Alario, Palacios and Funes Mori would not stay.",
+        "pt": "Terminam os contratos de Muslera, Sosa, Alario, Funes Mori, Borzone e Alexis Castro, e os empréstimos com opção de compra de Palacios, Aguirre e Mancuso. Segundo a imprensa de La Plata, Sosa, Alario, Palacios e Funes Mori não continuariam.",
+        "zh": "Muslera、Sosa、Alario、Funes Mori、Borzone和Alexis Castro的合同到期，Palacios、Aguirre和Mancuso的附买断选项租借也将结束。据拉普拉塔媒体报道，Sosa、Alario、Palacios和Funes Mori预计不会留队。",
+        "hi": "Muslera, Sosa, Alario, Funes Mori, Borzone और Alexis Castro के कॉन्ट्रैक्ट ख़त्म हो रहे हैं, साथ ही Palacios, Aguirre और Mancuso के ख़रीद-विकल्प वाले लोन भी। La Plata के मीडिया के अनुसार Sosa, Alario, Palacios और Funes Mori नहीं रुकेंगे।"
+      }
+    },
+    {
+      "tema": "arco-2027",
+      "titulo": {
+        "es": "¿Quién ataja sin Muslera?",
+        "en": "Who goes in goal without Muslera?",
+        "pt": "Quem será o goleiro sem Muslera?",
+        "zh": "Muslera之后谁来把守球门？",
+        "hi": "Muslera के बिना गोल में कौन?"
+      },
+      "texto": {
+        "es": "Fabricio Iacovich aparece como primera opción y Matías Mansilla vuelve de su préstamo en Unión. También están Borzone y Van Der Tuin, y el juvenil Martino Botti firmaría su primer contrato.",
+        "en": "Fabricio Iacovich is the first option and Matías Mansilla returns from his loan at Unión. Borzone and Van Der Tuin are also there, and youngster Martino Botti is set to sign his first contract.",
+        "pt": "Fabricio Iacovich aparece como primeira opção e Matías Mansilla volta do empréstimo ao Unión. Também há Borzone e Van Der Tuin, e o jovem Martino Botti assinaria seu primeiro contrato.",
+        "zh": "Fabricio Iacovich是首选，Matías Mansilla结束在Unión的租借回归。此外还有Borzone和Van Der Tuin，年轻门将Martino Botti预计将签下首份职业合同。",
+        "hi": "Fabricio Iacovich पहला विकल्प हैं और Matías Mansilla, Unión से लोन ख़त्म कर लौट रहे हैं। Borzone और Van Der Tuin भी हैं, और युवा Martino Botti अपना पहला कॉन्ट्रैक्ट साइन कर सकते हैं।"
+      }
+    },
+    {
+      "tema": "hinchas-vuelta",
+      "titulo": {
+        "es": "Los hinchas volvieron con la frente alta",
+        "en": "The fans came home with heads held high",
+        "pt": "A torcida voltou de cabeça erguida",
+        "zh": "球迷们昂首归来",
+        "hi": "प्रशंसक सिर ऊँचा करके लौटे"
+      },
+      "texto": {
+        "es": "Los pinchas que viajaron a Montevideo volvieron orgullosos del equipo. En el buquebus de regreso hubo cantos cruzados con hinchas de Palmeiras.",
+        "en": "The Pincha fans who travelled to Montevideo came home proud of the team. On the ferry back there were rival chants with Palmeiras supporters.",
+        "pt": "Os torcedores do Pincha que viajaram a Montevidéu voltaram orgulhosos do time. No buquebus de volta houve cantos cruzados com torcedores do Palmeiras.",
+        "zh": "前往蒙得维的亚的Pincha球迷为球队感到骄傲。回程渡轮上，他们与Palmeiras球迷互相对唱。",
+        "hi": "Montevideo गए Pincha प्रशंसक टीम पर गर्व के साथ लौटे। वापसी की फ़ेरी में Palmeiras के समर्थकों के साथ एक-दूसरे पर गाने गाए गए।"
+      }
+    },
+    {
+      "tema": "veron-volver",
+      "titulo": {
+        "es": "Verón: «Vamos a volver»",
+        "en": "Verón: \"We will be back\"",
+        "pt": "Verón: \"Vamos voltar\"",
+        "zh": "Verón：“我们会回来的”",
+        "hi": "Verón: \"हम लौटेंगे\""
+      },
+      "texto": {
+        "es": "El presidente agradeció al plantel y a los hinchas, pero avisó que no le gusta «ser romántico en la derrota» porque Estudiantes vive del triunfo. Y aseguró que el club volverá a estar en estas instancias.",
+        "en": "The president thanked the squad and the fans, but warned that he does not like \"being romantic in defeat\" because Estudiantes live on winning. And he insisted the club will reach this stage again.",
+        "pt": "O presidente agradeceu ao elenco e aos torcedores, mas avisou que não gosta de \"ser romântico na derrota\" porque o Estudiantes vive de vitórias. E garantiu que o clube voltará a estar nessas fases.",
+        "zh": "主席感谢了球队和球迷，但表示自己不喜欢“在失败中浪漫化”，因为Estudiantes靠胜利立足。他还保证俱乐部会重返这样的舞台。",
+        "hi": "अध्यक्ष ने खिलाड़ियों और समर्थकों का धन्यवाद किया, लेकिन कहा कि उन्हें \"हार में रोमांटिक होना\" पसंद नहीं क्योंकि Estudiantes जीत से जीता है। उन्होंने भरोसा दिलाया कि क्लब फिर इस मुकाम पर पहुँचेगा।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina talks to the Estudiantes players during a training session.",
+      "pt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino.",
+      "zh": "Alexander Medina在训练中与Estudiantes球员交谈。",
+      "hi": "ट्रेनिंग के दौरान Alexander Medina, Estudiantes के खिलाड़ियों से बात करते हुए।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-01T03:02:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/final-de-temporada-temas-a-resolver-por-los-platenses-deportes_1796104976",
+      "texto": {
+        "es": "Fin de temporada: los temas que el Pincha tiene que resolver.",
+        "en": "End of season: the issues the Pincha have to resolve.",
+        "pt": "Fim de temporada: os temas que o Pincha precisa resolver.",
+        "zh": "赛季结束：Pincha需要解决的问题。",
+        "hi": "सीज़न का अंत: Pincha को कौन-से मुद्दे सुलझाने हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-01T03:01:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/estudiantes-recopa-de-campeones-primer-desafio-del-2027-deportes_1796104916",
+      "texto": {
+        "es": "La Recopa de Campeones, primer desafío de 2027.",
+        "en": "The Recopa de Campeones, the first challenge of 2027.",
+        "pt": "A Recopa de Campeones, primeiro desafio de 2027.",
+        "zh": "Recopa de Campeones：2027年的第一个挑战。",
+        "hi": "Recopa de Campeones, 2027 की पहली चुनौती।"
+      }
+    },
+    {
+      "hora": "2026-12-01T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmJiNTNRbk5wUGdGU3Noa2phaGtFODl6ZlRnYnNnZFEwYVVDQzRWU2FCMWdRczZRaElDYW05bFY0LWZCWkNSLTgzcnJRdWVzTmI3S2ZtTi1FdVpXbXZfY0ViUU03R2N4cTU5ZnNoTERveXZRU3k5WVFMblFkMG4zbUFGN1NxUTJudmY1ZHJPb1VfVEFZb2RCa3VsR3ZaNWpMUndTTnNxQ0lPWmlMMmgyejdYd9IBuAFBVV95cUxPMDZWQWR0UEdNUW9VZXFBQi1SLXpBWV9qTVVnd084SmhmQVNjclZueWlMRElxQ2lkVG1hSGpvTC1ITVV0QzBsd04yRFc2VVpCTnRsTFQ2WGxUY3pNQldKRU5DRlhZemRaQl9ZVDRkanM2R19PY2QwNFluSzdzMUpCRGJNRlR4R3ZWMGpRa3VaLWpkWUhnMWVJdmctTGdJaXdFTlRkWnViSGJ1TUJ1VG1tTW5GSGNaVnFM?oc=5",
+      "texto": {
+        "es": "En receso: Medina licenció al plantel hasta el 28 de diciembre.",
+        "en": "Break time: Medina has given the squad leave until 28 December.",
+        "pt": "Recesso: Medina liberou o elenco até 28 de dezembro.",
+        "zh": "休赛期：Medina给球队放假至12月28日。",
+        "hi": "ब्रेक: Medina ने टीम को 28 दिसंबर तक छुट्टी दी।"
+      }
+    }
+  ]
+}

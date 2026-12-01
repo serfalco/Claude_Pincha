@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina talks to the Estudiantes players during a training session.",
+      "pt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino.",
+      "zh": "Alexander Medina在训练中与Estudiantes球员交谈。",
+      "hi": "ट्रेनिंग के दौरान Alexander Medina, Estudiantes के खिलाड़ियों से बात करते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "pretemporada-recopa",
@@ -144,17 +154,103 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-11-11_medina-convoco-a-todos_1",
-    "alt": {
-      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
-      "en": "Alexander Medina talks to the Estudiantes players during a training session.",
-      "pt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino.",
-      "zh": "Alexander Medina在训练中与Estudiantes球员交谈。",
-      "hi": "ट्रेनिंग के दौरान Alexander Medina, Estudiantes के खिलाड़ियों से बात करते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-11-30T17:14:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-confirmo-el-inicio-la-pretemporada-alexander-medina-al-frente-n138310",
+      "texto": {
+        "es": "El club confirmó el inicio de la pretemporada, con Medina presente.",
+        "en": "The club confirmed the start of pre-season, with Medina present.",
+        "pt": "O clube confirmou o início da pré-temporada, com Medina presente.",
+        "zh": "俱乐部确认季前备战开始日期，Medina在场。",
+        "hi": "क्लब ने प्री-सीज़न की शुरुआत की पुष्टि की, Medina मौजूद रहे।"
+      }
+    },
+    {
+      "hora": "2026-11-30T17:11:00-03:00",
+      "fuente": "Vive La Plata",
+      "url": "https://vivelaplata.com.ar/estudiantes-confirmo-cuando-vuelve-a-entrenar-el-plantel-retomara-las-practicas-el-28-de-diciembre/",
+      "texto": {
+        "es": "El plantel retomará las prácticas el 28 de diciembre.",
+        "en": "The squad will resume training on 28 December.",
+        "pt": "O elenco retoma os treinos em 28 de dezembro.",
+        "zh": "球队将于12月28日恢复训练。",
+        "hi": "टीम 28 दिसंबर को ट्रेनिंग फिर शुरू करेगी।"
+      }
+    },
+    {
+      "hora": "2026-11-30T16:30:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-arco-estudiantes-las-opciones-el-retiro-fernando-muslera-y-la-espera-geronimo-rulli-n138300",
+      "texto": {
+        "es": "Las opciones para el arco tras el retiro de Muslera.",
+        "en": "The goalkeeping options after Muslera's retirement.",
+        "pt": "As opções para o gol após a aposentadoria de Muslera.",
+        "zh": "Muslera退役后的门将人选。",
+        "hi": "Muslera के संन्यास के बाद गोलकीपर के विकल्प।"
+      }
+    },
+    {
+      "hora": "2026-11-30T14:53:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPckhMcFFTemE2S3hIVmJvWWtEOF9lakFyczNBNjVDQWRIN1dscVZERVhQYi1LZWVRZFVwaTUwOTJxSGItYWZGbjEtMG5IUzdwUkpJUTdMeGdRLUk1eEJZdk1sT3FiZzVWSlFoWHdWUkNUbW0zY2I0VmdPYVZiVlJPck1UM0Q4VnBBdlVkZUdHWWFRUmoyTnpLV3NJSXpYMGg3X2JJTFZVQkZqR3VfVVdqX2xVNF96NmYwd2c?oc=5",
+      "texto": {
+        "es": "Con el orgullo en alto: así volvieron los hinchas al país.",
+        "en": "Heads held high: how the fans returned home.",
+        "pt": "Com o orgulho lá em cima: assim a torcida voltou ao país.",
+        "zh": "满怀骄傲：球迷们这样回到阿根廷。",
+        "hi": "गर्व के साथ: ऐसे लौटे प्रशंसक देश।"
+      }
+    },
+    {
+      "hora": "2026-11-30T14:05:00-03:00",
+      "fuente": "Olé",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONlJzMV9udjZHY1RCUGVZZDZZLTNOamZYSlltMjlBbHZkXzh3ZV96cDJmdTFHT0JPM2NMRjBkb3pLQlRPQkZpVXdKZ3lYeXFUTTBUdnk1VjNFRnBiY0RSSFhQTXZwOWlkQ19JbmlFMlk4cGRURTlNYWNNTU1oMjFiS0xhY043TFBtV0ZtaVAtSFdqZHJwYURQcWNjRURmaWY0cUVyNVNGRnBUZnQ3SzdiemZmRUpPVnFzdVRJOHVoY3FxbDY0eGJOYlo0NDF6Z3FlcmhycmFnLUpmYlRWaXhibmtFdm1RQQ?oc=5",
+      "texto": {
+        "es": "Cantos cruzados con hinchas de Palmeiras en el buquebus de vuelta.",
+        "en": "Rival chants with Palmeiras fans on the ferry home.",
+        "pt": "Cantos cruzados com torcedores do Palmeiras no buquebus de volta.",
+        "zh": "回程渡轮上与Palmeiras球迷互相对唱。",
+        "hi": "वापसी की फ़ेरी में Palmeiras प्रशंसकों के साथ गानों की टक्कर।"
+      }
+    },
+    {
+      "hora": "2026-11-30T13:48:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXZ5R2FEU2oyb0t2Q3VPMy04R1hrUjc3Mm1Oc3c0OEtZSmxaR0ZvNUs4aE1CZVg0MENhY1VEMHZNSWMxR2VKcXNibG01V0lyajZHTzllOUYtT1Z2bmVOMWU5NWJacFZqX3JHSnFmcmJaM0NJSE5VblNzMlhVcnVRRW9jRTFXZEk4Q1VZc2tYUWNKbkZieHV6a3FwY0pyS19neFBaR3RoS1p6Z2dyYjI3TzhhQTN4QWlfWENuQjdEYXg1NU1wMG5JRE1KbXRRcTU1THc?oc=5",
+      "texto": {
+        "es": "Cómo queda el Pincha en la carrera al Mundial de Clubes 2029.",
+        "en": "Where the Pincha stand in the race for the 2029 Club World Cup.",
+        "pt": "Como fica o Pincha na corrida pelo Mundial de Clubes 2029.",
+        "zh": "Pincha在2029年世俱杯资格争夺中的形势。",
+        "hi": "2029 क्लब वर्ल्ड कप की दौड़ में Pincha की स्थिति।"
+      }
+    },
+    {
+      "hora": "2026-11-30T12:40:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/los-jugadores-estudiantes-que-terminan-contrato-diciembre-y-deben-definir-su-futuro-2027-n138282",
+      "texto": {
+        "es": "Los jugadores que terminan contrato en diciembre.",
+        "en": "The players whose contracts end in December.",
+        "pt": "Os jogadores com contrato até dezembro.",
+        "zh": "12月合同到期的球员名单。",
+        "hi": "दिसंबर में जिन खिलाड़ियों का कॉन्ट्रैक्ट ख़त्म हो रहा है।"
+      }
+    },
+    {
+      "hora": "2026-11-30T08:12:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXpkbmdiWTdaZnJyWnhKWTNHRTNkbFNSRTNTQVhVT3ZGanRwam0tT0lFV1FrT1FfQThqLXd2NEt1R1dacGhIUXA3MFhGSW9YM1FCczRDX256Zzd3NG4tTXBYcVBQTVJKYVdfTnhQclI3U0J6N3NjaW1naFRNbWxCQXlVVngyZENoaWtGWlBBT2xBejZ2eWpzVE5vMEpkY1dTVUZIX0JMcXFqMEpMWDRjWTA3VnZQalhGNVZnbE5Ldw?oc=5",
+      "texto": {
+        "es": "La suma millonaria que juntó el Pincha por llegar a la final.",
+        "en": "The millions the Pincha earned by reaching the final.",
+        "pt": "A quantia milionária que o Pincha somou ao chegar à final.",
+        "zh": "Pincha打进决赛累计获得的巨额奖金。",
+        "hi": "फ़ाइनल तक पहुँचकर Pincha ने कितने करोड़ कमाए।"
+      }
+    },
     {
       "hora": "2026-11-30T03:29:00-03:00",
       "fuente": "El Día",

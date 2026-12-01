@@ -1,41 +1,74 @@
 {
   "hoy": {
-    "titular": "放假、1月Recopa，Medina去留待定",
+    "titular": "12月28日归队，Recopa在拉普拉塔举行",
     "foto": {
       "alt": "Alexander Medina在训练中与Estudiantes球员交谈。"
     },
-    "resumen": "决赛失利后，球队开始休假，俱乐部已着眼1月的Recopa de Campeones。Verón承诺“我们会回来的”，Medina的去留将在未来几天决定。",
+    "resumen": "球队正在休假，将于12月28日恢复训练，备战1月的Recopa de Campeones，比赛预计在拉普拉塔举行。与此同时，Medina的去留、九份到期合同以及Muslera退役后的门将人选仍待确定。",
     "siete": [
       {
-        "titulo": "放假了，目标瞄准Recopa",
-        "texto": "球队已经放假，回到City Bell训练的日期尚未确定。2027年的首个目标是Recopa de Campeones，这项三队赛预计在1月第二周进行，官方日期尚未公布。"
+        "titulo": "12月28日恢复训练",
+        "texto": "球队目前放假，将于12月28日在City Bell恢复训练。由于1月要踢Recopa de Campeones，原本新年后再归队的计划已经取消。"
       },
       {
-        "titulo": "Medina：留任还是执教乌拉圭",
-        "texto": "他的合同年底到期，附带2027年的续约选项，未来几天将与Verón会面决定是否留任。俱乐部高层希望留住他，同时他也被传与乌拉圭国家队有关。"
+        "titulo": "Boca还是Platense：明天决出第三支球队",
+        "texto": "明天（周三），Boca和Platense将在圣地亚哥-德尔埃斯特罗进行Copa Argentina决赛，冠军将与Pincha和Rosario Central组成三队赛。Recopa预计于1月10日至16日在Estadio Único Diego Armando Maradona举行，尚未获官方确认。"
+      },
+      {
+        "titulo": "Medina去留仍未确定",
+        "texto": "他的合同到12月31日到期，附带续约一年的选项，俱乐部尚未宣布他是否留任。管理层将在未来几天与他坐下来商定。"
+      },
+      {
+        "titulo": "九份合同12月到期",
+        "texto": "Muslera、Sosa、Alario、Funes Mori、Borzone和Alexis Castro的合同到期，Palacios、Aguirre和Mancuso的附买断选项租借也将结束。据拉普拉塔媒体报道，Sosa、Alario、Palacios和Funes Mori预计不会留队。"
+      },
+      {
+        "titulo": "Muslera之后谁来把守球门？",
+        "texto": "Fabricio Iacovich是首选，Matías Mansilla结束在Unión的租借回归。此外还有Borzone和Van Der Tuin，年轻门将Martino Botti预计将签下首份职业合同。"
+      },
+      {
+        "titulo": "球迷们昂首归来",
+        "texto": "前往蒙得维的亚的Pincha球迷为球队感到骄傲。回程渡轮上，他们与Palmeiras球迷互相对唱。"
       },
       {
         "titulo": "Verón：“我们会回来的”",
         "texto": "主席感谢了球队和球迷，但表示自己不喜欢“在失败中浪漫化”，因为Estudiantes靠胜利立足。他还保证俱乐部会重返这样的舞台。"
-      },
-      {
-        "titulo": "Muslera退役，门将位置空缺",
-        "texto": "这位40岁的乌拉圭门将宣布决赛是他的最后一场比赛。他的退役让Pincha 2027年的门将人选悬而未决。"
-      },
-      {
-        "titulo": "Recopa第三队：Boca或Platense",
-        "texto": "12月2日周三，Boca与Platense将在Santiago del Estero进行Copa Argentina决赛。冠军将与Pincha和Rosario Central组成Recopa三队赛。"
-      },
-      {
-        "titulo": "Bilardo的照片感动球迷",
-        "texto": "Carlos Bilardo也观看了决赛，这位“博士”为Pincha加油的画面令球迷动容。"
-      },
-      {
-        "titulo": "River关注Tomás Palacios",
-        "texto": "据多家媒体报道，参加了决赛的后卫Tomás Palacios在River的2027年引援名单上。目前没有官方消息。"
       }
     ],
     "linea": [
+      {
+        "texto": "赛季结束：Pincha需要解决的问题。"
+      },
+      {
+        "texto": "Recopa de Campeones：2027年的第一个挑战。"
+      },
+      {
+        "texto": "休赛期：Medina给球队放假至12月28日。"
+      },
+      {
+        "texto": "俱乐部确认季前备战开始日期，Medina在场。"
+      },
+      {
+        "texto": "球队将于12月28日恢复训练。"
+      },
+      {
+        "texto": "Muslera退役后的门将人选。"
+      },
+      {
+        "texto": "满怀骄傲：球迷们这样回到阿根廷。"
+      },
+      {
+        "texto": "回程渡轮上与Palmeiras球迷互相对唱。"
+      },
+      {
+        "texto": "Pincha在2029年世俱杯资格争夺中的形势。"
+      },
+      {
+        "texto": "12月合同到期的球员名单。"
+      },
+      {
+        "texto": "Pincha打进决赛累计获得的巨额奖金。"
+      },
       {
         "texto": "Pincha已开始规划季前备战：Recopa是首要目标。"
       },
@@ -43,37 +76,7 @@
         "texto": "俱乐部高层希望Cacique留任。"
       },
       {
-        "texto": "Verón：“我不喜欢在失败中浪漫化。”"
-      },
-      {
         "texto": "决定Medina是否继续执教的会议。"
-      },
-      {
-        "texto": "Bilardo在决赛中为Pincha加油的照片。"
-      },
-      {
-        "texto": "Cacique会离开吗？摆在面前的几种可能。"
-      },
-      {
-        "texto": "Ramón Sosa：曾效力Gimnasia，为帕尔梅拉斯 (Palmeiras) 赢得冠军。"
-      },
-      {
-        "texto": "决赛过后，Pincha已确定下一个目标。"
-      },
-      {
-        "texto": "River看中的后卫Tomás Palacios决赛表现如何。"
-      },
-      {
-        "texto": "一场细节决定的决赛，Palmeiras更有效率，捧走奖杯。"
-      },
-      {
-        "texto": "Rojo情绪崩溃：回归Pincha是他梦想中的职业生涯终章。"
-      },
-      {
-        "texto": "Pincha作为南美亚军获得了多少奖金。"
-      },
-      {
-        "texto": "俱乐部官方战报：Pincha与第五冠擦肩而过。"
       }
     ]
   },
