@@ -1,0 +1,171 @@
+{
+  "fecha": "2026-12-02",
+  "titular": {
+    "es": "Doping en Flamengo y Sosa quiere seguir",
+    "en": "Doping at Flamengo and Sosa wants to stay",
+    "pt": "Doping no Flamengo e Sosa quer seguir",
+    "zh": "Flamengo兴奋剂风波，Sosa想留队",
+    "hi": "Flamengo में डोपिंग, Sosa रुकना चाहते हैं"
+  },
+  "resumen": {
+    "es": "Jorginho, de Flamengo, rival del Pincha en la semifinal, dio positivo en un control antidoping y será juzgado por la Conmebol. Sosa analiza seguir seis meses más y hoy Boca y Platense definen quién completa la Recopa de Campeones.",
+    "en": "Jorginho of Flamengo, the Pincha's semi-final opponent, tested positive in an anti-doping control and will face a CONMEBOL ruling. Sosa is considering six more months, and today Boca and Platense decide who completes the Recopa de Campeones.",
+    "pt": "Jorginho, do Flamengo, rival do Pincha na semifinal, testou positivo em um exame antidoping e será julgado pela Conmebol. Sosa avalia seguir por mais seis meses e hoje Boca e Platense definem quem completa a Recopa de Campeones.",
+    "zh": "半决赛对手Flamengo的Jorginho药检呈阳性，将接受南美足联裁决。Sosa考虑再留六个月，今天Boca与Platense将决出Recopa de Campeones的最后一席。",
+    "hi": "सेमीफ़ाइनल में Pincha के प्रतिद्वंद्वी Flamengo के Jorginho डोपिंग टेस्ट में पॉज़िटिव पाए गए और CONMEBOL फ़ैसला करेगा। Sosa छह महीने और रुकने पर विचार कर रहे हैं, और आज Boca और Platense तय करेंगे कि Recopa de Campeones में तीसरी टीम कौन होगी।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "jorginho-doping",
+      "titulo": {
+        "es": "Doping en Flamengo: Jorginho, el rival de la semi",
+        "en": "Doping at Flamengo: Jorginho, the semi-final opponent",
+        "pt": "Doping no Flamengo: Jorginho, o rival da semi",
+        "zh": "Flamengo兴奋剂风波：半决赛对手Jorginho",
+        "hi": "Flamengo में डोपिंग: सेमीफ़ाइनल के प्रतिद्वंद्वी Jorginho"
+      },
+      "texto": {
+        "es": "El volante de Flamengo dio positivo por un diurético en un control antidoping previo a la semifinal con el Pincha. Lo juzgará la Conmebol y, según la prensa, arriesga hasta cuatro años de sanción.",
+        "en": "The Flamengo midfielder tested positive for a diuretic in an anti-doping control before the semi-final against the Pincha. CONMEBOL will rule on the case and, according to the press, he faces a ban of up to four years.",
+        "pt": "O volante do Flamengo testou positivo para um diurético em um exame antidoping antes da semifinal contra o Pincha. A Conmebol vai julgar o caso e, segundo a imprensa, ele pode pegar até quatro anos de suspensão.",
+        "zh": "这名Flamengo中场在与Pincha的半决赛前接受南美足联药检，利尿剂呈阳性。南美足联将对此作出裁决，据媒体报道，他可能面临最长四年的禁赛。",
+        "hi": "Flamengo के मिडफ़ील्डर Pincha के ख़िलाफ़ सेमीफ़ाइनल से पहले हुए डोपिंग टेस्ट में एक डाइयूरेटिक के लिए पॉज़िटिव पाए गए। CONMEBOL इस मामले पर फ़ैसला करेगा और मीडिया के अनुसार उन पर चार साल तक का प्रतिबंध लग सकता है।"
+      }
+    },
+    {
+      "tema": "sosa-futuro",
+      "titulo": {
+        "es": "Sosa quiere seguir seis meses más",
+        "en": "Sosa wants six more months",
+        "pt": "Sosa quer seguir mais seis meses",
+        "zh": "Sosa希望再留六个月",
+        "hi": "Sosa छह महीने और रुकना चाहते हैं"
+      },
+      "texto": {
+        "es": "El Principito, que termina contrato en diciembre, analiza extenderlo al menos por seis meses. En el club esperan su respuesta.",
+        "en": "The Principito, whose contract ends in December, is considering extending it by at least six months. The club are awaiting his answer.",
+        "pt": "O Principito, cujo contrato termina em dezembro, avalia estendê-lo por pelo menos seis meses. O clube espera a resposta dele.",
+        "zh": "合同12月到期的“小王子”正考虑至少续约六个月，俱乐部在等他的答复。",
+        "hi": "दिसंबर में कॉन्ट्रैक्ट ख़त्म होने वाले Principito इसे कम से कम छह महीने बढ़ाने पर विचार कर रहे हैं। क्लब उनके जवाब का इंतज़ार कर रहा है।"
+      }
+    },
+    {
+      "tema": "recopa-tercero",
+      "titulo": {
+        "es": "Boca o Platense: hoy sale el tercero",
+        "en": "Boca or Platense: the third team is decided today",
+        "pt": "Boca ou Platense: o terceiro sai hoje",
+        "zh": "Boca还是Platense：今天决出第三队",
+        "hi": "Boca या Platense: तीसरी टीम आज तय होगी"
+      },
+      "texto": {
+        "es": "Hoy, en Santiago del Estero, Boca y Platense juegan la final de la Copa Argentina, y el campeón completa el triangular de la Recopa de Campeones con el Pincha y Rosario Central. Se jugaría entre el 10 y el 16 de enero en el Estadio Único Diego Armando Maradona, todavía sin confirmación oficial.",
+        "en": "Today in Santiago del Estero, Boca and Platense play the Copa Argentina final, and the winners complete the Recopa de Campeones triangular with the Pincha and Rosario Central. It would be played between 10 and 16 January at the Estadio Único Diego Armando Maradona, still not officially confirmed.",
+        "pt": "Hoje, em Santiago del Estero, Boca e Platense jogam a final da Copa Argentina, e o campeão completa o triangular da Recopa de Campeones com o Pincha e o Rosario Central. Seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem confirmação oficial.",
+        "zh": "今天Boca与Platense在Santiago del Estero进行阿根廷杯决赛，冠军将与Pincha和Rosario Central组成Recopa de Campeones三队赛。比赛预计1月10日至16日在Estadio Único Diego Armando Maradona举行，尚未官方确认。",
+        "hi": "आज Santiago del Estero में Boca और Platense Copa Argentina का फ़ाइनल खेलेंगे, और विजेता Pincha और Rosario Central के साथ Recopa de Campeones की त्रिकोणीय प्रतियोगिता पूरी करेगा। यह 10 से 16 जनवरी के बीच Estadio Único Diego Armando Maradona में खेली जा सकती है, अभी आधिकारिक पुष्टि नहीं हुई।"
+      }
+    },
+    {
+      "tema": "pretemporada-recopa",
+      "titulo": {
+        "es": "Vuelta a entrenar el 28 de diciembre",
+        "en": "Back to training on 28 December",
+        "pt": "Volta aos treinos em 28 de dezembro",
+        "zh": "12月28日恢复训练",
+        "hi": "28 दिसंबर को ट्रेनिंग पर वापसी"
+      },
+      "texto": {
+        "es": "El plantel está licenciado y vuelve a entrenarse el 28 de diciembre en City Bell. La idea de volver después de Año Nuevo quedó sin efecto por la Recopa de Campeones de enero.",
+        "en": "The squad are on leave and will return to training at City Bell on 28 December. The idea of coming back after New Year was dropped because of January's Recopa de Campeones.",
+        "pt": "O elenco está liberado e volta a treinar em 28 de dezembro, em City Bell. A ideia de voltar depois do Ano-Novo foi descartada por causa da Recopa de Campeones de janeiro.",
+        "zh": "球队目前放假，将于12月28日在City Bell恢复训练。由于1月要踢Recopa de Campeones，原本新年后再归队的计划已经取消。",
+        "hi": "टीम छुट्टी पर है और 28 दिसंबर को City Bell में ट्रेनिंग पर लौटेगी। जनवरी के Recopa de Campeones की वजह से नए साल के बाद लौटने का विचार छोड़ दिया गया।"
+      }
+    },
+    {
+      "tema": "medina-futuro",
+      "titulo": {
+        "es": "Medina, todavía sin definición",
+        "en": "Medina, still no decision",
+        "pt": "Medina, ainda sem definição",
+        "zh": "Medina去留仍未确定",
+        "hi": "Medina पर अब भी फ़ैसला नहीं"
+      },
+      "texto": {
+        "es": "Su contrato vence el 31 de diciembre con opción por un año más, y el club todavía no comunicó si sigue. La dirigencia y el Cacique se sentarán en los próximos días a definirlo.",
+        "en": "His contract runs until 31 December with an option for one more year, and the club has not yet announced whether he stays. The board and the Cacique will sit down in the coming days to decide.",
+        "pt": "O contrato vai até 31 de dezembro, com opção por mais um ano, e o clube ainda não comunicou se ele segue. A diretoria e o Cacique vão se reunir nos próximos dias para definir.",
+        "zh": "他的合同到12月31日到期，附带续约一年的选项，俱乐部尚未宣布他是否留任。管理层将在未来几天与他坐下来商定。",
+        "hi": "उनका कॉन्ट्रैक्ट 31 दिसंबर तक है और एक साल बढ़ाने का विकल्प है; क्लब ने अभी नहीं बताया कि वे रहेंगे या नहीं। प्रबंधन और Medina आने वाले दिनों में बैठकर फ़ैसला करेंगे।"
+      }
+    },
+    {
+      "tema": "contratos-diciembre",
+      "titulo": {
+        "es": "Nueve contratos vencen en diciembre",
+        "en": "Nine contracts expire in December",
+        "pt": "Nove contratos vencem em dezembro",
+        "zh": "九份合同12月到期",
+        "hi": "दिसंबर में नौ कॉन्ट्रैक्ट ख़त्म"
+      },
+      "texto": {
+        "es": "Terminan los de Muslera, Sosa, Alario, Funes Mori, Borzone y Alexis Castro, y las cesiones con opción de compra de Palacios, Aguirre y Mancuso. Muslera se retira; Sosa quiere seguir y el resto se define en las próximas semanas.",
+        "en": "The deals of Muslera, Sosa, Alario, Funes Mori, Borzone and Alexis Castro end, along with the loans with purchase options of Palacios, Aguirre and Mancuso. Muslera is retiring, Sosa wants to stay and the rest will be decided in the coming weeks.",
+        "pt": "Terminam os contratos de Muslera, Sosa, Alario, Funes Mori, Borzone e Alexis Castro, e os empréstimos com opção de compra de Palacios, Aguirre e Mancuso. Muslera se aposenta, Sosa quer continuar e o resto se define nas próximas semanas.",
+        "zh": "Muslera、Sosa、Alario、Funes Mori、Borzone和Alexis Castro的合同到期，Palacios、Aguirre和Mancuso的附买断选项租借也将结束。Muslera退役，Sosa想留下，其余人选将在未来几周决定。",
+        "hi": "Muslera, Sosa, Alario, Funes Mori, Borzone और Alexis Castro के कॉन्ट्रैक्ट ख़त्म हो रहे हैं, साथ ही Palacios, Aguirre और Mancuso के ख़रीद-विकल्प वाले लोन भी। Muslera संन्यास ले रहे हैं, Sosa रुकना चाहते हैं और बाक़ी का फ़ैसला आने वाले हफ़्तों में होगा।"
+      }
+    },
+    {
+      "tema": "mensajes-plantel",
+      "titulo": {
+        "es": "Palacios, Mancuso y Núñez, todavía con dolor",
+        "en": "Palacios, Mancuso and Núñez, still hurting",
+        "pt": "Palacios, Mancuso e Núñez, ainda doídos",
+        "zh": "Palacios、Mancuso和Núñez仍在伤痛中",
+        "hi": "Palacios, Mancuso और Núñez अब भी दर्द में"
+      },
+      "texto": {
+        "es": "Palacios dijo que la final pudo haber sido su último partido con la camiseta, Mancuso contó que «cada vez duele más» y Núñez les pidió perdón a los hinchas por no traer la Copa.",
+        "en": "Palacios said the final may have been his last game in the shirt, Mancuso said \"it hurts more and more\" and Núñez apologised to the fans for not bringing the Cup home.",
+        "pt": "Palacios disse que a final pode ter sido seu último jogo com a camisa, Mancuso contou que \"dói cada vez mais\" e Núñez pediu desculpas à torcida por não trazer a Taça.",
+        "zh": "Palacios说决赛可能是他身披这件球衣的最后一场比赛，Mancuso说“越来越痛”，Núñez则因没能捧回奖杯向球迷道歉。",
+        "hi": "Palacios ने कहा कि फ़ाइनल इस जर्सी में उनका आख़िरी मैच हो सकता है, Mancuso ने कहा \"दर्द बढ़ता जा रहा है\" और Núñez ने कप न ला पाने के लिए प्रशंसकों से माफ़ी माँगी।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-16_se-define-en-el-maracana_3",
+    "alt": {
+      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
+      "en": "An Estudiantes player on the ball against Flamengo in the Copa Libertadores semi-final.",
+      "pt": "Um jogador do Estudiantes conduz a bola diante do Flamengo na semifinal da Copa Libertadores.",
+      "zh": "Estudiantes球员在解放者杯半决赛中面对Flamengo带球。",
+      "hi": "Copa Libertadores सेमीफ़ाइनल में Flamengo के ख़िलाफ़ गेंद के साथ Estudiantes का एक खिलाड़ी।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-02T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/jose-sosa-analiza-extender-su-contrato-con-estudiantes-por-seis-meses-mas-290859",
+      "texto": {
+        "es": "Sosa analiza extender su contrato por seis meses más.",
+        "en": "Sosa is considering extending his contract by six more months.",
+        "pt": "Sosa avalia estender o contrato por mais seis meses.",
+        "zh": "Sosa考虑再续约六个月。",
+        "hi": "Sosa अपना कॉन्ट्रैक्ट छह महीने और बढ़ाने पर विचार कर रहे हैं।"
+      }
+    }
+  ]
+}

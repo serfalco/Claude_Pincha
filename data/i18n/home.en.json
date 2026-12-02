@@ -1,18 +1,26 @@
 {
   "hoy": {
-    "titular": "Back on 28 December, with the Recopa in La Plata",
+    "titular": "Doping at Flamengo and Sosa wants to stay",
     "foto": {
-      "alt": "Alexander Medina talks to the Estudiantes players during a training session."
+      "alt": "An Estudiantes player on the ball against Flamengo in the Copa Libertadores semi-final."
     },
-    "resumen": "The squad are on holiday and return to training on 28 December to prepare for January's Recopa de Campeones, expected to be played in La Plata. Meanwhile, Medina's future, nine expiring contracts and who will keep goal without Muslera are still to be decided.",
+    "resumen": "Jorginho of Flamengo, the Pincha's semi-final opponent, tested positive in an anti-doping control and will face a CONMEBOL ruling. Sosa is considering six more months, and today Boca and Platense decide who completes the Recopa de Campeones.",
     "siete": [
+      {
+        "titulo": "Doping at Flamengo: Jorginho, the semi-final opponent",
+        "texto": "The Flamengo midfielder tested positive for a diuretic in an anti-doping control before the semi-final against the Pincha. CONMEBOL will rule on the case and, according to the press, he faces a ban of up to four years."
+      },
+      {
+        "titulo": "Sosa wants six more months",
+        "texto": "The Principito, whose contract ends in December, is considering extending it by at least six months. The club are awaiting his answer."
+      },
+      {
+        "titulo": "Boca or Platense: the third team is decided today",
+        "texto": "Today in Santiago del Estero, Boca and Platense play the Copa Argentina final, and the winners complete the Recopa de Campeones triangular with the Pincha and Rosario Central. It would be played between 10 and 16 January at the Estadio Único Diego Armando Maradona, still not officially confirmed."
+      },
       {
         "titulo": "Back to training on 28 December",
         "texto": "The squad are on leave and will return to training at City Bell on 28 December. The idea of coming back after New Year was dropped because of January's Recopa de Campeones."
-      },
-      {
-        "titulo": "Boca or Platense: the third team is decided tomorrow",
-        "texto": "Tomorrow, Wednesday, Boca and Platense meet in Santiago del Estero in the Copa Argentina final, and the winners complete the three-team tournament with the Pincha and Rosario Central. The Recopa is expected between 10 and 16 January at the Estadio Único Diego Armando Maradona, still without official confirmation."
       },
       {
         "titulo": "Medina, still no decision",
@@ -20,27 +28,37 @@
       },
       {
         "titulo": "Nine contracts expire in December",
-        "texto": "The deals of Muslera, Sosa, Alario, Funes Mori, Borzone and Alexis Castro end, along with the loans with purchase options of Palacios, Aguirre and Mancuso. According to the La Plata press, Sosa, Alario, Palacios and Funes Mori would not stay."
+        "texto": "The deals of Muslera, Sosa, Alario, Funes Mori, Borzone and Alexis Castro end, along with the loans with purchase options of Palacios, Aguirre and Mancuso. Muslera is retiring, Sosa wants to stay and the rest will be decided in the coming weeks."
       },
       {
-        "titulo": "Who goes in goal without Muslera?",
-        "texto": "Fabricio Iacovich is the first option and Matías Mansilla returns from his loan at Unión. Borzone and Van Der Tuin are also there, and youngster Martino Botti is set to sign his first contract."
-      },
-      {
-        "titulo": "The fans came home with heads held high",
-        "texto": "The Pincha fans who travelled to Montevideo came home proud of the team. On the ferry back there were rival chants with Palmeiras supporters."
-      },
-      {
-        "titulo": "Verón: \"We will be back\"",
-        "texto": "The president thanked the squad and the fans, but warned that he does not like \"being romantic in defeat\" because Estudiantes live on winning. And he insisted the club will reach this stage again."
+        "titulo": "Palacios, Mancuso and Núñez, still hurting",
+        "texto": "Palacios said the final may have been his last game in the shirt, Mancuso said \"it hurts more and more\" and Núñez apologised to the fans for not bringing the Cup home."
       }
     ],
     "linea": [
       {
-        "texto": "End of season: the issues the Pincha have to resolve."
+        "texto": "Sosa is considering extending his contract by six more months."
       },
       {
-        "texto": "The Recopa de Campeones, the first challenge of 2027."
+        "texto": "Doping case at Flamengo: Jorginho, the Pincha's semi-final opponent, tested positive."
+      },
+      {
+        "texto": "The messages from Mancuso, Núñez and Palacios after the final."
+      },
+      {
+        "texto": "Palacios, with his future open: joining the Pincha \"was the best thing\"."
+      },
+      {
+        "texto": "The club's first meeting ahead of the transfer window."
+      },
+      {
+        "texto": "The Principito wants to stay for at least six more months."
+      },
+      {
+        "texto": "Basketball: the Pincha beat Racing de Olavarría and reach the Pre Federal Final Four."
+      },
+      {
+        "texto": "End of season: the issues the Pincha have to resolve."
       },
       {
         "texto": "Break time: Medina has given the squad leave until 28 December."
@@ -55,28 +73,10 @@
         "texto": "The goalkeeping options after Muslera's retirement."
       },
       {
-        "texto": "Heads held high: how the fans returned home."
-      },
-      {
         "texto": "Rival chants with Palmeiras fans on the ferry home."
       },
       {
-        "texto": "Where the Pincha stand in the race for the 2029 Club World Cup."
-      },
-      {
-        "texto": "The players whose contracts end in December."
-      },
-      {
         "texto": "The millions the Pincha earned by reaching the final."
-      },
-      {
-        "texto": "The Pincha have started planning pre-season: the Recopa is the first target."
-      },
-      {
-        "texto": "The board want the Cacique to stay."
-      },
-      {
-        "texto": "The meeting that will decide whether Medina stays as manager."
       }
     ]
   },

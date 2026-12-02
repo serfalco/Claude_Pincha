@@ -1,24 +1,33 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-01T07:07:00-03:00",
+  "actualizado": "2026-12-02T07:07:00-03:00",
   "hoy": {
-    "titular": "Vuelta el 28 de diciembre y la Recopa en La Plata",
+    "titular": "Doping en Flamengo y Sosa quiere seguir",
     "foto": {
-      "id": "2026-11-11_medina-convoco-a-todos_1",
-      "alt": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento."
+      "id": "2026-10-16_se-define-en-el-maracana_3",
+      "alt": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores."
     },
-    "resumen": "El plantel está de vacaciones y vuelve a entrenarse el 28 de diciembre para preparar la Recopa de Campeones de enero, que se jugaría en La Plata. Mientras tanto se define el futuro de Medina, nueve contratos que vencen y quién atajará sin Muslera.",
+    "resumen": "Jorginho, de Flamengo, rival del Pincha en la semifinal, dio positivo en un control antidoping y será juzgado por la Conmebol. Sosa analiza seguir seis meses más y hoy Boca y Platense definen quién completa la Recopa de Campeones.",
     "siete": [
       {
-        "tema": "pretemporada-recopa",
-        "novedad": "El club fijó la vuelta a los entrenamientos para el 28 de diciembre",
-        "titulo": "Vuelta a entrenar el 28 de diciembre",
-        "texto": "El plantel está licenciado y vuelve a entrenarse el 28 de diciembre en City Bell. La idea de volver después de Año Nuevo quedó sin efecto por la Recopa de Campeones de enero."
+        "tema": "jorginho-doping",
+        "titulo": "Doping en Flamengo: Jorginho, el rival de la semi",
+        "texto": "El volante de Flamengo dio positivo por un diurético en un control antidoping previo a la semifinal con el Pincha. Lo juzgará la Conmebol y, según la prensa, arriesga hasta cuatro años de sanción."
+      },
+      {
+        "tema": "sosa-futuro",
+        "titulo": "Sosa quiere seguir seis meses más",
+        "texto": "El Principito, que termina contrato en diciembre, analiza extenderlo al menos por seis meses. En el club esperan su respuesta."
       },
       {
         "tema": "recopa-tercero",
-        "titulo": "Boca o Platense: mañana sale el tercero",
-        "texto": "Mañana, miércoles, Boca y Platense juegan en Santiago del Estero la final de la Copa Argentina, y el campeón completa el triangular con el Pincha y Rosario Central. La Recopa se jugaría entre el 10 y el 16 de enero en el Estadio Único Diego Armando Maradona, todavía sin confirmación oficial."
+        "titulo": "Boca o Platense: hoy sale el tercero",
+        "texto": "Hoy, en Santiago del Estero, Boca y Platense juegan la final de la Copa Argentina, y el campeón completa el triangular de la Recopa de Campeones con el Pincha y Rosario Central. Se jugaría entre el 10 y el 16 de enero en el Estadio Único Diego Armando Maradona, todavía sin confirmación oficial."
+      },
+      {
+        "tema": "pretemporada-recopa",
+        "titulo": "Vuelta a entrenar el 28 de diciembre",
+        "texto": "El plantel está licenciado y vuelve a entrenarse el 28 de diciembre en City Bell. La idea de volver después de Año Nuevo quedó sin efecto por la Recopa de Campeones de enero."
       },
       {
         "tema": "medina-futuro",
@@ -28,36 +37,62 @@
       {
         "tema": "contratos-diciembre",
         "titulo": "Nueve contratos vencen en diciembre",
-        "texto": "Terminan los de Muslera, Sosa, Alario, Funes Mori, Borzone y Alexis Castro, y las cesiones con opción de compra de Palacios, Aguirre y Mancuso. Según la prensa platense, Sosa, Alario, Palacios y Funes Mori no seguirían."
+        "texto": "Terminan los de Muslera, Sosa, Alario, Funes Mori, Borzone y Alexis Castro, y las cesiones con opción de compra de Palacios, Aguirre y Mancuso. Muslera se retira; Sosa quiere seguir y el resto se define en las próximas semanas."
       },
       {
-        "tema": "arco-2027",
-        "titulo": "¿Quién ataja sin Muslera?",
-        "texto": "Fabricio Iacovich aparece como primera opción y Matías Mansilla vuelve de su préstamo en Unión. También están Borzone y Van Der Tuin, y el juvenil Martino Botti firmaría su primer contrato."
-      },
-      {
-        "tema": "hinchas-vuelta",
-        "titulo": "Los hinchas volvieron con la frente alta",
-        "texto": "Los pinchas que viajaron a Montevideo volvieron orgullosos del equipo. En el buquebus de regreso hubo cantos cruzados con hinchas de Palmeiras."
-      },
-      {
-        "tema": "veron-volver",
-        "titulo": "Verón: «Vamos a volver»",
-        "texto": "El presidente agradeció al plantel y a los hinchas, pero avisó que no le gusta «ser romántico en la derrota» porque Estudiantes vive del triunfo. Y aseguró que el club volverá a estar en estas instancias."
+        "tema": "mensajes-plantel",
+        "titulo": "Palacios, Mancuso y Núñez, todavía con dolor",
+        "texto": "Palacios dijo que la final pudo haber sido su último partido con la camiseta, Mancuso contó que «cada vez duele más» y Núñez les pidió perdón a los hinchas por no traer la Copa."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-02T00:00:00-03:00",
+        "texto": "Sosa analiza extender su contrato por seis meses más.",
+        "fuente": "Diario Hoy",
+        "url": "https://diariohoy.net/el-clasico/jose-sosa-analiza-extender-su-contrato-con-estudiantes-por-seis-meses-mas-290859"
+      },
+      {
+        "hora": "2026-12-01T21:55:00-03:00",
+        "texto": "Doping en Flamengo: Jorginho, rival del Pincha en la semi, dio positivo.",
+        "fuente": "TyC Sports",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNGpGdmRjXzc2R2cyVVI2Z0ttd0Y5TGszdUs2TE1VdldGQUFSUjdLdWRaam1Va29GZDdabjI4MFREbTNmWm9FQXl1QnJhV3o1ZjFmd0Z1S25VYVVrQnpJc2dBV2duRTMxb3hFVGVnamJMM3plU01oaWJTUTczSWZ0dXNFdHkwaVRSY1JPbTR2S2xVZ1VpeWxXSmVWUDZhamhWZmZfYUpMenJoVW82bGJSclpYSTl1VHJUQ3JPWWttOVU1QWxLRGdSNUFGblA2SXE5RVBJYndFaHV5V0JrY3R3Y0ZKNlNaUQ?oc=5"
+      },
+      {
+        "hora": "2026-12-01T20:49:00-03:00",
+        "texto": "Los mensajes de Mancuso, Núñez y Palacios tras la final.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/los-mensajes-de-mancuso-nunez-y-palacios-tras-la-derrota-de-estudiantes-cuesta-mucho-levantarse-deportes_1796168976"
+      },
+      {
+        "hora": "2026-12-01T18:08:00-03:00",
+        "texto": "Palacios, con el futuro abierto: venir al Pincha «fue lo mejor».",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/mientras-se-define-su-futuro-tomas-palacios-ratifico-su-decision-de-jugar-en-estudiantes-fue-lo-mejor"
+      },
+      {
+        "hora": "2026-12-01T16:25:00-03:00",
+        "texto": "La primera reunión del club de cara al mercado de pases.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/la-primera-reunion-estudiantes-cara-al-mercado-pases-de-que-se-hablo-n138370"
+      },
+      {
+        "hora": "2026-12-01T13:51:00-03:00",
+        "texto": "El Principito quiere seguir al menos seis meses más.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/el-principito-quiere-seguir-jose-sosa-analiza-extender-su-contrato-con-estudiantes-al-menos-seis-meses-mas"
+      },
+      {
+        "hora": "2026-12-01T12:04:00-03:00",
+        "texto": "Básquet: el Pincha le ganó a Racing de Olavarría y va al Final Four del Pre Federal.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/al-final-four/"
+      },
       {
         "hora": "2026-12-01T03:02:00-03:00",
         "texto": "Fin de temporada: los temas que el Pincha tiene que resolver.",
         "fuente": "El Día",
         "url": "https://www.eldia.com/deportes/final-de-temporada-temas-a-resolver-por-los-platenses-deportes_1796104976"
-      },
-      {
-        "hora": "2026-12-01T03:01:00-03:00",
-        "texto": "La Recopa de Campeones, primer desafío de 2027.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/estudiantes-recopa-de-campeones-primer-desafio-del-2027-deportes_1796104916"
       },
       {
         "hora": "2026-12-01T00:00:00-03:00",
@@ -84,52 +119,16 @@
         "url": "https://www.0221.com.ar/estudiantes/el-arco-estudiantes-las-opciones-el-retiro-fernando-muslera-y-la-espera-geronimo-rulli-n138300"
       },
       {
-        "hora": "2026-11-30T14:53:00-03:00",
-        "texto": "Con el orgullo en alto: así volvieron los hinchas al país.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPckhMcFFTemE2S3hIVmJvWWtEOF9lakFyczNBNjVDQWRIN1dscVZERVhQYi1LZWVRZFVwaTUwOTJxSGItYWZGbjEtMG5IUzdwUkpJUTdMeGdRLUk1eEJZdk1sT3FiZzVWSlFoWHdWUkNUbW0zY2I0VmdPYVZiVlJPck1UM0Q4VnBBdlVkZUdHWWFRUmoyTnpLV3NJSXpYMGg3X2JJTFZVQkZqR3VfVVdqX2xVNF96NmYwd2c?oc=5"
-      },
-      {
         "hora": "2026-11-30T14:05:00-03:00",
         "texto": "Cantos cruzados con hinchas de Palmeiras en el buquebus de vuelta.",
         "fuente": "Olé",
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONlJzMV9udjZHY1RCUGVZZDZZLTNOamZYSlltMjlBbHZkXzh3ZV96cDJmdTFHT0JPM2NMRjBkb3pLQlRPQkZpVXdKZ3lYeXFUTTBUdnk1VjNFRnBiY0RSSFhQTXZwOWlkQ19JbmlFMlk4cGRURTlNYWNNTU1oMjFiS0xhY043TFBtV0ZtaVAtSFdqZHJwYURQcWNjRURmaWY0cUVyNVNGRnBUZnQ3SzdiemZmRUpPVnFzdVRJOHVoY3FxbDY0eGJOYlo0NDF6Z3FlcmhycmFnLUpmYlRWaXhibmtFdm1RQQ?oc=5"
       },
       {
-        "hora": "2026-11-30T13:48:00-03:00",
-        "texto": "Cómo queda el Pincha en la carrera al Mundial de Clubes 2029.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXZ5R2FEU2oyb0t2Q3VPMy04R1hrUjc3Mm1Oc3c0OEtZSmxaR0ZvNUs4aE1CZVg0MENhY1VEMHZNSWMxR2VKcXNibG01V0lyajZHTzllOUYtT1Z2bmVOMWU5NWJacFZqX3JHSnFmcmJaM0NJSE5VblNzMlhVcnVRRW9jRTFXZEk4Q1VZc2tYUWNKbkZieHV6a3FwY0pyS19neFBaR3RoS1p6Z2dyYjI3TzhhQTN4QWlfWENuQjdEYXg1NU1wMG5JRE1KbXRRcTU1THc?oc=5"
-      },
-      {
-        "hora": "2026-11-30T12:40:00-03:00",
-        "texto": "Los jugadores que terminan contrato en diciembre.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/los-jugadores-estudiantes-que-terminan-contrato-diciembre-y-deben-definir-su-futuro-2027-n138282"
-      },
-      {
         "hora": "2026-11-30T08:12:00-03:00",
         "texto": "La suma millonaria que juntó el Pincha por llegar a la final.",
         "fuente": "Punto Capital",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXpkbmdiWTdaZnJyWnhKWTNHRTNkbFNSRTNTQVhVT3ZGanRwam0tT0lFV1FrT1FfQThqLXd2NEt1R1dacGhIUXA3MFhGSW9YM1FCczRDX256Zzd3NG4tTXBYcVBQTVJKYVdfTnhQclI3U0J6N3NjaW1naFRNbWxCQXlVVngyZENoaWtGWlBBT2xBejZ2eWpzVE5vMEpkY1dTVUZIX0JMcXFqMEpMWDRjWTA3VnZQalhGNVZnbE5Ldw?oc=5"
-      },
-      {
-        "hora": "2026-11-30T03:29:00-03:00",
-        "texto": "El Pincha empezó a planificar la pretemporada: la Recopa, primer objetivo.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/el-pincha-comenzo-a-planificar-la-pretemporada-deportes_1796020152"
-      },
-      {
-        "hora": "2026-11-30T00:00:00-03:00",
-        "texto": "La dirigencia quiere que el Cacique siga.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/el-pincha-no-lo-suelta-y-quieren-que-siga-el-cacique-290764"
-      },
-      {
-        "hora": "2026-11-29T18:16:00-03:00",
-        "texto": "La reunión que definirá si Medina sigue como DT.",
-        "fuente": "Olé",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2pka19ZMHlOUmZ0Y1pxakRTN0ZRQlNqV01GbGhUWkxGbVVGdFZLZGN5ZGktenFIS2FIZXBGOVI3c09uREJxSXBFT0NkV3hGaGtZOWc1WXJYOERLd0FScEF3SkhFdWpTWEtSSEMxR1hZVGg2T0xWR1lXdjZXSXFhRmpkMlB0OUVZNTF5M2xOVDdKcnlCN3ZxNThxNklzRERwazh5X2JzZjdvSmgyNU5CM3dqek1vYUHSAbwBQVVfeXFMTW5fbDMwcUpuTDA5MzVkekdwemEtWEVmbE11QjBSdm5EVjg2RmtwWnNVcFZpdVFjMFNrLVFpdFRGTlVRZkhvbzJuTTF5cE5QSmJnRkQzWUV2dmlxTjFKc1JOenZieElEUnF3WjBwTlgwVnNOUi1SY0x2cVZ6eGdNUEZoU05yQWZ3aHY4S2lsOVJ2eTdHZFY4U3ZRNTBoY0pFX2N2VTVmQTZzS2tObXJRbm9QbTNnUEhjb05CMkg?oc=5"
       }
     ]
   },

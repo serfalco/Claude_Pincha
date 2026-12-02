@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina talks to the Estudiantes players during a training session.",
+      "pt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino.",
+      "zh": "Alexander Medina在训练中与Estudiantes球员交谈。",
+      "hi": "ट्रेनिंग के दौरान Alexander Medina, Estudiantes के खिलाड़ियों से बात करते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "pretemporada-recopa",
@@ -145,17 +155,79 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-11-11_medina-convoco-a-todos_1",
-    "alt": {
-      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
-      "en": "Alexander Medina talks to the Estudiantes players during a training session.",
-      "pt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino.",
-      "zh": "Alexander Medina在训练中与Estudiantes球员交谈。",
-      "hi": "ट्रेनिंग के दौरान Alexander Medina, Estudiantes के खिलाड़ियों से बात करते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-01T21:55:00-03:00",
+      "fuente": "TyC Sports",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNGpGdmRjXzc2R2cyVVI2Z0ttd0Y5TGszdUs2TE1VdldGQUFSUjdLdWRaam1Va29GZDdabjI4MFREbTNmWm9FQXl1QnJhV3o1ZjFmd0Z1S25VYVVrQnpJc2dBV2duRTMxb3hFVGVnamJMM3plU01oaWJTUTczSWZ0dXNFdHkwaVRSY1JPbTR2S2xVZ1VpeWxXSmVWUDZhamhWZmZfYUpMenJoVW82bGJSclpYSTl1VHJUQ3JPWWttOVU1QWxLRGdSNUFGblA2SXE5RVBJYndFaHV5V0JrY3R3Y0ZKNlNaUQ?oc=5",
+      "texto": {
+        "es": "Doping en Flamengo: Jorginho, rival del Pincha en la semi, dio positivo.",
+        "en": "Doping case at Flamengo: Jorginho, the Pincha's semi-final opponent, tested positive.",
+        "pt": "Doping no Flamengo: Jorginho, rival do Pincha na semi, testou positivo.",
+        "zh": "Flamengo兴奋剂风波：半决赛对手Jorginho药检阳性。",
+        "hi": "Flamengo में डोपिंग: सेमीफ़ाइनल में Pincha के प्रतिद्वंद्वी Jorginho पॉज़िटिव पाए गए।"
+      }
+    },
+    {
+      "hora": "2026-12-01T20:49:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/los-mensajes-de-mancuso-nunez-y-palacios-tras-la-derrota-de-estudiantes-cuesta-mucho-levantarse-deportes_1796168976",
+      "texto": {
+        "es": "Los mensajes de Mancuso, Núñez y Palacios tras la final.",
+        "en": "The messages from Mancuso, Núñez and Palacios after the final.",
+        "pt": "As mensagens de Mancuso, Núñez e Palacios depois da final.",
+        "zh": "Mancuso、Núñez和Palacios决赛后的留言。",
+        "hi": "फ़ाइनल के बाद Mancuso, Núñez और Palacios के संदेश।"
+      }
+    },
+    {
+      "hora": "2026-12-01T18:08:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/mientras-se-define-su-futuro-tomas-palacios-ratifico-su-decision-de-jugar-en-estudiantes-fue-lo-mejor",
+      "texto": {
+        "es": "Palacios, con el futuro abierto: venir al Pincha «fue lo mejor».",
+        "en": "Palacios, with his future open: joining the Pincha \"was the best thing\".",
+        "pt": "Palacios, com o futuro em aberto: vir para o Pincha \"foi o melhor\".",
+        "zh": "前途未定的Palacios：加盟Pincha“是最好的决定”。",
+        "hi": "भविष्य तय नहीं, पर Palacios बोले: Pincha आना \"सबसे अच्छा फ़ैसला था\"।"
+      }
+    },
+    {
+      "hora": "2026-12-01T16:25:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-primera-reunion-estudiantes-cara-al-mercado-pases-de-que-se-hablo-n138370",
+      "texto": {
+        "es": "La primera reunión del club de cara al mercado de pases.",
+        "en": "The club's first meeting ahead of the transfer window.",
+        "pt": "A primeira reunião do clube visando o mercado da bola.",
+        "zh": "俱乐部为转会窗口召开首次会议。",
+        "hi": "ट्रांसफ़र विंडो को लेकर क्लब की पहली बैठक।"
+      }
+    },
+    {
+      "hora": "2026-12-01T13:51:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/el-principito-quiere-seguir-jose-sosa-analiza-extender-su-contrato-con-estudiantes-al-menos-seis-meses-mas",
+      "texto": {
+        "es": "El Principito quiere seguir al menos seis meses más.",
+        "en": "The Principito wants to stay for at least six more months.",
+        "pt": "O Principito quer seguir por pelo menos mais seis meses.",
+        "zh": "“小王子”希望至少再留六个月。",
+        "hi": "Principito कम से कम छह महीने और रुकना चाहते हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-01T12:04:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/al-final-four/",
+      "texto": {
+        "es": "Básquet: el Pincha le ganó a Racing de Olavarría y va al Final Four del Pre Federal.",
+        "en": "Basketball: the Pincha beat Racing de Olavarría and reach the Pre Federal Final Four.",
+        "pt": "Basquete: o Pincha venceu o Racing de Olavarría e vai ao Final Four do Pre Federal.",
+        "zh": "篮球：Pincha击败Racing de Olavarría，晋级Pre Federal四强赛。",
+        "hi": "बास्केटबॉल: Pincha ने Racing de Olavarría को हराया, Pre Federal के Final Four में।"
+      }
+    },
     {
       "hora": "2026-12-01T03:02:00-03:00",
       "fuente": "El Día",

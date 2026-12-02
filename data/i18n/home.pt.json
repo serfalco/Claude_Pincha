@@ -1,18 +1,26 @@
 {
   "hoy": {
-    "titular": "Volta em 28 de dezembro e a Recopa em La Plata",
+    "titular": "Doping no Flamengo e Sosa quer seguir",
     "foto": {
-      "alt": "Alexander Medina conversa com os jogadores do Estudiantes em um treino."
+      "alt": "Um jogador do Estudiantes conduz a bola diante do Flamengo na semifinal da Copa Libertadores."
     },
-    "resumen": "O elenco está de férias e volta aos treinos em 28 de dezembro para preparar a Recopa de Campeones de janeiro, que seria disputada em La Plata. Enquanto isso, seguem em aberto o futuro de Medina, nove contratos que vencem e quem será o goleiro sem Muslera.",
+    "resumen": "Jorginho, do Flamengo, rival do Pincha na semifinal, testou positivo em um exame antidoping e será julgado pela Conmebol. Sosa avalia seguir por mais seis meses e hoje Boca e Platense definem quem completa a Recopa de Campeones.",
     "siete": [
+      {
+        "titulo": "Doping no Flamengo: Jorginho, o rival da semi",
+        "texto": "O volante do Flamengo testou positivo para um diurético em um exame antidoping antes da semifinal contra o Pincha. A Conmebol vai julgar o caso e, segundo a imprensa, ele pode pegar até quatro anos de suspensão."
+      },
+      {
+        "titulo": "Sosa quer seguir mais seis meses",
+        "texto": "O Principito, cujo contrato termina em dezembro, avalia estendê-lo por pelo menos seis meses. O clube espera a resposta dele."
+      },
+      {
+        "titulo": "Boca ou Platense: o terceiro sai hoje",
+        "texto": "Hoje, em Santiago del Estero, Boca e Platense jogam a final da Copa Argentina, e o campeão completa o triangular da Recopa de Campeones com o Pincha e o Rosario Central. Seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem confirmação oficial."
+      },
       {
         "titulo": "Volta aos treinos em 28 de dezembro",
         "texto": "O elenco está liberado e volta a treinar em 28 de dezembro, em City Bell. A ideia de voltar depois do Ano-Novo foi descartada por causa da Recopa de Campeones de janeiro."
-      },
-      {
-        "titulo": "Boca ou Platense: o terceiro sai amanhã",
-        "texto": "Amanhã, quarta-feira, Boca e Platense jogam em Santiago del Estero a final da Copa Argentina, e o campeão completa o triangular com o Pincha e o Rosario Central. A Recopa seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem confirmação oficial."
       },
       {
         "titulo": "Medina, ainda sem definição",
@@ -20,27 +28,37 @@
       },
       {
         "titulo": "Nove contratos vencem em dezembro",
-        "texto": "Terminam os contratos de Muslera, Sosa, Alario, Funes Mori, Borzone e Alexis Castro, e os empréstimos com opção de compra de Palacios, Aguirre e Mancuso. Segundo a imprensa de La Plata, Sosa, Alario, Palacios e Funes Mori não continuariam."
+        "texto": "Terminam os contratos de Muslera, Sosa, Alario, Funes Mori, Borzone e Alexis Castro, e os empréstimos com opção de compra de Palacios, Aguirre e Mancuso. Muslera se aposenta, Sosa quer continuar e o resto se define nas próximas semanas."
       },
       {
-        "titulo": "Quem será o goleiro sem Muslera?",
-        "texto": "Fabricio Iacovich aparece como primeira opção e Matías Mansilla volta do empréstimo ao Unión. Também há Borzone e Van Der Tuin, e o jovem Martino Botti assinaria seu primeiro contrato."
-      },
-      {
-        "titulo": "A torcida voltou de cabeça erguida",
-        "texto": "Os torcedores do Pincha que viajaram a Montevidéu voltaram orgulhosos do time. No buquebus de volta houve cantos cruzados com torcedores do Palmeiras."
-      },
-      {
-        "titulo": "Verón: \"Vamos voltar\"",
-        "texto": "O presidente agradeceu ao elenco e aos torcedores, mas avisou que não gosta de \"ser romântico na derrota\" porque o Estudiantes vive de vitórias. E garantiu que o clube voltará a estar nessas fases."
+        "titulo": "Palacios, Mancuso e Núñez, ainda doídos",
+        "texto": "Palacios disse que a final pode ter sido seu último jogo com a camisa, Mancuso contou que \"dói cada vez mais\" e Núñez pediu desculpas à torcida por não trazer a Taça."
       }
     ],
     "linea": [
       {
-        "texto": "Fim de temporada: os temas que o Pincha precisa resolver."
+        "texto": "Sosa avalia estender o contrato por mais seis meses."
       },
       {
-        "texto": "A Recopa de Campeones, primeiro desafio de 2027."
+        "texto": "Doping no Flamengo: Jorginho, rival do Pincha na semi, testou positivo."
+      },
+      {
+        "texto": "As mensagens de Mancuso, Núñez e Palacios depois da final."
+      },
+      {
+        "texto": "Palacios, com o futuro em aberto: vir para o Pincha \"foi o melhor\"."
+      },
+      {
+        "texto": "A primeira reunião do clube visando o mercado da bola."
+      },
+      {
+        "texto": "O Principito quer seguir por pelo menos mais seis meses."
+      },
+      {
+        "texto": "Basquete: o Pincha venceu o Racing de Olavarría e vai ao Final Four do Pre Federal."
+      },
+      {
+        "texto": "Fim de temporada: os temas que o Pincha precisa resolver."
       },
       {
         "texto": "Recesso: Medina liberou o elenco até 28 de dezembro."
@@ -55,28 +73,10 @@
         "texto": "As opções para o gol após a aposentadoria de Muslera."
       },
       {
-        "texto": "Com o orgulho lá em cima: assim a torcida voltou ao país."
-      },
-      {
         "texto": "Cantos cruzados com torcedores do Palmeiras no buquebus de volta."
       },
       {
-        "texto": "Como fica o Pincha na corrida pelo Mundial de Clubes 2029."
-      },
-      {
-        "texto": "Os jogadores com contrato até dezembro."
-      },
-      {
         "texto": "A quantia milionária que o Pincha somou ao chegar à final."
-      },
-      {
-        "texto": "O Pincha começou a planejar a pré-temporada: a Recopa é o primeiro objetivo."
-      },
-      {
-        "texto": "A diretoria quer que o Cacique continue."
-      },
-      {
-        "texto": "A reunião que vai definir se Medina segue como técnico."
       }
     ]
   },

@@ -2100,8 +2100,10 @@
       "tomada": null,
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/JJU5245-1024x681.jpg",
-      "alt": "",
-      "usos": []
+      "alt": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
+      "usos": [
+        "hoy"
+      ]
     },
     {
       "id": "2026-10-16_se-define-en-el-maracana_4",
@@ -2522,9 +2524,7 @@
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/11/IMG_2034-1024x683.jpg",
       "mediaId": 166121,
       "alt": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.45,
         0.4
