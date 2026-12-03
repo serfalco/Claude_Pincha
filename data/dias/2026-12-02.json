@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-16_se-define-en-el-maracana_3",
+    "alt": {
+      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
+      "en": "An Estudiantes player on the ball against Flamengo in the Copa Libertadores semi-final.",
+      "pt": "Um jogador do Estudiantes conduz a bola diante do Flamengo na semifinal da Copa Libertadores.",
+      "zh": "Estudiantes球员在解放者杯半决赛中面对Flamengo带球。",
+      "hi": "Copa Libertadores सेमीफ़ाइनल में Flamengo के ख़िलाफ़ गेंद के साथ Estudiantes का एक खिलाड़ी।"
+    }
+  },
   "siete": [
     {
       "tema": "jorginho-doping",
@@ -144,17 +154,91 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-16_se-define-en-el-maracana_3",
-    "alt": {
-      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
-      "en": "An Estudiantes player on the ball against Flamengo in the Copa Libertadores semi-final.",
-      "pt": "Um jogador do Estudiantes conduz a bola diante do Flamengo na semifinal da Copa Libertadores.",
-      "zh": "Estudiantes球员在解放者杯半决赛中面对Flamengo带球。",
-      "hi": "Copa Libertadores सेमीफ़ाइनल में Flamengo के ख़िलाफ़ गेंद के साथ Estudiantes का एक खिलाड़ी।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-02T22:16:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/03/tras-ganarle-a-platense-boca-juniors-saco-boleto-para-la-recopa-de-campeones-el-triangular-que-tendra-un-llamativo-sistema-de-puntos/",
+      "texto": {
+        "es": "Boca le ganó a Platense y se metió en la Recopa de Campeones.",
+        "en": "Boca beat Platense and book their place in the Recopa de Campeones.",
+        "pt": "O Boca venceu o Platense e garantiu vaga na Recopa de Campeones.",
+        "zh": "Boca 击败 Platense，获得 Recopa de Campeones 参赛资格。",
+        "hi": "Boca ने Platense को हराकर Recopa de Campeones में जगह बनाई।"
+      }
+    },
+    {
+      "hora": "2026-12-02T21:57:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/boca-es-el-campeon-la-copa-argentina-y-estudiantes-ya-conoce-sus-rivales-la-recopa-campeones-n138458",
+      "texto": {
+        "es": "Boca campeón de la Copa Argentina: el Pincha ya conoce a sus rivales.",
+        "en": "Boca win the Copa Argentina: the Pincha now know their opponents.",
+        "pt": "Boca campeão da Copa Argentina: o Pincha já conhece seus rivais.",
+        "zh": "Boca 夺得阿根廷杯冠军：Pincha 已知晓对手。",
+        "hi": "Boca, Copa Argentina चैंपियन: Pincha को अपने प्रतिद्वंद्वी पता चले।"
+      }
+    },
+    {
+      "hora": "2026-12-02T19:20:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/el-unico-futbolista-de-estudiantes-que-se-metio-en-el-equipo-ideal-de-la-libertadores-2026",
+      "texto": {
+        "es": "Núñez, el único del Pincha en el equipo ideal de la Libertadores.",
+        "en": "Núñez, the Pincha's only player in the Libertadores team of the tournament.",
+        "pt": "Núñez, o único do Pincha na seleção da Libertadores.",
+        "zh": "Núñez 是 Pincha 唯一入选解放者杯最佳阵容的球员。",
+        "hi": "Núñez, Libertadores की आदर्श टीम में Pincha के इकलौते खिलाड़ी।"
+      }
+    },
+    {
+      "hora": "2026-12-02T15:15:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/uno-recibe-los-premios-leon-y-leoncito-2026/",
+      "texto": {
+        "es": "Hoy a las 19, en el UNO, los Premios León y Leoncito 2026.",
+        "en": "Today at 7pm at the UNO: the León and Leoncito 2026 awards.",
+        "pt": "Hoje às 19h, no UNO, os Prêmios León e Leoncito 2026.",
+        "zh": "今天 19 点，UNO 球场举行 2026 年 León 和 Leoncito 颁奖礼。",
+        "hi": "आज शाम 7 बजे UNO में León और Leoncito 2026 पुरस्कार।"
+      }
+    },
+    {
+      "hora": "2026-12-02T13:55:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/estudiantes-quiere-a-medina-medina-quiere-seguir-como-avanza-la-continuidad-del-cacique",
+      "texto": {
+        "es": "El club quiere a Medina y Medina quiere seguir: cómo avanza.",
+        "en": "The club want Medina and Medina wants to stay: where things stand.",
+        "pt": "O clube quer Medina e Medina quer ficar: como andam as conversas.",
+        "zh": "俱乐部想留 Medina，Medina 也想留下：进展如何。",
+        "hi": "क्लब Medina को चाहता है और Medina रहना चाहते हैं: बातचीत कहाँ तक पहुँची।"
+      }
+    },
+    {
+      "hora": "2026-12-02T10:21:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-blinda-dos-sus-juveniles-y-les-hara-firmar-su-primer-contrato-profesional-n138412",
+      "texto": {
+        "es": "Dos juveniles rosarinos firmarán su primer contrato profesional.",
+        "en": "Two academy players from Rosario will sign their first professional contracts.",
+        "pt": "Dois jovens de Rosario vão assinar o primeiro contrato profissional.",
+        "zh": "两名来自 Rosario 的青训球员将签首份职业合同。",
+        "hi": "Rosario के दो युवा खिलाड़ी पहला पेशेवर अनुबंध करेंगे।"
+      }
+    },
+    {
+      "hora": "2026-12-02T08:57:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/matias-mansilla-vuelve-quedarse-el-nuevo-desafio-que-tendra-estudiantes-n138402",
+      "texto": {
+        "es": "Mansilla vuelve de Unión y pelea por el arco.",
+        "en": "Mansilla returns from Unión to fight for the goalkeeper spot.",
+        "pt": "Mansilla volta do Unión e disputa o gol.",
+        "zh": "Mansilla 从 Unión 回归，争夺门将位置。",
+        "hi": "Mansilla, Unión से लौटकर गोल की जगह के लिए मुक़ाबला करेंगे।"
+      }
+    },
     {
       "hora": "2026-12-02T00:00:00-03:00",
       "fuente": "Diario Hoy",

@@ -1681,7 +1681,13 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/Copia-de-IMG-0032-1024x683.jpg",
       "alt": "",
-      "usos": []
+      "usos": [
+        "hoy"
+      ],
+      "foco": [
+        0.34,
+        0.45
+      ]
     },
     {
       "id": "2026-09-16_se-definen-los-cuartos-en-brasil_1",
@@ -2101,9 +2107,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/JJU5245-1024x681.jpg",
       "alt": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
-      "usos": [
-        "hoy"
-      ]
+      "usos": []
     },
     {
       "id": "2026-10-16_se-define-en-el-maracana_4",

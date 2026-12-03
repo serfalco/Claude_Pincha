@@ -1,41 +1,68 @@
 {
   "hoy": {
-    "titular": "Flamengo兴奋剂风波，Sosa想留队",
+    "titular": "Boca 补齐冠军杯赛名单，Núñez 入选最佳阵容",
     "foto": {
-      "alt": "Estudiantes球员在解放者杯半决赛中面对Flamengo带球。"
+      "alt": "一名 Estudiantes 球员在 UNO 球场带球。"
     },
-    "resumen": "半决赛对手Flamengo的Jorginho药检呈阳性，将接受南美足联裁决。Sosa考虑再留六个月，今天Boca与Platense将决出Recopa de Campeones的最后一席。",
+    "resumen": "Boca 在阿根廷杯决赛中击败 Platense，将与 Pincha 和 Rosario Central 一同参加 Recopa de Campeones。Núñez 是 Pincha 唯一入选解放者杯最佳阵容的球员，Mansilla 回归争夺门将位置。",
     "siete": [
       {
-        "titulo": "Flamengo兴奋剂风波：半决赛对手Jorginho",
-        "texto": "这名Flamengo中场在与Pincha的半决赛前接受南美足联药检，利尿剂呈阳性。南美足联将对此作出裁决，据媒体报道，他可能面临最长四年的禁赛。"
+        "titulo": "Boca 成为 Recopa 第三支球队",
+        "texto": "Boca 在阿根廷杯决赛中击败 Platense，与 Pincha 和 Rosario Central 组成 Recopa de Campeones 三队赛。比赛预计于 1 月 10 日至 16 日在 Estadio Único Diego Armando Maradona 举行，官方赛程尚未公布。"
       },
       {
-        "titulo": "Sosa希望再留六个月",
-        "texto": "合同12月到期的“小王子”正考虑至少续约六个月，俱乐部在等他的答复。"
+        "titulo": "Núñez 入选赛事最佳阵容",
+        "texto": "他是 Pincha 唯一入选 2026 年 Copa Libertadores 最佳阵容的球员。"
       },
       {
-        "titulo": "Boca还是Platense：今天决出第三队",
-        "texto": "今天Boca与Platense在Santiago del Estero进行阿根廷杯决赛，冠军将与Pincha和Rosario Central组成Recopa de Campeones三队赛。比赛预计1月10日至16日在Estadio Único Diego Armando Maradona举行，尚未官方确认。"
+        "titulo": "Mansilla 回归争夺主力门将",
+        "texto": "随着 Muslera 退役，Matías Mansilla 结束在 Unión 的租借回归，将争夺首发位置。"
       },
       {
-        "titulo": "12月28日恢复训练",
-        "texto": "球队目前放假，将于12月28日在City Bell恢复训练。由于1月要踢Recopa de Campeones，原本新年后再归队的计划已经取消。"
+        "titulo": "两名青训球员将签首份合同",
+        "texto": "俱乐部将与两名出生于 Rosario 的青训球员签下首份职业合同，他们将争取进入一线队。"
       },
       {
-        "titulo": "Medina去留仍未确定",
-        "texto": "他的合同到12月31日到期，附带续约一年的选项，俱乐部尚未宣布他是否留任。管理层将在未来几天与他坐下来商定。"
+        "titulo": "Medina 想留队，俱乐部也想留他",
+        "texto": "他的合同将于 12 月 31 日到期，附带一年续约选项。据拉普拉塔媒体报道，双方都希望继续合作，但尚无官方宣布。"
       },
       {
-        "titulo": "九份合同12月到期",
-        "texto": "Muslera、Sosa、Alario、Funes Mori、Borzone和Alexis Castro的合同到期，Palacios、Aguirre和Mancuso的附买断选项租借也将结束。Muslera退役，Sosa想留下，其余人选将在未来几周决定。"
+        "titulo": "Matías Fernández 和 Pellegrini 进入视野",
+        "texto": "两人再次在转会市场上与 Pincha 传出绯闻；Pellegrini 与 Vélez 的合同将在未来几周到期。目前仅为传闻。"
       },
       {
-        "titulo": "Palacios、Mancuso和Núñez仍在伤痛中",
-        "texto": "Palacios说决赛可能是他身披这件球衣的最后一场比赛，Mancuso说“越来越痛”，Núñez则因没能捧回奖杯向球迷道歉。"
+        "titulo": "12 月 28 日恢复训练",
+        "texto": "球队目前休假，将于 12 月 28 日在 City Bell 恢复训练，备战 1 月的 Recopa de Campeones。"
       }
     ],
     "linea": [
+      {
+        "texto": "Boca 成为 Pincha 和 Central 在 Recopa de Campeones 的对手。"
+      },
+      {
+        "texto": "决赛失利让 Pincha 少赚了多少，以及 2027 年的前景。"
+      },
+      {
+        "texto": "Boca 击败 Platense，获得 Recopa de Campeones 参赛资格。"
+      },
+      {
+        "texto": "Boca 夺得阿根廷杯冠军：Pincha 已知晓对手。"
+      },
+      {
+        "texto": "Núñez 是 Pincha 唯一入选解放者杯最佳阵容的球员。"
+      },
+      {
+        "texto": "今天 19 点，UNO 球场举行 2026 年 León 和 Leoncito 颁奖礼。"
+      },
+      {
+        "texto": "俱乐部想留 Medina，Medina 也想留下：进展如何。"
+      },
+      {
+        "texto": "两名来自 Rosario 的青训球员将签首份职业合同。"
+      },
+      {
+        "texto": "Mansilla 从 Unión 回归，争夺门将位置。"
+      },
       {
         "texto": "Sosa考虑再续约六个月。"
       },
@@ -47,36 +74,6 @@
       },
       {
         "texto": "前途未定的Palacios：加盟Pincha“是最好的决定”。"
-      },
-      {
-        "texto": "俱乐部为转会窗口召开首次会议。"
-      },
-      {
-        "texto": "“小王子”希望至少再留六个月。"
-      },
-      {
-        "texto": "篮球：Pincha击败Racing de Olavarría，晋级Pre Federal四强赛。"
-      },
-      {
-        "texto": "赛季结束：Pincha需要解决的问题。"
-      },
-      {
-        "texto": "休赛期：Medina给球队放假至12月28日。"
-      },
-      {
-        "texto": "俱乐部确认季前备战开始日期，Medina在场。"
-      },
-      {
-        "texto": "球队将于12月28日恢复训练。"
-      },
-      {
-        "texto": "Muslera退役后的门将人选。"
-      },
-      {
-        "texto": "回程渡轮上与Palmeiras球迷互相对唱。"
-      },
-      {
-        "texto": "Pincha打进决赛累计获得的巨额奖金。"
       }
     ]
   },

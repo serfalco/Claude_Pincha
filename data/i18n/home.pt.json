@@ -1,41 +1,68 @@
 {
   "hoy": {
-    "titular": "Doping no Flamengo e Sosa quer seguir",
+    "titular": "Boca completa a Recopa e Núñez entra na seleção da Copa",
     "foto": {
-      "alt": "Um jogador do Estudiantes conduz a bola diante do Flamengo na semifinal da Copa Libertadores."
+      "alt": "Um jogador do Estudiantes conduz a bola no UNO."
     },
-    "resumen": "Jorginho, do Flamengo, rival do Pincha na semifinal, testou positivo em um exame antidoping e será julgado pela Conmebol. Sosa avalia seguir por mais seis meses e hoje Boca e Platense definem quem completa a Recopa de Campeones.",
+    "resumen": "O Boca venceu o Platense na final da Copa Argentina e será o terceiro time da Recopa de Campeones, ao lado do Pincha e do Rosario Central. Núñez foi o único do Pincha na seleção da Libertadores, e Mansilla volta para disputar o gol.",
     "siete": [
       {
-        "titulo": "Doping no Flamengo: Jorginho, o rival da semi",
-        "texto": "O volante do Flamengo testou positivo para um diurético em um exame antidoping antes da semifinal contra o Pincha. A Conmebol vai julgar o caso e, segundo a imprensa, ele pode pegar até quatro anos de suspensão."
+        "titulo": "Boca, o terceiro da Recopa",
+        "texto": "O Boca venceu o Platense na final da Copa Argentina e completa o triangular da Recopa de Campeones com o Pincha e o Rosario Central. Seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem tabela oficial."
       },
       {
-        "titulo": "Sosa quer seguir mais seis meses",
-        "texto": "O Principito, cujo contrato termina em dezembro, avalia estendê-lo por pelo menos seis meses. O clube espera a resposta dele."
+        "titulo": "Núñez na seleção da Copa",
+        "texto": "Foi o único jogador do Pincha escolhido para a seleção da Copa Libertadores 2026."
       },
       {
-        "titulo": "Boca ou Platense: o terceiro sai hoje",
-        "texto": "Hoje, em Santiago del Estero, Boca e Platense jogam a final da Copa Argentina, e o campeão completa o triangular da Recopa de Campeones com o Pincha e o Rosario Central. Seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem confirmação oficial."
+        "titulo": "Mansilla volta para disputar o gol",
+        "texto": "Com a aposentadoria de Muslera, Matías Mansilla retorna do empréstimo ao Unión e vai brigar pela titularidade."
+      },
+      {
+        "titulo": "Dois jovens vão assinar o primeiro contrato",
+        "texto": "O clube vai assinar o primeiro contrato profissional com dois jovens nascidos em Rosario, que buscarão espaço no time principal."
+      },
+      {
+        "titulo": "Medina quer ficar e o clube também",
+        "texto": "O contrato dele termina em 31 de dezembro, com opção por mais um ano. Segundo a imprensa de La Plata, as duas partes querem seguir, mas ainda não há anúncio oficial."
+      },
+      {
+        "titulo": "Matías Fernández e Pellegrini no radar",
+        "texto": "Os dois voltam a ser ligados ao Pincha no mercado; o contrato de Pellegrini com o Vélez termina nas próximas semanas. Por enquanto, são apenas especulações."
       },
       {
         "titulo": "Volta aos treinos em 28 de dezembro",
-        "texto": "O elenco está liberado e volta a treinar em 28 de dezembro, em City Bell. A ideia de voltar depois do Ano-Novo foi descartada por causa da Recopa de Campeones de janeiro."
-      },
-      {
-        "titulo": "Medina, ainda sem definição",
-        "texto": "O contrato vai até 31 de dezembro, com opção por mais um ano, e o clube ainda não comunicou se ele segue. A diretoria e o Cacique vão se reunir nos próximos dias para definir."
-      },
-      {
-        "titulo": "Nove contratos vencem em dezembro",
-        "texto": "Terminam os contratos de Muslera, Sosa, Alario, Funes Mori, Borzone e Alexis Castro, e os empréstimos com opção de compra de Palacios, Aguirre e Mancuso. Muslera se aposenta, Sosa quer continuar e o resto se define nas próximas semanas."
-      },
-      {
-        "titulo": "Palacios, Mancuso e Núñez, ainda doídos",
-        "texto": "Palacios disse que a final pode ter sido seu último jogo com a camisa, Mancuso contou que \"dói cada vez mais\" e Núñez pediu desculpas à torcida por não trazer a Taça."
+        "texto": "O elenco está de folga e volta a treinar em 28 de dezembro em City Bell, para chegar à Recopa de Campeones de janeiro."
       }
     ],
     "linea": [
+      {
+        "texto": "Boca, adversário do Pincha e do Central na Recopa de Campeones."
+      },
+      {
+        "texto": "O que o Pincha deixou de ganhar com a final perdida e o que vem em 2027."
+      },
+      {
+        "texto": "O Boca venceu o Platense e garantiu vaga na Recopa de Campeones."
+      },
+      {
+        "texto": "Boca campeão da Copa Argentina: o Pincha já conhece seus rivais."
+      },
+      {
+        "texto": "Núñez, o único do Pincha na seleção da Libertadores."
+      },
+      {
+        "texto": "Hoje às 19h, no UNO, os Prêmios León e Leoncito 2026."
+      },
+      {
+        "texto": "O clube quer Medina e Medina quer ficar: como andam as conversas."
+      },
+      {
+        "texto": "Dois jovens de Rosario vão assinar o primeiro contrato profissional."
+      },
+      {
+        "texto": "Mansilla volta do Unión e disputa o gol."
+      },
       {
         "texto": "Sosa avalia estender o contrato por mais seis meses."
       },
@@ -47,36 +74,6 @@
       },
       {
         "texto": "Palacios, com o futuro em aberto: vir para o Pincha \"foi o melhor\"."
-      },
-      {
-        "texto": "A primeira reunião do clube visando o mercado da bola."
-      },
-      {
-        "texto": "O Principito quer seguir por pelo menos mais seis meses."
-      },
-      {
-        "texto": "Basquete: o Pincha venceu o Racing de Olavarría e vai ao Final Four do Pre Federal."
-      },
-      {
-        "texto": "Fim de temporada: os temas que o Pincha precisa resolver."
-      },
-      {
-        "texto": "Recesso: Medina liberou o elenco até 28 de dezembro."
-      },
-      {
-        "texto": "O clube confirmou o início da pré-temporada, com Medina presente."
-      },
-      {
-        "texto": "O elenco retoma os treinos em 28 de dezembro."
-      },
-      {
-        "texto": "As opções para o gol após a aposentadoria de Muslera."
-      },
-      {
-        "texto": "Cantos cruzados com torcedores do Palmeiras no buquebus de volta."
-      },
-      {
-        "texto": "A quantia milionária que o Pincha somou ao chegar à final."
       }
     ]
   },

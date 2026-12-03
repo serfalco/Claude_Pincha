@@ -1,41 +1,68 @@
 {
   "hoy": {
-    "titular": "Doping at Flamengo and Sosa wants to stay",
+    "titular": "Boca complete the Recopa line-up and Núñez makes the team of the tournament",
     "foto": {
-      "alt": "An Estudiantes player on the ball against Flamengo in the Copa Libertadores semi-final."
+      "alt": "An Estudiantes player on the ball at the UNO."
     },
-    "resumen": "Jorginho of Flamengo, the Pincha's semi-final opponent, tested positive in an anti-doping control and will face a CONMEBOL ruling. Sosa is considering six more months, and today Boca and Platense decide who completes the Recopa de Campeones.",
+    "resumen": "Boca beat Platense in the Copa Argentina final and will be the third side in the Recopa de Campeones, alongside the Pincha and Rosario Central. Núñez was the Pincha's only player in the Libertadores team of the tournament, and Mansilla returns to fight for the goalkeeper spot.",
     "siete": [
       {
-        "titulo": "Doping at Flamengo: Jorginho, the semi-final opponent",
-        "texto": "The Flamengo midfielder tested positive for a diuretic in an anti-doping control before the semi-final against the Pincha. CONMEBOL will rule on the case and, according to the press, he faces a ban of up to four years."
+        "titulo": "Boca, the third team in the Recopa",
+        "texto": "Boca beat Platense in the Copa Argentina final and complete the Recopa de Campeones triangular with the Pincha and Rosario Central. It would be played between 10 and 16 January at the Estadio Único Diego Armando Maradona, with no official fixture list yet."
       },
       {
-        "titulo": "Sosa wants six more months",
-        "texto": "The Principito, whose contract ends in December, is considering extending it by at least six months. The club are awaiting his answer."
+        "titulo": "Núñez in the team of the tournament",
+        "texto": "He was the only Pincha player picked in the Copa Libertadores 2026 team of the tournament."
       },
       {
-        "titulo": "Boca or Platense: the third team is decided today",
-        "texto": "Today in Santiago del Estero, Boca and Platense play the Copa Argentina final, and the winners complete the Recopa de Campeones triangular with the Pincha and Rosario Central. It would be played between 10 and 16 January at the Estadio Único Diego Armando Maradona, still not officially confirmed."
+        "titulo": "Mansilla back to fight for the No. 1 shirt",
+        "texto": "With Muslera retiring, Matías Mansilla returns from his loan at Unión and will compete for the starting spot."
+      },
+      {
+        "titulo": "Two academy players to sign first contracts",
+        "texto": "The club will hand first professional contracts to two academy players born in Rosario, who will look to break into the first team."
+      },
+      {
+        "titulo": "Medina wants to stay and so do the club",
+        "texto": "His contract expires on 31 December with an option for another year. According to the La Plata press, both sides want to continue, but there is no official announcement yet."
+      },
+      {
+        "titulo": "Matías Fernández and Pellegrini on the radar",
+        "texto": "Both are again linked with the Pincha in the transfer window; Pellegrini's contract with Vélez ends in the coming weeks. For now these are only reports."
       },
       {
         "titulo": "Back to training on 28 December",
-        "texto": "The squad are on leave and will return to training at City Bell on 28 December. The idea of coming back after New Year was dropped because of January's Recopa de Campeones."
-      },
-      {
-        "titulo": "Medina, still no decision",
-        "texto": "His contract runs until 31 December with an option for one more year, and the club has not yet announced whether he stays. The board and the Cacique will sit down in the coming days to decide."
-      },
-      {
-        "titulo": "Nine contracts expire in December",
-        "texto": "The deals of Muslera, Sosa, Alario, Funes Mori, Borzone and Alexis Castro end, along with the loans with purchase options of Palacios, Aguirre and Mancuso. Muslera is retiring, Sosa wants to stay and the rest will be decided in the coming weeks."
-      },
-      {
-        "titulo": "Palacios, Mancuso and Núñez, still hurting",
-        "texto": "Palacios said the final may have been his last game in the shirt, Mancuso said \"it hurts more and more\" and Núñez apologised to the fans for not bringing the Cup home."
+        "texto": "The squad are on leave and will return to training at City Bell on 28 December, to be ready for the Recopa de Campeones in January."
       }
     ],
     "linea": [
+      {
+        "texto": "Boca, the Pincha's and Central's opponents in the Recopa de Campeones."
+      },
+      {
+        "texto": "What the Pincha missed out on by losing the final, and what lies ahead in 2027."
+      },
+      {
+        "texto": "Boca beat Platense and book their place in the Recopa de Campeones."
+      },
+      {
+        "texto": "Boca win the Copa Argentina: the Pincha now know their opponents."
+      },
+      {
+        "texto": "Núñez, the Pincha's only player in the Libertadores team of the tournament."
+      },
+      {
+        "texto": "Today at 7pm at the UNO: the León and Leoncito 2026 awards."
+      },
+      {
+        "texto": "The club want Medina and Medina wants to stay: where things stand."
+      },
+      {
+        "texto": "Two academy players from Rosario will sign their first professional contracts."
+      },
+      {
+        "texto": "Mansilla returns from Unión to fight for the goalkeeper spot."
+      },
       {
         "texto": "Sosa is considering extending his contract by six more months."
       },
@@ -47,36 +74,6 @@
       },
       {
         "texto": "Palacios, with his future open: joining the Pincha \"was the best thing\"."
-      },
-      {
-        "texto": "The club's first meeting ahead of the transfer window."
-      },
-      {
-        "texto": "The Principito wants to stay for at least six more months."
-      },
-      {
-        "texto": "Basketball: the Pincha beat Racing de Olavarría and reach the Pre Federal Final Four."
-      },
-      {
-        "texto": "End of season: the issues the Pincha have to resolve."
-      },
-      {
-        "texto": "Break time: Medina has given the squad leave until 28 December."
-      },
-      {
-        "texto": "The club confirmed the start of pre-season, with Medina present."
-      },
-      {
-        "texto": "The squad will resume training on 28 December."
-      },
-      {
-        "texto": "The goalkeeping options after Muslera's retirement."
-      },
-      {
-        "texto": "Rival chants with Palmeiras fans on the ferry home."
-      },
-      {
-        "texto": "The millions the Pincha earned by reaching the final."
       }
     ]
   },
