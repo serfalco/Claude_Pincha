@@ -1,130 +1,127 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-03T07:07:00-03:00",
+  "actualizado": "2026-12-04T07:07:00-03:00",
   "hoy": {
-    "titular": "Boca completa la Recopa y Núñez, en el equipo ideal",
+    "titular": "Verón lo confirmó: Medina sigue",
     "foto": {
-      "id": "2026-09-12_una-final-en-uno_1",
-      "alt": "Un jugador de Estudiantes conduce la pelota en el UNO."
+      "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
+      "alt": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes."
     },
-    "resumen": "Boca le ganó a Platense la final de la Copa Argentina y será el tercer equipo de la Recopa de Campeones, con el Pincha y Rosario Central. Núñez fue el único del Pincha en el equipo ideal de la Libertadores y Mansilla vuelve para pelear el arco.",
+    "resumen": "Verón confirmó que Alexander Medina sigue como DT y el plantel vuelve el 28 de diciembre para preparar la Recopa, que el Pincha abrirá con Rosario Central. El Alavés sigue a Núñez, el club quiere a Sosa seis meses más y tres juveniles firmaron su primer contrato.",
     "siete": [
       {
-        "tema": "recopa-tercero",
-        "novedad": "Boca le ganó a Platense la final de la Copa Argentina",
-        "titulo": "Boca, el tercero de la Recopa",
-        "texto": "Boca le ganó a Platense la final de la Copa Argentina y completa el triangular de la Recopa de Campeones con el Pincha y Rosario Central. Se jugaría entre el 10 y el 16 de enero en el Estadio Único Diego Armando Maradona, todavía sin fixture oficial."
-      },
-      {
-        "tema": "nunez-equipo-ideal",
-        "titulo": "Núñez, en el equipo ideal de la Copa",
-        "texto": "Fue el único jugador del Pincha elegido en el equipo ideal de la Copa Libertadores 2026."
-      },
-      {
-        "tema": "arco-2027",
-        "novedad": "Mansilla vuelve de su préstamo en Unión",
-        "titulo": "Mansilla vuelve para pelear el arco",
-        "texto": "Con el retiro de Muslera, Matías Mansilla regresa de su préstamo en Unión y competirá por el puesto de titular."
-      },
-      {
-        "tema": "juveniles-contrato",
-        "titulo": "Dos juveniles firmarán su primer contrato",
-        "texto": "El club les hará firmar su primer contrato profesional a dos juveniles nacidos en Rosario, que buscarán su lugar en Primera."
-      },
-      {
         "tema": "medina-futuro",
-        "titulo": "Medina quiere seguir y el club también",
-        "texto": "Su contrato vence el 31 de diciembre con opción por un año más. Según la prensa platense, las dos partes quieren seguir, pero todavía no hay anuncio oficial."
+        "novedad": "Verón confirmó que Medina sigue como DT",
+        "titulo": "Verón lo confirmó: Medina sigue",
+        "texto": "«Medina va a seguir», dijo Verón en FM Cielo. Valoró su trabajo, pidió más regularidad y el Cacique estará al frente de la vuelta a los entrenamientos, el 28 de diciembre en City Bell."
+      },
+      {
+        "tema": "recopa-tercero",
+        "titulo": "Recopa: el Pincha abre con Central",
+        "texto": "El triangular arranca con Estudiantes-Rosario Central; Boca enfrenta al perdedor y cierra con el ganador. Los empates se definen por penales. La AFA apunta al 10-16 de enero en el Estadio Único Diego Armando Maradona, todavía sin oficializar."
+      },
+      {
+        "tema": "nunez-europa",
+        "titulo": "Núñez, en la mira del Alavés",
+        "texto": "Según 0221, el Alavés de España sigue a Santiago Núñez y el club espera una oferta formal. Tiene contrato hasta diciembre de 2028."
+      },
+      {
+        "tema": "sosa-futuro",
+        "novedad": "Verón dijo que cree que Sosa va a seguir",
+        "titulo": "Verón quiere a Sosa seis meses más",
+        "texto": "«Yo creo que José va a seguir, tiene ganas; su retiro lo va a decidir él», dijo Verón. El club quiere que juegue al menos seis meses más, pero el Principito todavía no anunció su decisión."
       },
       {
         "tema": "mercado-rumores",
-        "titulo": "Matías Fernández y Pellegrini, en el radar",
-        "texto": "Los dos vuelven a sonar en el mercado de pases del Pincha; Pellegrini termina contrato con Vélez en las próximas semanas. Por ahora son solo versiones."
+        "novedad": "El club se contactó con Jorge Rodríguez",
+        "titulo": "Primer contacto con el Corcho Rodríguez",
+        "texto": "Según 0221, el club habló con Jorge Rodríguez, que acordó su salida libre de Monterrey y quiere volver. Verón, además, abrió la puerta a Foyth para mitad de 2027: «es una posibilidad, no una afirmación»."
       },
       {
-        "tema": "pretemporada-recopa",
-        "titulo": "Vuelta a entrenar el 28 de diciembre",
-        "texto": "El plantel está licenciado y vuelve a entrenarse el 28 de diciembre en City Bell, para llegar a la Recopa de Campeones de enero."
+        "tema": "arco-2027",
+        "novedad": "Verón confirmó que buscarán un arquero para competir con Iacovich",
+        "titulo": "Un arquero para competir con Iacovich",
+        "texto": "Verón confirmó que el club saldrá al mercado por un arquero. Fabricio Iacovich arrancaría como titular tras el retiro de Muslera, pero con competencia por el puesto."
+      },
+      {
+        "tema": "juveniles-contrato",
+        "novedad": "Botti, Messina y Fernández Soler firmaron hasta 2028",
+        "titulo": "Tres juveniles firmaron su primer contrato",
+        "texto": "El arquero Martino Botti, el central Faustino Messina y el delantero Emanuel Fernández Soler, de la Reserva, firmaron con el club hasta el 31 de diciembre de 2028."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-03T04:24:00-03:00",
-        "texto": "Boca, rival del Pincha y de Central en la Recopa de Campeones.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNUJweTI0bWJJWW1zM2RmWDJWTU16RkxaeWZHOHhnam5nQ3FnSmhfNUVFa0J5Yk5FLVFoVWZ3VUhsUHA0aFpjU2FiOU9HSUpOY2lTV1BjTlRJZlAxUG5KWkFTWEx5S1ZnYXk0TE1UenZWOGRWekpSZ2hHRVl3RVcwdXNSTnczUGE5WXhyaXZ2eTJZZXM4b1B3NWdySUdnVGRRNWtWNGZuTmUwdm0wLU9lajhsM1o5bHJ1eHc3YmJ3?oc=5"
-      },
-      {
-        "hora": "2026-12-03T00:00:00-03:00",
-        "texto": "Lo que dejó de ganar el Pincha con la final perdida y qué se viene en 2027.",
+        "hora": "2026-12-04T00:00:00-03:00",
+        "texto": "Iacovich se afirma en el arco y el club buscará otro arquero.",
         "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/los-millones-que-perdio-estudiantes-tras-caer-ante-palmeiras-y-el-escenario-que-se-abre-para-2027-290879"
+        "url": "https://diariohoy.net/el-clasico/estudiantes-consolida-a-iacovich-en-el-arco-y-buscara-un-refuerzo-290919"
       },
       {
-        "hora": "2026-12-02T22:16:00-03:00",
-        "texto": "Boca le ganó a Platense y se metió en la Recopa de Campeones.",
-        "fuente": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/12/03/tras-ganarle-a-platense-boca-juniors-saco-boleto-para-la-recopa-de-campeones-el-triangular-que-tendra-un-llamativo-sistema-de-puntos/"
-      },
-      {
-        "hora": "2026-12-02T21:57:00-03:00",
-        "texto": "Boca campeón de la Copa Argentina: el Pincha ya conoce a sus rivales.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/boca-es-el-campeon-la-copa-argentina-y-estudiantes-ya-conoce-sus-rivales-la-recopa-campeones-n138458"
-      },
-      {
-        "hora": "2026-12-02T19:20:00-03:00",
-        "texto": "Núñez, el único del Pincha en el equipo ideal de la Libertadores.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/el-unico-futbolista-de-estudiantes-que-se-metio-en-el-equipo-ideal-de-la-libertadores-2026"
-      },
-      {
-        "hora": "2026-12-02T15:15:00-03:00",
-        "texto": "Hoy a las 19, en el UNO, los Premios León y Leoncito 2026.",
+        "hora": "2026-12-03T21:31:00-03:00",
+        "texto": "Noche de los Premios León y Leoncito en el UNO.",
         "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/uno-recibe-los-premios-leon-y-leoncito-2026/"
+        "url": "https://estudiantesdelaplata.com/premios-leon-y-leoncito-noche-de-oro-en-uno/"
       },
       {
-        "hora": "2026-12-02T13:55:00-03:00",
-        "texto": "El club quiere a Medina y Medina quiere seguir: cómo avanza.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/estudiantes-quiere-a-medina-medina-quiere-seguir-como-avanza-la-continuidad-del-cacique"
-      },
-      {
-        "hora": "2026-12-02T10:21:00-03:00",
-        "texto": "Dos juveniles rosarinos firmarán su primer contrato profesional.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-blinda-dos-sus-juveniles-y-les-hara-firmar-su-primer-contrato-profesional-n138412"
-      },
-      {
-        "hora": "2026-12-02T08:57:00-03:00",
-        "texto": "Mansilla vuelve de Unión y pelea por el arco.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/matias-mansilla-vuelve-quedarse-el-nuevo-desafio-que-tendra-estudiantes-n138402"
-      },
-      {
-        "hora": "2026-12-02T00:00:00-03:00",
-        "texto": "Sosa analiza extender su contrato por seis meses más.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/jose-sosa-analiza-extender-su-contrato-con-estudiantes-por-seis-meses-mas-290859"
-      },
-      {
-        "hora": "2026-12-01T21:55:00-03:00",
-        "texto": "Doping en Flamengo: Jorginho, rival del Pincha en la semi, dio positivo.",
-        "fuente": "TyC Sports",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNGpGdmRjXzc2R2cyVVI2Z0ttd0Y5TGszdUs2TE1VdldGQUFSUjdLdWRaam1Va29GZDdabjI4MFREbTNmWm9FQXl1QnJhV3o1ZjFmd0Z1S25VYVVrQnpJc2dBV2duRTMxb3hFVGVnamJMM3plU01oaWJTUTczSWZ0dXNFdHkwaVRSY1JPbTR2S2xVZ1VpeWxXSmVWUDZhamhWZmZfYUpMenJoVW82bGJSclpYSTl1VHJUQ3JPWWttOVU1QWxLRGdSNUFGblA2SXE5RVBJYndFaHV5V0JrY3R3Y0ZKNlNaUQ?oc=5"
-      },
-      {
-        "hora": "2026-12-01T20:49:00-03:00",
-        "texto": "Los mensajes de Mancuso, Núñez y Palacios tras la final.",
+        "hora": "2026-12-03T21:22:00-03:00",
+        "texto": "Cómo se jugará la Recopa con Boca y Central, y dónde.",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/los-mensajes-de-mancuso-nunez-y-palacios-tras-la-derrota-de-estudiantes-cuesta-mucho-levantarse-deportes_1796168976"
+        "url": "https://www.eldia.com/deportes/como-se-jugara-la-recopa-de-campeones-entre-estudiantes-boca-y-rosario-central-deportes_1796343410"
       },
       {
-        "hora": "2026-12-01T18:08:00-03:00",
-        "texto": "Palacios, con el futuro abierto: venir al Pincha «fue lo mejor».",
+        "hora": "2026-12-03T17:36:00-03:00",
+        "texto": "Verón contó cómo volvió Marcos Rojo y qué le dio al plantel.",
         "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/mientras-se-define-su-futuro-tomas-palacios-ratifico-su-decision-de-jugar-en-estudiantes-fue-lo-mejor"
+        "url": "https://www.infocielo.com/deportes/veron-conto-como-se-dio-el-regreso-de-marcos-rojo-y-que-le-aporto-al-plantel-de-estudiantes"
+      },
+      {
+        "hora": "2026-12-03T17:20:00-03:00",
+        "texto": "El Alavés pregunta por Núñez y el club espera la oferta.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/el-club-europeo-que-se-intereso-santiago-nunez-mientras-estudiantes-espera-la-oferta-n138511"
+      },
+      {
+        "hora": "2026-12-03T15:53:00-03:00",
+        "texto": "Verón contra Tapia por no ir a las premiaciones del Pincha: «Una falta de respeto».",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/deportes/2026/12/03/veron-apunto-contra-chiqui-tapia-por-no-ir-a-la-premiacion-de-estudiantes-en-la-supercopa-internacional-es-una-falta-de-respeto/"
+      },
+      {
+        "hora": "2026-12-03T14:47:00-03:00",
+        "texto": "Verón no descarta a Foyth y Rulli para mitad de 2027.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/hay-fecha-los-posibles-regresos-juan-foyth-y-geronimo-rulli-estudiantes-n138495"
+      },
+      {
+        "hora": "2026-12-03T13:59:00-03:00",
+        "texto": "Verón, sobre Sosa: «Su retiro lo va a decidir él».",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/veron-confirmo-que-jose-sosa-seguira-seis-meses-mas-en-estudiantes-su-retiro-lo-va-a-decidir-el"
+      },
+      {
+        "hora": "2026-12-03T13:45:00-03:00",
+        "texto": "Verón confirmó a Medina y anticipó cambios en el plantel.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/veron-confirmo-en-cielosports-la-continuidad-del-cacique-medina-en-estudiantes-y-anticipo-una-renovacion-del-plantel"
+      },
+      {
+        "hora": "2026-12-03T12:37:00-03:00",
+        "texto": "Botti, Messina y Fernández Soler firmaron su primer contrato.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/tres-juveniles-pusieron-la-firma/"
+      },
+      {
+        "hora": "2026-12-03T11:52:00-03:00",
+        "texto": "El Pincha llamó al Corcho Rodríguez, que se va libre de Monterrey.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/a-horas-jugar-una-semifinal-monterrey-jorge-rodriguez-recibio-el-contacto-estudiantes-n138478"
+      },
+      {
+        "hora": "2026-12-03T09:30:00-03:00",
+        "texto": "La agenda de la Recopa: primero Central, después Boca.",
+        "fuente": "El Editor Platense",
+        "url": "https://eleditorplatense.com/deportes/recopa-confirmada-la-agenda-de-partidos-de-estudiantes-ante-boca-y-central-n93358a9b-b31e-4009-9f87-bef52fd7dac6"
       }
     ]
   },

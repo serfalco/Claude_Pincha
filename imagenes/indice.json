@@ -1681,9 +1681,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/Copia-de-IMG-0032-1024x683.jpg",
       "alt": "",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.34,
         0.45
@@ -1866,8 +1864,14 @@
       "tomada": null,
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/Copia-de-IMG-0557-1024x768.jpg",
-      "alt": "",
-      "usos": []
+      "alt": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
+      "usos": [
+        "hoy"
+      ],
+      "foco": [
+        0.6,
+        0.4
+      ]
     },
     {
       "id": "2026-10-01_ahora-toca-la-copa-argentina_1",

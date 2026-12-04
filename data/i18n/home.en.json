@@ -1,79 +1,76 @@
 {
   "hoy": {
-    "titular": "Boca complete the Recopa line-up and Núñez makes the team of the tournament",
+    "titular": "Verón confirms it: Medina stays",
     "foto": {
-      "alt": "An Estudiantes player on the ball at the UNO."
+      "alt": "Alexander Medina gives instructions to a player at an Estudiantes training session."
     },
-    "resumen": "Boca beat Platense in the Copa Argentina final and will be the third side in the Recopa de Campeones, alongside the Pincha and Rosario Central. Núñez was the Pincha's only player in the Libertadores team of the tournament, and Mansilla returns to fight for the goalkeeper spot.",
+    "resumen": "Verón confirmed Alexander Medina stays as coach and the squad return on 28 December to prepare for the Recopa, which the Pincha open against Rosario Central. Alavés are tracking Núñez, the club want Sosa for six more months and three youngsters signed their first contract.",
     "siete": [
       {
-        "titulo": "Boca, the third team in the Recopa",
-        "texto": "Boca beat Platense in the Copa Argentina final and complete the Recopa de Campeones triangular with the Pincha and Rosario Central. It would be played between 10 and 16 January at the Estadio Único Diego Armando Maradona, with no official fixture list yet."
+        "titulo": "Verón confirms it: Medina stays",
+        "texto": "\"Medina will carry on,\" Verón told FM Cielo. He praised his work, asked for more consistency, and the Cacique will lead the return to training on 28 December at City Bell."
       },
       {
-        "titulo": "Núñez in the team of the tournament",
-        "texto": "He was the only Pincha player picked in the Copa Libertadores 2026 team of the tournament."
+        "titulo": "Recopa: the Pincha open against Central",
+        "texto": "The triangular starts with Estudiantes v Rosario Central; Boca face the loser and close against the winner. Draws go to penalties. The AFA is aiming for 10–16 January at the Estadio Único Diego Armando Maradona, not yet official."
       },
       {
-        "titulo": "Mansilla back to fight for the No. 1 shirt",
-        "texto": "With Muslera retiring, Matías Mansilla returns from his loan at Unión and will compete for the starting spot."
+        "titulo": "Núñez on Alavés's radar",
+        "texto": "According to 0221, Spain's Alavés are tracking Santiago Núñez and the club are waiting for a formal offer. He is under contract until December 2028."
       },
       {
-        "titulo": "Two academy players to sign first contracts",
-        "texto": "The club will hand first professional contracts to two academy players born in Rosario, who will look to break into the first team."
+        "titulo": "Verón wants Sosa for six more months",
+        "texto": "\"I think José will carry on, he wants to; his retirement is his call,\" said Verón. The club want him to play at least six more months, but the Principito has not announced his decision yet."
       },
       {
-        "titulo": "Medina wants to stay and so do the club",
-        "texto": "His contract expires on 31 December with an option for another year. According to the La Plata press, both sides want to continue, but there is no official announcement yet."
+        "titulo": "First contact with Corcho Rodríguez",
+        "texto": "According to 0221, the club have spoken to Jorge Rodríguez, who has agreed a free exit from Monterrey and wants to return. Verón also left the door open to Foyth for mid-2027: \"it's a possibility, not a statement\"."
       },
       {
-        "titulo": "Matías Fernández and Pellegrini on the radar",
-        "texto": "Both are again linked with the Pincha in the transfer window; Pellegrini's contract with Vélez ends in the coming weeks. For now these are only reports."
+        "titulo": "A goalkeeper to challenge Iacovich",
+        "texto": "Verón confirmed the club will go into the market for a goalkeeper. Fabricio Iacovich would start as first choice after Muslera's retirement, but with competition for the shirt."
       },
       {
-        "titulo": "Back to training on 28 December",
-        "texto": "The squad are on leave and will return to training at City Bell on 28 December, to be ready for the Recopa de Campeones in January."
+        "titulo": "Three youngsters sign their first contract",
+        "texto": "Reserve-team goalkeeper Martino Botti, centre-back Faustino Messina and striker Emanuel Fernández Soler have signed with the club until 31 December 2028."
       }
     ],
     "linea": [
       {
-        "texto": "Boca, the Pincha's and Central's opponents in the Recopa de Campeones."
+        "texto": "Iacovich establishes himself in goal and the club will look for another keeper."
       },
       {
-        "texto": "What the Pincha missed out on by losing the final, and what lies ahead in 2027."
+        "texto": "The León and Leoncito Awards night at the UNO."
       },
       {
-        "texto": "Boca beat Platense and book their place in the Recopa de Campeones."
+        "texto": "How the Recopa against Boca and Central will be played, and where."
       },
       {
-        "texto": "Boca win the Copa Argentina: the Pincha now know their opponents."
+        "texto": "Verón explains how Marcos Rojo came back and what he gave the squad."
       },
       {
-        "texto": "Núñez, the Pincha's only player in the Libertadores team of the tournament."
+        "texto": "Alavés ask about Núñez and the club await an offer."
       },
       {
-        "texto": "Today at 7pm at the UNO: the León and Leoncito 2026 awards."
+        "texto": "Verón hits out at Tapia for skipping the Pincha's trophy presentations: \"A lack of respect\"."
       },
       {
-        "texto": "The club want Medina and Medina wants to stay: where things stand."
+        "texto": "Verón does not rule out Foyth and Rulli for mid-2027."
       },
       {
-        "texto": "Two academy players from Rosario will sign their first professional contracts."
+        "texto": "Verón on Sosa: \"His retirement is his call.\""
       },
       {
-        "texto": "Mansilla returns from Unión to fight for the goalkeeper spot."
+        "texto": "Verón confirms Medina and hints at squad changes."
       },
       {
-        "texto": "Sosa is considering extending his contract by six more months."
+        "texto": "Botti, Messina and Fernández Soler sign their first contract."
       },
       {
-        "texto": "Doping case at Flamengo: Jorginho, the Pincha's semi-final opponent, tested positive."
+        "texto": "The Pincha call Corcho Rodríguez, who is leaving Monterrey on a free."
       },
       {
-        "texto": "The messages from Mancuso, Núñez and Palacios after the final."
-      },
-      {
-        "texto": "Palacios, with his future open: joining the Pincha \"was the best thing\"."
+        "texto": "The Recopa schedule: Central first, then Boca."
       }
     ]
   },

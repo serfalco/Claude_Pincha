@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-12_una-final-en-uno_1",
+    "alt": {
+      "es": "Un jugador de Estudiantes conduce la pelota en el UNO.",
+      "en": "An Estudiantes player on the ball at the UNO.",
+      "pt": "Um jogador do Estudiantes conduz a bola no UNO.",
+      "zh": "一名 Estudiantes 球员在 UNO 球场带球。",
+      "hi": "UNO में गेंद के साथ Estudiantes का एक खिलाड़ी।"
+    }
+  },
   "siete": [
     {
       "tema": "recopa-tercero",
@@ -146,17 +156,139 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-12_una-final-en-uno_1",
-    "alt": {
-      "es": "Un jugador de Estudiantes conduce la pelota en el UNO.",
-      "en": "An Estudiantes player on the ball at the UNO.",
-      "pt": "Um jogador do Estudiantes conduz a bola no UNO.",
-      "zh": "一名 Estudiantes 球员在 UNO 球场带球。",
-      "hi": "UNO में गेंद के साथ Estudiantes का एक खिलाड़ी।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-03T21:31:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/premios-leon-y-leoncito-noche-de-oro-en-uno/",
+      "texto": {
+        "es": "Noche de los Premios León y Leoncito en el UNO.",
+        "en": "The León and Leoncito Awards night at the UNO.",
+        "pt": "Noite dos Prêmios León e Leoncito no UNO.",
+        "zh": "León与Leoncito颁奖之夜在el UNO举行。",
+        "hi": "el UNO में León और Leoncito अवॉर्ड्स की रात।"
+      }
+    },
+    {
+      "hora": "2026-12-03T21:22:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/como-se-jugara-la-recopa-de-campeones-entre-estudiantes-boca-y-rosario-central-deportes_1796343410",
+      "texto": {
+        "es": "Cómo se jugará la Recopa con Boca y Central, y dónde.",
+        "en": "How the Recopa against Boca and Central will be played, and where.",
+        "pt": "Como será a Recopa com Boca e Central, e onde.",
+        "zh": "与Boca、Central的Recopa赛制及场地。",
+        "hi": "Boca और Central के साथ Recopa कैसे और कहाँ खेली जाएगी।"
+      }
+    },
+    {
+      "hora": "2026-12-03T17:36:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/veron-conto-como-se-dio-el-regreso-de-marcos-rojo-y-que-le-aporto-al-plantel-de-estudiantes",
+      "texto": {
+        "es": "Verón contó cómo volvió Marcos Rojo y qué le dio al plantel.",
+        "en": "Verón explains how Marcos Rojo came back and what he gave the squad.",
+        "pt": "Verón contou como Marcos Rojo voltou e o que deu ao elenco.",
+        "zh": "韦隆讲述Marcos Rojo回归经过及其对球队的贡献。",
+        "hi": "वेरोन ने बताया Marcos Rojo कैसे लौटे और टीम को क्या दिया।"
+      }
+    },
+    {
+      "hora": "2026-12-03T17:20:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-club-europeo-que-se-intereso-santiago-nunez-mientras-estudiantes-espera-la-oferta-n138511",
+      "texto": {
+        "es": "El Alavés pregunta por Núñez y el club espera la oferta.",
+        "en": "Alavés ask about Núñez and the club await an offer.",
+        "pt": "O Alavés pergunta por Núñez e o clube espera a proposta.",
+        "zh": "Alavés询问Núñez，俱乐部等待报价。",
+        "hi": "Alavés ने Núñez के बारे में पूछा, क्लब को ऑफ़र का इंतज़ार।"
+      }
+    },
+    {
+      "hora": "2026-12-03T15:53:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/03/veron-apunto-contra-chiqui-tapia-por-no-ir-a-la-premiacion-de-estudiantes-en-la-supercopa-internacional-es-una-falta-de-respeto/",
+      "texto": {
+        "es": "Verón contra Tapia por no ir a las premiaciones del Pincha: «Una falta de respeto».",
+        "en": "Verón hits out at Tapia for skipping the Pincha's trophy presentations: \"A lack of respect\".",
+        "pt": "Verón critica Tapia por faltar às premiações do Pincha: \"Uma falta de respeito\".",
+        "zh": "韦隆批评Tapia缺席Pincha颁奖：\"不尊重。\"",
+        "hi": "Pincha के पुरस्कार समारोहों में न आने पर वेरोन ने Tapia की आलोचना की: \"अनादर है।\""
+      }
+    },
+    {
+      "hora": "2026-12-03T14:47:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/hay-fecha-los-posibles-regresos-juan-foyth-y-geronimo-rulli-estudiantes-n138495",
+      "texto": {
+        "es": "Verón no descarta a Foyth y Rulli para mitad de 2027.",
+        "en": "Verón does not rule out Foyth and Rulli for mid-2027.",
+        "pt": "Verón não descarta Foyth e Rulli para o meio de 2027.",
+        "zh": "韦隆不排除Foyth和Rulli在2027年年中回归。",
+        "hi": "वेरोन ने 2027 के मध्य के लिए Foyth और Rulli को ख़ारिज नहीं किया।"
+      }
+    },
+    {
+      "hora": "2026-12-03T13:59:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/veron-confirmo-que-jose-sosa-seguira-seis-meses-mas-en-estudiantes-su-retiro-lo-va-a-decidir-el",
+      "texto": {
+        "es": "Verón, sobre Sosa: «Su retiro lo va a decidir él».",
+        "en": "Verón on Sosa: \"His retirement is his call.\"",
+        "pt": "Verón sobre Sosa: \"A aposentadoria quem decide é ele.\"",
+        "zh": "韦隆谈Sosa：\"退役由他自己决定。\"",
+        "hi": "Sosa पर वेरोन: \"संन्यास का फ़ैसला वही करेंगे।\""
+      }
+    },
+    {
+      "hora": "2026-12-03T13:45:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/veron-confirmo-en-cielosports-la-continuidad-del-cacique-medina-en-estudiantes-y-anticipo-una-renovacion-del-plantel",
+      "texto": {
+        "es": "Verón confirmó a Medina y anticipó cambios en el plantel.",
+        "en": "Verón confirms Medina and hints at squad changes.",
+        "pt": "Verón confirmou Medina e antecipou mudanças no elenco.",
+        "zh": "韦隆确认梅迪纳留任，并预告阵容调整。",
+        "hi": "वेरोन ने Medina की पुष्टि की और टीम में बदलाव के संकेत दिए।"
+      }
+    },
+    {
+      "hora": "2026-12-03T12:37:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/tres-juveniles-pusieron-la-firma/",
+      "texto": {
+        "es": "Botti, Messina y Fernández Soler firmaron su primer contrato.",
+        "en": "Botti, Messina and Fernández Soler sign their first contract.",
+        "pt": "Botti, Messina e Fernández Soler assinaram o primeiro contrato.",
+        "zh": "Botti、Messina和Fernández Soler签下首份合同。",
+        "hi": "Botti, Messina और Fernández Soler ने पहला अनुबंध किया।"
+      }
+    },
+    {
+      "hora": "2026-12-03T11:52:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/a-horas-jugar-una-semifinal-monterrey-jorge-rodriguez-recibio-el-contacto-estudiantes-n138478",
+      "texto": {
+        "es": "El Pincha llamó al Corcho Rodríguez, que se va libre de Monterrey.",
+        "en": "The Pincha call Corcho Rodríguez, who is leaving Monterrey on a free.",
+        "pt": "O Pincha ligou para o Corcho Rodríguez, que sai livre do Monterrey.",
+        "zh": "Pincha联系即将自由身离开Monterrey的Corcho Rodríguez。",
+        "hi": "Pincha ने Corcho Rodríguez से संपर्क किया, जो Monterrey से फ़्री में जा रहे हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-03T09:30:00-03:00",
+      "fuente": "El Editor Platense",
+      "url": "https://eleditorplatense.com/deportes/recopa-confirmada-la-agenda-de-partidos-de-estudiantes-ante-boca-y-central-n93358a9b-b31e-4009-9f87-bef52fd7dac6",
+      "texto": {
+        "es": "La agenda de la Recopa: primero Central, después Boca.",
+        "en": "The Recopa schedule: Central first, then Boca.",
+        "pt": "A agenda da Recopa: primeiro o Central, depois o Boca.",
+        "zh": "Recopa赛程：先战Central，再战Boca。",
+        "hi": "Recopa का कार्यक्रम: पहले Central, फिर Boca।"
+      }
+    },
     {
       "hora": "2026-12-03T04:24:00-03:00",
       "fuente": "El Día",

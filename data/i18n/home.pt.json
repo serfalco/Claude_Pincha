@@ -1,79 +1,76 @@
 {
   "hoy": {
-    "titular": "Boca completa a Recopa e Núñez entra na seleção da Copa",
+    "titular": "Verón confirmou: Medina fica",
     "foto": {
-      "alt": "Um jogador do Estudiantes conduz a bola no UNO."
+      "alt": "Alexander Medina dá instruções a um jogador num treino do Estudiantes."
     },
-    "resumen": "O Boca venceu o Platense na final da Copa Argentina e será o terceiro time da Recopa de Campeones, ao lado do Pincha e do Rosario Central. Núñez foi o único do Pincha na seleção da Libertadores, e Mansilla volta para disputar o gol.",
+    "resumen": "Verón confirmou que Alexander Medina segue como técnico e o elenco volta em 28 de dezembro para preparar a Recopa, que o Pincha abre contra o Rosario Central. O Alavés acompanha Núñez, o clube quer Sosa por mais seis meses e três jovens assinaram o primeiro contrato.",
     "siete": [
       {
-        "titulo": "Boca, o terceiro da Recopa",
-        "texto": "O Boca venceu o Platense na final da Copa Argentina e completa o triangular da Recopa de Campeones com o Pincha e o Rosario Central. Seria disputada entre 10 e 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem tabela oficial."
+        "titulo": "Verón confirmou: Medina fica",
+        "texto": "\"Medina vai continuar\", disse Verón à FM Cielo. Elogiou o trabalho, pediu mais regularidade e o Cacique comandará a volta aos treinos, em 28 de dezembro, em City Bell."
       },
       {
-        "titulo": "Núñez na seleção da Copa",
-        "texto": "Foi o único jogador do Pincha escolhido para a seleção da Copa Libertadores 2026."
+        "titulo": "Recopa: o Pincha estreia contra o Central",
+        "texto": "O triangular começa com Estudiantes x Rosario Central; o Boca enfrenta o perdedor e encerra contra o vencedor. Empates vão para os pênaltis. A AFA mira 10 a 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem oficializar."
       },
       {
-        "titulo": "Mansilla volta para disputar o gol",
-        "texto": "Com a aposentadoria de Muslera, Matías Mansilla retorna do empréstimo ao Unión e vai brigar pela titularidade."
+        "titulo": "Núñez na mira do Alavés",
+        "texto": "Segundo o 0221, o Alavés, da Espanha, acompanha Santiago Núñez e o clube espera uma proposta formal. Ele tem contrato até dezembro de 2028."
       },
       {
-        "titulo": "Dois jovens vão assinar o primeiro contrato",
-        "texto": "O clube vai assinar o primeiro contrato profissional com dois jovens nascidos em Rosario, que buscarão espaço no time principal."
+        "titulo": "Verón quer Sosa por mais seis meses",
+        "texto": "\"Acho que o José vai continuar, ele tem vontade; a aposentadoria quem decide é ele\", disse Verón. O clube quer que ele jogue pelo menos mais seis meses, mas o Principito ainda não anunciou a decisão."
       },
       {
-        "titulo": "Medina quer ficar e o clube também",
-        "texto": "O contrato dele termina em 31 de dezembro, com opção por mais um ano. Segundo a imprensa de La Plata, as duas partes querem seguir, mas ainda não há anúncio oficial."
+        "titulo": "Primeiro contato com o Corcho Rodríguez",
+        "texto": "Segundo o 0221, o clube conversou com Jorge Rodríguez, que acertou a saída livre do Monterrey e quer voltar. Verón também abriu a porta para Foyth no meio de 2027: \"é uma possibilidade, não uma afirmação\"."
       },
       {
-        "titulo": "Matías Fernández e Pellegrini no radar",
-        "texto": "Os dois voltam a ser ligados ao Pincha no mercado; o contrato de Pellegrini com o Vélez termina nas próximas semanas. Por enquanto, são apenas especulações."
+        "titulo": "Um goleiro para disputar com Iacovich",
+        "texto": "Verón confirmou que o clube vai ao mercado atrás de um goleiro. Fabricio Iacovich começaria como titular após a aposentadoria de Muslera, mas com concorrência pela posição."
       },
       {
-        "titulo": "Volta aos treinos em 28 de dezembro",
-        "texto": "O elenco está de folga e volta a treinar em 28 de dezembro em City Bell, para chegar à Recopa de Campeones de janeiro."
+        "titulo": "Três jovens assinam o primeiro contrato",
+        "texto": "O goleiro Martino Botti, o zagueiro Faustino Messina e o atacante Emanuel Fernández Soler, do time reserva, assinaram com o clube até 31 de dezembro de 2028."
       }
     ],
     "linea": [
       {
-        "texto": "Boca, adversário do Pincha e do Central na Recopa de Campeones."
+        "texto": "Iacovich se firma no gol e o clube buscará outro goleiro."
       },
       {
-        "texto": "O que o Pincha deixou de ganhar com a final perdida e o que vem em 2027."
+        "texto": "Noite dos Prêmios León e Leoncito no UNO."
       },
       {
-        "texto": "O Boca venceu o Platense e garantiu vaga na Recopa de Campeones."
+        "texto": "Como será a Recopa com Boca e Central, e onde."
       },
       {
-        "texto": "Boca campeão da Copa Argentina: o Pincha já conhece seus rivais."
+        "texto": "Verón contou como Marcos Rojo voltou e o que deu ao elenco."
       },
       {
-        "texto": "Núñez, o único do Pincha na seleção da Libertadores."
+        "texto": "O Alavés pergunta por Núñez e o clube espera a proposta."
       },
       {
-        "texto": "Hoje às 19h, no UNO, os Prêmios León e Leoncito 2026."
+        "texto": "Verón critica Tapia por faltar às premiações do Pincha: \"Uma falta de respeito\"."
       },
       {
-        "texto": "O clube quer Medina e Medina quer ficar: como andam as conversas."
+        "texto": "Verón não descarta Foyth e Rulli para o meio de 2027."
       },
       {
-        "texto": "Dois jovens de Rosario vão assinar o primeiro contrato profissional."
+        "texto": "Verón sobre Sosa: \"A aposentadoria quem decide é ele.\""
       },
       {
-        "texto": "Mansilla volta do Unión e disputa o gol."
+        "texto": "Verón confirmou Medina e antecipou mudanças no elenco."
       },
       {
-        "texto": "Sosa avalia estender o contrato por mais seis meses."
+        "texto": "Botti, Messina e Fernández Soler assinaram o primeiro contrato."
       },
       {
-        "texto": "Doping no Flamengo: Jorginho, rival do Pincha na semi, testou positivo."
+        "texto": "O Pincha ligou para o Corcho Rodríguez, que sai livre do Monterrey."
       },
       {
-        "texto": "As mensagens de Mancuso, Núñez e Palacios depois da final."
-      },
-      {
-        "texto": "Palacios, com o futuro em aberto: vir para o Pincha \"foi o melhor\"."
+        "texto": "A agenda da Recopa: primeiro o Central, depois o Boca."
       }
     ]
   },
