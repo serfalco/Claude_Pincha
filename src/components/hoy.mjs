@@ -6,18 +6,33 @@ import { foto } from './foto.mjs';
 // ni la hora ni el día (no se rotula nada como "ayer"); la fecha queda en el <li> para máquinas y en la página del día.
 // Hora 00:00 = el medio no publicó la hora real (lo usa la página del día).
 export const sinHora = (iso) => /T00:00(:00)?(-03:00)?$/.test(iso);
-// "El Pincha Hoy · Siete noticias": EL bloque de la portada (va primero; todo lo demás es yapa). Lo más importante del día, numerado, con la info ahí mismo (sin fuente ni links:
-// se lee sin hacer clic). Las notas con fuente y link van debajo, en "Notipinchas en los medios".
-export const siete = (items = [], t, nivel = 2) =>
-  items.length
-    ? html`<div class="siete">
-  <h${nivel} class="siete__titulo"><span class="siete__marca">${t.sieteMarca}</span>${t.siete}</h${nivel}>
-  ${t.sieteLema ? html`<p class="siete__lema">${t.sieteLema}</p>` : ''}
+// "Las 7 del Pincha" (todos los días a las 7): EL bloque de la portada (va primero; todo lo demás es yapa). Lo más importante
+// del día, numerado, con la info ahí mismo (sin fuente ni links: se lee sin hacer clic). Las notas con fuente y link van
+// debajo, en "Notipinchas en los medios".
+// En la portada (plegar) se ven los 7 títulos en una pantalla y cada uno se abre al tocarlo (<details>: sin JavaScript;
+// el texto igual está en el HTML para los buscadores). Cada una lleva su etiqueta (Nueva / Novedad / Sigue / Último día)
+// y un link para mandarla por WhatsApp; al pie, mandar las 7 juntas y bajar la placa para el estado.
+const wa = (texto) => `https://wa.me/?text=${encodeURIComponent(texto)}`;
+export const siete = (items = [], t, nivel = 2, { plegar = false, etiquetas = [], url, placa } = {}) => {
+  if (!items.length) return '';
+  const h = `h${nivel + 1}`;
+  const etiqueta = (i) => (etiquetas[i] && t.sieteEtiquetas?.[etiquetas[i]]
+    ? html`<span class="siete__tag siete__tag--${etiquetas[i]}">${t.sieteEtiquetas[etiquetas[i]]}</span>` : '');
+  const titulo = (n) => html`<${h} class="siete__que">${n.titulo}</${h}>`;
+  return html`<div class="siete${plegar ? ' siete--plegable' : ''}">
+  <h${nivel} class="siete__titulo"><span class="siete__marca">${plegar ? t.sieteMarcaPortada : t.sieteMarca}</span>${t.siete}</h${nivel}>
+  ${(plegar ? t.sieteLemaPortada : t.sieteLema) ? html`<p class="siete__lema">${plegar ? t.sieteLemaPortada : t.sieteLema}</p>` : ''}
   <ol class="siete__lista">
-    ${items.map((n) => html`<li class="siete__item"><h${nivel + 1} class="siete__que">${n.titulo}</h${nivel + 1}><p class="siete__info">${n.texto}</p></li>`)}
+    ${items.map((n, i) => plegar
+      ? html`<li class="siete__item" id="n${i + 1}"><details><summary>${titulo(n)}${etiqueta(i)}</summary><p class="siete__info">${n.texto}</p>${url
+          ? html`<p class="siete__wa"><a href="${wa(t.sieteWaUna(i + 1, n.titulo, `${url}#n${i + 1}`))}" rel="noopener">${t.sieteWaLabel}</a></p>` : ''}</details></li>`
+      : html`<li class="siete__item">${titulo(n)}<p class="siete__info">${n.texto}</p></li>`)}
   </ol>
-</div>`
-    : '';
+  ${plegar && url ? html`<p class="siete__pie"><a class="siete__todas" href="${wa(t.sieteWaTodas(items.map((n) => n.titulo), url))}" rel="noopener">${t.sieteWaTodasLabel}</a>${placa
+    ? html` <a class="siete__placa" href="${placa}" download>${t.siete7Placa}</a>` : ''}</p>
+  <p class="siete__manana">${t.sieteManana}</p>` : ''}
+</div>`;
+};
 
 const item = (n, t, hora) => html`<li class="linea__item linea__item--simple">
       <p class="linea__texto">${n.url ? html`<a href="${n.url}" rel="noopener">${n.texto}</a>` : n.texto}</p>
@@ -38,7 +53,7 @@ export const linea = (items = [], t, { titulo, max, mas } = {}) =>
 
 // Bloque principal. En etapas futuras su contenido lo genera la IA; la forma de los datos no cambia.
 // Con hoy.foto, el titular va sobre la foto (no suma alto: la respuesta sigue arriba de todo).
-export const hoy = ({ hoy, actualizado }, { t, f, ruta }, destacado, vistazo) => {
+export const hoy = ({ hoy, actualizado }, { t, f, ruta, etiquetas, url, placa }, destacado, vistazo) => {
   const cabeza = html`<p class="kicker"><span class="dot" aria-hidden="true"></span><time datetime="${actualizado}">${f.larga(actualizado)}</time></p>
     <h1 id="hoy-titulo" class="hoy__titular">${hoy.titular}</h1>`;
   return html`
@@ -48,7 +63,7 @@ export const hoy = ({ hoy, actualizado }, { t, f, ruta }, destacado, vistazo) =>
       ? html`<div class="hoy__portada">${foto(hoy.foto, 'hoy', { t, prioridad: true })}<div class="hoy__cabeza">${cabeza}</div></div>`
       : cabeza}
     ${hoy.siete?.length
-      ? siete(hoy.siete, t)
+      ? siete(hoy.siete, t, 2, { plegar: true, etiquetas, url, placa })
       : hoy.puntos?.length ? html`<ul class="hoy__puntos">${hoy.puntos.map((p) => html`<li>${p}</li>`)}</ul>` : ''}
     ${hoy.linea?.length && ruta ? html`<p class="siete__mas"><a href="#noticias">${icono('diario')}${t.lineaTitulo} ↓</a></p>` : ''}
     ${vistazo ?? ''}
