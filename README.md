@@ -54,6 +54,7 @@ Sumar un idioma: copiar `src/i18n/es.mjs`, traducirlo, agregarlo a `idiomas` y c
 ## Imagen para compartir y fotos
 
 - Cada día tiene su imagen para compartir (`og:image`, 1200×630): la foto de Hoy con la marca y la fecha, generada por `npm run imagenes` (corre solo después de `npm run archivar`). Sin foto, se usa `public/og.jpg`.
+- **Placa de "Las 7 del Pincha"** (1080×1920, para estados de WhatsApp e historias): la genera `npm run imagenes` con la foto de Hoy y los 7 títulos en español → `/img/placa/AAAA-MM-DD.jpg`. La portada en español la ofrece para bajar.
 - Las fotos salen del banco `imagenes/` (ver `imagenes/README.md`), con 7 días de exclusividad para el club.
 - Medición: Cloudflare Web Analytics (sin cookies), activado desde el panel de Pages (Metrics → Web Analytics). No agrega código al repo.
 

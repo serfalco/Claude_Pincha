@@ -533,3 +533,25 @@ body:has(.pegado--on) .footer { padding-bottom: 84px; }
 /* Página de partido (src/pages/partido.mjs): el aviso de "en vivo" se oculta como la franja mientras se juega */
 .franja.partido__aviso:not([hidden]) { display: block; }
 .dia__resultado a { color: inherit; }
+
+/* Las 7 del Pincha en la portada: los 7 títulos en una pantalla, cada uno se abre al tocarlo (<details>, sin JS). */
+.siete--plegable .siete__item { padding: 0; }
+.siete--plegable .siete__item::before { top: 12px; }
+.siete--plegable summary { list-style: none; cursor: pointer; display: block; padding: 13px 40px 13px 52px; position: relative; min-height: 48px; }
+.siete--plegable summary::-webkit-details-marker { display: none; }
+.siete--plegable summary::after { content: ''; position: absolute; right: 16px; top: 18px; width: 9px; height: 9px; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(45deg); opacity: .7; transition: transform .15s; }
+.siete--plegable details[open] summary::after { transform: translateY(4px) rotate(-135deg); }
+.siete--plegable .siete__que { display: inline; margin: 0; }
+.siete--plegable details[open] { padding-bottom: 12px; }
+.siete--plegable .siete__info, .siete--plegable .siete__wa { padding: 0 16px 0 52px; }
+.siete--plegable .siete__item:has(details[open]) { background: rgb(255 255 255 / .1); }
+.siete__tag { display: inline-block; vertical-align: 2px; margin-left: 8px; padding: 1px 7px; border-radius: 99px; font-size: .66rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; line-height: 1.5; background: rgb(255 255 255 / .14); color: #fff; }
+:lang(zh) .siete__tag, :lang(hi) .siete__tag { letter-spacing: 0; text-transform: none; }
+.siete__tag--nueva { background: transparent; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .7); }
+.siete__tag--novedad { background: #fff; color: var(--rojo); }
+.siete__tag--ultimo { background: #f5c84b; color: #17171a; }
+.siete__wa { margin: 8px 0 0; font-size: .85rem; font-weight: 700; }
+.siete__wa a, .siete__todas { color: #fff; text-decoration: none; border-bottom: 2px solid #25d366; padding-bottom: 1px; }
+.siete__pie { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: .92rem; font-weight: 800; }
+.siete__placa { color: #fff; text-decoration: none; border-bottom: 2px solid rgb(255 255 255 / .5); padding-bottom: 1px; }
+.siete__manana { margin: 10px 0 0; font-size: .85rem; opacity: .75; }

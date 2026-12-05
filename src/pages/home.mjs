@@ -30,7 +30,7 @@ const finEstimado = (iso) => {
 export const listaSiete = (siete, t, url) => ({
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: `${t.sieteMarca} · ${t.siete}`,
+  name: `${t.siete} · El Pincha Hoy`,
   url,
   inLanguage: t.locale,
   itemListOrder: 'https://schema.org/ItemListOrderAscending',
@@ -70,7 +70,7 @@ export const datos = 'home';
 
 export default (ctx, data) => {
   const { site, t } = ctx;
-  const ctxF = { ...ctx, f: fechas(t.locale) };
+  const ctxF = { ...ctx, f: fechas(t.locale), url: new URL(ctx.ruta(''), site.url).href };
   const descripcion = t.descripcionHoy ? t.descripcionHoy({ proximo: data.proximos?.[0], ultimo: data.ultimo }, ctxF.f) : t.descripcion;
   return {
     title: t.title,

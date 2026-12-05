@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import site from '../site.config.mjs';
 import { layout } from '../src/layout.mjs';
 import { toString } from '../src/lib/html.mjs';
-import { validarHome, validarHistorial, validarVerificacion } from '../src/lib/validar.mjs';
+import { validarHome, validarHistorial, validarVerificacion, etiquetasSiete } from '../src/lib/validar.mjs';
 import { combinar, pendientes } from '../src/lib/traducir.mjs';
 import home from '../src/pages/home.mjs';
 import dia from '../src/pages/dia.mjs';
@@ -37,7 +37,7 @@ const abs = (path) => new URL(path, site.url).href;
 // Que cada foto usada exista y tenga alt lo valida src/components/foto.mjs al armar la página.
 const publicarImagenes = async () => {
   const web = join(root, 'imagenes/web');
-  if (await existe(web)) await cp(web, join(dist, 'img'), { recursive: true, filter: (f) => !/(^|\/)\.[^/]+$|og\/indice\.json$/.test(f) });
+  if (await existe(web)) await cp(web, join(dist, 'img'), { recursive: true, filter: (f) => !/(^|\/)\.[^/]+$|(og|placa)\/indice\.json$/.test(f) });
 };
 
 // Imagen para compartir de un día (la genera scripts/imagenes.py). ?v= cambia si cambió la foto: WhatsApp no la cachea vieja.
@@ -49,6 +49,10 @@ const ogDe = (fecha) => {
   for (const c of clave) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return `/img/og/${fecha}.jpg?v=${h.toString(36)}`;
 };
+
+// Placa vertical de las 7 (1080×1920, para estados de WhatsApp e historias). La genera scripts/imagenes.py.
+const placaRegistro = await readFile(join(root, 'imagenes/web/placa/indice.json'), 'utf8').then(JSON.parse, () => ({}));
+const placaDe = (fecha) => (placaRegistro[fecha] ? `/img/placa/${fecha}.jpg?v=${placaRegistro[fecha].slice(0, 8)}` : undefined);
 
 const build = async () => {
   await rm(dist, { recursive: true, force: true });
@@ -109,8 +113,11 @@ const build = async () => {
   const hayHistorial = listaDias.some((d) => d.linea.length);
   validarHistorial(base, listaDias);
 
+  // Etiquetas de las Siete (Nueva / Novedad / Sigue / Último día) y la placa para el estado (solo en español).
+  const etiquetas = etiquetasSiete(base, listaDias);
+  const placa = placaDe(base.actualizado.slice(0, 10));
   await pagina('', base.actualizado.slice(0, 10), (ctx, lang) => ({
-    ...home({ ...ctx, enlaceDia: hayHistorial ? ctx.ruta('dias') : undefined }, porIdioma[lang]),
+    ...home({ ...ctx, etiquetas, placa: lang === idiomaBase ? placa : undefined, enlaceDia: hayHistorial ? ctx.ruta('dias') : undefined }, porIdioma[lang]),
     og: ogDe(base.actualizado.slice(0, 10)),
     ogAlt: porIdioma[lang].hoy.foto?.alt,
   }));
