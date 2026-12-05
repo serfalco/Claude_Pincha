@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
+    "alt": {
+      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina gives instructions to a player at an Estudiantes training session.",
+      "pt": "Alexander Medina dá instruções a um jogador num treino do Estudiantes.",
+      "zh": "Alexander Medina在Estudiantes训练中向一名球员布置战术。",
+      "hi": "Estudiantes के अभ्यास में Alexander Medina एक खिलाड़ी को निर्देश देते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "medina-futuro",
@@ -149,17 +159,79 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
-    "alt": {
-      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina gives instructions to a player at an Estudiantes training session.",
-      "pt": "Alexander Medina dá instruções a um jogador num treino do Estudiantes.",
-      "zh": "Alexander Medina在Estudiantes训练中向一名球员布置战术。",
-      "hi": "Estudiantes के अभ्यास में Alexander Medina एक खिलाड़ी को निर्देश देते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-04T20:45:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/ofrecieron-estudiantes-una-las-joya-san-lorenzo-y-la-sub-20-n138571",
+      "texto": {
+        "es": "Le ofrecieron al Pincha a Cristian Gallardo, que queda libre de San Lorenzo.",
+        "en": "Cristian Gallardo, leaving San Lorenzo on a free, offered to the Pincha.",
+        "pt": "Cristian Gallardo, que fica livre do San Lorenzo, foi oferecido ao Pincha.",
+        "zh": "即将以自由身离开San Lorenzo的Cristian Gallardo被推荐给Pincha。",
+        "hi": "San Lorenzo से फ़्री होने वाले Cristian Gallardo को Pincha को ऑफ़र किया गया।"
+      }
+    },
+    {
+      "hora": "2026-12-04T20:10:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/uno-por-uno-los-puestos-que-busca-estudiantes-para-reforzarse-en-2027",
+      "texto": {
+        "es": "Uno por uno, los puestos que busca reforzar Estudiantes.",
+        "en": "Position by position, where Estudiantes want reinforcements.",
+        "pt": "Posição por posição, onde o Estudiantes quer reforços.",
+        "zh": "逐一解析：Estudiantes希望补强的位置。",
+        "hi": "एक-एक करके, वे पोज़िशन जहाँ Estudiantes को नए खिलाड़ी चाहिए।"
+      }
+    },
+    {
+      "hora": "2026-12-04T16:54:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-inicio-conversaciones-retener-alexis-castro-n138562",
+      "texto": {
+        "es": "Empezaron las charlas para renovarle a Alexis Castro.",
+        "en": "Talks begin over a new deal for Alexis Castro.",
+        "pt": "Começaram as conversas para renovar com Alexis Castro.",
+        "zh": "俱乐部开始与Alexis Castro商谈续约。",
+        "hi": "Alexis Castro के नए अनुबंध पर बातचीत शुरू।"
+      }
+    },
+    {
+      "hora": "2026-12-04T16:19:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/primera-venta-en-puerta-para-estudiantes-el-cska-sofia-decidio-comprar-el-pase-de-facundo-rodriguez-deportes_1796411993",
+      "texto": {
+        "es": "El CSKA Sofía decidió comprar a Facundo Rodríguez: primera venta en puerta.",
+        "en": "CSKA Sofia decide to buy Facundo Rodríguez: first sale on the way.",
+        "pt": "O CSKA Sofia decidiu comprar Facundo Rodríguez: primeira venda a caminho.",
+        "zh": "索非亚中央陆军决定买断Facundo Rodríguez：首笔出售在即。",
+        "hi": "CSKA Sofia ने Facundo Rodríguez को ख़रीदने का फ़ैसला किया: पहली बिक्री क़रीब।"
+      }
+    },
+    {
+      "hora": "2026-12-04T11:43:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-inicio-las-negociaciones-comprar-tomas-palacios-los-detalles-la-operacion-n138539",
+      "texto": {
+        "es": "Los detalles de la negociación para comprar a Tomás Palacios.",
+        "en": "The details of the talks to buy Tomás Palacios.",
+        "pt": "Os detalhes da negociação para comprar Tomás Palacios.",
+        "zh": "收购Tomás Palacios谈判的细节。",
+        "hi": "Tomás Palacios को ख़रीदने की बातचीत का ब्योरा।"
+      }
+    },
+    {
+      "hora": "2026-12-04T09:35:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/rulli-y-foyth-los-dos-campeones-del-mundo-que-estudiantes-suena-con-repatriar-a-partir-de-2027",
+      "texto": {
+        "es": "Rulli y Foyth, los campeones del mundo que el Pincha sueña con traer de vuelta.",
+        "en": "Rulli and Foyth, the world champions the Pincha dream of bringing home.",
+        "pt": "Rulli e Foyth, os campeões do mundo que o Pincha sonha em repatriar.",
+        "zh": "Rulli和Foyth：Pincha梦想召回的两位世界冠军。",
+        "hi": "Rulli और Foyth, वे विश्व चैंपियन जिन्हें Pincha वापस लाना चाहता है।"
+      }
+    },
     {
       "hora": "2026-12-04T00:00:00-03:00",
       "fuente": "Diario Hoy",

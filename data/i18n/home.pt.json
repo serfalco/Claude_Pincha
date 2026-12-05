@@ -1,41 +1,65 @@
 {
   "hoy": {
-    "titular": "Verón confirmou: Medina fica",
+    "titular": "Mercado em andamento: o Pincha vai atrás de Palacios",
     "foto": {
       "alt": "Alexander Medina dá instruções a um jogador num treino do Estudiantes."
     },
-    "resumen": "Verón confirmou que Alexander Medina segue como técnico e o elenco volta em 28 de dezembro para preparar a Recopa, que o Pincha abre contra o Rosario Central. O Alavés acompanha Núñez, o clube quer Sosa por mais seis meses e três jovens assinaram o primeiro contrato.",
+    "resumen": "O Estudiantes começou a negociar a compra de Tomás Palacios junto à Inter e o CSKA Sofia decidiu ficar com Facundo Rodríguez, a primeira venda da janela. Além disso, o clube quer renovar com Alexis Castro e o plano de reforços mira seis posições.",
     "siete": [
       {
-        "titulo": "Verón confirmou: Medina fica",
-        "texto": "\"Medina vai continuar\", disse Verón à FM Cielo. Elogiou o trabalho, pediu mais regularidade e o Cacique comandará a volta aos treinos, em 28 de dezembro, em City Bell."
+        "titulo": "Começou a negociação por Palacios",
+        "texto": "O clube já trabalha no contrato de Tomás Palacios, que quer ficar, e depois vai negociar o passe com a Inter: a opção de compra gira em torno de 6 milhões de euros e o Pincha quer reduzi-la."
+      },
+      {
+        "titulo": "Primeira venda: o CSKA vai comprar Facundo Rodríguez",
+        "texto": "O CSKA Sofia decidiu exercer a opção de compra do zagueiro, emprestado à Bulgária desde o começo do ano; o prazo vai até 17 de dezembro. O Pincha o havia contratado em meados de 2024 por cerca de US$ 1,2 milhão."
+      },
+      {
+        "titulo": "Seis posições para reforçar",
+        "texto": "Segundo Diario Hoy e Infocielo, o plano com Medina é contratar um goleiro para disputar com Iacovich, um zagueiro, dois meio-campistas (um volante e um criativo), um ponta e um centroavante para revezar com Carrillo. A zaga depende de Palacios e de Núñez, que tem propostas do exterior."
+      },
+      {
+        "titulo": "Clube busca renovar com Pucho Castro",
+        "texto": "O contrato termina em 31 de dezembro e a diretoria já abriu conversas para que ele fique em 2027. É peça-chave para Medina e terminou o ano como terceiro artilheiro do time, com oito gols."
+      },
+      {
+        "titulo": "Gallardo, capitão do Sub-20, é oferecido",
+        "texto": "Cristian Gallardo, volante de 19 anos, fica livre do San Lorenzo no fim do ano e seu empresário o ofereceu ao Pincha. O clube analisa: ele chegaria sem custo de transferência."
       },
       {
         "titulo": "Recopa: o Pincha estreia contra o Central",
         "texto": "O triangular começa com Estudiantes x Rosario Central; o Boca enfrenta o perdedor e encerra contra o vencedor. Empates vão para os pênaltis. A AFA mira 10 a 16 de janeiro no Estadio Único Diego Armando Maradona, ainda sem oficializar."
       },
       {
-        "titulo": "Núñez na mira do Alavés",
-        "texto": "Segundo o 0221, o Alavés, da Espanha, acompanha Santiago Núñez e o clube espera uma proposta formal. Ele tem contrato até dezembro de 2028."
-      },
-      {
-        "titulo": "Verón quer Sosa por mais seis meses",
-        "texto": "\"Acho que o José vai continuar, ele tem vontade; a aposentadoria quem decide é ele\", disse Verón. O clube quer que ele jogue pelo menos mais seis meses, mas o Principito ainda não anunciou a decisão."
-      },
-      {
-        "titulo": "Primeiro contato com o Corcho Rodríguez",
-        "texto": "Segundo o 0221, o clube conversou com Jorge Rodríguez, que acertou a saída livre do Monterrey e quer voltar. Verón também abriu a porta para Foyth no meio de 2027: \"é uma possibilidade, não uma afirmação\"."
-      },
-      {
-        "titulo": "Um goleiro para disputar com Iacovich",
-        "texto": "Verón confirmou que o clube vai ao mercado atrás de um goleiro. Fabricio Iacovich começaria como titular após a aposentadoria de Muslera, mas com concorrência pela posição."
-      },
-      {
-        "titulo": "Três jovens assinam o primeiro contrato",
-        "texto": "O goleiro Martino Botti, o zagueiro Faustino Messina e o atacante Emanuel Fernández Soler, do time reserva, assinaram com o clube até 31 de dezembro de 2028."
+        "titulo": "Carrillo, o artilheiro do ano",
+        "texto": "O Pincha marcou 66 gols na temporada: Carrillo fez 11, Tiago Palacios 9 e Castro 8. Os outros dois centroavantes, Gaich (4 em 27 jogos) e Alario (2), ficaram devendo."
       }
     ],
     "linea": [
+      {
+        "texto": "Os gols do ano: Carrillo no topo e a dívida de Gaich e Alario."
+      },
+      {
+        "texto": "As seis posições que o Pincha quer reforçar para 2027."
+      },
+      {
+        "texto": "Cristian Gallardo, que fica livre do San Lorenzo, foi oferecido ao Pincha."
+      },
+      {
+        "texto": "Posição por posição, onde o Estudiantes quer reforços."
+      },
+      {
+        "texto": "Começaram as conversas para renovar com Alexis Castro."
+      },
+      {
+        "texto": "O CSKA Sofia decidiu comprar Facundo Rodríguez: primeira venda a caminho."
+      },
+      {
+        "texto": "Os detalhes da negociação para comprar Tomás Palacios."
+      },
+      {
+        "texto": "Rulli e Foyth, os campeões do mundo que o Pincha sonha em repatriar."
+      },
       {
         "texto": "Iacovich se firma no gol e o clube buscará outro goleiro."
       },
@@ -49,28 +73,10 @@
         "texto": "Verón contou como Marcos Rojo voltou e o que deu ao elenco."
       },
       {
-        "texto": "O Alavés pergunta por Núñez e o clube espera a proposta."
-      },
-      {
         "texto": "Verón critica Tapia por faltar às premiações do Pincha: \"Uma falta de respeito\"."
       },
       {
-        "texto": "Verón não descarta Foyth e Rulli para o meio de 2027."
-      },
-      {
-        "texto": "Verón sobre Sosa: \"A aposentadoria quem decide é ele.\""
-      },
-      {
-        "texto": "Verón confirmou Medina e antecipou mudanças no elenco."
-      },
-      {
         "texto": "Botti, Messina e Fernández Soler assinaram o primeiro contrato."
-      },
-      {
-        "texto": "O Pincha ligou para o Corcho Rodríguez, que sai livre do Monterrey."
-      },
-      {
-        "texto": "A agenda da Recopa: primeiro o Central, depois o Boca."
       }
     ]
   },

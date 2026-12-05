@@ -1,41 +1,65 @@
 {
   "hoy": {
-    "titular": "Verón confirms it: Medina stays",
+    "titular": "Market under way: the Pincha go for Palacios",
     "foto": {
       "alt": "Alexander Medina gives instructions to a player at an Estudiantes training session."
     },
-    "resumen": "Verón confirmed Alexander Medina stays as coach and the squad return on 28 December to prepare for the Recopa, which the Pincha open against Rosario Central. Alavés are tracking Núñez, the club want Sosa for six more months and three youngsters signed their first contract.",
+    "resumen": "Estudiantes have started talks to buy Tomás Palacios from Inter and CSKA Sofia have decided to keep Facundo Rodríguez, the first sale of the window. The club also want to renew Alexis Castro and the transfer plan targets six positions.",
     "siete": [
       {
-        "titulo": "Verón confirms it: Medina stays",
-        "texto": "\"Medina will carry on,\" Verón told FM Cielo. He praised his work, asked for more consistency, and the Cacique will lead the return to training on 28 December at City Bell."
+        "titulo": "Talks begin to keep Palacios",
+        "texto": "The club are already working on Tomás Palacios's contract, and he wants to stay; next they will negotiate the transfer with Inter: the purchase option is around €6 million and the Pincha want to lower it."
+      },
+      {
+        "titulo": "First sale: CSKA move for Facundo Rodríguez",
+        "texto": "CSKA Sofia have decided to trigger the purchase option on the centre-back, on loan in Bulgaria since the start of the year; they have until 17 December. The Pincha signed him in mid-2024 for around US$1.2 million."
+      },
+      {
+        "titulo": "Six positions to strengthen",
+        "texto": "According to Diario Hoy and Infocielo, the plan with Medina is to add a goalkeeper to challenge Iacovich, a centre-back, two midfielders (one holding, one creative), a winger and a No. 9 to rotate with Carrillo. The back line depends on Palacios and on Núñez, who has offers from abroad."
+      },
+      {
+        "titulo": "Moves to renew Pucho Castro",
+        "texto": "His contract expires on 31 December and the board have opened talks to keep him for 2027. He is a key piece for Medina and finished the year as the team's third-highest scorer, with eight."
+      },
+      {
+        "titulo": "Gallardo, the U20 captain, offered to the club",
+        "texto": "Cristian Gallardo, a 19-year-old holding midfielder, will be a free agent from San Lorenzo at the end of the year and his agent has offered him to the Pincha. The club are assessing it: he would arrive without a transfer fee."
       },
       {
         "titulo": "Recopa: the Pincha open against Central",
         "texto": "The triangular starts with Estudiantes v Rosario Central; Boca face the loser and close against the winner. Draws go to penalties. The AFA is aiming for 10–16 January at the Estadio Único Diego Armando Maradona, not yet official."
       },
       {
-        "titulo": "Núñez on Alavés's radar",
-        "texto": "According to 0221, Spain's Alavés are tracking Santiago Núñez and the club are waiting for a formal offer. He is under contract until December 2028."
-      },
-      {
-        "titulo": "Verón wants Sosa for six more months",
-        "texto": "\"I think José will carry on, he wants to; his retirement is his call,\" said Verón. The club want him to play at least six more months, but the Principito has not announced his decision yet."
-      },
-      {
-        "titulo": "First contact with Corcho Rodríguez",
-        "texto": "According to 0221, the club have spoken to Jorge Rodríguez, who has agreed a free exit from Monterrey and wants to return. Verón also left the door open to Foyth for mid-2027: \"it's a possibility, not a statement\"."
-      },
-      {
-        "titulo": "A goalkeeper to challenge Iacovich",
-        "texto": "Verón confirmed the club will go into the market for a goalkeeper. Fabricio Iacovich would start as first choice after Muslera's retirement, but with competition for the shirt."
-      },
-      {
-        "titulo": "Three youngsters sign their first contract",
-        "texto": "Reserve-team goalkeeper Martino Botti, centre-back Faustino Messina and striker Emanuel Fernández Soler have signed with the club until 31 December 2028."
+        "titulo": "Carrillo, top scorer of the year",
+        "texto": "The Pincha scored 66 goals this season: Carrillo got 11, Tiago Palacios 9 and Castro 8. The other two strikers, Gaich (4 in 27 games) and Alario (2), fell short."
       }
     ],
     "linea": [
+      {
+        "texto": "The year's goals: Carrillo on top, Gaich and Alario fall short."
+      },
+      {
+        "texto": "The six positions the Pincha want to strengthen for 2027."
+      },
+      {
+        "texto": "Cristian Gallardo, leaving San Lorenzo on a free, offered to the Pincha."
+      },
+      {
+        "texto": "Position by position, where Estudiantes want reinforcements."
+      },
+      {
+        "texto": "Talks begin over a new deal for Alexis Castro."
+      },
+      {
+        "texto": "CSKA Sofia decide to buy Facundo Rodríguez: first sale on the way."
+      },
+      {
+        "texto": "The details of the talks to buy Tomás Palacios."
+      },
+      {
+        "texto": "Rulli and Foyth, the world champions the Pincha dream of bringing home."
+      },
       {
         "texto": "Iacovich establishes himself in goal and the club will look for another keeper."
       },
@@ -49,28 +73,10 @@
         "texto": "Verón explains how Marcos Rojo came back and what he gave the squad."
       },
       {
-        "texto": "Alavés ask about Núñez and the club await an offer."
-      },
-      {
         "texto": "Verón hits out at Tapia for skipping the Pincha's trophy presentations: \"A lack of respect\"."
       },
       {
-        "texto": "Verón does not rule out Foyth and Rulli for mid-2027."
-      },
-      {
-        "texto": "Verón on Sosa: \"His retirement is his call.\""
-      },
-      {
-        "texto": "Verón confirms Medina and hints at squad changes."
-      },
-      {
         "texto": "Botti, Messina and Fernández Soler sign their first contract."
-      },
-      {
-        "texto": "The Pincha call Corcho Rodríguez, who is leaving Monterrey on a free."
-      },
-      {
-        "texto": "The Recopa schedule: Central first, then Boca."
       }
     ]
   },

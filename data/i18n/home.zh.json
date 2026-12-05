@@ -1,41 +1,65 @@
 {
   "hoy": {
-    "titular": "韦隆确认：梅迪纳留任",
+    "titular": "转会窗开启：Pincha争取买断Palacios",
     "foto": {
       "alt": "Alexander Medina在Estudiantes训练中向一名球员布置战术。"
     },
-    "resumen": "韦隆确认Alexander Medina继续担任主帅，球队将于12月28日归队备战Recopa，Pincha首战Rosario Central。Alavés关注Núñez，俱乐部希望Sosa再留半年，三名青年球员签下首份合同。",
+    "resumen": "Estudiantes已开始与国际米兰商谈买断Tomás Palacios，索非亚中央陆军决定留下Facundo Rodríguez，这是本窗口首笔出售。俱乐部还希望与Alexis Castro续约，补强计划瞄准六个位置。",
     "siete": [
       {
-        "titulo": "韦隆确认：梅迪纳留任",
-        "texto": "韦隆在FM Cielo表示：\"Medina会继续执教。\"他肯定了主帅的工作，也希望球队更稳定；Cacique将于12月28日在City Bell带队恢复训练。"
+        "titulo": "留住Palacios的谈判启动",
+        "texto": "俱乐部已开始与Tomás Palacios商谈个人合同，球员本人希望留队；之后将与国际米兰商谈转会：买断条款约600万欧元，Pincha希望压低价格。"
+      },
+      {
+        "titulo": "首笔出售：索非亚中央陆军将买断Facundo Rodríguez",
+        "texto": "索非亚中央陆军决定行使这名中后卫的买断条款，他自年初起租借在保加利亚；期限为12月17日。Pincha于2024年年中以约120万美元引进他。"
+      },
+      {
+        "titulo": "六个位置需要补强",
+        "texto": "据Diario Hoy和Infocielo报道，与Medina商定的计划是引进一名与Iacovich竞争的门将、一名中后卫、两名中场（一名后腰、一名组织型）、一名边锋和一名与Carrillo轮换的中锋。后防线取决于Palacios和收到海外报价的Núñez。"
+      },
+      {
+        "titulo": "俱乐部寻求与Pucho Castro续约",
+        "texto": "他的合同将于12月31日到期，俱乐部高层已开始商谈让他留到2027年。他是Medina的关键球员，本赛季以8球位列队内射手榜第三。"
+      },
+      {
+        "titulo": "U20国家队队长Gallardo被推荐给俱乐部",
+        "texto": "19岁的后腰Cristian Gallardo年底将以自由身离开San Lorenzo，其经纪人已向Pincha推荐。俱乐部正在评估：他将无需转会费加盟。"
       },
       {
         "titulo": "Recopa：Pincha首战Central",
         "texto": "三角赛由Estudiantes对Rosario Central揭幕；Boca先战负者，最后对阵胜者。平局通过点球决胜。AFA计划1月10日至16日在Estadio Único Diego Armando Maradona举行，尚未官方确认。"
       },
       {
-        "titulo": "Núñez受到阿拉维斯关注",
-        "texto": "据0221报道，西班牙的Alavés正在关注Santiago Núñez，俱乐部在等待正式报价。他的合同到2028年12月。"
-      },
-      {
-        "titulo": "韦隆希望索萨再留半年",
-        "texto": "韦隆说：\"我相信José会继续，他有意愿；退役与否由他决定。\"俱乐部希望他至少再踢六个月，但Principito尚未宣布决定。"
-      },
-      {
-        "titulo": "首次接触Corcho Rodríguez",
-        "texto": "据0221报道，俱乐部已与Jorge Rodríguez沟通，他已同意以自由身离开Monterrey并希望回归。韦隆还表示Foyth可能在2027年年中回归：\"这是一种可能，不是定论。\""
-      },
-      {
-        "titulo": "引进门将与Iacovich竞争",
-        "texto": "韦隆确认俱乐部将在转会市场引进一名门将。Muslera退役后，Fabricio Iacovich将首发，但会面临位置竞争。"
-      },
-      {
-        "titulo": "三名青年球员签下首份职业合同",
-        "texto": "预备队门将Martino Botti、中卫Faustino Messina和前锋Emanuel Fernández Soler与俱乐部签约至2028年12月31日。"
+        "titulo": "Carrillo是本年度最佳射手",
+        "texto": "Pincha本赛季共打进66球：Carrillo进11球，Tiago Palacios进9球，Castro进8球。另外两名中锋Gaich（27场4球）和Alario（2球）表现欠佳。"
       }
     ],
     "linea": [
+      {
+        "texto": "年度进球盘点：Carrillo居首，Gaich和Alario表现欠佳。"
+      },
+      {
+        "texto": "Pincha为2027赛季计划补强的六个位置。"
+      },
+      {
+        "texto": "即将以自由身离开San Lorenzo的Cristian Gallardo被推荐给Pincha。"
+      },
+      {
+        "texto": "逐一解析：Estudiantes希望补强的位置。"
+      },
+      {
+        "texto": "俱乐部开始与Alexis Castro商谈续约。"
+      },
+      {
+        "texto": "索非亚中央陆军决定买断Facundo Rodríguez：首笔出售在即。"
+      },
+      {
+        "texto": "收购Tomás Palacios谈判的细节。"
+      },
+      {
+        "texto": "Rulli和Foyth：Pincha梦想召回的两位世界冠军。"
+      },
       {
         "texto": "Iacovich坐稳球门，俱乐部将再引进一名门将。"
       },
@@ -49,28 +73,10 @@
         "texto": "韦隆讲述Marcos Rojo回归经过及其对球队的贡献。"
       },
       {
-        "texto": "Alavés询问Núñez，俱乐部等待报价。"
-      },
-      {
         "texto": "韦隆批评Tapia缺席Pincha颁奖：\"不尊重。\""
       },
       {
-        "texto": "韦隆不排除Foyth和Rulli在2027年年中回归。"
-      },
-      {
-        "texto": "韦隆谈Sosa：\"退役由他自己决定。\""
-      },
-      {
-        "texto": "韦隆确认梅迪纳留任，并预告阵容调整。"
-      },
-      {
         "texto": "Botti、Messina和Fernández Soler签下首份合同。"
-      },
-      {
-        "texto": "Pincha联系即将自由身离开Monterrey的Corcho Rodríguez。"
-      },
-      {
-        "texto": "Recopa赛程：先战Central，再战Boca。"
       }
     ]
   },
