@@ -1,11 +1,23 @@
 {
   "hoy": {
-    "titular": "转会窗开启：Pincha争取买断Palacios",
+    "titular": "七人回归，Pincha加速与Castro续约",
     "foto": {
-      "alt": "Alexander Medina在Estudiantes训练中向一名球员布置战术。"
+      "alt": "两名Estudiantes球员在City Bell的训练中争抢皮球。"
     },
-    "resumen": "Estudiantes已开始与国际米兰商谈买断Tomás Palacios，索非亚中央陆军决定留下Facundo Rodríguez，这是本窗口首笔出售。俱乐部还希望与Alexis Castro续约，补强计划瞄准六个位置。",
+    "resumen": "七名球员租借期满回归，Medina将在12月28日于City Bell开始的季前备战中考察他们。此外，俱乐部正加速与Alexis Castro续约，Rollheiser与Mancuso的一张合影也让球迷浮想联翩。",
     "siete": [
+      {
+        "titulo": "七人租借期满回归",
+        "texto": "Mansilla（Unión）、Palavecino（Aldosivi）、Naya（Central Córdoba）、Arfaras（San Martín de Tucumán）、Zozaya（Magallanes）、Guasone（Cerro）和Dall'Aglio（Cerrito）租期结束。Medina将在12月28日于City Bell开始的季前备战中考察他们。"
+      },
+      {
+        "titulo": "Castro：俱乐部加速续约",
+        "texto": "他的合同12月31日到期，俱乐部希望至少再续两个赛季。目前他没有收到其他俱乐部的报价，下周可能是签约的关键。"
+      },
+      {
+        "titulo": "Rollheiser现身City Bell：只是憧憬，并无谈判",
+        "texto": "他与Mancuso在City Bell一处住宅的合影让球迷兴奋，但其团队表示目前没有任何进展：他与Santos的合同到2028年12月，并希望重返欧洲。Mancuso属于Fortaleza，租借将于12月31日到期。"
+      },
       {
         "titulo": "留住Palacios的谈判启动",
         "texto": "俱乐部已开始与Tomás Palacios商谈个人合同，球员本人希望留队；之后将与国际米兰商谈转会：买断条款约600万欧元，Pincha希望压低价格。"
@@ -19,25 +31,31 @@
         "texto": "据Diario Hoy和Infocielo报道，与Medina商定的计划是引进一名与Iacovich竞争的门将、一名中后卫、两名中场（一名后腰、一名组织型）、一名边锋和一名与Carrillo轮换的中锋。后防线取决于Palacios和收到海外报价的Núñez。"
       },
       {
-        "titulo": "俱乐部寻求与Pucho Castro续约",
-        "texto": "他的合同将于12月31日到期，俱乐部高层已开始商谈让他留到2027年。他是Medina的关键球员，本赛季以8球位列队内射手榜第三。"
-      },
-      {
         "titulo": "U20国家队队长Gallardo被推荐给俱乐部",
         "texto": "19岁的后腰Cristian Gallardo年底将以自由身离开San Lorenzo，其经纪人已向Pincha推荐。俱乐部正在评估：他将无需转会费加盟。"
-      },
-      {
-        "titulo": "Recopa：Pincha首战Central",
-        "texto": "三角赛由Estudiantes对Rosario Central揭幕；Boca先战负者，最后对阵胜者。平局通过点球决胜。AFA计划1月10日至16日在Estadio Único Diego Armando Maradona举行，尚未官方确认。"
-      },
-      {
-        "titulo": "Carrillo是本年度最佳射手",
-        "texto": "Pincha本赛季共打进66球：Carrillo进11球，Tiago Palacios进9球，Castro进8球。另外两名中锋Gaich（27场4球）和Alario（2球）表现欠佳。"
       }
     ],
     "linea": [
       {
-        "texto": "年度进球盘点：Carrillo居首，Gaich和Alario表现欠佳。"
+        "texto": "租借期满后回归Pincha的七名球员。"
+      },
+      {
+        "texto": "Pincha加速与Alexis Castro续约。"
+      },
+      {
+        "texto": "让球迷浮想联翩的Rollheiser与Mancuso合影。"
+      },
+      {
+        "texto": "女足：U12队点球击败Argentinos，夺得Clausura冠军。"
+      },
+      {
+        "texto": "租借回归球员：谁可能留下？"
+      },
+      {
+        "texto": "Rollheiser与Mancuso现身City Bell：让球迷憧憬组织核心回归的合影。"
+      },
+      {
+        "texto": "转会窗口布局：续约、回归与考察名单。"
       },
       {
         "texto": "Pincha为2027赛季计划补强的六个位置。"
@@ -49,9 +67,6 @@
         "texto": "逐一解析：Estudiantes希望补强的位置。"
       },
       {
-        "texto": "俱乐部开始与Alexis Castro商谈续约。"
-      },
-      {
         "texto": "索非亚中央陆军决定买断Facundo Rodríguez：首笔出售在即。"
       },
       {
@@ -61,22 +76,7 @@
         "texto": "Rulli和Foyth：Pincha梦想召回的两位世界冠军。"
       },
       {
-        "texto": "Iacovich坐稳球门，俱乐部将再引进一名门将。"
-      },
-      {
         "texto": "León与Leoncito颁奖之夜在el UNO举行。"
-      },
-      {
-        "texto": "与Boca、Central的Recopa赛制及场地。"
-      },
-      {
-        "texto": "韦隆讲述Marcos Rojo回归经过及其对球队的贡献。"
-      },
-      {
-        "texto": "韦隆批评Tapia缺席Pincha颁奖：\"不尊重。\""
-      },
-      {
-        "texto": "Botti、Messina和Fernández Soler签下首份合同。"
       }
     ]
   },

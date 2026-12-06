@@ -1,11 +1,23 @@
 {
   "hoy": {
-    "titular": "Market under way: the Pincha go for Palacios",
+    "titular": "Seven return and the Pincha speed up on Castro",
     "foto": {
-      "alt": "Alexander Medina gives instructions to a player at an Estudiantes training session."
+      "alt": "Two Estudiantes players compete for the ball at a training session in City Bell."
     },
-    "resumen": "Estudiantes have started talks to buy Tomás Palacios from Inter and CSKA Sofia have decided to keep Facundo Rodríguez, the first sale of the window. The club also want to renew Alexis Castro and the transfer plan targets six positions.",
+    "resumen": "Seven players are returning from loan and Medina will assess them in pre-season, which starts on 28 December in City Bell. The club are also speeding up Alexis Castro's renewal, and a photo of Rollheiser with Mancuso got the fans dreaming.",
     "siete": [
+      {
+        "titulo": "Seven return from loan",
+        "texto": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) and Dall'Aglio (Cerrito) are ending their loans. Medina will assess them in pre-season, which starts on 28 December in City Bell."
+      },
+      {
+        "titulo": "Castro: the club speed up his renewal",
+        "texto": "His contract expires on 31 December and the plan is to extend it by at least two more seasons. He has no offers from other clubs and next week could be key for the signing."
+      },
+      {
+        "titulo": "Rollheiser in City Bell: hope, not talks",
+        "texto": "A photo with Mancuso at a house in City Bell excited the fans, but his camp say there is nothing for now: he is under contract with Santos until December 2028 and wants another shot in Europe. Mancuso's loan from Fortaleza ends on 31 December."
+      },
       {
         "titulo": "Talks begin to keep Palacios",
         "texto": "The club are already working on Tomás Palacios's contract, and he wants to stay; next they will negotiate the transfer with Inter: the purchase option is around €6 million and the Pincha want to lower it."
@@ -19,25 +31,31 @@
         "texto": "According to Diario Hoy and Infocielo, the plan with Medina is to add a goalkeeper to challenge Iacovich, a centre-back, two midfielders (one holding, one creative), a winger and a No. 9 to rotate with Carrillo. The back line depends on Palacios and on Núñez, who has offers from abroad."
       },
       {
-        "titulo": "Moves to renew Pucho Castro",
-        "texto": "His contract expires on 31 December and the board have opened talks to keep him for 2027. He is a key piece for Medina and finished the year as the team's third-highest scorer, with eight."
-      },
-      {
         "titulo": "Gallardo, the U20 captain, offered to the club",
         "texto": "Cristian Gallardo, a 19-year-old holding midfielder, will be a free agent from San Lorenzo at the end of the year and his agent has offered him to the Pincha. The club are assessing it: he would arrive without a transfer fee."
-      },
-      {
-        "titulo": "Recopa: the Pincha open against Central",
-        "texto": "The triangular starts with Estudiantes v Rosario Central; Boca face the loser and close against the winner. Draws go to penalties. The AFA is aiming for 10–16 January at the Estadio Único Diego Armando Maradona, not yet official."
-      },
-      {
-        "titulo": "Carrillo, top scorer of the year",
-        "texto": "The Pincha scored 66 goals this season: Carrillo got 11, Tiago Palacios 9 and Castro 8. The other two strikers, Gaich (4 in 27 games) and Alario (2), fell short."
       }
     ],
     "linea": [
       {
-        "texto": "The year's goals: Carrillo on top, Gaich and Alario fall short."
+        "texto": "The seven players returning to the Pincha after their loans."
+      },
+      {
+        "texto": "The Pincha speed up Alexis Castro's renewal."
+      },
+      {
+        "texto": "The Rollheiser and Mancuso photo that got the fans dreaming."
+      },
+      {
+        "texto": "Women's football: the U12s won the Clausura on penalties against Argentinos."
+      },
+      {
+        "texto": "Players back from loan: who could stay?"
+      },
+      {
+        "texto": "Rollheiser and Mancuso in City Bell: the photo that made fans dream of the playmaker's return."
+      },
+      {
+        "texto": "How the window is shaping up: renewals, returns and names on the list."
       },
       {
         "texto": "The six positions the Pincha want to strengthen for 2027."
@@ -49,9 +67,6 @@
         "texto": "Position by position, where Estudiantes want reinforcements."
       },
       {
-        "texto": "Talks begin over a new deal for Alexis Castro."
-      },
-      {
         "texto": "CSKA Sofia decide to buy Facundo Rodríguez: first sale on the way."
       },
       {
@@ -61,22 +76,7 @@
         "texto": "Rulli and Foyth, the world champions the Pincha dream of bringing home."
       },
       {
-        "texto": "Iacovich establishes himself in goal and the club will look for another keeper."
-      },
-      {
         "texto": "The León and Leoncito Awards night at the UNO."
-      },
-      {
-        "texto": "How the Recopa against Boca and Central will be played, and where."
-      },
-      {
-        "texto": "Verón explains how Marcos Rojo came back and what he gave the squad."
-      },
-      {
-        "texto": "Verón hits out at Tapia for skipping the Pincha's trophy presentations: \"A lack of respect\"."
-      },
-      {
-        "texto": "Botti, Messina and Fernández Soler sign their first contract."
       }
     ]
   },

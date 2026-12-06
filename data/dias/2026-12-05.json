@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
+    "alt": {
+      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina gives instructions to a player at an Estudiantes training session.",
+      "pt": "Alexander Medina dá instruções a um jogador num treino do Estudiantes.",
+      "zh": "Alexander Medina在Estudiantes训练中向一名球员布置战术。",
+      "hi": "Estudiantes के अभ्यास में Alexander Medina एक खिलाड़ी को निर्देश देते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "palacios-compra",
@@ -144,17 +154,55 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
-    "alt": {
-      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina gives instructions to a player at an Estudiantes training session.",
-      "pt": "Alexander Medina dá instruções a um jogador num treino do Estudiantes.",
-      "zh": "Alexander Medina在Estudiantes训练中向一名球员布置战术。",
-      "hi": "Estudiantes के अभ्यास में Alexander Medina एक खिलाड़ी को निर्देश देते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-05T18:11:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/leoncitas-campeonas/",
+      "texto": {
+        "es": "Fútbol femenino: la Sub 12 salió campeona del Clausura por penales ante Argentinos.",
+        "en": "Women's football: the U12s won the Clausura on penalties against Argentinos.",
+        "pt": "Futebol feminino: o Sub-12 foi campeão do Clausura nos pênaltis contra o Argentinos.",
+        "zh": "女足：U12队点球击败Argentinos，夺得Clausura冠军。",
+        "hi": "महिला फ़ुटबॉल: अंडर-12 टीम ने पेनल्टी पर Argentinos को हराकर Clausura जीता।"
+      }
+    },
+    {
+      "hora": "2026-12-05T14:55:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/los-futbolistas-que-vuelven-estudiantes-quienes-podrian-quedarse-n138592",
+      "texto": {
+        "es": "Los que vuelven de préstamo: ¿quiénes pueden quedarse?",
+        "en": "Players back from loan: who could stay?",
+        "pt": "Os que voltam de empréstimo: quem pode ficar?",
+        "zh": "租借回归球员：谁可能留下？",
+        "hi": "लोन से लौटे खिलाड़ी: कौन रुक सकता है?"
+      }
+    },
+    {
+      "hora": "2026-12-05T14:09:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWnBVd3hCVlJPZWhlYlk4Q19keFo5YkdCRzNrbjBGTW01OWtOd1hDWWNYLUdlTnJRdW53dmlUTDU4Sk43VmlnMkIxMmpINThuWkdMZThhbXJ1cUs0QTVwWGlfNjlJejNXakRJQnA1V0FNdVplVVU3aDdaNWxQS2NvdDVibGlZc1dFeGJ2LWVrNXRaeUZQS25jYU9LbWFRZnU5TmdZYkl1Q1JEOHdZcDJSU3FmTU1zM2lfVl9rRHNadDJhWUhTWXBHdjdaVlpsUTI1Tm5Ia2FjbUpncVpyYk1iSE14djBXUmhtMnhvVFBJUElkZzVf?oc=5",
+      "texto": {
+        "es": "Rollheiser y Mancuso en City Bell: la foto que hizo soñar con la vuelta del enganche.",
+        "en": "Rollheiser and Mancuso in City Bell: the photo that made fans dream of the playmaker's return.",
+        "pt": "Rollheiser e Mancuso em City Bell: a foto que fez sonhar com a volta do meia.",
+        "zh": "Rollheiser与Mancuso现身City Bell：让球迷憧憬组织核心回归的合影。",
+        "hi": "City Bell में Rollheiser और Mancuso: वह तस्वीर जिसने प्लेमेकर की वापसी का सपना जगाया।"
+      }
+    },
+    {
+      "hora": "2026-12-05T09:08:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-empieza-a-diagramar-el-mercado-de-pases-renovaciones-posibles-regresos-y-nombres-en-carpeta/",
+      "texto": {
+        "es": "Cómo se arma el mercado: renovaciones, regresos y nombres en carpeta.",
+        "en": "How the window is shaping up: renewals, returns and names on the list.",
+        "pt": "Como se monta o mercado: renovações, retornos e nomes na mira.",
+        "zh": "转会窗口布局：续约、回归与考察名单。",
+        "hi": "ट्रांसफ़र विंडो की तैयारी: रिन्यूअल, वापसी और नज़र में नाम।"
+      }
+    },
     {
       "hora": "2026-12-05T02:11:00-03:00",
       "fuente": "El Día",

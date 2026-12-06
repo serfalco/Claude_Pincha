@@ -1,0 +1,196 @@
+{
+  "fecha": "2026-12-06",
+  "titular": {
+    "es": "Vuelven siete y el Pincha acelera con Castro",
+    "en": "Seven return and the Pincha speed up on Castro",
+    "pt": "Sete voltam e o Pincha acelera com Castro",
+    "zh": "七人回归，Pincha加速与Castro续约",
+    "hi": "सात खिलाड़ी लौटे, Pincha ने Castro पर तेज़ी दिखाई"
+  },
+  "resumen": {
+    "es": "Siete futbolistas vuelven de préstamo y Medina los evaluará en la pretemporada, que arranca el 28 de diciembre en City Bell. Además, el club acelera la renovación de Alexis Castro y una foto de Rollheiser con Mancuso ilusionó a los hinchas.",
+    "en": "Seven players are returning from loan and Medina will assess them in pre-season, which starts on 28 December in City Bell. The club are also speeding up Alexis Castro's renewal, and a photo of Rollheiser with Mancuso got the fans dreaming.",
+    "pt": "Sete jogadores voltam de empréstimo e Medina vai avaliá-los na pré-temporada, que começa em 28 de dezembro em City Bell. Além disso, o clube acelera a renovação de Alexis Castro, e uma foto de Rollheiser com Mancuso animou os torcedores.",
+    "zh": "七名球员租借期满回归，Medina将在12月28日于City Bell开始的季前备战中考察他们。此外，俱乐部正加速与Alexis Castro续约，Rollheiser与Mancuso的一张合影也让球迷浮想联翩。",
+    "hi": "सात खिलाड़ी लोन से लौट रहे हैं और Medina उन्हें प्री-सीज़न में परखेंगे, जो 28 दिसंबर को City Bell में शुरू होगा। साथ ही क्लब Alexis Castro के कॉन्ट्रैक्ट रिन्यूअल में तेज़ी ला रहा है, और Mancuso के साथ Rollheiser की एक तस्वीर ने फ़ैन्स की उम्मीदें जगा दीं।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "vuelven-prestamo",
+      "titulo": {
+        "es": "Vuelven siete de préstamo",
+        "en": "Seven return from loan",
+        "pt": "Sete voltam de empréstimo",
+        "zh": "七人租借期满回归",
+        "hi": "लोन से सात खिलाड़ी लौटे"
+      },
+      "texto": {
+        "es": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) y Dall'Aglio (Cerrito) terminan sus cesiones. Medina los evaluará en la pretemporada, que arranca el 28 de diciembre en City Bell.",
+        "en": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) and Dall'Aglio (Cerrito) are ending their loans. Medina will assess them in pre-season, which starts on 28 December in City Bell.",
+        "pt": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) e Dall'Aglio (Cerrito) encerram seus empréstimos. Medina vai avaliá-los na pré-temporada, que começa em 28 de dezembro em City Bell.",
+        "zh": "Mansilla（Unión）、Palavecino（Aldosivi）、Naya（Central Córdoba）、Arfaras（San Martín de Tucumán）、Zozaya（Magallanes）、Guasone（Cerro）和Dall'Aglio（Cerrito）租期结束。Medina将在12月28日于City Bell开始的季前备战中考察他们。",
+        "hi": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) और Dall'Aglio (Cerrito) के लोन ख़त्म हो रहे हैं। Medina उन्हें प्री-सीज़न में परखेंगे, जो 28 दिसंबर को City Bell में शुरू होगा।"
+      }
+    },
+    {
+      "tema": "castro-renovacion",
+      "novedad": "El club acelera: busca extenderle el contrato por al menos dos temporadas",
+      "titulo": {
+        "es": "Castro: el club acelera la renovación",
+        "en": "Castro: the club speed up his renewal",
+        "pt": "Castro: clube acelera a renovação",
+        "zh": "Castro：俱乐部加速续约",
+        "hi": "Castro: क्लब ने रिन्यूअल में तेज़ी दिखाई"
+      },
+      "texto": {
+        "es": "Su contrato vence el 31 de diciembre y la idea es extenderlo por al menos dos temporadas más. No tiene ofertas de otros clubes y la semana que viene puede ser clave para la firma.",
+        "en": "His contract expires on 31 December and the plan is to extend it by at least two more seasons. He has no offers from other clubs and next week could be key for the signing.",
+        "pt": "O contrato vence em 31 de dezembro e a ideia é estendê-lo por pelo menos mais duas temporadas. Ele não tem propostas de outros clubes e a próxima semana pode ser decisiva para a assinatura.",
+        "zh": "他的合同12月31日到期，俱乐部希望至少再续两个赛季。目前他没有收到其他俱乐部的报价，下周可能是签约的关键。",
+        "hi": "उनका कॉन्ट्रैक्ट 31 दिसंबर को ख़त्म हो रहा है और योजना इसे कम से कम दो और सीज़न बढ़ाने की है। उनके पास दूसरे क्लबों का कोई ऑफ़र नहीं है और अगला हफ़्ता साइनिंग के लिए अहम हो सकता है।"
+      }
+    },
+    {
+      "tema": "rollheiser-regreso",
+      "titulo": {
+        "es": "Rollheiser en City Bell: ilusión, no negociación",
+        "en": "Rollheiser in City Bell: hope, not talks",
+        "pt": "Rollheiser em City Bell: esperança, não negociação",
+        "zh": "Rollheiser现身City Bell：只是憧憬，并无谈判",
+        "hi": "City Bell में Rollheiser: उम्मीद, बातचीत नहीं"
+      },
+      "texto": {
+        "es": "Una foto con Mancuso en una casa de City Bell entusiasmó a los hinchas, pero su entorno dice que por ahora no hay nada: tiene contrato con Santos hasta diciembre de 2028 y quiere otra chance en Europa. El préstamo de Mancuso, que es de Fortaleza, vence el 31 de diciembre.",
+        "en": "A photo with Mancuso at a house in City Bell excited the fans, but his camp say there is nothing for now: he is under contract with Santos until December 2028 and wants another shot in Europe. Mancuso's loan from Fortaleza ends on 31 December.",
+        "pt": "Uma foto com Mancuso em uma casa em City Bell empolgou os torcedores, mas o estafe dele diz que por enquanto não há nada: tem contrato com o Santos até dezembro de 2028 e quer outra chance na Europa. O empréstimo de Mancuso, que pertence ao Fortaleza, termina em 31 de dezembro.",
+        "zh": "他与Mancuso在City Bell一处住宅的合影让球迷兴奋，但其团队表示目前没有任何进展：他与Santos的合同到2028年12月，并希望重返欧洲。Mancuso属于Fortaleza，租借将于12月31日到期。",
+        "hi": "City Bell के एक घर में Mancuso के साथ उनकी तस्वीर ने फ़ैन्स को उत्साहित कर दिया, लेकिन उनके क़रीबी कहते हैं कि अभी कुछ नहीं है: Santos के साथ उनका कॉन्ट्रैक्ट दिसंबर 2028 तक है और वे यूरोप में एक और मौक़ा चाहते हैं। Fortaleza के खिलाड़ी Mancuso का लोन 31 दिसंबर को ख़त्म होगा।"
+      }
+    },
+    {
+      "tema": "palacios-compra",
+      "titulo": {
+        "es": "Arrancó la negociación por Palacios",
+        "en": "Talks begin to keep Palacios",
+        "pt": "Começou a negociação por Palacios",
+        "zh": "留住Palacios的谈判启动",
+        "hi": "Palacios को रोकने की बातचीत शुरू"
+      },
+      "texto": {
+        "es": "El club ya trabaja en el contrato de Tomás Palacios, que quiere seguir, y después irá por el pase al Inter: la opción de compra ronda los 6 millones de euros y el Pincha busca bajarla.",
+        "en": "The club are already working on Tomás Palacios's contract, and he wants to stay; next they will negotiate the transfer with Inter: the purchase option is around €6 million and the Pincha want to lower it.",
+        "pt": "O clube já trabalha no contrato de Tomás Palacios, que quer ficar, e depois vai negociar o passe com a Inter: a opção de compra gira em torno de 6 milhões de euros e o Pincha quer reduzi-la.",
+        "zh": "俱乐部已开始与Tomás Palacios商谈个人合同，球员本人希望留队；之后将与国际米兰商谈转会：买断条款约600万欧元，Pincha希望压低价格。",
+        "hi": "क्लब Tomás Palacios के अनुबंध पर काम कर रहा है, और वे रुकना चाहते हैं; इसके बाद Inter से ट्रांसफ़र पर बात होगी: ख़रीद विकल्प लगभग 60 लाख यूरो का है और Pincha इसे कम कराना चाहता है।"
+      }
+    },
+    {
+      "tema": "facundo-rodriguez-venta",
+      "titulo": {
+        "es": "Primera venta: el CSKA va por Facundo Rodríguez",
+        "en": "First sale: CSKA move for Facundo Rodríguez",
+        "pt": "Primeira venda: o CSKA vai comprar Facundo Rodríguez",
+        "zh": "首笔出售：索非亚中央陆军将买断Facundo Rodríguez",
+        "hi": "पहली बिक्री: CSKA Facundo Rodríguez को ख़रीदेगा"
+      },
+      "texto": {
+        "es": "El CSKA Sofía decidió ejecutar la opción de compra del central, que está cedido en Bulgaria desde principios de año; tiene tiempo hasta el 17 de diciembre. El Pincha lo había comprado a mediados de 2024 por cerca de 1,2 millones de dólares.",
+        "en": "CSKA Sofia have decided to trigger the purchase option on the centre-back, on loan in Bulgaria since the start of the year; they have until 17 December. The Pincha signed him in mid-2024 for around US$1.2 million.",
+        "pt": "O CSKA Sofia decidiu exercer a opção de compra do zagueiro, emprestado à Bulgária desde o começo do ano; o prazo vai até 17 de dezembro. O Pincha o havia contratado em meados de 2024 por cerca de US$ 1,2 milhão.",
+        "zh": "索非亚中央陆军决定行使这名中后卫的买断条款，他自年初起租借在保加利亚；期限为12月17日。Pincha于2024年年中以约120万美元引进他。",
+        "hi": "CSKA Sofia ने सेंटर-बैक का ख़रीद विकल्प इस्तेमाल करने का फ़ैसला किया है, जो साल की शुरुआत से बुल्गारिया में लोन पर हैं; समय-सीमा 17 दिसंबर है। Pincha ने उन्हें 2024 के मध्य में लगभग 12 लाख डॉलर में ख़रीदा था।"
+      }
+    },
+    {
+      "tema": "refuerzos-2027",
+      "titulo": {
+        "es": "Seis puestos para reforzar",
+        "en": "Six positions to strengthen",
+        "pt": "Seis posições para reforçar",
+        "zh": "六个位置需要补强",
+        "hi": "छह पोज़िशन मज़बूत करनी हैं"
+      },
+      "texto": {
+        "es": "Según Diario Hoy e Infocielo, el plan con Medina es sumar un arquero que compita con Iacovich, un central, dos volantes (uno central y uno creativo), un extremo y un 9 para alternar con Carrillo. La zaga depende de Palacios y de Núñez, que tiene propuestas del exterior.",
+        "en": "According to Diario Hoy and Infocielo, the plan with Medina is to add a goalkeeper to challenge Iacovich, a centre-back, two midfielders (one holding, one creative), a winger and a No. 9 to rotate with Carrillo. The back line depends on Palacios and on Núñez, who has offers from abroad.",
+        "pt": "Segundo Diario Hoy e Infocielo, o plano com Medina é contratar um goleiro para disputar com Iacovich, um zagueiro, dois meio-campistas (um volante e um criativo), um ponta e um centroavante para revezar com Carrillo. A zaga depende de Palacios e de Núñez, que tem propostas do exterior.",
+        "zh": "据Diario Hoy和Infocielo报道，与Medina商定的计划是引进一名与Iacovich竞争的门将、一名中后卫、两名中场（一名后腰、一名组织型）、一名边锋和一名与Carrillo轮换的中锋。后防线取决于Palacios和收到海外报价的Núñez。",
+        "hi": "Diario Hoy और Infocielo के मुताबिक़, Medina के साथ योजना है: Iacovich से मुक़ाबले के लिए एक गोलकीपर, एक सेंटर-बैक, दो मिडफ़ील्डर (एक होल्डिंग, एक क्रिएटिव), एक विंगर और Carrillo के साथ रोटेशन के लिए एक नंबर 9। डिफ़ेंस Palacios और Núñez पर निर्भर है, जिनके पास विदेश से प्रस्ताव हैं।"
+      }
+    },
+    {
+      "tema": "gallardo-san-lorenzo",
+      "titulo": {
+        "es": "Ofrecen a Gallardo, el capitán de la Sub 20",
+        "en": "Gallardo, the U20 captain, offered to the club",
+        "pt": "Gallardo, capitão do Sub-20, é oferecido",
+        "zh": "U20国家队队长Gallardo被推荐给俱乐部",
+        "hi": "U20 कप्तान Gallardo की पेशकश"
+      },
+      "texto": {
+        "es": "Cristian Gallardo, volante central de 19 años, queda libre de San Lorenzo a fin de año y su representante lo acercó al Pincha. En el club lo analizan: llegaría sin pagar transferencia.",
+        "en": "Cristian Gallardo, a 19-year-old holding midfielder, will be a free agent from San Lorenzo at the end of the year and his agent has offered him to the Pincha. The club are assessing it: he would arrive without a transfer fee.",
+        "pt": "Cristian Gallardo, volante de 19 anos, fica livre do San Lorenzo no fim do ano e seu empresário o ofereceu ao Pincha. O clube analisa: ele chegaria sem custo de transferência.",
+        "zh": "19岁的后腰Cristian Gallardo年底将以自由身离开San Lorenzo，其经纪人已向Pincha推荐。俱乐部正在评估：他将无需转会费加盟。",
+        "hi": "19 साल के होल्डिंग मिडफ़ील्डर Cristian Gallardo साल के अंत में San Lorenzo से फ़्री एजेंट होंगे और उनके एजेंट ने उन्हें Pincha को ऑफ़र किया है। क्लब विचार कर रहा है: वे बिना ट्रांसफ़र फ़ीस के आएँगे।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
+    "alt": {
+      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
+      "en": "Two Estudiantes players compete for the ball at a training session in City Bell.",
+      "pt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell.",
+      "zh": "两名Estudiantes球员在City Bell的训练中争抢皮球。",
+      "hi": "City Bell में ट्रेनिंग के दौरान Estudiantes के दो खिलाड़ी गेंद के लिए भिड़ते हुए।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-06T01:09:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/y-volver-volver-los-siete-futbolistas-que-regresan-a-estudiantes-deportes_1796530163",
+      "texto": {
+        "es": "Los siete futbolistas que vuelven al Pincha tras sus préstamos.",
+        "en": "The seven players returning to the Pincha after their loans.",
+        "pt": "Os sete jogadores que voltam ao Pincha após os empréstimos.",
+        "zh": "租借期满后回归Pincha的七名球员。",
+        "hi": "लोन के बाद Pincha में लौट रहे सात खिलाड़ी।"
+      }
+    },
+    {
+      "hora": "2026-12-06T01:08:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/el-pincha-acelera-por-la-renovacion-de-alexis-castro-deportes_1796530103",
+      "texto": {
+        "es": "El Pincha acelera por la renovación de Alexis Castro.",
+        "en": "The Pincha speed up Alexis Castro's renewal.",
+        "pt": "O Pincha acelera a renovação de Alexis Castro.",
+        "zh": "Pincha加速与Alexis Castro续约。",
+        "hi": "Pincha ने Alexis Castro के रिन्यूअल में तेज़ी दिखाई।"
+      }
+    },
+    {
+      "hora": "2026-12-06T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/la-foto-de-rollheiser-y-mancuso-que-encendio-la-ilusion-de-estudiantes-291001",
+      "texto": {
+        "es": "La foto de Rollheiser y Mancuso que ilusionó a los hinchas.",
+        "en": "The Rollheiser and Mancuso photo that got the fans dreaming.",
+        "pt": "A foto de Rollheiser e Mancuso que animou os torcedores.",
+        "zh": "让球迷浮想联翩的Rollheiser与Mancuso合影。",
+        "hi": "Rollheiser और Mancuso की वह तस्वीर जिसने फ़ैन्स को उम्मीद दी।"
+      }
+    }
+  ]
+}

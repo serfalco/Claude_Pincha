@@ -1865,9 +1865,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/Copia-de-IMG-0557-1024x768.jpg",
       "alt": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.6,
         0.4
@@ -1966,8 +1964,14 @@
       "tomada": null,
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/IMG_8891-1024x640.jpg",
-      "alt": "",
-      "usos": []
+      "alt": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
+      "usos": [
+        "hoy"
+      ],
+      "foco": [
+        0.45,
+        0.6
+      ]
     },
     {
       "id": "2026-10-05_a-dar-vuelta-la-pagina-9_1",
