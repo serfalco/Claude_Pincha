@@ -1,11 +1,23 @@
 {
   "hoy": {
-    "titular": "Sete voltam e o Pincha acelera com Castro",
+    "titular": "O Pincha de olho no Equador pelo Mundial de Clubes 2029",
     "foto": {
       "alt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell."
     },
-    "resumen": "Sete jogadores voltam de empréstimo e Medina vai avaliá-los na pré-temporada, que começa em 28 de dezembro em City Bell. Além disso, o clube acelera a renovação de Alexis Castro, e uma foto de Rollheiser com Mancuso animou os torcedores.",
+    "resumen": "O Estudiantes lidera por um ponto a LDU na briga por uma vaga no Mundial de Clubes 2029, e em 13 de dezembro se define se os equatorianos jogam a Libertadores 2027. Além disso, Alario se reúne com o clube para falar do seu futuro e vem aí um ano eleitoral no Pincha.",
     "siete": [
+      {
+        "titulo": "Mundial 2029: o Pincha de olho no Equador",
+        "texto": "No ranking da Conmebol, o Estudiantes tem 62 pontos e a LDU, 61. No domingo, dia 13, é disputada a última rodada no Equador: se o Aucas vencer, a LDU fica fora da Libertadores 2027 e não pode somar; se a LDU entrar, pode alcançar o Pincha, que não joga a Copa no ano que vem."
+      },
+      {
+        "titulo": "Alario quer jogar mais: reunião com o clube",
+        "texto": "Ficou atrás de Carrillo e Gaich e, nos próximos dias, seus representantes vão se reunir com o departamento de futebol. Tem contrato até dezembro de 2027 e, por enquanto, não há decisão sobre sua saída."
+      },
+      {
+        "titulo": "Vem aí um ano eleitoral no Pincha",
+        "texto": "O mandato de Verón termina em março. Segundo o Diario Hoy, seu entorno avalia adiar a Assembleia por alguns meses (hoje ele cumpre uma suspensão da AFA), e os nomes de Caiella e Alayes aparecem; Gata Fernández já tinha dito que sonha em ser presidente."
+      },
       {
         "titulo": "Sete voltam de empréstimo",
         "texto": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) e Dall'Aglio (Cerrito) encerram seus empréstimos. Medina vai avaliá-los na pré-temporada, que começa em 28 de dezembro em City Bell."
@@ -15,27 +27,33 @@
         "texto": "O contrato vence em 31 de dezembro e a ideia é estendê-lo por pelo menos mais duas temporadas. Ele não tem propostas de outros clubes e a próxima semana pode ser decisiva para a assinatura."
       },
       {
-        "titulo": "Rollheiser em City Bell: esperança, não negociação",
-        "texto": "Uma foto com Mancuso em uma casa em City Bell empolgou os torcedores, mas o estafe dele diz que por enquanto não há nada: tem contrato com o Santos até dezembro de 2028 e quer outra chance na Europa. O empréstimo de Mancuso, que pertence ao Fortaleza, termina em 31 de dezembro."
+        "titulo": "Matías Fernández, mais perto do México que do Pincha",
+        "texto": "O atacante do Independiente Rivadavia, formado no Estudiantes, queria voltar, mas o clube não avançou. O Atlas negocia sua transferência e só faltam detalhes."
       },
       {
         "titulo": "Começou a negociação por Palacios",
         "texto": "O clube já trabalha no contrato de Tomás Palacios, que quer ficar, e depois vai negociar o passe com a Inter: a opção de compra gira em torno de 6 milhões de euros e o Pincha quer reduzi-la."
-      },
-      {
-        "titulo": "Primeira venda: o CSKA vai comprar Facundo Rodríguez",
-        "texto": "O CSKA Sofia decidiu exercer a opção de compra do zagueiro, emprestado à Bulgária desde o começo do ano; o prazo vai até 17 de dezembro. O Pincha o havia contratado em meados de 2024 por cerca de US$ 1,2 milhão."
-      },
-      {
-        "titulo": "Seis posições para reforçar",
-        "texto": "Segundo Diario Hoy e Infocielo, o plano com Medina é contratar um goleiro para disputar com Iacovich, um zagueiro, dois meio-campistas (um volante e um criativo), um ponta e um centroavante para revezar com Carrillo. A zaga depende de Palacios e de Núñez, que tem propostas do exterior."
-      },
-      {
-        "titulo": "Gallardo, capitão do Sub-20, é oferecido",
-        "texto": "Cristian Gallardo, volante de 19 anos, fica livre do San Lorenzo no fim do ano e seu empresário o ofereceu ao Pincha. O clube analisa: ele chegaria sem custo de transferência."
       }
     ],
     "linea": [
+      {
+        "texto": "O mandato de Verón termina em março: a articulação política rumo às eleições do Pincha."
+      },
+      {
+        "texto": "Alario quer mais minutos e o clube avalia sua permanência para 2027."
+      },
+      {
+        "texto": "Matías Fernández queria voltar, mas está perto do Atlas, do México."
+      },
+      {
+        "texto": "A definição no Equador que o Pincha acompanha de olho no Mundial de Clubes 2029."
+      },
+      {
+        "texto": "Base: fim de ano com aproveitamento perfeito contra o Independiente Rivadavia."
+      },
+      {
+        "texto": "Rodrigo Auzmendi no radar do Pincha."
+      },
       {
         "texto": "Os sete jogadores que voltam ao Pincha após os empréstimos."
       },
@@ -59,24 +77,6 @@
       },
       {
         "texto": "As seis posições que o Pincha quer reforçar para 2027."
-      },
-      {
-        "texto": "Cristian Gallardo, que fica livre do San Lorenzo, foi oferecido ao Pincha."
-      },
-      {
-        "texto": "Posição por posição, onde o Estudiantes quer reforços."
-      },
-      {
-        "texto": "O CSKA Sofia decidiu comprar Facundo Rodríguez: primeira venda a caminho."
-      },
-      {
-        "texto": "Os detalhes da negociação para comprar Tomás Palacios."
-      },
-      {
-        "texto": "Rulli e Foyth, os campeões do mundo que o Pincha sonha em repatriar."
-      },
-      {
-        "texto": "Noite dos Prêmios León e Leoncito no UNO."
       }
     ]
   },

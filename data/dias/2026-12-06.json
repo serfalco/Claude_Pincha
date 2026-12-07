@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
+    "alt": {
+      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
+      "en": "Two Estudiantes players compete for the ball at a training session in City Bell.",
+      "pt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell.",
+      "zh": "两名Estudiantes球员在City Bell的训练中争抢皮球。",
+      "hi": "City Bell में ट्रेनिंग के दौरान Estudiantes के दो खिलाड़ी गेंद के लिए भिड़ते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "vuelven-prestamo",
@@ -145,17 +155,67 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
-    "alt": {
-      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
-      "en": "Two Estudiantes players compete for the ball at a training session in City Bell.",
-      "pt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell.",
-      "zh": "两名Estudiantes球员在City Bell的训练中争抢皮球。",
-      "hi": "City Bell में ट्रेनिंग के दौरान Estudiantes के दो खिलाड़ी गेंद के लिए भिड़ते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-06T18:10:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/lucas-alario-busca-sumar-minutos-y-estudiantes-evalua-su-continuidad-de-cara-a-2027-deportes_1796591410",
+      "texto": {
+        "es": "Alario busca más minutos y el club evalúa su continuidad para 2027.",
+        "en": "Alario wants more minutes and the club are assessing his future for 2027.",
+        "pt": "Alario quer mais minutos e o clube avalia sua permanência para 2027.",
+        "zh": "Alario 希望更多出场时间，俱乐部评估其 2027 年去留。",
+        "hi": "Alario ज़्यादा मिनट चाहते हैं और क्लब 2027 के लिए उनके भविष्य का आकलन कर रहा है।"
+      }
+    },
+    {
+      "hora": "2026-12-06T16:10:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/pese-al-deseo-volver-estudiantes-matias-fernandez-esta-cerca-continuar-su-carrera-mexico-n138625",
+      "texto": {
+        "es": "Matías Fernández quería volver, pero está cerca de Atlas de México.",
+        "en": "Matías Fernández wanted to return, but is close to joining Atlas in Mexico.",
+        "pt": "Matías Fernández queria voltar, mas está perto do Atlas, do México.",
+        "zh": "Matías Fernández 想回归，但已接近加盟墨西哥 Atlas。",
+        "hi": "Matías Fernández लौटना चाहते थे, लेकिन मेक्सिको के Atlas के क़रीब हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-06T12:55:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/la-definicion-en-ecuador-que-estudiantes-mirara-con-lupa-pensando-en-el-mundial-de-clubes",
+      "texto": {
+        "es": "La definición en Ecuador que el Pincha mira por el Mundial de Clubes 2029.",
+        "en": "The decider in Ecuador the Pincha are watching with the 2029 Club World Cup in mind.",
+        "pt": "A definição no Equador que o Pincha acompanha de olho no Mundial de Clubes 2029.",
+        "zh": "Pincha 为 2029 年世俱杯密切关注的厄瓜多尔联赛最后一轮。",
+        "hi": "इक्वाडोर का वह फ़ैसला जिस पर 2029 क्लब वर्ल्ड कप के लिए Pincha की नज़र है।"
+      }
+    },
+    {
+      "hora": "2026-12-06T11:56:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/cerro-a-lo-grande/",
+      "texto": {
+        "es": "Juveniles: cierre del año con puntaje perfecto ante Independiente Rivadavia.",
+        "en": "Youth sides: a perfect end to the year against Independiente Rivadavia.",
+        "pt": "Base: fim de ano com aproveitamento perfeito contra o Independiente Rivadavia.",
+        "zh": "青年队：以全胜战绩战胜 Independiente Rivadavia，完美收官。",
+        "hi": "युवा टीमें: Independiente Rivadavia के ख़िलाफ़ परफ़ेक्ट स्कोर के साथ साल का अंत।"
+      }
+    },
+    {
+      "hora": "2026-12-06T11:34:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/duelo-inedito-de-hermanos-en-un-clasico-estudiantes-tiene-en-radar-a-rodrigo-auzmendi",
+      "texto": {
+        "es": "Rodrigo Auzmendi, en el radar del Pincha.",
+        "en": "Rodrigo Auzmendi on the Pincha's radar.",
+        "pt": "Rodrigo Auzmendi no radar do Pincha.",
+        "zh": "Rodrigo Auzmendi 进入 Pincha 的考察名单。",
+        "hi": "Rodrigo Auzmendi, Pincha के रडार पर।"
+      }
+    },
     {
       "hora": "2026-12-06T01:09:00-03:00",
       "fuente": "El Día",

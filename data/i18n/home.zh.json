@@ -1,11 +1,23 @@
 {
   "hoy": {
-    "titular": "七人回归，Pincha加速与Castro续约",
+    "titular": "Pincha 关注厄瓜多尔：事关 2029 年世俱杯",
     "foto": {
       "alt": "两名Estudiantes球员在City Bell的训练中争抢皮球。"
     },
-    "resumen": "七名球员租借期满回归，Medina将在12月28日于City Bell开始的季前备战中考察他们。此外，俱乐部正加速与Alexis Castro续约，Rollheiser与Mancuso的一张合影也让球迷浮想联翩。",
+    "resumen": "在争夺 2029 年世俱杯席位的竞争中，Estudiantes 以一分优势领先 Liga de Quito；12 月 13 日将决定这支厄瓜多尔球队能否参加 2027 年 Copa Libertadores。此外，Alario 将与俱乐部会面讨论未来，Pincha 也将迎来选举年。",
     "siete": [
+      {
+        "titulo": "2029 世俱杯：Pincha 关注厄瓜多尔",
+        "texto": "在南美足联排名中，Estudiantes 积 62 分，Liga de Quito 积 61 分。厄瓜多尔联赛最后一轮于 13 日（周日）进行：若 Aucas 获胜，Liga 将无缘 2027 年 Copa Libertadores，无法继续积分；若 Liga 晋级，则可能追上明年不参加该赛事的 Pincha。"
+      },
+      {
+        "titulo": "Alario 希望获得更多出场时间：将与俱乐部会面",
+        "texto": "他排在 Carrillo 和 Gaich 之后，未来几天其经纪团队将与足球部门会面。他的合同到 2027 年 12 月，目前尚未就其去留作出决定。"
+      },
+      {
+        "titulo": "Pincha 将迎来选举年",
+        "texto": "Verón 的任期将于 3 月结束。据 Diario Hoy 报道，其身边人士正考虑将会员大会推迟数月（他目前仍在执行 AFA 的禁令），Caiella 和 Alayes 被视为人选；Gata Fernández 此前已表示梦想成为主席。"
+      },
       {
         "titulo": "七人租借期满回归",
         "texto": "Mansilla（Unión）、Palavecino（Aldosivi）、Naya（Central Córdoba）、Arfaras（San Martín de Tucumán）、Zozaya（Magallanes）、Guasone（Cerro）和Dall'Aglio（Cerrito）租期结束。Medina将在12月28日于City Bell开始的季前备战中考察他们。"
@@ -15,27 +27,33 @@
         "texto": "他的合同12月31日到期，俱乐部希望至少再续两个赛季。目前他没有收到其他俱乐部的报价，下周可能是签约的关键。"
       },
       {
-        "titulo": "Rollheiser现身City Bell：只是憧憬，并无谈判",
-        "texto": "他与Mancuso在City Bell一处住宅的合影让球迷兴奋，但其团队表示目前没有任何进展：他与Santos的合同到2028年12月，并希望重返欧洲。Mancuso属于Fortaleza，租借将于12月31日到期。"
+        "titulo": "Matías Fernández 离墨西哥比离 Pincha 更近",
+        "texto": "这名出自 Estudiantes 青训的 Independiente Rivadavia 前锋希望回归，但俱乐部没有推进。Atlas 正在谈判转会，只剩细节待定。"
       },
       {
         "titulo": "留住Palacios的谈判启动",
         "texto": "俱乐部已开始与Tomás Palacios商谈个人合同，球员本人希望留队；之后将与国际米兰商谈转会：买断条款约600万欧元，Pincha希望压低价格。"
-      },
-      {
-        "titulo": "首笔出售：索非亚中央陆军将买断Facundo Rodríguez",
-        "texto": "索非亚中央陆军决定行使这名中后卫的买断条款，他自年初起租借在保加利亚；期限为12月17日。Pincha于2024年年中以约120万美元引进他。"
-      },
-      {
-        "titulo": "六个位置需要补强",
-        "texto": "据Diario Hoy和Infocielo报道，与Medina商定的计划是引进一名与Iacovich竞争的门将、一名中后卫、两名中场（一名后腰、一名组织型）、一名边锋和一名与Carrillo轮换的中锋。后防线取决于Palacios和收到海外报价的Núñez。"
-      },
-      {
-        "titulo": "U20国家队队长Gallardo被推荐给俱乐部",
-        "texto": "19岁的后腰Cristian Gallardo年底将以自由身离开San Lorenzo，其经纪人已向Pincha推荐。俱乐部正在评估：他将无需转会费加盟。"
       }
     ],
     "linea": [
+      {
+        "texto": "Verón 的任期 3 月结束：Pincha 选举前的政治博弈。"
+      },
+      {
+        "texto": "Alario 希望更多出场时间，俱乐部评估其 2027 年去留。"
+      },
+      {
+        "texto": "Matías Fernández 想回归，但已接近加盟墨西哥 Atlas。"
+      },
+      {
+        "texto": "Pincha 为 2029 年世俱杯密切关注的厄瓜多尔联赛最后一轮。"
+      },
+      {
+        "texto": "青年队：以全胜战绩战胜 Independiente Rivadavia，完美收官。"
+      },
+      {
+        "texto": "Rodrigo Auzmendi 进入 Pincha 的考察名单。"
+      },
       {
         "texto": "租借期满后回归Pincha的七名球员。"
       },
@@ -59,24 +77,6 @@
       },
       {
         "texto": "Pincha为2027赛季计划补强的六个位置。"
-      },
-      {
-        "texto": "即将以自由身离开San Lorenzo的Cristian Gallardo被推荐给Pincha。"
-      },
-      {
-        "texto": "逐一解析：Estudiantes希望补强的位置。"
-      },
-      {
-        "texto": "索非亚中央陆军决定买断Facundo Rodríguez：首笔出售在即。"
-      },
-      {
-        "texto": "收购Tomás Palacios谈判的细节。"
-      },
-      {
-        "texto": "Rulli和Foyth：Pincha梦想召回的两位世界冠军。"
-      },
-      {
-        "texto": "León与Leoncito颁奖之夜在el UNO举行。"
       }
     ]
   },
