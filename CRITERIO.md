@@ -5,9 +5,9 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 
 ## Qué entra
 
-- Solo fútbol de Estudiantes: el plantel profesional, el DT, partidos, mercado de pases, lesiones, calendario, rivales. (código)
+- Fútbol de Estudiantes: el plantel profesional, el DT, partidos, mercado de pases, lesiones, calendario, rivales.
+- Info institucional y de socios: sí (entradas, ventanas, socios, asamblea, elecciones, obras).
 - Nada de otros deportes (básquet, vóley, hockey, etc.) ni inferiores, Reserva o femenino. (código)
-- Nada institucional: socios, cuota, ranking, ventanas de socios, entradas, asamblea, elecciones, balance, comisión directiva. (código)
 
 ## Cómo se escribe
 

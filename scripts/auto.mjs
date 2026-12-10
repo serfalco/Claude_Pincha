@@ -103,10 +103,9 @@ if (u && /FULL_TIME|FINAL/.test(u.estado ?? '')) {
 // ---------- 2. Notipinchas (hoy.linea) ----------
 const medio = (n) => (n.tipo === 'club' ? 'Club' : n.fuente.replace(/^Diario Hoy.*/i, 'Diario Hoy').replace(/^Diario El D[ií]a.*/i, 'El Día'));
 const viejaPorUrl = new Map((home.hoy.linea ?? []).map((n, i) => [n.url, { n, i }]));
-// Criterio del dueño (CRITERIO.md): solo fútbol de Estudiantes; nada de otros deportes ni institucional.
-const INSTITUCIONAL = /\bsocios?\b|\bcuotas?\b|\branking\b|ventanas?|\bentradas?\b|plateas?|\babonos?\b|asamblea|elecciones|\bbalance\b|comisi[oó]n directiva|estatuto|\bfilial(es)?\b|sumate/i;
-const fueraDeCriterio = (t) => OTRO_DEPORTE.test(t) || INSTITUCIONAL.test(t);
-const notas = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !n.socios && !fueraDeCriterio(n.titulo));
+// Criterio del dueño (CRITERIO.md): fútbol de Estudiantes e info institucional/socios; nada de otros deportes.
+const fueraDeCriterio = (t) => OTRO_DEPORTE.test(t);
+const notas = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n.titulo));
 const linea = [];
 const porMedio = {};
 for (const n of notas) {
@@ -139,7 +138,7 @@ const elegirSiete = (cands) => {
     if (c.vence && !Number.isNaN(Date.parse(c.vence))) n.vence = c.vence;
     if (c.novedad?.trim()) n.novedad = c.novedad.trim();
     if (vistos.has(n.tema)) { fuera(n, 'tema repetido'); continue; }
-    if (fueraDeCriterio(`${n.titulo} ${n.texto}`)) { fuera(n, 'fuera del criterio (otro deporte o institucional)'); continue; }
+    if (fueraDeCriterio(`${n.titulo} ${n.texto}`)) { fuera(n, 'fuera del criterio (otro deporte o inferiores)'); continue; }
     if (n.novedad && novedadUsada(n)) delete n.novedad;
     const edad = edadDe(n);
     if (edad > MAX_DIAS_NOTICIA) { fuera(n, `lleva ${edad - 1} días (máx. ${MAX_DIAS_NOTICIA})`); continue; }
@@ -197,7 +196,7 @@ Reglas que no se negocian:
 - Si un dato está en duda o lo dice un solo medio, decilo así ("según El Día…").
 - Lo que tiene plazo (venta de entradas, ventana de socios, inscripción) lleva "vence" con fecha y hora ISO -03:00 en que deja de ser cierto. Una venta "hasta agotar" se da por agotada salvo que una nota diga que sigue.
 - No contradigas data/plantel.json (bajas): si alguien figura "afuera" no puede estar "en duda".
-- Otros deportes e inferiores (básquet, vóley, Reserva…): como mucho UNA y al final, solo si no hay nada del fútbol profesional; el título empieza con el deporte ("Básquet: …"). Nunca de titular.
+- Nada de otros deportes ni inferiores (básquet, vóley, Reserva…).
 - No agregues lugares, fechas, cifras ni nombres que no estén en las notas.
 - Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
 - No publiques cuotas ni precios de socio.
@@ -227,7 +226,7 @@ Sobre "siete":
 - Si una noticia de siete_de_ayer sigue siendo la misma historia, usá EXACTAMENTE el mismo "tema" (aunque cambies el título). Si dias_seguidos_si_sigue es 8 o más, no la incluyas.
 - "novedad" solo si hoy hay un hecho NUEVO confirmado en las notas sobre un tema de ayer (una frase: "Correa recibió el alta"). Si no, no lo pongas.
 - No uses ningún tema de temas_que_no_pueden_volver_hoy.
-- Solo fútbol profesional de Estudiantes (lesiones, mercado, declaraciones, calendario, rivales). Nada de otros deportes ni temas institucionales o de socios.
+- Priorizá: entradas/socios en curso, fútbol profesional de Estudiantes (lesiones, mercado, declaraciones, calendario, rivales) e info institucional del club. Nada de otros deportes ni inferiores.
 - No repitas lo que ya muestra el sitio aparte: fecha/hora del próximo partido y el último resultado.
 - "tema": minúsculas, sin tildes, palabras unidas por guiones (ej. "correa-lesion").`;
 
