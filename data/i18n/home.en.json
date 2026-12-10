@@ -1,74 +1,83 @@
 {
   "hoy": {
-    "titular": "Matías Pellegrini linked with a move back to the León",
-    "resumen": "After his contract with Vélez came to an end, the winger is back on the radar to bolster the squad. The club is going through a crucial 24 hours and remains confident of tying down the skipper's new deal over the coming days.",
+    "titular": "Total optimism over José Sosa's new deal",
+    "resumen": "El Pincha is facing a crucial 24 hours to tie down the skipper's contract extension. Meanwhile, the board is monitoring the FA's decision regarding the Recopa.",
     "siete": [
       {
-        "titulo": "Matías Pellegrini linked with a move back to the León",
-        "texto": "After his contract with Vélez came to an end, the winger is back on the radar to bolster the squad."
+        "titulo": "Matías Pellegrini linked with a potential return",
+        "texto": "After his contract with Vélez came to an end, the winger is back on the albirrojo radar to bolster the squad."
       },
       {
-        "titulo": "Full optimism regarding the Principito's future",
-        "texto": "The club is going through a crucial 24 hours and remains confident of tying down the skipper's new deal over the coming days."
+        "titulo": "Crucial hours over the Principito's contract extension",
+        "texto": "There is a strong sense of optimism within the club to secure the captain's continuity ahead of the new campaign."
       },
       {
-        "titulo": "Uncertainty over the Recopa in La Plata",
-        "texto": "The board are keeping a close eye on the AFA's decision following Boca's request for a postponement."
+        "titulo": "Uncertainty at El León over the Recopa postponement request",
+        "texto": "The board is keeping a close eye on the FA's verdict following the request submitted by Boca regarding the fixture."
       },
       {
-        "titulo": "Hard graft behind the scenes to keep key men",
-        "texto": "The board are moving quickly to retain their most important players ahead of the upcoming campaign."
+        "titulo": "Hard work behind the scenes to keep key men",
+        "texto": "The board is working around the clock to secure the futures of the team's most important players."
       },
       {
-        "titulo": "Foreign interest in Núñez",
-        "texto": "The centre-back is attracting admirers in Mexican football, and a potential exit would force them to look for a replacement."
+        "titulo": "Overseas enquiries for the centre-back",
+        "texto": "The defender is attracting interest from Mexican football, and his departure would force the club into the transfer market for a replacement."
       },
       {
-        "titulo": "Enzo Pérez a free agent but no phone calls yet",
-        "texto": "The midfielder is on the lookout for a club after leaving Maipú, although officials have clarified he is not currently a priority."
+        "titulo": "Enzo Pérez not seen as an immediate priority, club clarifies",
+        "texto": "The midfielder is looking for a new club after becoming a free agent, though the club ruled out a swoop as a current objective."
       },
-      {}
+      {
+        "titulo": "Tiago Palacios on the radar of a European heavyweight",
+        "texto": "One of the squad's most sought-after players is attracting interest from abroad ahead of the transfer window."
+      }
     ],
     "linea": [
       {
-        "texto": "Andújar's massive praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\""
+        "texto": "Andújar's glowing praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\""
       },
       {
-        "texto": "Pérez is a free agent but not on the Pincha's radar"
+        "texto": "Pérez is a free agent but not on El Pincha's radar"
       },
       {
-        "texto": "Pellegrini back on Estudiantes' radar following his botched return in 2024"
+        "texto": "Pellegrini back on Estudiantes' radar following his failed 2024 return"
       },
       {
-        "texto": "Gimnasia and Estudiantes on alert: Conmebol confirm the date for the Sudamericana draw"
+        "texto": "Gimnasia and Estudiantes on alert: Conmebol confirms the Copa Sudamericana draw date"
       },
       {
-        "texto": "Tiago Palacios on the radar of a Greek club"
+        "texto": "Tiago Palacios linked with a Greek outfit."
       },
       {
-        "texto": "He smashed it at Estudiantes, became a free agent in Brazil and could return to Argentine football"
-      },
-      {},
-      {
-        "texto": "Ramón Sosa, Estudiantes' nemesis, rescues Palmeiras once again: beats Mohamed's Toluca in the Desafío de las Américas to reach the Copa Intercontinental semi-finals"
+        "texto": "He starred for Estudiantes, became a free agent in Brazil and could return to Argentine football"
       },
       {
-        "texto": "Boca's request could alter Estudiantes' plans for the Recopa de Campeones"
+        "texto": "Uncertainty at El Pincha over the postponement of the Recopa de Campeones in La Plata"
       },
       {
-        "texto": "Matías Pellegrini, from the botched return due to Domínguez's veto to being linked once more with a move to reinforce Estudiantes"
-      },
-      {},
-      {
-        "texto": "Martín Palermo heaps praise on Guido Carrillo in a recent interview"
+        "texto": "Ramón Sosa, Estudiantes' nemesis, rescues Palmeiras again: beats Mohamed's Toluca in El Desafío de las Américas to reach the Copa Intercontinental semi-finals"
       },
       {
-        "texto": "Estudiantes and Atenas contest the APB title showdown at the estadio UNO"
+        "texto": "Boca's request could shake up Estudiantes' plans for the Recopa de Campeones"
       },
-      {}
+      {
+        "texto": "Matías Pellegrini, from Domínguez vetoing his return to being linked with Estudiantes once more"
+      },
+      {
+        "texto": "He plays for San Lorenzo and could move to Estudiantes or Palmeiras in 2027"
+      },
+      {
+        "texto": "Martín Palermo heaps praise on Guido Carrillo in a recent interview."
+      },
+      {
+        "texto": "Estudiantes and Atenas settle the APB title at the estadio UNO."
+      },
+      {
+        "texto": "Another smart bit of business: Estudiantes line up an unexpected USD windfall"
+      }
     ],
     "foto": {
-      "alt": "Estudiantes players celebrating with the Supercopa Argentina winners' trophy."
+      "alt": "Estudiantes players celebrate with the Supercopa Argentina silverware."
     }
   },
   "proximos": [],

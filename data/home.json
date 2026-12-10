@@ -1,48 +1,48 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-10T09:59:00-03:00",
+  "actualizado": "2026-12-10T10:09:00-03:00",
   "hoy": {
-    "titular": "Matías Pellegrini vuelve a sonar en el León",
+    "titular": "Optimismo total por la renovación de José Sosa",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar para reforzar al plantel. Desde el club transitan horas clave y confían en abrochar la extensión del vínculo del capitán en los próximos días.",
+    "resumen": "El Pincha transita horas clave para abrochar la continuidad del capitán. A su vez, la dirigencia sigue de cerca la definición de la AFA sobre la Recopa.",
     "siete": [
       {
         "tema": "pellegrini-radar",
-        "titulo": "Matías Pellegrini vuelve a sonar en el León",
-        "texto": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar para reforzar al plantel."
+        "titulo": "Matías Pellegrini vuelve a sonar como posible refuerzo",
+        "texto": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar albirrojo para reforzar el plantel."
       },
       {
         "tema": "sosa-renovacion",
-        "titulo": "Optimismo total por la continuidad del Principito",
-        "texto": "Desde el club transitan horas clave y confían en abrochar la extensión del vínculo del capitán en los próximos días."
+        "titulo": "Horas clave para la extensión del vínculo del Principito",
+        "texto": "Desde la institución hay mucho optimismo para abrochar la continuidad del capitán de cara a la próxima temporada."
       },
       {
         "tema": "recopa-postergacion",
-        "titulo": "Incertidumbre por la Recopa en La Plata",
-        "texto": "La dirigencia sigue de cerca la decisión de la AFA ante el pedido de postergación que elevó Boca."
+        "titulo": "Incertidumbre en el León por el pedido de postergación de la Recopa",
+        "texto": "La dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen."
       },
       {
         "tema": "retenciones-2027",
-        "titulo": "Trabajo a pleno en la continuidad de piezas clave",
-        "texto": "La dirigencia se mueve para retener a los futbolistas más importantes de cara a la próxima temporada."
+        "titulo": "Trabajo a pleno para retener a las piezas clave",
+        "texto": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo."
       },
       {
         "tema": "nunez-mexico",
-        "titulo": "Sondeos desde el exterior por Núñez",
-        "texto": "El marcador central despierta interés en el fútbol mexicano y su posible salida obligaría a buscar reemplazo."
+        "titulo": "Sondeos desde el exterior por el marcador central",
+        "texto": "El defensor despierta interés en el fútbol mexicano y su salida obligaría al club a buscar un reemplazante."
       },
       {
         "tema": "enzo-perez-libre",
-        "titulo": "Enzo Pérez queda libre pero sin llamados",
-        "texto": "El volante busca club tras dejar Maipú, aunque desde la institución aclararon que no asoma como prioridad."
+        "titulo": "Aclaran que Enzo Pérez no asoma como prioridad",
+        "texto": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual."
       },
       {
-        "tema": "tremendo-elogio-andujar-estudiantes",
-        "titulo": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un…",
-        "texto": "Lo cuenta Infocielo."
+        "tema": "tiago-palacios-radar",
+        "titulo": "Tiago Palacios aparece en el radar de un gigante europeo",
+        "texto": "Uno de los jugadores más buscados del plantel despierta interés en el exterior de cara al mercado de pases."
       }
     ],
     "linea": [

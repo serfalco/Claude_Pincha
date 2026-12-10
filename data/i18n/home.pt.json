@@ -1,43 +1,46 @@
 {
   "hoy": {
-    "titular": "Matías Pellegrini volta a ser cotado no León",
-    "resumen": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar para reforçar o elenco. O clube vive horas decisivas e confia em fechar a extensão do vínculo do capitão nos próximos dias.",
+    "titular": "Otimismo total pela renovação de José Sosa",
+    "resumen": "O Pincha vive horas cruciais para fechar a continuidade do capitão. Ao mesmo tempo, a diretoria acompanha de perto a definição da AFA sobre a Recopa.",
     "siete": [
       {
-        "titulo": "Matías Pellegrini volta a ser cotado no León",
-        "texto": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar para reforçar o elenco."
+        "titulo": "Matías Pellegrini volta a ser cotado como possível reforço",
+        "texto": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar alvirrubro para reforçar o elenco."
       },
       {
-        "titulo": "Otimismo total pela continuidade do Principito",
-        "texto": "O clube vive horas decisivas e confia em fechar a extensão do vínculo do capitão nos próximos dias."
+        "titulo": "Horas cruciais para a extensão do vínculo do Principito",
+        "texto": "Na instituição há muito otimismo para fechar a continuidade do capitão visando à próxima temporada."
       },
       {
-        "titulo": "Incerteza sobre a Recopa em La Plata",
-        "texto": "A diretoria acompanha de perto a decisão da AFA diante do pedido de adiamento feito pelo Boca."
+        "titulo": "Incerteza no León pelo pedido de adiamento da Recopa",
+        "texto": "A diretoria acompanha de perto a decisão que a AFA tomar diante da solicitação apresentada pelo Boca sobre o torneio."
       },
       {
-        "titulo": "Trabalho intenso na continuidade de peças-chave",
-        "texto": "A diretoria se movimenta para manter os jogadores mais importantes visando a próxima temporada."
+        "titulo": "Trabalho intenso para reter as peças-chave",
+        "texto": "A diretoria se movimenta nestes dias para garantir a continuidade dos futebolistas mais importantes da equipe."
       },
       {
-        "titulo": "Sondagens do exterior por Núñez",
-        "texto": "O zagueiro desperta interesse no futebol mexicano e sua possível saída obrigaria a buscar um substituto."
+        "titulo": "Sondagens do exterior pelo zagueiro",
+        "texto": "O defensor desperta interesse no futebol mexicano e sua saída obrigaria o clube a buscar um substituto."
       },
       {
-        "titulo": "Enzo Pérez fica livre, mas sem ligações",
-        "texto": "O volante busca clube após deixar o Maipú, embora a instituição tenha esclarecido que ele não surge como prioridade."
+        "titulo": "Esclarecem que Enzo Pérez não surge como prioridade",
+        "texto": "O meia busca clube após ficar livre, embora a instituição tenha descartado que sua chegada seja um objetivo atual."
       },
-      {}
+      {
+        "titulo": "Tiago Palacios aparece no radar de um gigante europeu",
+        "texto": "Um dos jogadores mais cobiçados do elenco desperta interesse no exterior de olho na janela de transferências."
+      }
     ],
     "linea": [
       {
-        "texto": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón em seu clube\""
+        "texto": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón no seu clube\""
       },
       {
         "texto": "Pérez fica livre, mas não é cotado no Pincha"
       },
       {
-        "texto": "Pellegrini volta ao radar do Estudiantes após o retorno falhado de 2024"
+        "texto": "Pellegrini volta ao radar do Estudiantes após o retorno frustrado de 2024"
       },
       {
         "texto": "Gimnasia e Estudiantes atentos: Conmebol confirmou a data do sorteio da Sul-Americana"
@@ -48,27 +51,33 @@
       {
         "texto": "Arrebentou no Estudiantes, ficou livre no Brasil e poderia voltar ao futebol argentino"
       },
-      {},
       {
-        "texto": "Ramón Sosa, o carrasco do Estudiantes, voltou a salvar o Palmeiras: venceu o Toluca de Mohamed no Desafío de las Américas e é semifinalista na Copa Intercontinental"
+        "texto": "Incerteza no Pincha pelo adiamento da Recopa de Campeones em La Plata"
+      },
+      {
+        "texto": "Ramón Sosa, o carrasco do Estudiantes, voltou a salvar o Palmeiras: venceu o Toluca de Mohamed no Desafio das Américas e é semifinalista na Copa Intercontinental"
       },
       {
         "texto": "O pedido do Boca que poderia mudar os planos do Estudiantes para a Recopa de Campeones"
       },
       {
-        "texto": "Matías Pellegrini, do retorno falhado pelo \"não\" de Domínguez a voltar a ser cotado para reforçar o Estudiantes"
-      },
-      {},
-      {
-        "texto": "Martín Palermo encheu de elogios Guido Carrillo em uma entrevista recente."
+        "texto": "Matías Pellegrini, da volta frustrada pelo \"não\" de Domínguez a voltar a ser cotado para reforçar o Estudiantes"
       },
       {
-        "texto": "Estudiantes e Atenas decidiram o título da APB no estádio el UNO."
+        "texto": "Joga no San Lorenzo e poderia ir para o Estudiantes ou para o Palmeiras em 2027"
       },
-      {}
+      {
+        "texto": "Martín Palermo encheu Guido Carrillo de elogios em uma entrevista recente."
+      },
+      {
+        "texto": "Estudiantes e Atenas decidiram o título da APB no estádio UNO."
+      },
+      {
+        "texto": "Outro bom negócio: Estudiantes aguarda uma entrada inesperada em dólares"
+      }
     ],
     "foto": {
-      "alt": "Os jogadores do Estudiantes festejam com o troféu de campeões da Supercopa Argentina."
+      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina."
     }
   },
   "proximos": [],
