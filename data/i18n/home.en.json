@@ -27,26 +27,14 @@
         "titulo": "Enzo Pérez a free agent but no phone calls yet",
         "texto": "The midfielder is on the lookout for a club after leaving Maipú, although officials have clarified he is not currently a priority."
       },
-      {
-        "titulo": "Basketball: Estudiantes crowned local basketball champions",
-        "texto": "El León defeated Atenas at the UNO to claim the APB Torneo Oficial title."
-      }
+      {}
     ],
     "linea": [
       {
         "texto": "Andújar's massive praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\""
       },
       {
-        "texto": "Estudiantes beat Atenas to be crowned champions of La Plata basketball"
-      },
-      {
         "texto": "Pérez is a free agent but not on the Pincha's radar"
-      },
-      {
-        "texto": "Estudiantes: crowned champions of La Plata basketball"
-      },
-      {
-        "texto": "Basketball: Estudiantes are the new APB champions"
       },
       {
         "texto": "Pellegrini back on Estudiantes' radar following his botched return in 2024"
@@ -60,6 +48,7 @@
       {
         "texto": "He smashed it at Estudiantes, became a free agent in Brazil and could return to Argentine football"
       },
+      {},
       {
         "texto": "Ramón Sosa, Estudiantes' nemesis, rescues Palmeiras once again: beats Mohamed's Toluca in the Desafío de las Américas to reach the Copa Intercontinental semi-finals"
       },
@@ -69,12 +58,14 @@
       {
         "texto": "Matías Pellegrini, from the botched return due to Domínguez's veto to being linked once more with a move to reinforce Estudiantes"
       },
+      {},
       {
         "texto": "Martín Palermo heaps praise on Guido Carrillo in a recent interview"
       },
       {
         "texto": "Estudiantes and Atenas contest the APB title showdown at the estadio UNO"
-      }
+      },
+      {}
     ],
     "foto": {
       "alt": "Estudiantes players celebrating with the Supercopa Argentina winners' trophy."

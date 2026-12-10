@@ -127,21 +127,20 @@
       }
     },
     {
-      "tema": "basquet-campeon",
-      "novedad": "Estudiantes venció a Atenas y se consagró campeón del básquet platense",
+      "tema": "tremendo-elogio-andujar-estudiantes",
       "titulo": {
-        "es": "Básquet: Estudiantes campeón del básquet local",
-        "en": "Basketball: Estudiantes crowned local basketball champions",
-        "pt": "Basquete: Estudiantes campeão do basquete local",
-        "zh": "篮球：Estudiantes夺得当地篮球联赛冠军",
-        "hi": "बास्केटबॉल: Estudiantes स्थानीय बास्केटबॉल का चैंपियन बना"
+        "es": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un…",
+        "en": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un…",
+        "pt": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un…",
+        "zh": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un…",
+        "hi": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un…"
       },
       "texto": {
-        "es": "El León venció a Atenas en el UNO y se quedó con el título del Torneo Oficial de la APB.",
-        "en": "El León defeated Atenas at the UNO to claim the APB Torneo Oficial title.",
-        "pt": "O León venceu o Atenas no el UNO e ficou com o título do Torneo Oficial de la APB.",
-        "zh": "León在el UNO击败了Atenas，赢得了Torneo Oficial de la APB的冠军。",
-        "hi": "León ने UNO में Atenas को हराया और Torneo Oficial de la APB का खिताब अपने नाम किया।"
+        "es": "Lo cuenta Infocielo.",
+        "en": "Lo cuenta Infocielo.",
+        "pt": "Lo cuenta Infocielo.",
+        "zh": "Lo cuenta Infocielo.",
+        "hi": "Lo cuenta Infocielo."
       }
     }
   ],

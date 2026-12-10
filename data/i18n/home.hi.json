@@ -27,26 +27,14 @@
         "titulo": "Enzo Pérez फ्री हो गए हैं लेकिन कोई कॉल नहीं आया है",
         "texto": "Maipú छोड़ने के बाद मिडफील्डर क्लब की तलाश कर रहे हैं, हालांकि संस्था की ओर से यह स्पष्ट किया गया है कि वह प्राथमिकता के रूप में नहीं उभर रहे हैं।"
       },
-      {
-        "titulo": "बास्केटबॉल: Estudiantes स्थानीय बास्केटबॉल का चैंपियन बना",
-        "texto": "León ने UNO में Atenas को हराया और Torneo Oficial de la APB का खिताब अपने नाम किया।"
-      }
+      {}
     ],
     "linea": [
       {
         "texto": "Andújar की तरफ से Estudiantes और उनके अध्यक्ष के लिए जबरदस्त तारीफ: \"हर कोई अपने क्लब में एक Verón रखना चाहेगा\""
       },
       {
-        "texto": "Estudiantes ने Atenas को हराया और La Plata बास्केटबॉल का चैंपियन बना"
-      },
-      {
         "texto": "Pérez फ्री हो गए हैं लेकिन Pincha में चर्चा में नहीं हैं"
-      },
-      {
-        "texto": "Estudiantes: La Plata बास्केटबॉल का चैंपियन बना"
-      },
-      {
-        "texto": "बास्केटबॉल: Estudiantes APB का नया चैंपियन है"
       },
       {
         "texto": "2024 की असफल वापसी के बाद Pellegrini एक बार फिर Estudiantes के रडार पर"
@@ -60,6 +48,7 @@
       {
         "texto": "Estudiantes में किया शानदार प्रदर्शन, ब्राज़ील में हुए फ्री और अर्जेंटीना फुटबॉल में वापसी कर सकते हैं"
       },
+      {},
       {
         "texto": "Ramón Sosa, Estudiantes के जल्लाद, ने एक बार फिर Palmeiras को बचाया: Desafío de las Américas में Mohamed के Toluca को हराया और Copa Intercontinental में सेमीफ़ाइनलिस्ट बने"
       },
@@ -69,12 +58,14 @@
       {
         "texto": "Domínguez के 'ना' कहने के कारण असफल वापसी से लेकर Estudiantes को मजबूत करने के लिए Matías Pellegrini की फिर से चर्चा"
       },
+      {},
       {
         "texto": "Martín Palermo ने हाल ही में दिए एक इंटरव्यू में Guido Carrillo की जमकर तारीफ की।"
       },
       {
         "texto": "Estudiantes और Atenas ने UNO स्टेडियम में APB खिताब का फैसला किया।"
-      }
+      },
+      {}
     ],
     "foto": {
       "alt": "Estudiantes के खिलाड़ी Supercopa Argentina के चैंपियंस ट्रॉफी के साथ जश्न मना रहे हैं।"

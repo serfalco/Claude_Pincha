@@ -27,26 +27,14 @@
         "titulo": "Enzo Pérez fica livre, mas sem ligações",
         "texto": "O volante busca clube após deixar o Maipú, embora a instituição tenha esclarecido que ele não surge como prioridade."
       },
-      {
-        "titulo": "Basquete: Estudiantes campeão do basquete local",
-        "texto": "O León venceu o Atenas no el UNO e ficou com o título do Torneo Oficial de la APB."
-      }
+      {}
     ],
     "linea": [
       {
         "texto": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón em seu clube\""
       },
       {
-        "texto": "Estudiantes venceu o Atenas e sagrou-se campeão do basquete platense"
-      },
-      {
         "texto": "Pérez fica livre, mas não é cotado no Pincha"
-      },
-      {
-        "texto": "Estudiantes: gritou campeão do basquete platense"
-      },
-      {
-        "texto": "Basquete: Estudiantes é o novo campeão da APB"
       },
       {
         "texto": "Pellegrini volta ao radar do Estudiantes após o retorno falhado de 2024"
@@ -60,6 +48,7 @@
       {
         "texto": "Arrebentou no Estudiantes, ficou livre no Brasil e poderia voltar ao futebol argentino"
       },
+      {},
       {
         "texto": "Ramón Sosa, o carrasco do Estudiantes, voltou a salvar o Palmeiras: venceu o Toluca de Mohamed no Desafío de las Américas e é semifinalista na Copa Intercontinental"
       },
@@ -69,12 +58,14 @@
       {
         "texto": "Matías Pellegrini, do retorno falhado pelo \"não\" de Domínguez a voltar a ser cotado para reforçar o Estudiantes"
       },
+      {},
       {
         "texto": "Martín Palermo encheu de elogios Guido Carrillo em uma entrevista recente."
       },
       {
         "texto": "Estudiantes e Atenas decidiram o título da APB no estádio el UNO."
-      }
+      },
+      {}
     ],
     "foto": {
       "alt": "Os jogadores do Estudiantes festejam com o troféu de campeões da Supercopa Argentina."

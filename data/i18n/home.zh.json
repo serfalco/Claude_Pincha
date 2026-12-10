@@ -27,26 +27,14 @@
         "titulo": "Enzo Pérez成为自由球员但无人问津",
         "texto": "这位中场在离开Maipú后正在寻找下家，不过俱乐部方面澄清他并不是引援首选。"
       },
-      {
-        "titulo": "篮球：Estudiantes夺得当地篮球联赛冠军",
-        "texto": "León在el UNO击败了Atenas，赢得了Torneo Oficial de la APB的冠军。"
-      }
+      {}
     ],
     "linea": [
       {
         "texto": "Andújar对Estudiantes及其主席的极高赞誉：“所有人都希望自己的俱乐部能有一个Verón”"
       },
       {
-        "texto": "Estudiantes击败Atenas，加冕La Plata篮球冠军"
-      },
-      {
         "texto": "Pérez恢复自由身，但在Pincha没有引起波澜"
-      },
-      {
-        "texto": "Estudiantes：高呼夺得La Plata篮球冠军"
-      },
-      {
-        "texto": "篮球：Estudiantes是APB的新科冠军"
       },
       {
         "texto": "在2024年回归未果后，Pellegrini重回Estudiantes视野"
@@ -60,6 +48,7 @@
       {
         "texto": "曾在Estudiantes大放异彩，在巴西成为自由身且可能重返阿根廷足坛"
       },
+      {},
       {
         "texto": "Ramón Sosa，Estudiantes的苦主，再次拯救了Palmeiras：在Desafío de las Américas中击败了Mohamed执教的Toluca，挺进Copa Intercontinental半决赛"
       },
@@ -69,12 +58,14 @@
       {
         "texto": "Matías Pellegrini：从因Domínguez说“不”而回归未果，到再次与强化Estudiantes产生联系"
       },
+      {},
       {
         "texto": "Martín Palermo在最近的一次采访中对Guido Carrillo赞不绝口。"
       },
       {
         "texto": "Estudiantes和Atenas在el UNO球场决出了APB的冠军。"
-      }
+      },
+      {}
     ],
     "foto": {
       "alt": "Estudiantes球员们正与Supercopa Argentina的冠军奖杯一同庆祝。"
