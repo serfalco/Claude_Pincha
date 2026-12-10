@@ -1,28 +1,17 @@
 {
   "hoy": {
-    "titular": "Principito续约迎来关键时刻",
-    "resumen": "El Pincha在转会市场上积极运作，同时等待Recopa的最终决定。此外，José Sosa正经历决定性时刻以延长他与俱乐部的合同。",
     "siete": [
-      {
-        "titulo": "确保José Sosa留队的谈判取得进展",
-        "texto": "俱乐部内部充满乐观，目前正处于敲定这位albirrojo队长续约合同的关键时刻。"
-      },
+      {},
+      {},
       {
         "titulo": "关于Recopa延期申请，El León内部充满不确定性",
         "texto": "据El Día报道，针对Boca就该赛事提出的申请，俱乐部高层正密切关注AFA将做出的决定。"
       },
       {
-        "titulo": "Matías Pellegrini再次成为El Pincha的潜在引援目标",
-        "texto": "在结束海外合同后，这位边锋再次进入albirrojo的雷达，以补强新一年的阵容。"
-      },
-      {
         "titulo": "Tiago Palacios进入欧洲豪门的雷达",
         "texto": "作为阵容中最炙手可热的球员之一，他在转会窗口开启之际引发了海外球会的兴趣。"
       },
-      {
-        "titulo": "全力以赴留住阵容中的核心球员",
-        "texto": "高层近日正积极运作，以确保球队最重要球员的去留。"
-      },
+      {},
       {
         "titulo": "海外俱乐部对这名中后卫进行了试探",
         "texto": "这名后卫引起了墨西哥足球的兴趣，如果离队，将迫使俱乐部寻找替代者。"
@@ -57,6 +46,7 @@
       {
         "texto": "La Plata的Recopa de Campeones延期引发El Pincha的不确定性"
       },
+      {},
       {
         "texto": "Boca的申请可能改变Estudiantes关于Recopa de Campeones的计划"
       },
@@ -71,9 +61,6 @@
       },
       {
         "texto": "Estudiantes与Atenas在el UNO球场决出APB冠军。"
-      },
-      {
-        "texto": "又一笔好买卖：Estudiantes正等待一笔意料之外的美元收入"
       }
     ],
     "foto": {
