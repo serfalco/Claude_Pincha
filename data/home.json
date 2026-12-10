@@ -1,48 +1,48 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-10T09:35:00-03:00",
+  "actualizado": "2026-12-10T09:45:00-03:00",
   "hoy": {
-    "titular": "Pellegrini vuelve a sonar",
+    "titular": "¡Básquet campeón!",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "El extremo termina contrato con Vélez el 31 de diciembre y, según Infocielo y Diario Hoy, el Pincha ya sondeó su situación para el plantel de Medina. En 2024 su vuelta se cayó por decisión de Domínguez; Racing también lo sigue. El comité de la Liga Profesional trata este jueves en Ezeiza el pedido de Boca y Rosario Central de correr el triangular del 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona; según El Día, podría quedar archivado. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell.",
+    "resumen": "El Pincha venció a Atenas y se consagró campeón del básquet platense. Además, hay expectativa por la definición sobre la Recopa.",
     "siete": [
       {
-        "tema": "pellegrini-radar",
-        "titulo": "Pellegrini vuelve a sonar",
-        "texto": "El extremo termina contrato con Vélez el 31 de diciembre y, según Infocielo y Diario Hoy, el Pincha ya sondeó su situación para el plantel de Medina. En 2024 su vuelta se cayó por decisión de Domínguez; Racing también lo sigue."
+        "tema": "basquet-campeon",
+        "titulo": "¡Estudiantes campeón del básquet platense!",
+        "texto": "El Pincha le ganó a Atenas en UNO y se quedó con el título del Torneo Oficial de la APB."
       },
       {
         "tema": "recopa-postergacion",
-        "titulo": "Recopa: hoy se define si se posterga",
-        "texto": "El comité de la Liga Profesional trata este jueves en Ezeiza el pedido de Boca y Rosario Central de correr el triangular del 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona; según El Día, podría quedar archivado. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell."
+        "titulo": "Incertidumbre por la Recopa en La Plata",
+        "texto": "Según El Día, este jueves se define en Ezeiza si se corre el triangular de enero pedido por Boca y Central."
       },
       {
         "tema": "sosa-renovacion",
-        "titulo": "Sosa sigue un año más",
-        "texto": "El capitán acordó de palabra extender su contrato hasta diciembre de 2027, con el aval de Medina. Falta la firma, que podría llegar a fines de esta semana."
+        "titulo": "Sosa estira su vínculo hasta 2027",
+        "texto": "Hay optimismo en el club y el capitán abrochará su continuidad por una temporada más en los próximos días."
       },
       {
-        "tema": "enzo-perez-libre",
-        "titulo": "Enzo Pérez, libre pero lejos del Pincha",
-        "texto": "A los 41 años deja Deportivo Maipú y quiere jugar una temporada más. Ante los rumores de un cuarto ciclo, desde el club le dijeron a El Día que no está entre las prioridades de Medina."
-      },
-      {
-        "tema": "extremos-2027",
-        "titulo": "Sobran extremos para 2027",
-        "texto": "Con Tiago Palacios y Tobio Burgos como fijos, Cetré y Fabricio Pérez podrían tener mercado, según Infocielo. Brian Aguirre volvería a Boca, dueño de su pase."
+        "tema": "pellegrini-radar",
+        "titulo": "Matías Pellegrini vuelve a sonar",
+        "texto": "Termina su contrato con Vélez y, según Infocielo y Diario Hoy, ya lo sondearon para sumarse al plantel."
       },
       {
         "tema": "retenciones-2027",
-        "titulo": "Palacios, Mancuso y Castro, las prioridades",
-        "texto": "Son los únicos de los que terminan contrato o préstamo con el visto bueno para seguir. La opción de compra de Tomás Palacios con el Inter ronda los 6 millones; Mancuso depende de Fortaleza, que acaba de ascender; y a Castro lo quieren renovar."
+        "titulo": "Negociaciones abiertas para retener pilares",
+        "texto": "La dirigencia trabaja en las renovaciones y opciones de compra de los futbolistas clave para el próximo año."
       },
       {
         "tema": "nunez-mexico",
-        "titulo": "Núñez tiene pretendientes en México",
-        "texto": "El central jugó 35 partidos en 2026 y lo valúan en unos 5 millones de dólares. Si se va, el club tendrá que buscar otro zaguero; 0221 también lo vinculó con el Alavés de España."
+        "titulo": "Interés desde México por Núñez",
+        "texto": "El central despierta sondeos del exterior y su salida obligaría al Pincha a buscar otro marcador central."
+      },
+      {
+        "tema": "enzo-perez-libre",
+        "titulo": "Enzo Pérez queda libre pero sin llamados",
+        "texto": "A sus 41 años busca club tras dejar Maipú, pero desde la institución aclararon que no es prioridad."
       }
     ],
     "linea": [
@@ -89,6 +89,12 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5"
       },
       {
+        "hora": "2026-12-09T20:10:00-03:00",
+        "texto": "Un jugador con pasado en el fútbol argentino podría sumarse si se dan las condiciones.",
+        "fuente": "El Crack Deportivo",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFZ6Q3lRVkRDUS1zLXVtN3hqQ09ZOWthWmIyZGR5M25xX3VOdG1hQ0hLUy1wU2x0VGxTWU5qZVpBZnc4UUlQLUZyR3o1eUJvNzltZ25JZzEybDE1V0RHaE1UN19MUU9Ra3JIMk05V0U2MzNCVFExS0pKd3N3X1hCNUVVX2g0MWpFOFFfTjNObDJYMVVfTzBDYk1aQVNmZTJHdGdJY19NMFJKNHl4WVFadzBKZmNQTjRCZ1ZCRlNFdFBCaHJHVGtKNzBNcW5peURmczlPVU9PRHJ2ZnJtbHZ1ZmVR?oc=5"
+      },
+      {
         "hora": "2026-12-09T19:02:00-03:00",
         "texto": "Tiago Palacios, en el radar de un club griego.",
         "fuente": "0221",
@@ -123,12 +129,6 @@
         "texto": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
         "fuente": "Doble Amarilla",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzBrSHRvTENBMXBIWjlSUkR1YW12UFlZaFlJR09TV3gzcnJGLVVDOUczQk5rWVB1a3VYLWV6c2prcnAtRXhVemMzaE1vNVZ2OXd3R19NSWVuZGphU1NBTHRmSGlwTUplYzF3OGFyRHlxQ19iV3pRdmk2azZWeUhUc1ZqRHdmc3hUcWIzaE1zNHlVTHlqblE4RWp6NmtBbEJWUjdBLTJwNGR5TWJmMW91WDk1VjQtekhGbjJaeWVJTW14ek5ySFY2WjhGVTNoN0ly0gHfAUFVX3lxTFBYaEdJRzhYbl9yc1hWOGdPbzFMdmZNTmgyM3RTV3RidnhsSG9iSmRBSXdiOFEzU3FIX3g2SWFzeVpVRGYzZ1M5eDRQenhRbGhpYThxSGE3U0JlRmgzcWMwWGhHR2RhejN5ZWNYYnUwMVFWNnkwbF9ZVFRBdDNlam1FN0lpbEQwLXU3Tl9WOGNUcHZidERtZzAxbUtRY0dxRkI2QnY5aXNuSmNEMjFwNFJVZFNVUG0wTzVjN21GelhEYVA0REc0MENuMl9sX2dlTU5HRjEzdVVyQm1sdENwWVE?oc=5"
-      },
-      {
-        "hora": "2026-12-09T11:59:00-03:00",
-        "texto": "Palermo elogió a Carrillo: \"Es el mejor del fútbol argentino\".",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727"
       }
     ]
   },

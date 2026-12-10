@@ -1,28 +1,83 @@
 {
   "hoy": {
-    "siete": [],
-    "linea": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
+    "titular": "篮球夺冠！",
+    "resumen": "El Pincha击败了Atenas，加冕拉普拉塔篮球联赛冠军。此外，关于Recopa的决定备受期待。",
+    "siete": [
       {
-        "texto": "Tiago Palacios进入一家希腊俱乐部视线。"
+        "titulo": "Estudiantes加冕拉普拉塔篮球冠军！",
+        "texto": "El Pincha在UNO战胜了Atenas，夺得Torneo Oficial de la APB冠军。"
       },
-      {},
-      {},
-      {},
-      {},
-      {},
       {
-        "texto": "Palermo称赞Carrillo：“他是阿根廷足坛最好的”。"
+        "titulo": "La Plata的Recopa赛程充满不确定性",
+        "texto": "据El Día报道，本周四将在Ezeiza决定是否推迟Boca和Central要求的1月三角赛。"
+      },
+      {
+        "titulo": "Sosa将合同延长至2027年",
+        "texto": "俱乐部上下充满乐观，队长将在未来几天内敲定续约一个赛季。"
+      },
+      {
+        "titulo": "Matías Pellegrini再次与球队联系在一起",
+        "texto": "他与Vélez的合同即将到期，据Infocielo和Diario Hoy报道，他已被试探加盟一线队的事宜。"
+      },
+      {
+        "titulo": "留住核心球员的谈判正在进行",
+        "texto": "管理层正致力于为明年的关键球员敲定续约和买断选项。"
+      },
+      {
+        "titulo": "来自墨西哥对Núñez的兴趣",
+        "texto": "这位中卫引起了海外球队的询价，他的离队将迫使El Pincha寻找另一名中后卫。"
+      },
+      {
+        "titulo": "Enzo Pérez获得自由身但无人问津",
+        "texto": "41岁的他在离开Maipú后正在寻找俱乐部，但俱乐部方面澄清他并非优先引援对象。"
+      }
+    ],
+    "linea": [
+      {
+        "texto": "Andújar对Estudiantes及其主席的高度赞扬：“所有人都希望自己的俱乐部能有一个Verón”"
+      },
+      {
+        "texto": "Estudiantes击败Atenas，加冕拉普拉塔篮球联赛冠军"
+      },
+      {
+        "texto": "Pérez获得自由身，但并未与El Pincha产生联系"
+      },
+      {
+        "texto": "Estudiantes：高呼拉普拉塔篮球联赛冠军"
+      },
+      {
+        "texto": "篮球：Estudiantes是APB的新科冠军"
+      },
+      {
+        "texto": "在2024年回归失败后，Pellegrini重新进入Estudiantes的视野"
+      },
+      {
+        "texto": "Gimnasia与Estudiantes需注意：Conmebol确认了Sudamericana抽签日期"
+      },
+      {
+        "texto": "如果条件合适，一名有阿根廷足球背景的球员可能会加盟。"
+      },
+      {
+        "texto": "Tiago Palacios进入一家希腊俱乐部的视野。"
+      },
+      {
+        "texto": "曾在Estudiantes大放异彩，在巴西获得自由身后可能重返阿根廷足坛"
+      },
+      {
+        "texto": "Ramón Sosa，Estudiantes的苦主，再次拯救了Palmeiras：在Desafío de las Américas中击败了Mohamed执教的Toluca，晋级Copa Intercontinental半决赛"
+      },
+      {
+        "texto": "Boca的请求可能会改变Estudiantes关于Recopa de Campeones的计划"
+      },
+      {
+        "texto": "Matías Pellegrini：从因Domínguez拒绝而回归失败，到再次成为Estudiantes的补强绯闻对象"
+      },
+      {
+        "texto": "效力于San Lorenzo，可能在2027年转会至Estudiantes或Palmeiras"
       }
     ],
     "foto": {
-      "alt": "Estudiantes球员手捧Supercopa Argentina冠军奖杯庆祝。"
+      "alt": "Estudiantes球员们与Supercopa Argentina冠军奖杯一起庆祝。"
     }
   },
   "proximos": [],

@@ -1,28 +1,83 @@
 {
   "hoy": {
-    "siete": [],
+    "titular": "Basketball champions!",
+    "resumen": "El Pincha beat Atenas to be crowned La Plata basketball champions. Plus, there is plenty of anticipation over the final decision regarding the Recopa.",
+    "siete": [
+      {
+        "titulo": "Estudiantes crowned La Plata basketball champions!",
+        "texto": "El Pincha beat Atenas at el UNO to clinch the APB Torneo Oficial title."
+      },
+      {
+        "titulo": "Recopa uncertainty in La Plata",
+        "texto": "According to El Día, a decision will be made in Ezeiza this Thursday on whether to postpone the January triangular requested by Boca and Central."
+      },
+      {
+        "titulo": "Sosa extends his deal until 2027",
+        "texto": "There is optimism at the club and the skipper will pen a one-year extension in the coming days."
+      },
+      {
+        "titulo": "Matías Pellegrini linked with a move again",
+        "texto": "His contract with Vélez is up and, according to Infocielo and Diario Hoy, he has already been sounded out about joining the squad."
+      },
+      {
+        "titulo": "Talks underway to keep key men",
+        "texto": "The board are working on new deals and purchase options for key players ahead of next year."
+      },
+      {
+        "titulo": "Mexican interest in Núñez",
+        "texto": "The centre-back is attracting enquiries from abroad and his departure would force El Pincha to look for another centre-half."
+      },
+      {
+        "titulo": "Enzo Pérez is a free agent but no calls yet",
+        "texto": "At 41 he is looking for a club after leaving Maipú, though the board have clarified he is not a priority."
+      }
+    ],
     "linea": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
+      {
+        "texto": "Andújar's glowing praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\""
+      },
+      {
+        "texto": "Estudiantes beat Atenas to be crowned La Plata basketball champions"
+      },
+      {
+        "texto": "Pérez is a free agent but not on El Pincha's radar"
+      },
+      {
+        "texto": "Estudiantes: crowned La Plata basketball champions"
+      },
+      {
+        "texto": "Basketball: Estudiantes are the new APB champions"
+      },
+      {
+        "texto": "Pellegrini back on Estudiantes' radar following his failed 2024 return"
+      },
+      {
+        "texto": "Gimnasia and Estudiantes on alert: Conmebol confirm date for the Sudamericana draw"
+      },
+      {
+        "texto": "A player with a past in Argentine football could sign if conditions are met."
+      },
       {
         "texto": "Tiago Palacios on the radar of a Greek club."
       },
-      {},
-      {},
-      {},
-      {},
-      {},
       {
-        "texto": "Palermo praised Carrillo: \"He is the best in Argentine football\"."
+        "texto": "He starred for Estudiantes, became a free agent in Brazil and could return to Argentine football"
+      },
+      {
+        "texto": "Ramón Sosa, Estudiantes' nemesis, rescues Palmeiras once again: beats Mohamed's Toluca in the Desafío de las Américas to reach the Copa Intercontinental semi-finals"
+      },
+      {
+        "texto": "Boca's request that could shake up Estudiantes' plans for the Recopa de Campeones"
+      },
+      {
+        "texto": "Matías Pellegrini, from a failed comeback due to Domínguez's 'no' to being linked with Estudiantes again"
+      },
+      {
+        "texto": "He plays for San Lorenzo and could move to Estudiantes or Palmeiras in 2027"
       }
     ],
     "foto": {
-      "alt": "Estudiantes players celebrate with the Supercopa Argentina champions trophy."
+      "alt": "Estudiantes players celebrate with the Supercopa Argentina winners' trophy."
     }
   },
   "proximos": [],
