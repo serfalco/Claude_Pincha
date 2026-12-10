@@ -1,48 +1,50 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-10T10:25:00-03:00",
+  "actualizado": "2026-12-10T10:33:00-03:00",
   "hoy": {
-    "titular": "Horas clave para la renovación del Principito Sosa",
+    "titular": "Pellegrini y Sosa en la agenda, Recopa en el aire",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "El plantel se mueve en el mercado mientras la dirigencia avanza para asegurar la continuidad de su capitán. En tanto, hay expectativa por la definición sobre la Recopa de Campeones.",
+    "resumen": "El club sigue trabajando en la renovación de José Sosa y en retener a piezas clave como Pellegrini y Núñez, mientras la Recopa de Campeones está en duda por la solicitud de Boca. Además, Andújar elogió al Pincha y su presidente, y Tiago Palacios vuelve al radar de un gigante europeo.",
     "siete": [
       {
-        "tema": "pellegrini-radar",
-        "titulo": "Matías Pellegrini vuelve a sonar como posible refuerzo del Pincha",
-        "texto": "El extremo vuelve a estar en el radar albirrojo para reforzar el plantel de cara al próximo año tras etapas anteriores."
+        "tema": "sosa-renovacion",
+        "titulo": "José Sosa firmará hasta diciembre de 2027",
+        "texto": "El club avanza en la renovación del capitán, con horas clave y optimismo para cerrar el acuerdo esta semana.",
+        "novedad": "Avanzó en la renovación"
       },
       {
-        "tema": "sosa-renovacion",
-        "titulo": "Avanzan las charlas para asegurar la continuidad de José Sosa",
-        "texto": "Desde la institución hay mucho optimismo y transitan horas clave para abrochar la extensión del vínculo del capitán albirrojo."
+        "tema": "pellegrini-radar",
+        "titulo": "Pellegrini vuelve al radar albirrojo",
+        "texto": "El extremo vuelve a ser considerado como posible refuerzo de cara al próximo año tras el fallido intento de 2024.",
+        "novedad": "Vuelve al radar tras el fallido regreso de 2024"
       },
       {
         "tema": "recopa-postergacion",
-        "titulo": "Incertidumbre en el León por el pedido de postergación de la Recopa",
-        "texto": "Según El Día, la dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen."
-      },
-      {
-        "tema": "tiago-palacios-radar",
-        "titulo": "Tiago Palacios aparece en el radar de un gigante europeo",
-        "texto": "Uno de los jugadores más buscados del plantel despierta interés en el exterior de cara al mercado de pases."
-      },
-      {
-        "tema": "retenciones-2027",
-        "titulo": "Trabajo a pleno para retener a las piezas clave del plantel",
-        "texto": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo de cara al próximo año."
-      },
-      {
-        "tema": "nunez-mexico",
-        "titulo": "Sondeos desde el exterior por el marcador central",
-        "texto": "El defensor despierta interés en el fútbol mexicano y una posible salida obligaría al club a buscar un reemplazante."
+        "titulo": "Recopa en duda por pedido de Boca",
+        "texto": "La AFA evaluará la solicitud de Boca de postergar el certamen, lo que podría obligar al Pincha a ajustar su calendario."
       },
       {
         "tema": "enzo-perez-libre",
-        "titulo": "Aclaran que Enzo Pérez no asoma como prioridad",
-        "texto": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual."
+        "titulo": "Enzo Pérez queda libre, sin interés del Pincha",
+        "texto": "El volante terminó su vínculo y, aunque busca club, Estudiantes no lo tiene en su lista de objetivos."
+      },
+      {
+        "tema": "tiago-palacios-radar",
+        "titulo": "Tiago Palacios llama la atención de un gigante europeo",
+        "texto": "El delantero aparece como objetivo de un club europeo para el próximo mercado de pases."
+      },
+      {
+        "tema": "nunez-mexico",
+        "titulo": "Núñez atrae a clubes mexicanos",
+        "texto": "El defensor está en la mira de equipos de México, lo que obliga al club a buscar un reemplazo."
+      },
+      {
+        "tema": "retenciones-2027",
+        "titulo": "Club trabaja para retener piezas clave 2027",
+        "texto": "La dirigencia mueve fichas para asegurar la continuidad de los jugadores más importantes de cara al próximo año."
       }
     ],
     "linea": [
@@ -69,12 +71,6 @@
         "texto": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5"
-      },
-      {
-        "hora": "2026-12-09T20:10:00-03:00",
-        "texto": "Un jugador de Boca podría quedar libre y aparecer en el radar del León.",
-        "fuente": "El Crack Deportivo",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFZ6Q3lRVkRDUS1zLXVtN3hqQ09ZOWthWmIyZGR5M25xX3VOdG1hQ0hLUy1wU2x0VGxTWU5qZVpBZnc4UUlQLUZyR3o1eUJvNzltZ25JZzEybDE1V0RHaE1UN19MUU9Ra3JIMk05V0U2MzNCVFExS0pKd3N3X1hCNUVVX2g0MWpFOFFfTjNObDJYMVVfTzBDYk1aQVNmZTJHdGdJY19NMFJKNHl4WVFadzBKZmNQTjRCZ1ZCRlNFdFBCaHJHVGtKNzBNcW5peURmczlPVU9PRHJ2ZnJtbHZ1ZmVR?oc=5"
       },
       {
         "hora": "2026-12-09T19:02:00-03:00",
@@ -129,6 +125,12 @@
         "texto": "Estudiantes y Atenas definieron el título de la APB en el estadio UNO.",
         "fuente": "Club",
         "url": "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/"
+      },
+      {
+        "hora": "2026-12-09T00:00:00-03:00",
+        "texto": "Estudiantes espera un ingreso inesperado en dólares por un jugador que se fue hace tres años.",
+        "fuente": "Diario Hoy",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGo2Z2Y3YWFMM0Q4d0FVNlVBbmpuam1jM0dMOVNIUzhqX3RxLTNSNnJBX203T0tEajlGVEJlTTkxX0pkNzlGdFlFd0VsME84a2R4SjYzRnlEcVNXcUpORF9hbnJwNWg4MjdvVzhiMTBhd3VGMzRseEc5eTFURGozVmd2OHBEQnR3WjFaWmZscEwzWkpwU013OW5wX1BqUE5rNjNGQlZCcTJBWUxaNENz0gG0AUFVX3lxTE1CeFZtU3h0Q3V0TGVxZll1R3R4TlVna05zcDVXLVhaajl6eVFMVjF1WG9iSzVhdnFQY05RNmJMWmJNcHV4WVk1eEFBTEdJcW9Md1dDQkNtM1ZCX2YwQ3E1QnFKbmFDUTR4SEVrYm1uUDNQYnQ1VlJmd0dnS2gxNVV1UE1vVGtZeU0zVVlNWDBoNVlMWG9FT0V0bEpDell1aVRXMTBqendXZVU1Z2tUNmNSTHEtWA?oc=5"
       }
     ]
   },

@@ -1,83 +1,83 @@
 {
   "hoy": {
-    "titular": "Horas decisivas para a renovação do Principito Sosa",
-    "resumen": "O elenco se movimenta no mercado enquanto a diretoria avança para garantir a continuidade do seu capitão. Enquanto isso, há expectativa pela definição sobre a Recopa de Campeones.",
+    "titular": "Pellegrini e Sosa na agenda, Recopa no ar",
+    "resumen": "O clube continua trabalhando na renovação de José Sosa e em reter peças‑chave como Pellegrini e Núñez, enquanto a Recopa de Campeões está em dúvida por causa da solicitação do Boca. Além disso, Andújar elogiou o Pincha e seu presidente, e Tiago Palacios volta ao radar de um gigante europeu.",
     "siete": [
       {
-        "titulo": "Matías Pellegrini volta a ser cotado como possível reforço do Pincha",
-        "texto": "O ponta volta a estar no radar alvirrubro para reforçar o elenco visando o próximo ano após passagens anteriores."
+        "titulo": "José Sosa assinará até dezembro de 2027",
+        "texto": "O clube avança na renovação do capitão, com horas chave e otimismo para fechar o acordo esta semana."
       },
       {
-        "titulo": "Avançam as conversas para garantir a continuidade de José Sosa",
-        "texto": "A instituição demonstra muito otimismo e vive horas decisivas para fechar a extensão do vínculo do capitão alvirrubro."
+        "titulo": "Pellegrini volta ao radar albirrojo",
+        "texto": "O extremo volta a ser considerado como possível reforço para o próximo ano após a tentativa fracassada de 2024."
       },
       {
-        "titulo": "Incerteza no León pelo pedido de adiamento da Recopa",
-        "texto": "Segundo o El Día, a diretoria acompanha de perto a decisão que a AFA tomará diante da solicitação apresentada por Boca sobre o torneio."
+        "titulo": "Recopa em dúvida por pedido do Boca",
+        "texto": "A AFA avaliará a solicitação do Boca de adiar o certame, o que pode obrigar o Pincha a ajustar seu calendário."
       },
       {
-        "titulo": "Tiago Palacios aparece no radar de um gigante europeu",
-        "texto": "Um dos jogadores mais cobiçados do elenco desperta interesse no exterior com vistas à janela de transferências."
+        "titulo": "Enzo Pérez fica livre, sem interesse do Pincha",
+        "texto": "O volante terminou seu vínculo e, embora procure clube, o Estudiantes não o tem em sua lista de objetivos."
       },
       {
-        "titulo": "Trabalho intenso para reter as peças-chave do elenco",
-        "texto": "A diretoria se movimenta nestes dias para garantir a continuidade dos futebolistas mais importantes da equipe visando o próximo ano."
+        "titulo": "Tiago Palacios chama a atenção de um gigante europeu",
+        "texto": "O atacante aparece como alvo de um clube europeu para o próximo mercado de transferências."
       },
       {
-        "titulo": "Sondagens do exterior pelo zagueiro central",
-        "texto": "O defensor desperta interesse no futebol mexicano e uma possível saída obrigaria o clube a procurar um substituto."
+        "titulo": "Núñez atrai clubes mexicanos",
+        "texto": "O defensor está na mira de equipes do México, o que obriga o clube a buscar um substituto."
       },
       {
-        "titulo": "Esclarecem que Enzo Pérez não surge como prioridade",
-        "texto": "O meio-campista busca clube após ficar livre, embora a instituição tenha descartado que sua chegada seja um objetivo atual."
+        "titulo": "Clube trabalha para reter peças‑chave 2027",
+        "texto": "A diretoria movimenta fichas para garantir a continuidade dos jogadores mais importantes para o próximo ano."
       }
     ],
     "linea": [
       {
-        "texto": "O tremendo elogio de Andújar a Estudiantes e seu presidente: \"Todo mundo gostaria de ter um Verón no seu clube\""
+        "texto": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostariam de ter um Verón em seu clube\""
       },
       {
-        "texto": "Pérez fica livre, mas não é cotado no Pincha"
+        "texto": "Pérez fica livre mas não aparece no Pincha"
       },
       {
-        "texto": "Pellegrini volta ao radar de Estudiantes após o retorno frustrado de 2024"
+        "texto": "Pellegrini volta ao radar do Estudiantes após o retorno fracassado de 2024"
       },
       {
-        "texto": "Gimnasia e Estudiantes atentos: Conmebol confirmou a data do sorteio da Sul-Americana"
-      },
-      {
-        "texto": "Um jogador do Boca pode ficar livre e aparecer no radar do León."
+        "texto": "Gimnasia e Estudiantes atentos: a Conmebol confirmou a data do sorteio da Sudamericana"
       },
       {
         "texto": "Tiago Palacios, no radar de um clube grego."
       },
       {
-        "texto": "Arrebentou em Estudiantes, ficou livre no Brasil e pode voltar ao futebol argentino"
+        "texto": "Ele arrasou no Estudiantes, ficou livre no Brasil e pode voltar ao futebol argentino"
       },
       {
-        "texto": "Incerteza no Pincha pelo adiamento da Recopa de Campeones em La Plata"
+        "texto": "Incerteza no Pincha pela postergação da Recopa de Campeões em La Plata"
       },
       {
-        "texto": "O carrasco alvirrubro na copa segue seu caminho no plano internacional."
+        "texto": "O verdugo albirrojo na copa segue seu caminho"
       },
       {
-        "texto": "O pedido do Boca que pode mudar os planos de Estudiantes para a Recopa de Campeones"
+        "texto": "O pedido do Boca que pode mudar os planos do Estudiantes para a Recopa de Campeões"
       },
       {
-        "texto": "Matías Pellegrini, do retorno frustrado pelo \"não\" de Domínguez a voltar a ser cotado para reforçar Estudiantes"
+        "texto": "Matías Pellegrini, da volta fracassada pelo \"não\" de Domínguez, volta a ser cogitado para reforçar o Estudiantes"
       },
       {
-        "texto": "Joga no San Lorenzo e pode ir para Estudiantes ou para o Palmeiras em 2027"
+        "texto": "Joga no San Lorenzo e pode ir para o Estudiantes ou para o Palmeiras em 2027"
       },
       {
-        "texto": "Martín Palermo encheu de elogios a Guido Carrillo em uma entrevista recente."
+        "texto": "Martín Palermo encheu de elogios a Guido Carrillo em entrevista recente."
       },
       {
         "texto": "Estudiantes e Atenas definiram o título da APB no estádio UNO."
+      },
+      {
+        "texto": "Estudiantes espera uma entrada inesperada em dólares por um jogador que saiu há três anos."
       }
     ],
     "foto": {
-      "alt": "Os jogadores de Estudiantes comemoram com o troféu de campeões da Supercopa Argentina."
+      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina."
     }
   },
   "proximos": [],

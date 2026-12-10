@@ -1,70 +1,83 @@
 {
   "hoy": {
+    "titular": "Pellegrini 和 Sosa 在议程上，Recopa 悬而未决",
+    "resumen": "俱乐部继续致力于续约José Sosa，并保留Pellegrini和Núñez等关键球员，同时由于Boca的请求，Recopa de Campeones的举办存在疑问。此外，Andújar赞扬了Pincha及其主席，Tiago Palacios重新进入欧洲巨头的视野。",
     "siete": [
-      {},
-      {},
       {
-        "titulo": "关于Recopa延期申请，El León内部充满不确定性",
-        "texto": "据El Día报道，针对Boca就该赛事提出的申请，俱乐部高层正密切关注AFA将做出的决定。"
+        "titulo": "José Sosa 将签约至2027年12月",
+        "texto": "俱乐部在续约队长方面取得进展，关键时刻临近，并对本周完成协议持乐观态度。"
       },
       {
-        "titulo": "Tiago Palacios进入欧洲豪门的雷达",
-        "texto": "作为阵容中最炙手可热的球员之一，他在转会窗口开启之际引发了海外球会的兴趣。"
-      },
-      {},
-      {
-        "titulo": "海外俱乐部对这名中后卫进行了试探",
-        "texto": "这名后卫引起了墨西哥足球的兴趣，如果离队，将迫使俱乐部寻找替代者。"
+        "titulo": "Pellegrini 重返 albirrojo 的视野",
+        "texto": "这名边锋在2024年失败的尝试后，再次被视为来年可能的增援。"
       },
       {
-        "titulo": "澄清Enzo Pérez并非当前优先引援目标",
-        "texto": "这名中场在成为自由球员后正在寻找下家，不过俱乐部排除了将其引进作为当前目标的可能性。"
+        "titulo": "Recopa 因Boca的请求而存疑",
+        "texto": "AFA 将评估Boca推迟赛事的请求，这可能迫使Pincha调整赛程。"
+      },
+      {
+        "titulo": "Enzo Pérez 成为自由球员，Pincha不感兴趣",
+        "texto": "这名中场结束了合同，虽然在寻找俱乐部，但Estudiantes并未将其列入目标名单。"
+      },
+      {
+        "titulo": "Tiago Palacios 吸引了欧洲巨头的注意",
+        "texto": "这名前锋成为欧洲俱乐部在下个转会窗口的目标。"
+      },
+      {
+        "titulo": "Núñez 吸引墨西哥俱乐部",
+        "texto": "这名后卫受到墨西哥球队的关注，这迫使俱乐部寻找替代者。"
+      },
+      {
+        "titulo": "俱乐部致力于在2027年保留关键球员",
+        "texto": "管理层正在运作，以确保最重要球员在来年继续效力。"
       }
     ],
     "linea": [
       {
-        "texto": "Andújar对Estudiantes及其主席的极高赞誉：“所有人都希望自己的俱乐部能有一个Verón”"
+        "texto": "Andújar 对 Estudiantes 及其主席的极高赞誉：“所有人都希望在俱乐部拥有一位 Verón”。"
       },
       {
-        "texto": "Pérez成为自由球员但并未进入El Pincha的视野"
+        "texto": "Pérez 成为自由球员，但在 Pincha 并未出现。"
       },
       {
-        "texto": "在2024年回归未果后，Pellegrini再次进入Estudiantes的雷达"
+        "texto": "Pellegrini 在2024年失败的回归后，重新进入 Estudiantes 的视野。"
       },
       {
-        "texto": "Gimnasia与Estudiantes需注意：Conmebol确认了Copa Sudamericana抽签日期"
+        "texto": "Gimnasia 与 Estudiantes 警惕：Conmebol 确认了 Sudamericana 抽签日期。"
       },
       {
-        "texto": "一名Boca球员可能成为自由球员并进入El León的雷达"
+        "texto": "Tiago Palacios 在希腊俱乐部的视野中。"
       },
       {
-        "texto": "Tiago Palacios进入一家希腊俱乐部的雷达"
+        "texto": "他在 Estudiantes 大放异彩，随后在巴西成为自由球员，可能回到阿根廷足球。"
       },
       {
-        "texto": "曾在Estudiantes大放异彩、在巴西成为自由球员的他可能重返阿根廷足坛"
+        "texto": "Pincha 因在 La Plata 推迟 Recopa de Campeones 而面临不确定性。"
       },
       {
-        "texto": "La Plata的Recopa de Campeones延期引发El Pincha的不确定性"
-      },
-      {},
-      {
-        "texto": "Boca的申请可能改变Estudiantes关于Recopa de Campeones的计划"
+        "texto": "albirrojo 的屠夫在杯赛中继续其国际之路。"
       },
       {
-        "texto": "Matías Pellegrini：从因Domínguez拒绝而回归失败，到再次与Estudiantes传出绯闻"
+        "texto": "Boca 的请求可能改变 Estudiantes 对 Recopa de Campeones 的计划。"
       },
       {
-        "texto": "效力于San Lorenzo的他可能在2027年转会至Estudiantes或Palmeiras"
+        "texto": "Matías Pellegrini 因 Domínguez 的“否定”导致的失败回归，再次被视为加强 Estudiantes 的潜在人选。"
       },
       {
-        "texto": "Martín Palermo在近期采访中对Guido Carrillo大加赞赏。"
+        "texto": "在 San Lorenzo 效力，可能在2027年转会至 Estudiantes 或 Palmeiras。"
       },
       {
-        "texto": "Estudiantes与Atenas在el UNO球场决出APB冠军。"
+        "texto": "Martín Palermo 在最近的采访中对 Guido Carrillo 大加赞赏。"
+      },
+      {
+        "texto": "Estudiantes 与 Atenas 在 UNO 球场决定了 APB 冠军头衔。"
+      },
+      {
+        "texto": "Estudiantes 期待因三年前离队的球员而获得的意外美元收入。"
       }
     ],
     "foto": {
-      "alt": "Estudiantes球员们与Supercopa Argentina冠军奖杯一起庆祝。"
+      "alt": "Estudiantes的球员们举着Supercopa Argentina冠军奖杯庆祝。"
     }
   },
   "proximos": [],
