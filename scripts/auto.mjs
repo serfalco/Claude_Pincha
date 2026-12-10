@@ -145,7 +145,8 @@ const elegirSiete = (cands) => {
     if (OTRO_DEPORTE.test(`${n.titulo} ${n.texto}`)) {
       const dep = `${n.titulo} ${n.texto}`.match(OTRO_DEPORTE)[0];
       const nombreDep = /b[aá]squet|basket/i.test(dep) ? 'Básquet' : dep[0].toUpperCase() + dep.slice(1).toLowerCase();
-      if (!OTRO_DEPORTE.test(n.titulo.split(':')[0])) n.titulo = `${nombreDep}: ${n.titulo.replace(/^¡|!$/g, '')}`;
+      const pref = n.titulo.match(/^([^:]{1,25}):/)?.[1];
+      if (!pref || !OTRO_DEPORTE.test(pref)) n.titulo = `${nombreDep}: ${n.titulo.replace(/^¡|!$/g, '')}`;
       n._otro = true;
       if (otros >= 1 || otrosUsados.has(slug(n.titulo))) { fuera(n, 'otro deporte o inferiores (máx. 1, una sola vez)'); continue; }
     }
