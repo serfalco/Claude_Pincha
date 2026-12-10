@@ -105,7 +105,11 @@ const medio = (n) => (n.tipo === 'club' ? 'Club' : n.fuente.replace(/^Diario Hoy
 const viejaPorUrl = new Map((home.hoy.linea ?? []).map((n, i) => [n.url, { n, i }]));
 // Criterio del dueño (CRITERIO.md): fútbol de Estudiantes e info institucional/socios; nada de otros deportes.
 const fueraDeCriterio = (t) => OTRO_DEPORTE.test(t);
-const notas = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n.titulo));
+const vigentes = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n.titulo));
+// Medios de reserva (criterio del dueño): solo entran si no hay nada más, y al final de la lista.
+const RESERVA = /^Diario Hoy$/i;
+const principales = vigentes.filter((n) => !RESERVA.test(medio(n)));
+const notas = principales.length >= 8 ? principales : [...principales, ...vigentes.filter((n) => RESERVA.test(medio(n)))];
 const linea = [];
 const porMedio = {};
 for (const n of notas) {

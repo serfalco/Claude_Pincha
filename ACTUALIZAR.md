@@ -53,7 +53,7 @@ Correr `npm run datos`. Trae de ESPN (API pública, no oficial) el último parti
 
 El sitio no puede parecer un rebote de un solo medio.
 - En **"Notipinchas en los medios"** (`hoy.linea`): como máximo **3 ítems de la misma fuente** (el club cuenta como una fuente más).
-- Si un hecho lo cuentan varios, elegir el medio que menos aparece ese día (`confirman` en la cobertura dice quién más lo publicó). Priorizar medios de La Plata: El Día, 0221, Diario Hoy, Infocielo, Punto Capital.
+- Si un hecho lo cuentan varios, elegir el medio que menos aparece ese día (`confirman` en la cobertura dice quién más lo publicó). Priorizar medios de La Plata: El Día, 0221, Infocielo, Punto Capital. Diario Hoy es de reserva: solo si no hay nada más.
 - Linkear a la nota original del medio. Si el medio solo aparece por Google Noticias y no se encuentra la URL original, se puede usar el link de Google Noticias (redirige al medio cuando lo abre una persona); en `fuente` va el nombre del medio, nunca "Google Noticias".
 - **El build lo controla:** falla si hay más de 3 ítems de la misma fuente en Notipinchas, más de 14 notas, o alguna sin fuente o sin url.
 - Rotar entre días: si ayer dominó un medio, hoy darle lugar a otros.
@@ -80,7 +80,7 @@ Lo que el club publica en estas redes lo levantan rápido los medios de abajo: b
 - Liga Profesional / AFA para fixture y horarios oficiales.
 
 **Medios (confirmación y velocidad)**
-- La Plata: El Día (RSS propio de Estudiantes, que a veces se traba días enteros: por eso también se lee vía Google Noticias), 0221 (RSS propio), Punto Capital (RSS), Infocielo/Cielosports (se lee directo la sección infocielo.com/cielosports/estudiantes; si falla, vía Google Noticias por sitio) y Diario Hoy (vía Google Noticias por sitio). cielosports.com bloquea el acceso automático y redirige a esa sección de Infocielo.
+- La Plata: El Día (RSS propio de Estudiantes, que a veces se traba días enteros: por eso también se lee vía Google Noticias), 0221 (RSS propio), Punto Capital (RSS), Infocielo/Cielosports (se lee directo la sección infocielo.com/cielosports/estudiantes; si falla, vía Google Noticias por sitio) y Diario Hoy (vía Google Noticias por sitio; de reserva, solo si no hay nada más). cielosports.com bloquea el acceso automático y redirige a esa sección de Infocielo.
 - Nacionales: La Nación / Canchallena, Olé, TyC Sports, ESPN, Infobae, 442 Perfil, El Gráfico.
 - Tablas y números: futbolargentino.com, promediosinfo.com.
 
