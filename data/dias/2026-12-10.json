@@ -1,18 +1,18 @@
 {
   "fecha": "2026-12-10",
   "titular": {
-    "es": "Optimismo total por la renovación de José Sosa",
-    "en": "Total optimism over José Sosa's new deal",
-    "pt": "Otimismo total pela renovação de José Sosa",
-    "zh": "Optimismo total por la renovación de José Sosa",
-    "hi": "जोसे सोसा के कॉन्ट्रैक्ट रिन्यूअल को लेकर पूरा ऑप्टिमिज़्म"
+    "es": "Horas clave para la renovación del Principito",
+    "en": "Key hours for the Principito's contract extension",
+    "pt": "Horas decisivas para a renovação do Principito",
+    "zh": "Principito续约迎来关键时刻",
+    "hi": "Principito के कॉन्ट्रैक्ट Renewal के लिए अहम घंटे"
   },
   "resumen": {
-    "es": "El Pincha transita horas clave para abrochar la continuidad del capitán. A su vez, la dirigencia sigue de cerca la definición de la AFA sobre la Recopa.",
-    "en": "El Pincha is facing a crucial 24 hours to tie down the skipper's contract extension. Meanwhile, the board is monitoring the FA's decision regarding the Recopa.",
-    "pt": "O Pincha vive horas cruciais para fechar a continuidade do capitão. Ao mesmo tempo, a diretoria acompanha de perto a definição da AFA sobre a Recopa.",
-    "zh": "El Pincha transita horas clave para abrochar la continuidad del capitán. A su vez, la dirigencia sigue de cerca la definición de la AFA sobre la Recopa.",
-    "hi": "कैप्टन को टीम में बनाए रखने के लिए El Pincha के लिए अहम घंटे चल रहे हैं। साथ ही, बोर्ड Recopa पर AFA के फ़ैसले पर करीब से नज़र रखे हुए है।"
+    "es": "El Pincha se mueve en el mercado mientras aguarda definiciones sobre la Recopa. Además, José Sosa transita horas decisivas para estirar su vínculo con la institución.",
+    "en": "El Pincha are making moves in the transfer market while awaiting decisions regarding the Recopa. Meanwhile, José Sosa faces decisive hours to extend his deal with the club.",
+    "pt": "O Pincha se movimenta no mercado enquanto aguarda definições sobre a Recopa. Além disso, José Sosa vive horas decisivas para estender seu vínculo com a instituição.",
+    "zh": "El Pincha在转会市场上积极运作，同时等待Recopa的最终决定。此外，José Sosa正经历决定性时刻以延长他与俱乐部的合同。",
+    "hi": "Recopa को लेकर फैसलों का इंतजार करते हुए Pincha ट्रांसफर मार्केट में एक्टिव है। इसके अलावा, José Sosa क्लब के साथ अपना रिश्ता लंबा खींचने के लिए निर्णायक दौर से गुजर रहे हैं।"
   },
   "ultimo": {
     "rival": "Palmeiras",
@@ -25,122 +25,123 @@
   },
   "siete": [
     {
-      "tema": "pellegrini-radar",
-      "titulo": {
-        "es": "Matías Pellegrini vuelve a sonar como posible refuerzo",
-        "en": "Matías Pellegrini linked with a potential return",
-        "pt": "Matías Pellegrini volta a ser cotado como possível reforço",
-        "zh": "Matías Pellegrini vuelve a sonar como posible refuerzo",
-        "hi": "Matías Pellegrini का नाम फिर से संभावित रिफ़्रेश के रूप में चर्चा में"
-      },
-      "texto": {
-        "es": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar albirrojo para reforzar el plantel.",
-        "en": "After his contract with Vélez came to an end, the winger is back on the albirrojo radar to bolster the squad.",
-        "pt": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar alvirrubro para reforçar o elenco.",
-        "zh": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar albirrojo para reforzar el plantel.",
-        "hi": "Vélez के साथ अपना अनुबंध समाप्त करने के बाद, विंगर एक बार फिर से स्क्वॉड को मज़बूत करने के लिए albirrojo के रडार पर आ गया है।"
-      }
-    },
-    {
       "tema": "sosa-renovacion",
+      "novedad": "Hay optimismo en la dirigencia para abrochar la continuidad del capitán.",
       "titulo": {
-        "es": "Horas clave para la extensión del vínculo del Principito",
-        "en": "Crucial hours over the Principito's contract extension",
-        "pt": "Horas cruciais para a extensão do vínculo do Principito",
-        "zh": "Horas clave para la extensión del vínculo del Principito",
-        "hi": "Principito के अनुबंध विस्तार के लिए अहम घंटे"
+        "es": "Avanzan las negociaciones para asegurar la continuidad de José Sosa",
+        "en": "Talks progress to secure José Sosa's continuity",
+        "pt": "Avançam as negociações para garantir a continuidade de José Sosa",
+        "zh": "确保José Sosa留队的谈判取得进展",
+        "hi": "José Sosa की निरंतरता सुनिश्चित करने के लिए बातचीत आगे बढ़ी"
       },
       "texto": {
-        "es": "Desde la institución hay mucho optimismo para abrochar la continuidad del capitán de cara a la próxima temporada.",
-        "en": "There is a strong sense of optimism within the club to secure the captain's continuity ahead of the new campaign.",
-        "pt": "Na instituição há muito otimismo para fechar a continuidade do capitão visando à próxima temporada.",
-        "zh": "Desde la institución hay mucho optimismo para abrochar la continuidad del capitán de cara a la próxima temporada.",
-        "hi": "अगले सीज़न को देखते हुए कैप्टन को टीम में बनाए रखने को लेकर क्लब की तरफ़ से काफ़ी ऑप्टिमिज़्म है।"
+        "es": "Desde la institución hay mucho optimismo y transitan horas clave para abrochar la extensión del vínculo del capitán albirrojo.",
+        "en": "There is a great deal of optimism within the club as they face key hours to wrap up a contract extension for the albirrojo captain.",
+        "pt": "A partir da instituição há muito otimismo e vivem-se horas decisivas para fechar a extensão do vínculo do capitão albirrojo.",
+        "zh": "俱乐部内部充满乐观，目前正处于敲定这位albirrojo队长续约合同的关键时刻。",
+        "hi": "क्लब की ओर से काफी ऑप्टिमिज़्म है और albirrojo कप्तान के कॉन्ट्रैक्ट को आगे बढ़ाने को पक्का करने के लिए अहम घंटे चल रहे हैं।"
       }
     },
     {
       "tema": "recopa-postergacion",
       "titulo": {
         "es": "Incertidumbre en el León por el pedido de postergación de la Recopa",
-        "en": "Uncertainty at El León over the Recopa postponement request",
+        "en": "Uncertainty at el León over the request to postpone the Recopa",
         "pt": "Incerteza no León pelo pedido de adiamento da Recopa",
-        "zh": "Incertidumbre en el León por el pedido de postergación de la Recopa",
-        "hi": "Recopa को आगे बढ़ाने की माँग पर León में अनिश्चितता"
+        "zh": "关于Recopa延期申请，El León内部充满不确定性",
+        "hi": "Recopa के स्थगन के अनुरोध को लेकर León में अनिश्चितता"
       },
       "texto": {
-        "es": "La dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen.",
-        "en": "The board is keeping a close eye on the FA's verdict following the request submitted by Boca regarding the fixture.",
-        "pt": "A diretoria acompanha de perto a decisão que a AFA tomar diante da solicitação apresentada pelo Boca sobre o torneio.",
-        "zh": "La dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen.",
-        "hi": "Boca द्वारा प्रतियोगिता के संबंध में प्रस्तुत किए गए अनुरोध पर AFA जो निर्णय लेगा, उस पर बोर्ड करीब से नज़र रखे हुए है।"
+        "es": "Según El Día, la dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen.",
+        "en": "According to El Día, the board is closely monitoring the decision AFA will make following the request submitted by Boca regarding the fixture.",
+        "pt": "Segundo El Día, a diretoria acompanha de perto a decisão que a AFA tomar diante da solicitação apresentada pelo Boca sobre o certame.",
+        "zh": "据El Día报道，针对Boca就该赛事提出的申请，俱乐部高层正密切关注AFA将做出的决定。",
+        "hi": "El Día के अनुसार, टूर्नामेंट के संबंध में Boca द्वारा प्रस्तुत अनुरोध के सामने AFA जो फैसला लेगा, उस पर बोर्ड करीबी नजर बनाए हुए है।"
       }
     },
     {
-      "tema": "retenciones-2027",
+      "tema": "pellegrini-radar",
       "titulo": {
-        "es": "Trabajo a pleno para retener a las piezas clave",
-        "en": "Hard work behind the scenes to keep key men",
-        "pt": "Trabalho intenso para reter as peças-chave",
-        "zh": "Trabajo a pleno para retener a las piezas clave",
-        "hi": "हमारा मुख्य खिलाड़ियों को रोके रखने के लिए पूरा काम जारी"
+        "es": "Matías Pellegrini vuelve a sonar como posible refuerzo del Pincha",
+        "en": "Matías Pellegrini linked again as a potential signing for el Pincha",
+        "pt": "Matías Pellegrini volta a ser especulado como possível reforço do Pincha",
+        "zh": "Matías Pellegrini再次成为El Pincha的潜在引援目标",
+        "hi": "Matías Pellegrini का नाम फिर से Pincha के संभावित रिइनफोर्समेंट के रूप में चर्चा में आया"
       },
       "texto": {
-        "es": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo.",
-        "en": "The board is working around the clock to secure the futures of the team's most important players.",
-        "pt": "A diretoria se movimenta nestes dias para garantir a continuidade dos futebolistas mais importantes da equipe.",
-        "zh": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo.",
-        "hi": "टीम के सबसे महत्वपूर्ण फुटबॉलर्स का कॉन्ट्रैक्ट पक्का करने के लिए बोर्ड इन दिनों काफ़ी सक्रिय है।"
-      }
-    },
-    {
-      "tema": "nunez-mexico",
-      "titulo": {
-        "es": "Sondeos desde el exterior por el marcador central",
-        "en": "Overseas enquiries for the centre-back",
-        "pt": "Sondagens do exterior pelo zagueiro",
-        "zh": "Sondeos desde el exterior por el marcador central",
-        "hi": "सेंटर-बैक के लिए विदेश से पूछताछ"
-      },
-      "texto": {
-        "es": "El defensor despierta interés en el fútbol mexicano y su salida obligaría al club a buscar un reemplazante.",
-        "en": "The defender is attracting interest from Mexican football, and his departure would force the club into the transfer market for a replacement.",
-        "pt": "O defensor desperta interesse no futebol mexicano e sua saída obrigaria o clube a buscar um substituto.",
-        "zh": "El defensor despierta interés en el fútbol mexicano y su salida obligaría al club a buscar un reemplazante.",
-        "hi": "डिफेंडर मैक्सिकन फ़ुटबॉल में दिलचस्पी जगा रहा है और उसके जाने से क्लब को रिप्लेसमेंट की तलाश करनी पड़ेगी।"
-      }
-    },
-    {
-      "tema": "enzo-perez-libre",
-      "titulo": {
-        "es": "Aclaran que Enzo Pérez no asoma como prioridad",
-        "en": "Enzo Pérez not seen as an immediate priority, club clarifies",
-        "pt": "Esclarecem que Enzo Pérez não surge como prioridade",
-        "zh": "Aclaran que Enzo Pérez no asoma como prioridad",
-        "hi": "साफ़ किया गया कि Enzo Pérez प्राथमिकता नहीं हैं"
-      },
-      "texto": {
-        "es": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual.",
-        "en": "The midfielder is looking for a new club after becoming a free agent, though the club ruled out a swoop as a current objective.",
-        "pt": "O meia busca clube após ficar livre, embora a instituição tenha descartado que sua chegada seja um objetivo atual.",
-        "zh": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual.",
-        "hi": "फ्री होने के बाद मिडफील्डर क्लब की तलाश कर रहा है, हालाँकि संस्थान ने खारिज कर दिया कि उसका आना वर्तमान लक्ष्य है।"
+        "es": "Tras terminar su vínculo en el exterior, el extremo vuelve a estar en el radar albirrojo para reforzar el plantel de cara al próximo año.",
+        "en": "After finishing his spell abroad, the winger is back on the albirrojo radar to strengthen the squad ahead of the new year.",
+        "pt": "Após encerrar seu vínculo no exterior, o ponta volta a estar no radar albirrojo para reforçar o elenco de olho no próximo ano.",
+        "zh": "在结束海外合同后，这位边锋再次进入albirrojo的雷达，以补强新一年的阵容。",
+        "hi": "विदेश में अपना कॉन्ट्रैक्ट समाप्त करने के बाद, विंगर अगले साल के लिए स्क्वॉड को मजबूत करने के लिए albirrojo के रडार पर फिर से आ गया है।"
       }
     },
     {
       "tema": "tiago-palacios-radar",
       "titulo": {
         "es": "Tiago Palacios aparece en el radar de un gigante europeo",
-        "en": "Tiago Palacios on the radar of a European heavyweight",
+        "en": "Tiago Palacios emerges on the radar of a European giant",
         "pt": "Tiago Palacios aparece no radar de um gigante europeu",
-        "zh": "Tiago Palacios aparece en el radar de un gigante europeo",
-        "hi": "एक यूरोपीय दिग्गज के रडार पर आए Tiago Palacios"
+        "zh": "Tiago Palacios进入欧洲豪门的雷达",
+        "hi": "एक यूरोपीय जायंट के रडार पर आए Tiago Palacios"
       },
       "texto": {
         "es": "Uno de los jugadores más buscados del plantel despierta interés en el exterior de cara al mercado de pases.",
         "en": "One of the squad's most sought-after players is attracting interest from abroad ahead of the transfer window.",
         "pt": "Um dos jogadores mais cobiçados do elenco desperta interesse no exterior de olho na janela de transferências.",
-        "zh": "Uno de los jugadores más buscados del plantel despierta interés en el exterior de cara al mercado de pases.",
-        "hi": "स्क्वॉड के सबसे ज़्यादा मांगे जाने वाले खिलाड़ियों में से एक, ट्रांसफर मार्केट को देखते हुए विदेश में दिलचस्पी जगा रहा है।"
+        "zh": "作为阵容中最炙手可热的球员之一，他在转会窗口开启之际引发了海外球会的兴趣。",
+        "hi": "स्क्वॉड के सबसे ज्यादा मांगे जाने वाले खिलाड़ियों में से एक ने ट्रांसफर मार्केट के मद्देनजर विदेश में रुचि जगाई है।"
+      }
+    },
+    {
+      "tema": "retenciones-2027",
+      "titulo": {
+        "es": "Trabajo a pleno para retener a las piezas clave del plantel",
+        "en": "Full throttle to retain key members of the squad",
+        "pt": "Trabalho a todo vapor para reter as peças-chave do elenco",
+        "zh": "全力以赴留住阵容中的核心球员",
+        "hi": "स्क्वॉड के अहम खिलाड़ियों को रोके रखने के लिए पूरी ताकत से काम"
+      },
+      "texto": {
+        "es": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo.",
+        "en": "The board is working hard these days to secure the futures of the team's most important players.",
+        "pt": "A diretoria se movimenta nestes dias para garantir a continuidade dos futebolistas mais importantes da equipe.",
+        "zh": "高层近日正积极运作，以确保球队最重要球员的去留。",
+        "hi": "टीम के सबसे महत्वपूर्ण फुटबॉलर्स की निरंतरता सुनिश्चित करने के लिए इन दिनों बोर्ड एक्टिव है।"
+      }
+    },
+    {
+      "tema": "nunez-mexico",
+      "titulo": {
+        "es": "Sondeos desde el exterior por el marcador central",
+        "en": "Enquiries from abroad for the centre-back",
+        "pt": "Sonsagens do exterior pelo zagueiro",
+        "zh": "海外俱乐部对这名中后卫进行了试探",
+        "hi": "सेंट्रल डिफेंडर के लिए विदेश से पूछताछ"
+      },
+      "texto": {
+        "es": "El defensor despierta interés en el fútbol mexicano y una posible salida obligaría al club a buscar un reemplazante.",
+        "en": "The defender is drawing interest from Mexican football, and a potential departure would force the club to look for a replacement.",
+        "pt": "O defensor desperta interesse no futebol mexicano e uma possível saída obrigaria o clube a buscar um substituto.",
+        "zh": "这名后卫引起了墨西哥足球的兴趣，如果离队，将迫使俱乐部寻找替代者。",
+        "hi": "डिफेंडर ने मैक्सिकन फुटबॉल में रुचि जगाई है और संभावित बाहर जाने से क्लब को रिप्लेसमेंट तलाशने के लिए मजबूर होना पड़ेगा।"
+      }
+    },
+    {
+      "tema": "enzo-perez-libre",
+      "titulo": {
+        "es": "Aclaran que Enzo Pérez no asoma como prioridad",
+        "en": "Clarification that Enzo Pérez is not seen as a priority",
+        "pt": "Esclarecem que Enzo Pérez não surge como prioridade",
+        "zh": "澄清Enzo Pérez并非当前优先引援目标",
+        "hi": "साफ किया गया कि Enzo Pérez प्राथमिकता के रूप में नहीं उभर रहे हैं"
+      },
+      "texto": {
+        "es": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual.",
+        "en": "The midfielder is looking for a club after becoming a free agent, though the club ruled out that his arrival is a current target.",
+        "pt": "O volante busca clube após ficar livre, embora a instituição tenha descartado que sua chegada seja um objetivo atual.",
+        "zh": "这名中场在成为自由球员后正在寻找下家，不过俱乐部排除了将其引进作为当前目标的可能性。",
+        "hi": "फ्री होने के बाद मिडफील्डर क्लब की तलाश कर रहा है, हालांकि संस्थान की ओर से खारिज कर दिया गया कि उनका आना वर्तमान उद्देश्य है।"
       }
     }
   ],
@@ -148,10 +149,10 @@
     "id": "2026-11-13_supercampeones-2_1",
     "alt": {
       "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
-      "en": "Estudiantes players celebrate with the Supercopa Argentina silverware.",
+      "en": "Estudiantes players celebrate with the Supercopa Argentina champions trophy.",
       "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina.",
-      "zh": "Estudiantes球员们正与Supercopa Argentina的冠军奖杯一同庆祝。",
-      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina का चैंपियंस ट्रॉफ़ी के साथ जश्न मनाते हुए।"
+      "zh": "Estudiantes球员们与Supercopa Argentina冠军奖杯一起庆祝。",
+      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina की चैंपियंस ट्रॉफी के साथ जश्न मना रहे हैं।"
     }
   },
   "linea": [
@@ -161,10 +162,10 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYXBrdnpxc1pwYjRBbjgxOU5aOGloX1RieW5YQUV6aURqTVkzcm5ST1hOdE9qQUI5SWZwRk1ZbjA0dmd3QUx5UDFiVHowOXpnMS1na1NLZkVWczc3WmxBaFJGVUdaZmNUTl93bkZQb25Ed0o3WW5QUnRzUzdwcWQ2NHpTQVZIdjVldUJOOVdiME56ajU3U3dGYXJ1bVBWYnhZUF9XVm1EdFpYOVJieVVmNGlPYkI5Y1VxMkhQX09lalllS2d5MGlYZ2hINU9KUF95Wnc?oc=5",
       "texto": {
         "es": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un Verón en su club\"",
-        "en": "Andújar's glowing praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\"",
-        "pt": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón no seu clube\"",
+        "en": "Andújar's massive praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\"",
+        "pt": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón em seu clube\"",
         "zh": "Andújar对Estudiantes及其主席的极高赞誉：“所有人都希望自己的俱乐部能有一个Verón”",
-        "hi": "Estudiantes और उसके अध्यक्ष की Andújar द्वारा जबर्दस्त तारीफ़: \"हर कोई अपने क्लब में Verón जैसा चाहता है\""
+        "hi": "Andújar की Estudiantes और उनके अध्यक्ष की जबरदस्त तारीफ: \"हर कोई अपने क्लब में एक Verón रखना चाहेगा\""
       }
     },
     {
@@ -197,10 +198,10 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTF6TUJuaDZDbW0xX19tXzZmWkd2TndFeWJQcENXUW5ibVQ1S2lwaXJRcGpGdVRQa2VIMlI0THdUNjNQU2ZpWGVXUVRoSV9wdi1oOVJxTGlVNC1wbEdtbHBuMFI3VjZCRDVQWXdWN2dtUTJkUXg3eU9PSk43Tm1sUlFvZkhGd2I4M3hPcVp4aFB1SEZIS3RvSWRIMlBwTDlx?oc=5",
       "texto": {
         "es": "Pérez queda libre pero no suena en el Pincha",
-        "en": "Pérez is a free agent but not on El Pincha's radar",
-        "pt": "Pérez fica livre, mas não é cotado no Pincha",
-        "zh": "Pérez恢复自由身，但在Pincha没有引起波澜",
-        "hi": "Pérez फ़्री हो गए हैं लेकिन Pincha में चर्चा नहीं है"
+        "en": "Pérez becomes a free agent but is not being linked with el Pincha",
+        "pt": "Pérez fica livre, mas não é especulado no Pincha",
+        "zh": "Pérez成为自由球员但并未进入El Pincha的视野",
+        "hi": "Pérez फ्री हो रहे हैं लेकिन Pincha में चर्चा नहीं है"
       }
     },
     {
@@ -257,10 +258,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0syNTRMX3R4V281TTJJSTYzckVISkpLWjVrVkxBSkxibk5feUQ0d2ptYkt6bjRicTNVSDVyQnplX2VWOWNrc2pVY1A1enFBd19HOGt4eWtwVjVENlFtV255bkh1N2NiQ3I1WkQ5VVVKQUVVWGNaNzB4YW1VMXdfRF9ySEFmR19MdVBKYi1MbEppX21tbkZQOEdxM2piMEp0OHFtdzE4ODJjQnBDTURHd0VFc9IBuAFBVV95cUxQblQ2cG9JWnlwcUZvTlJNbWt3bG9INjJfaUphNWJCUFh2NHRfYmJXaUk2bEhsbkRNbHdjQ1JGV05Dd2dyMU9GczdaS19KRmRwZUdLeVFRdWlMcllPZzY3SVRxWHpiSGhOQUpNcnAyS3VrU2FqOGhwQ1RZWUF1Wk5aZU5BV21PQ2R6dldHRURnNWhjaGpPQUxXSElWN0ZmUVVGMnNETi1PY3puYlh0ZGQ2UHhYUEdGTjVM?oc=5",
       "texto": {
         "es": "Pellegrini vuelve al radar de Estudiantes tras el fallido regreso de 2024",
-        "en": "Pellegrini back on Estudiantes' radar following his failed 2024 return",
+        "en": "Pellegrini back on Estudiantes' radar after his failed return in 2024",
         "pt": "Pellegrini volta ao radar do Estudiantes após o retorno frustrado de 2024",
-        "zh": "在2024年回归未果后，Pellegrini重回Estudiantes视野",
-        "hi": "2024 की विफल वापसी के बाद Pellegrini फिर से Estudiantes के रडार पर आए"
+        "zh": "在2024年回归未果后，Pellegrini再次进入Estudiantes的雷达",
+        "hi": "2024 की असफल वापसी के बाद Pellegrini Estudiantes के रडार पर लौटे"
       }
     }
   ]

@@ -1,48 +1,49 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-10T10:09:00-03:00",
+  "actualizado": "2026-12-10T10:16:00-03:00",
   "hoy": {
-    "titular": "Optimismo total por la renovación de José Sosa",
+    "titular": "Horas clave para la renovación del Principito",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "El Pincha transita horas clave para abrochar la continuidad del capitán. A su vez, la dirigencia sigue de cerca la definición de la AFA sobre la Recopa.",
+    "resumen": "El Pincha se mueve en el mercado mientras aguarda definiciones sobre la Recopa. Además, José Sosa transita horas decisivas para estirar su vínculo con la institución.",
     "siete": [
       {
-        "tema": "pellegrini-radar",
-        "titulo": "Matías Pellegrini vuelve a sonar como posible refuerzo",
-        "texto": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar albirrojo para reforzar el plantel."
-      },
-      {
         "tema": "sosa-renovacion",
-        "titulo": "Horas clave para la extensión del vínculo del Principito",
-        "texto": "Desde la institución hay mucho optimismo para abrochar la continuidad del capitán de cara a la próxima temporada."
+        "titulo": "Avanzan las negociaciones para asegurar la continuidad de José Sosa",
+        "texto": "Desde la institución hay mucho optimismo y transitan horas clave para abrochar la extensión del vínculo del capitán albirrojo.",
+        "novedad": "Hay optimismo en la dirigencia para abrochar la continuidad del capitán."
       },
       {
         "tema": "recopa-postergacion",
         "titulo": "Incertidumbre en el León por el pedido de postergación de la Recopa",
-        "texto": "La dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen."
+        "texto": "Según El Día, la dirigencia sigue de cerca la decisión que tome la AFA ante la solicitud presentada por Boca sobre el certamen."
       },
       {
-        "tema": "retenciones-2027",
-        "titulo": "Trabajo a pleno para retener a las piezas clave",
-        "texto": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo."
-      },
-      {
-        "tema": "nunez-mexico",
-        "titulo": "Sondeos desde el exterior por el marcador central",
-        "texto": "El defensor despierta interés en el fútbol mexicano y su salida obligaría al club a buscar un reemplazante."
-      },
-      {
-        "tema": "enzo-perez-libre",
-        "titulo": "Aclaran que Enzo Pérez no asoma como prioridad",
-        "texto": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual."
+        "tema": "pellegrini-radar",
+        "titulo": "Matías Pellegrini vuelve a sonar como posible refuerzo del Pincha",
+        "texto": "Tras terminar su vínculo en el exterior, el extremo vuelve a estar en el radar albirrojo para reforzar el plantel de cara al próximo año."
       },
       {
         "tema": "tiago-palacios-radar",
         "titulo": "Tiago Palacios aparece en el radar de un gigante europeo",
         "texto": "Uno de los jugadores más buscados del plantel despierta interés en el exterior de cara al mercado de pases."
+      },
+      {
+        "tema": "retenciones-2027",
+        "titulo": "Trabajo a pleno para retener a las piezas clave del plantel",
+        "texto": "La dirigencia se mueve por estos días para asegurar la continuidad de los futbolistas más importantes del equipo."
+      },
+      {
+        "tema": "nunez-mexico",
+        "titulo": "Sondeos desde el exterior por el marcador central",
+        "texto": "El defensor despierta interés en el fútbol mexicano y una posible salida obligaría al club a buscar un reemplazante."
+      },
+      {
+        "tema": "enzo-perez-libre",
+        "titulo": "Aclaran que Enzo Pérez no asoma como prioridad",
+        "texto": "El volante busca club tras quedar libre, aunque desde la institución descartaron que su llegada sea un objetivo actual."
       }
     ],
     "linea": [
@@ -71,6 +72,12 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5"
       },
       {
+        "hora": "2026-12-09T20:10:00-03:00",
+        "texto": "Un jugador de Boca podría quedar libre y aparecer en el radar del León.",
+        "fuente": "El Crack Deportivo",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFZ6Q3lRVkRDUS1zLXVtN3hqQ09ZOWthWmIyZGR5M25xX3VOdG1hQ0hLUy1wU2x0VGxTWU5qZVpBZnc4UUlQLUZyR3o1eUJvNzltZ25JZzEybDE1V0RHaE1UN19MUU9Ra3JIMk05V0U2MzNCVFExS0pKd3N3X1hCNUVVX2g0MWpFOFFfTjNObDJYMVVfTzBDYk1aQVNmZTJHdGdJY19NMFJKNHl4WVFadzBKZmNQTjRCZ1ZCRlNFdFBCaHJHVGtKNzBNcW5peURmczlPVU9PRHJ2ZnJtbHZ1ZmVR?oc=5"
+      },
+      {
         "hora": "2026-12-09T19:02:00-03:00",
         "texto": "Tiago Palacios, en el radar de un club griego.",
         "fuente": "0221",
@@ -87,12 +94,6 @@
         "texto": "Incertidumbre en el Pincha por la postergación de la Recopa de Campeones en La Plata",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ1N4T2h4OVlPWi1Lb3I5Zl9neHJBZHdJZ1BqY3pzQzB0bE83Nm1kNzMtbU9Da0RSZ0ZvbUVIQW5kR21USFE2R2NCM1BqYndkYWxiVjhoQUxUUlpJWWtvNU5CM3dkc28zcmFIX1hzWjhtX3FQWXhSckg2NWZWMGhqb1phbzd4TUcwckhmd244b0tCSS1oWlg5aXpMRV9YSlRBQmtkVkl5ZV96ZlJ4TjhBd0c4UkF3b3JRMEEzdXpqcVR5Zm9JVWo4NmdTeTFPcFhURnl2SVN3?oc=5"
-      },
-      {
-        "hora": "2026-12-09T16:57:00-03:00",
-        "texto": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
-        "fuente": "Clarín",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOEI3dmJMZF9PV2xpTEZIVnR4NHFaZldiQ1QxVWlGaW8xOFBIZ0cxM1lEaWN0ZnFDZXVWLXBJSU9tQjFjeVEzQ2plUHN6T0QzS2VndUdkem9VdHowdWtUcHdVU2lyNjZyVzRkaGU4OFNXTFFmOG51YkJDelE5cWhNNEdUajVpdncxeVVNeE0xY0R0WFVldHZfSWV2X1pvV0laazJDRW0wR08xVHFzeGJ3MnJCc25DU2d5dFJWM1BjZ3lEQ2p3V21KckRTTFlzWTd1RDJpNkhWZkRmOEpEdmFOMFB4OWlxSE1TOVZDaFh3VjZ3VFdqM2k2T3JlNW5zQi1hYlVaWVliSHRmdFE?oc=5"
       },
       {
         "hora": "2026-12-09T15:51:00-03:00",
