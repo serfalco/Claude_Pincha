@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-11-13_supercampeones-2_1",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
+      "en": "Estudiantes players celebrate with the Supercopa Argentina champions trophy.",
+      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina.",
+      "zh": "Estudiantes球员手捧Supercopa Argentina冠军奖杯庆祝。",
+      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina की चैंपियन ट्रॉफी के साथ जश्न मनाते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "recopa-postergacion",
@@ -144,16 +154,6 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-11-13_supercampeones-2_1",
-    "alt": {
-      "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
-      "en": "Estudiantes players celebrate with the Supercopa Argentina champions trophy.",
-      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina.",
-      "zh": "Estudiantes球员手捧Supercopa Argentina冠军奖杯庆祝。",
-      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina की चैंपियन ट्रॉफी के साथ जश्न मनाते हुए।"
-    }
-  },
   "linea": [
     {
       "hora": "2026-12-09T19:02:00-03:00",
@@ -192,6 +192,18 @@
       }
     },
     {
+      "hora": "2026-12-09T12:54:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/uno-con-cambios-estudiantes-trabaja-en-el-cierre-del-ano-en-la-mejora-del-hirschi",
+      "texto": {
+        "es": "Resiembra en el UNO para llegar a punto al Apertura 2027.",
+        "en": "Pitch reseeding at the UNO ahead of the 2027 Apertura.",
+        "pt": "Ressemeadura no UNO para chegar em ponto ao Apertura 2027.",
+        "zh": "UNO球场重新播种草皮，备战2027年Apertura。",
+        "hi": "2027 Apertura से पहले UNO में पिच की दोबारा बुआई।"
+      }
+    },
+    {
       "hora": "2026-12-09T11:59:00-03:00",
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727",
@@ -201,6 +213,18 @@
         "pt": "Palermo elogiou Carrillo: \"É o melhor do futebol argentino\".",
         "zh": "Palermo称赞Carrillo：“他是阿根廷足坛最好的”。",
         "hi": "Palermo ने Carrillo की तारीफ़ की: \"अर्जेंटीना फ़ुटबॉल के सबसे अच्छे\"।"
+      }
+    },
+    {
+      "hora": "2026-12-09T11:10:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/las-alas-de-estudiantes-uno-de-los-puestos-a-depurar-para-el-arranque-del-2027",
+      "texto": {
+        "es": "Los extremos, uno de los puestos a depurar para 2027.",
+        "en": "Wingers, one of the positions to trim for 2027.",
+        "pt": "Os pontas, uma das posições a enxugar para 2027.",
+        "zh": "边锋是2027赛季需要精简的位置之一。",
+        "hi": "विंगर, 2027 के लिए छंटनी वाली पोज़ीशनों में से एक।"
       }
     },
     {

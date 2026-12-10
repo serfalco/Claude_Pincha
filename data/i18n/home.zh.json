@@ -1,18 +1,30 @@
 {
   "hoy": {
-    "titular": "Recopa存变数：周四定夺",
+    "titular": "Recopa：今天决定是否延期",
     "foto": {
       "alt": "Estudiantes球员手捧Supercopa Argentina冠军奖杯庆祝。"
     },
-    "resumen": "应Boca和Rosario Central的要求，阿根廷职业联赛将于周四决定是否推迟原定1月在Estadio Único Diego Armando Maradona举行的Recopa de Campeones。此外，José Sosa已同意再留一年，俱乐部优先续留Tomás Palacios、Mancuso和Castro。",
+    "resumen": "Liga Profesional委员会今天在Ezeiza讨论Boca和Rosario Central提出的推迟原定1月举行的Recopa de Campeones的请求。转会市场方面，Matías Pellegrini再次与Pincha传出绯闻，俱乐部则否认Enzo Pérez回归的说法。",
     "siete": [
       {
-        "titulo": "Recopa：周四决定是否推迟",
-        "texto": "Boca和Rosario Central要求推迟原定1月10日、13日和16日在Estadio Único Diego Armando Maradona进行的三队赛，职业联赛委员会将于10日周四在Ezeiza讨论。Pincha的季前备战仍定于12月28日在City Bell开始。"
+        "titulo": "Pellegrini再度传出加盟消息",
+        "texto": "这名边锋与Vélez的合同于12月31日到期。据Infocielo和Diario Hoy报道，Pincha已为Medina的阵容试探其情况。2024年他的回归因Domínguez拒绝而告吹；Racing也在关注他。"
+      },
+      {
+        "titulo": "Recopa：今天决定是否延期",
+        "texto": "Liga Profesional委员会本周四在Ezeiza讨论Boca和Rosario Central提出的推迟原定1月10日、13日和16日在Estadio Único Diego Armando Maradona进行的三队赛的请求；据El Día报道，比赛可能被搁置。Pincha的季前训练仍定于12月28日在City Bell开始。"
       },
       {
         "titulo": "Sosa再留一年",
         "texto": "队长已口头同意续约至2027年12月，并获得Medina支持。目前只差正式签字，最快本周末完成。"
+      },
+      {
+        "titulo": "Enzo Pérez成自由球员，但与Pincha无缘",
+        "texto": "现年41岁的他离开Deportivo Maipú，希望再踢一个赛季。针对他第四次回归的传闻，俱乐部方面对El Día表示，他不在Medina的优先名单上。"
+      },
+      {
+        "titulo": "2027赛季边锋过剩",
+        "texto": "据Infocielo报道，Tiago Palacios和Tobio Burgos是固定主力，Cetré和Fabricio Pérez可能会有买家。Brian Aguirre预计将回到拥有其所有权的Boca。"
       },
       {
         "titulo": "Palacios、Mancuso和Castro是优先续留对象",
@@ -21,21 +33,18 @@
       {
         "titulo": "Núñez受墨西哥球队追逐",
         "texto": "这名中卫2026年出场35次，身价约500万美元。若他离队，俱乐部需另寻中卫；0221还报道他与西班牙Alavés有联系。"
-      },
-      {
-        "titulo": "转会窗谁可能离队",
-        "texto": "Tiago Palacios和Cetré最受海外球队青睐：据0221报道，一家希腊俱乐部和Boca都在关注Tiago。俱乐部还在推进Meza、Benedetti和Kociubinski的转出。"
-      },
-      {
-        "titulo": "Obregón带来额外收入",
-        "texto": "这名City Bell青训出身的前锋即将加盟墨西哥Puebla。Estudiantes保留其15%的权益并享有5%的联合机制补偿，可能获得28万至40万美元。"
-      },
-      {
-        "titulo": "Palermo：“Carrillo是阿根廷最好的”",
-        "texto": "Palermo在TyC Sports表示，Carrillo是阿根廷足坛最好的前锋，就像Lautaro在世界足坛一样，并称赞了Pincha在解放者杯中的精神。"
       }
     ],
     "linea": [
+      {
+        "texto": "Enzo Pérez成为自由球员，但俱乐部表示他不在计划之内。"
+      },
+      {
+        "texto": "篮球：Pincha以71比67击败Atenas，夺得APB冠军。"
+      },
+      {
+        "texto": "12月与Vélez合同到期的Pellegrini重回Pincha视野。"
+      },
       {
         "texto": "Tiago Palacios进入一家希腊俱乐部视线。"
       },
@@ -46,25 +55,22 @@
         "texto": "职业联赛周四决定是否推迟Recopa de Campeones。"
       },
       {
+        "texto": "UNO球场重新播种草皮，备战2027年Apertura。"
+      },
+      {
         "texto": "Palermo称赞Carrillo：“他是阿根廷足坛最好的”。"
       },
       {
+        "texto": "边锋是2027赛季需要精简的位置之一。"
+      },
+      {
         "texto": "José Sosa续约前景乐观：周末签字。"
-      },
-      {
-        "texto": "篮球：Pincha在UNO与Atenas争夺本地联赛冠军。"
-      },
-      {
-        "texto": "续留：Tomás Palacios、Mancuso和Castro是俱乐部想留下的球员。"
       },
       {
         "texto": "Obregón转会Puebla，Pincha最多可得40万美元。"
       },
       {
         "texto": "Boca施压推迟Recopa，Pincha等待决定。"
-      },
-      {
-        "texto": "Núñez引起墨西哥球队兴趣，俱乐部考虑另寻中卫。"
       }
     ]
   },

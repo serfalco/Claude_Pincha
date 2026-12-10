@@ -1,0 +1,195 @@
+{
+  "fecha": "2026-12-10",
+  "titular": {
+    "es": "Recopa: hoy se define si se posterga",
+    "en": "Recopa: postponement decision due today",
+    "pt": "Recopa: hoje se decide o adiamento",
+    "zh": "Recopa：今天决定是否延期",
+    "hi": "Recopa: टलेगी या नहीं, आज फ़ैसला"
+  },
+  "resumen": {
+    "es": "El comité de la Liga Profesional trata hoy en Ezeiza el pedido de Boca y Rosario Central de postergar la Recopa de Campeones prevista para enero. En el mercado, Matías Pellegrini vuelve a sonar para el Pincha y el club se desliga de un regreso de Enzo Pérez.",
+    "en": "The Liga Profesional committee meets at Ezeiza today to discuss Boca and Rosario Central's request to postpone the Recopa de Campeones scheduled for January. In the transfer market, Matías Pellegrini is linked with the Pincha again, while the club plays down a return for Enzo Pérez.",
+    "pt": "O comitê da Liga Profesional analisa hoje em Ezeiza o pedido de Boca e Rosario Central para adiar a Recopa de Campeones prevista para janeiro. No mercado, Matías Pellegrini volta a ser ligado ao Pincha e o clube descarta a volta de Enzo Pérez.",
+    "zh": "Liga Profesional委员会今天在Ezeiza讨论Boca和Rosario Central提出的推迟原定1月举行的Recopa de Campeones的请求。转会市场方面，Matías Pellegrini再次与Pincha传出绯闻，俱乐部则否认Enzo Pérez回归的说法。",
+    "hi": "Liga Profesional की समिति आज Ezeiza में Boca और Rosario Central की उस माँग पर विचार करेगी जिसमें जनवरी में होने वाले Recopa de Campeones को टालने को कहा गया है। ट्रांसफ़र बाज़ार में Matías Pellegrini का नाम फिर Pincha से जुड़ा है, जबकि क्लब ने Enzo Pérez की वापसी की बात से इनकार किया है।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "pellegrini-radar",
+      "titulo": {
+        "es": "Pellegrini vuelve a sonar",
+        "en": "Pellegrini linked again",
+        "pt": "Pellegrini volta a ser cogitado",
+        "zh": "Pellegrini再度传出加盟消息",
+        "hi": "Pellegrini का नाम फिर चर्चा में"
+      },
+      "texto": {
+        "es": "El extremo termina contrato con Vélez el 31 de diciembre y, según Infocielo y Diario Hoy, el Pincha ya sondeó su situación para el plantel de Medina. En 2024 su vuelta se cayó por decisión de Domínguez; Racing también lo sigue.",
+        "en": "The winger's Vélez contract ends on 31 December and, according to Infocielo and Diario Hoy, the Pincha have already sounded out his situation for Medina's squad. His 2024 return fell through because Domínguez said no; Racing are also keeping tabs on him.",
+        "pt": "O ponta termina contrato com o Vélez em 31 de dezembro e, segundo Infocielo e Diario Hoy, o Pincha já sondou sua situação para o elenco de Medina. Em 2024 a volta caiu por decisão de Domínguez; o Racing também o acompanha.",
+        "zh": "这名边锋与Vélez的合同于12月31日到期。据Infocielo和Diario Hoy报道，Pincha已为Medina的阵容试探其情况。2024年他的回归因Domínguez拒绝而告吹；Racing也在关注他。",
+        "hi": "इस विंगर का Vélez से अनुबंध 31 दिसंबर को ख़त्म हो रहा है और Infocielo व Diario Hoy के मुताबिक़ Pincha ने Medina के स्क्वॉड के लिए उनकी स्थिति टटोली है। 2024 में Domínguez के इनकार से उनकी वापसी नहीं हो पाई थी; Racing भी उन पर नज़र रखे है।"
+      }
+    },
+    {
+      "tema": "recopa-postergacion",
+      "titulo": {
+        "es": "Recopa: hoy se define si se posterga",
+        "en": "Recopa: postponement decision due today",
+        "pt": "Recopa: hoje se decide o adiamento",
+        "zh": "Recopa：今天决定是否延期",
+        "hi": "Recopa: टलेगी या नहीं, आज फ़ैसला"
+      },
+      "texto": {
+        "es": "El comité de la Liga Profesional trata este jueves en Ezeiza el pedido de Boca y Rosario Central de correr el triangular del 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona; según El Día, podría quedar archivado. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell.",
+        "en": "The Liga Profesional committee meets at Ezeiza this Thursday to discuss Boca and Rosario Central's request to move the three-team tournament scheduled for 10, 13 and 16 January at the Estadio Único Diego Armando Maradona; according to El Día, it could be shelved. The Pincha's pre-season is still set for 28 December in City Bell.",
+        "pt": "O comitê da Liga Profesional analisa nesta quinta em Ezeiza o pedido de Boca e Rosario Central para adiar o triangular de 10, 13 e 16 de janeiro no Estadio Único Diego Armando Maradona; segundo o El Día, pode ser arquivado. A pré-temporada do Pincha segue marcada para 28 de dezembro em City Bell.",
+        "zh": "Liga Profesional委员会本周四在Ezeiza讨论Boca和Rosario Central提出的推迟原定1月10日、13日和16日在Estadio Único Diego Armando Maradona进行的三队赛的请求；据El Día报道，比赛可能被搁置。Pincha的季前训练仍定于12月28日在City Bell开始。",
+        "hi": "Liga Profesional की समिति इस गुरुवार Ezeiza में Boca और Rosario Central की माँग पर विचार करेगी, जिसमें 10, 13 और 16 जनवरी को Estadio Único Diego Armando Maradona में होने वाले त्रिकोणीय टूर्नामेंट को टालने को कहा गया है; El Día के मुताबिक़ इसे रद्द भी किया जा सकता है। Pincha का प्री-सीज़न 28 दिसंबर से City Bell में ही तय है।"
+      }
+    },
+    {
+      "tema": "sosa-renovacion",
+      "titulo": {
+        "es": "Sosa sigue un año más",
+        "en": "Sosa stays for another year",
+        "pt": "Sosa fica mais um ano",
+        "zh": "Sosa再留一年",
+        "hi": "Sosa एक साल और रहेंगे"
+      },
+      "texto": {
+        "es": "El capitán acordó de palabra extender su contrato hasta diciembre de 2027, con el aval de Medina. Falta la firma, que podría llegar a fines de esta semana.",
+        "en": "The captain has verbally agreed to extend his contract until December 2027, with Medina's backing. The signing is still pending and could come at the end of this week.",
+        "pt": "O capitão acertou verbalmente a renovação até dezembro de 2027, com o aval de Medina. Falta a assinatura, que pode sair no fim desta semana.",
+        "zh": "队长已口头同意续约至2027年12月，并获得Medina支持。目前只差正式签字，最快本周末完成。",
+        "hi": "कप्तान ने Medina की सहमति से दिसंबर 2027 तक अनुबंध बढ़ाने पर मौखिक सहमति दे दी है। हस्ताक्षर बाक़ी हैं, जो इस हफ़्ते के आख़िर तक हो सकते हैं।"
+      }
+    },
+    {
+      "tema": "enzo-perez-libre",
+      "titulo": {
+        "es": "Enzo Pérez, libre pero lejos del Pincha",
+        "en": "Enzo Pérez a free agent, but not heading to the Pincha",
+        "pt": "Enzo Pérez livre, mas longe do Pincha",
+        "zh": "Enzo Pérez成自由球员，但与Pincha无缘",
+        "hi": "Enzo Pérez फ़्री एजेंट, पर Pincha से दूर"
+      },
+      "texto": {
+        "es": "A los 41 años deja Deportivo Maipú y quiere jugar una temporada más. Ante los rumores de un cuarto ciclo, desde el club le dijeron a El Día que no está entre las prioridades de Medina.",
+        "en": "At 41 he is leaving Deportivo Maipú and wants to play one more season. Amid rumours of a fourth spell, club sources told El Día he is not among Medina's priorities.",
+        "pt": "Aos 41 anos, deixa o Deportivo Maipú e quer jogar mais uma temporada. Diante dos rumores de uma quarta passagem, o clube disse ao El Día que ele não está entre as prioridades de Medina.",
+        "zh": "现年41岁的他离开Deportivo Maipú，希望再踢一个赛季。针对他第四次回归的传闻，俱乐部方面对El Día表示，他不在Medina的优先名单上。",
+        "hi": "41 साल की उम्र में वह Deportivo Maipú छोड़ रहे हैं और एक सीज़न और खेलना चाहते हैं। चौथी बार लौटने की अफ़वाहों पर क्लब सूत्रों ने El Día से कहा कि वह Medina की प्राथमिकताओं में नहीं हैं।"
+      }
+    },
+    {
+      "tema": "extremos-2027",
+      "titulo": {
+        "es": "Sobran extremos para 2027",
+        "en": "Too many wingers for 2027",
+        "pt": "Pontas demais para 2027",
+        "zh": "2027赛季边锋过剩",
+        "hi": "2027 के लिए विंगर ज़रूरत से ज़्यादा"
+      },
+      "texto": {
+        "es": "Con Tiago Palacios y Tobio Burgos como fijos, Cetré y Fabricio Pérez podrían tener mercado, según Infocielo. Brian Aguirre volvería a Boca, dueño de su pase.",
+        "en": "With Tiago Palacios and Tobio Burgos as regulars, Cetré and Fabricio Pérez could attract offers, according to Infocielo. Brian Aguirre is expected to return to Boca, who own his registration.",
+        "pt": "Com Tiago Palacios e Tobio Burgos como titulares, Cetré e Fabricio Pérez podem ter mercado, segundo o Infocielo. Brian Aguirre voltaria ao Boca, dono do seu passe.",
+        "zh": "据Infocielo报道，Tiago Palacios和Tobio Burgos是固定主力，Cetré和Fabricio Pérez可能会有买家。Brian Aguirre预计将回到拥有其所有权的Boca。",
+        "hi": "Infocielo के मुताबिक़ Tiago Palacios और Tobio Burgos के नियमित होने से Cetré और Fabricio Pérez के लिए ऑफ़र आ सकते हैं। Brian Aguirre के Boca लौटने की उम्मीद है, जिसके पास उनका रजिस्ट्रेशन है।"
+      }
+    },
+    {
+      "tema": "retenciones-2027",
+      "titulo": {
+        "es": "Palacios, Mancuso y Castro, las prioridades",
+        "en": "Palacios, Mancuso and Castro, the priorities",
+        "pt": "Palacios, Mancuso e Castro, as prioridades",
+        "zh": "Palacios、Mancuso和Castro是优先续留对象",
+        "hi": "Palacios, Mancuso और Castro प्राथमिकता"
+      },
+      "texto": {
+        "es": "Son los únicos de los que terminan contrato o préstamo con el visto bueno para seguir. La opción de compra de Tomás Palacios con el Inter ronda los 6 millones; Mancuso depende de Fortaleza, que acaba de ascender; y a Castro lo quieren renovar.",
+        "en": "They are the only players whose contracts or loans are ending who have been given the green light to stay. Tomás Palacios's buy option with Inter is around 6 million; Mancuso depends on Fortaleza, who have just been promoted; and the club want to renew Castro.",
+        "pt": "São os únicos com contrato ou empréstimo terminando que têm sinal verde para continuar. A opção de compra de Tomás Palacios com a Inter gira em torno de 6 milhões; Mancuso depende do Fortaleza, que acaba de subir; e o clube quer renovar com Castro.",
+        "zh": "在合同或租借即将到期的球员中，只有他们获准留队。Tomás Palacios在国际米兰的买断条款约600万；Mancuso的去留取决于刚刚升级的Fortaleza；俱乐部则希望与Castro续约。",
+        "hi": "जिन खिलाड़ियों का अनुबंध या लोन ख़त्म हो रहा है, उनमें सिर्फ़ इन्हीं तीनों को रुकने की हरी झंडी मिली है। Inter के साथ Tomás Palacios का बाय ऑप्शन क़रीब 60 लाख का है; Mancuso का मामला हाल ही में प्रमोट हुए Fortaleza पर निर्भर है; और क्लब Castro का अनुबंध बढ़ाना चाहता है।"
+      }
+    },
+    {
+      "tema": "nunez-mexico",
+      "titulo": {
+        "es": "Núñez tiene pretendientes en México",
+        "en": "Núñez has suitors in Mexico",
+        "pt": "Núñez tem pretendentes no México",
+        "zh": "Núñez受墨西哥球队追逐",
+        "hi": "Núñez में मेक्सिको की दिलचस्पी"
+      },
+      "texto": {
+        "es": "El central jugó 35 partidos en 2026 y lo valúan en unos 5 millones de dólares. Si se va, el club tendrá que buscar otro zaguero; 0221 también lo vinculó con el Alavés de España.",
+        "en": "The centre-back played 35 matches in 2026 and is valued at around 5 million dollars. If he leaves, the club will need another centre-back; 0221 has also linked him with Spain's Alavés.",
+        "pt": "O zagueiro fez 35 jogos em 2026 e é avaliado em cerca de 5 milhões de dólares. Se sair, o clube terá de buscar outro zagueiro; o 0221 também o ligou ao Alavés, da Espanha.",
+        "zh": "这名中卫2026年出场35次，身价约500万美元。若他离队，俱乐部需另寻中卫；0221还报道他与西班牙Alavés有联系。",
+        "hi": "इस सेंटर-बैक ने 2026 में 35 मैच खेले और उनकी क़ीमत क़रीब 50 लाख डॉलर आँकी गई है। अगर वह जाते हैं तो क्लब को दूसरा डिफ़ेंडर ढूँढना होगा; 0221 ने उन्हें स्पेन के Alavés से भी जोड़ा है।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-11-13_supercampeones-2_1",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
+      "en": "Estudiantes players celebrate with the Supercopa Argentina champions trophy.",
+      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina.",
+      "zh": "Estudiantes球员手捧Supercopa Argentina冠军奖杯庆祝。",
+      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina की चैंपियन ट्रॉफी के साथ जश्न मनाते हुए।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-10T04:07:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/perez-queda-libre-pero-no-suena-en-el-pincha-deportes_1796886438",
+      "texto": {
+        "es": "Enzo Pérez queda libre, pero en el club dicen que no está en los planes.",
+        "en": "Enzo Pérez becomes a free agent, but the club say he is not in their plans.",
+        "pt": "Enzo Pérez fica livre, mas o clube diz que ele não está nos planos.",
+        "zh": "Enzo Pérez成为自由球员，但俱乐部表示他不在计划之内。",
+        "hi": "Enzo Pérez फ़्री एजेंट हुए, पर क्लब का कहना है कि वह योजनाओं में नहीं हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-10T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/basquet-estudiantes-es-el-nuevo-campeon-de-la-apb-291140",
+      "texto": {
+        "es": "Básquet: el Pincha le ganó 71-67 a Atenas y es campeón de la APB.",
+        "en": "Basketball: the Pincha beat Atenas 71-67 to win the APB title.",
+        "pt": "Basquete: o Pincha venceu o Atenas por 71 a 67 e é campeão da APB.",
+        "zh": "篮球：Pincha以71比67击败Atenas，夺得APB冠军。",
+        "hi": "बास्केटबॉल: Pincha ने Atenas को 71-67 से हराकर APB ख़िताब जीता।"
+      }
+    },
+    {
+      "hora": "2026-12-10T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/pellegrini-vuelve-al-radar-de-estudiantes-tras-el-fallido-regreso-de-2024-291127",
+      "texto": {
+        "es": "Pellegrini, libre de Vélez en diciembre, vuelve al radar del Pincha.",
+        "en": "Pellegrini, out of contract at Vélez in December, back on the Pincha's radar.",
+        "pt": "Pellegrini, livre do Vélez em dezembro, volta ao radar do Pincha.",
+        "zh": "12月与Vélez合同到期的Pellegrini重回Pincha视野。",
+        "hi": "दिसंबर में Vélez से अनुबंध ख़त्म होने वाले Pellegrini फिर Pincha की नज़र में।"
+      }
+    }
+  ]
+}

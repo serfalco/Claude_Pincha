@@ -1,18 +1,30 @@
 {
   "hoy": {
-    "titular": "Recopa in doubt: decision on Thursday",
+    "titular": "Recopa: postponement decision due today",
     "foto": {
       "alt": "Estudiantes players celebrate with the Supercopa Argentina champions trophy."
     },
-    "resumen": "The Liga Profesional decides on Thursday whether to postpone the Recopa de Campeones, scheduled for January at the Estadio Único Diego Armando Maradona, at the request of Boca and Rosario Central. José Sosa has also agreed to stay another year, and the club is prioritising keeping Tomás Palacios, Mancuso and Castro.",
+    "resumen": "The Liga Profesional committee meets at Ezeiza today to discuss Boca and Rosario Central's request to postpone the Recopa de Campeones scheduled for January. In the transfer market, Matías Pellegrini is linked with the Pincha again, while the club plays down a return for Enzo Pérez.",
     "siete": [
       {
-        "titulo": "Recopa: decision on Thursday over a postponement",
-        "texto": "Boca and Rosario Central asked to move the three-team tournament scheduled for 10, 13 and 16 January at the Estadio Único Diego Armando Maradona, and the Liga Profesional committee will discuss it on Thursday 10th at Ezeiza. The Pincha's pre-season is still set to start on 28 December in City Bell."
+        "titulo": "Pellegrini linked again",
+        "texto": "The winger's Vélez contract ends on 31 December and, according to Infocielo and Diario Hoy, the Pincha have already sounded out his situation for Medina's squad. His 2024 return fell through because Domínguez said no; Racing are also keeping tabs on him."
+      },
+      {
+        "titulo": "Recopa: postponement decision due today",
+        "texto": "The Liga Profesional committee meets at Ezeiza this Thursday to discuss Boca and Rosario Central's request to move the three-team tournament scheduled for 10, 13 and 16 January at the Estadio Único Diego Armando Maradona; according to El Día, it could be shelved. The Pincha's pre-season is still set for 28 December in City Bell."
       },
       {
         "titulo": "Sosa stays for another year",
         "texto": "The captain has verbally agreed to extend his contract until December 2027, with Medina's backing. The signing is still pending and could come at the end of this week."
+      },
+      {
+        "titulo": "Enzo Pérez a free agent, but not heading to the Pincha",
+        "texto": "At 41 he is leaving Deportivo Maipú and wants to play one more season. Amid rumours of a fourth spell, club sources told El Día he is not among Medina's priorities."
+      },
+      {
+        "titulo": "Too many wingers for 2027",
+        "texto": "With Tiago Palacios and Tobio Burgos as regulars, Cetré and Fabricio Pérez could attract offers, according to Infocielo. Brian Aguirre is expected to return to Boca, who own his registration."
       },
       {
         "titulo": "Palacios, Mancuso and Castro, the priorities",
@@ -21,21 +33,18 @@
       {
         "titulo": "Núñez has suitors in Mexico",
         "texto": "The centre-back played 35 matches in 2026 and is valued at around 5 million dollars. If he leaves, the club will need another centre-back; 0221 has also linked him with Spain's Alavés."
-      },
-      {
-        "titulo": "Who could leave in the transfer window",
-        "texto": "Tiago Palacios and Cetré are the most sought after abroad: according to 0221, a Greek club and also Boca are following Tiago. The club is also working on the departures of Meza, Benedetti and Kociubinski."
-      },
-      {
-        "titulo": "Extra money from Obregón",
-        "texto": "The City Bell academy forward is close to joining Puebla in Mexico. Estudiantes keep 15% of his rights plus 5% in solidarity payments and could receive between 280,000 and 400,000 dollars."
-      },
-      {
-        "titulo": "Palermo: \"Carrillo is the best in the country\"",
-        "texto": "On TyC Sports, the Titán said Carrillo is the best striker in Argentine football, as Lautaro is in the world, and praised the Pincha's mystique in the Libertadores."
       }
     ],
     "linea": [
+      {
+        "texto": "Enzo Pérez becomes a free agent, but the club say he is not in their plans."
+      },
+      {
+        "texto": "Basketball: the Pincha beat Atenas 71-67 to win the APB title."
+      },
+      {
+        "texto": "Pellegrini, out of contract at Vélez in December, back on the Pincha's radar."
+      },
       {
         "texto": "Tiago Palacios on the radar of a Greek club."
       },
@@ -46,25 +55,22 @@
         "texto": "The Liga Profesional decides on Thursday whether to postpone the Recopa de Campeones."
       },
       {
+        "texto": "Pitch reseeding at the UNO ahead of the 2027 Apertura."
+      },
+      {
         "texto": "Palermo praised Carrillo: \"He is the best in Argentine football\"."
       },
       {
+        "texto": "Wingers, one of the positions to trim for 2027."
+      },
+      {
         "texto": "Optimism over José Sosa's renewal: signing expected at the weekend."
-      },
-      {
-        "texto": "Basketball: the Pincha face Atenas in the local league final at UNO."
-      },
-      {
-        "texto": "Retentions: Tomás Palacios, Mancuso and Castro, the players the club want to keep."
       },
       {
         "texto": "Up to 400,000 dollars for the Pincha from Obregón's sale to Puebla."
       },
       {
         "texto": "Boca push to postpone the Recopa and the Pincha await the decision."
-      },
-      {
-        "texto": "Núñez attracts interest from Mexico and the club are thinking about another centre-back."
       }
     ]
   },

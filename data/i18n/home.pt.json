@@ -1,18 +1,30 @@
 {
   "hoy": {
-    "titular": "Recopa em dúvida: decisão na quinta",
+    "titular": "Recopa: hoje se decide o adiamento",
     "foto": {
       "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina."
     },
-    "resumen": "A Liga Profesional decide nesta quinta se adia a Recopa de Campeones, prevista para janeiro no Estadio Único Diego Armando Maradona, a pedido de Boca e Rosario Central. Além disso, José Sosa acertou ficar mais um ano e o clube prioriza as permanências de Tomás Palacios, Mancuso e Castro.",
+    "resumen": "O comitê da Liga Profesional analisa hoje em Ezeiza o pedido de Boca e Rosario Central para adiar a Recopa de Campeones prevista para janeiro. No mercado, Matías Pellegrini volta a ser ligado ao Pincha e o clube descarta a volta de Enzo Pérez.",
     "siete": [
       {
-        "titulo": "Recopa: quinta se decide se haverá adiamento",
-        "texto": "Boca e Rosario Central pediram para mudar o triangular previsto para 10, 13 e 16 de janeiro no Estadio Único Diego Armando Maradona, e o comitê da Liga Profesional discute o tema na quinta, dia 10, em Ezeiza. A pré-temporada do Pincha segue marcada para 28 de dezembro em City Bell."
+        "titulo": "Pellegrini volta a ser cogitado",
+        "texto": "O ponta termina contrato com o Vélez em 31 de dezembro e, segundo Infocielo e Diario Hoy, o Pincha já sondou sua situação para o elenco de Medina. Em 2024 a volta caiu por decisão de Domínguez; o Racing também o acompanha."
+      },
+      {
+        "titulo": "Recopa: hoje se decide o adiamento",
+        "texto": "O comitê da Liga Profesional analisa nesta quinta em Ezeiza o pedido de Boca e Rosario Central para adiar o triangular de 10, 13 e 16 de janeiro no Estadio Único Diego Armando Maradona; segundo o El Día, pode ser arquivado. A pré-temporada do Pincha segue marcada para 28 de dezembro em City Bell."
       },
       {
         "titulo": "Sosa fica mais um ano",
         "texto": "O capitão acertou verbalmente a renovação até dezembro de 2027, com o aval de Medina. Falta a assinatura, que pode sair no fim desta semana."
+      },
+      {
+        "titulo": "Enzo Pérez livre, mas longe do Pincha",
+        "texto": "Aos 41 anos, deixa o Deportivo Maipú e quer jogar mais uma temporada. Diante dos rumores de uma quarta passagem, o clube disse ao El Día que ele não está entre as prioridades de Medina."
+      },
+      {
+        "titulo": "Pontas demais para 2027",
+        "texto": "Com Tiago Palacios e Tobio Burgos como titulares, Cetré e Fabricio Pérez podem ter mercado, segundo o Infocielo. Brian Aguirre voltaria ao Boca, dono do seu passe."
       },
       {
         "titulo": "Palacios, Mancuso e Castro, as prioridades",
@@ -21,21 +33,18 @@
       {
         "titulo": "Núñez tem pretendentes no México",
         "texto": "O zagueiro fez 35 jogos em 2026 e é avaliado em cerca de 5 milhões de dólares. Se sair, o clube terá de buscar outro zagueiro; o 0221 também o ligou ao Alavés, da Espanha."
-      },
-      {
-        "titulo": "Quem pode sair na janela",
-        "texto": "Tiago Palacios e Cetré são os mais procurados no exterior: segundo o 0221, um clube grego e também o Boca acompanham Tiago. O clube também trabalha nas saídas de Meza, Benedetti e Kociubinski."
-      },
-      {
-        "titulo": "Dinheiro extra por Obregón",
-        "texto": "O atacante formado em City Bell está perto do Puebla, do México. O Estudiantes mantém 15% dos direitos mais 5% de solidariedade e pode receber entre 280 mil e 400 mil dólares."
-      },
-      {
-        "titulo": "Palermo: \"Carrillo é o melhor do país\"",
-        "texto": "Na TyC Sports, o Titán disse que Carrillo é o melhor atacante do futebol argentino, como Lautaro no mundo, e destacou a mística do Pincha na Libertadores."
       }
     ],
     "linea": [
+      {
+        "texto": "Enzo Pérez fica livre, mas o clube diz que ele não está nos planos."
+      },
+      {
+        "texto": "Basquete: o Pincha venceu o Atenas por 71 a 67 e é campeão da APB."
+      },
+      {
+        "texto": "Pellegrini, livre do Vélez em dezembro, volta ao radar do Pincha."
+      },
       {
         "texto": "Tiago Palacios no radar de um clube grego."
       },
@@ -46,25 +55,22 @@
         "texto": "A Liga Profesional decide na quinta se adia a Recopa de Campeones."
       },
       {
+        "texto": "Ressemeadura no UNO para chegar em ponto ao Apertura 2027."
+      },
+      {
         "texto": "Palermo elogiou Carrillo: \"É o melhor do futebol argentino\"."
       },
       {
+        "texto": "Os pontas, uma das posições a enxugar para 2027."
+      },
+      {
         "texto": "Otimismo pela renovação de José Sosa: assinatura no fim de semana."
-      },
-      {
-        "texto": "Basquete: o Pincha enfrenta o Atenas na final do torneio local no UNO."
-      },
-      {
-        "texto": "Permanências: Tomás Palacios, Mancuso e Castro, os que o clube quer manter."
       },
       {
         "texto": "Até 400 mil dólares para o Pincha pela venda de Obregón ao Puebla."
       },
       {
         "texto": "O Boca pressiona para adiar a Recopa e o Pincha aguarda a decisão."
-      },
-      {
-        "texto": "Núñez desperta interesse no México e o clube pensa em outro zagueiro."
       }
     ]
   },

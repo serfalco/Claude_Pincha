@@ -1,23 +1,38 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-09T22:55:00-03:00",
+  "actualizado": "2026-12-10T07:07:00-03:00",
   "hoy": {
-    "titular": "Recopa en duda: el jueves se define",
+    "titular": "Recopa: hoy se define si se posterga",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "La Liga Profesional decide este jueves si posterga la Recopa de Campeones, prevista para enero en el Estadio Único Diego Armando Maradona, por pedido de Boca y Rosario Central. Además, José Sosa acordó seguir un año más y el club prioriza las continuidades de Tomás Palacios, Mancuso y Castro.",
+    "resumen": "El comité de la Liga Profesional trata hoy en Ezeiza el pedido de Boca y Rosario Central de postergar la Recopa de Campeones prevista para enero. En el mercado, Matías Pellegrini vuelve a sonar para el Pincha y el club se desliga de un regreso de Enzo Pérez.",
     "siete": [
       {
+        "tema": "pellegrini-radar",
+        "titulo": "Pellegrini vuelve a sonar",
+        "texto": "El extremo termina contrato con Vélez el 31 de diciembre y, según Infocielo y Diario Hoy, el Pincha ya sondeó su situación para el plantel de Medina. En 2024 su vuelta se cayó por decisión de Domínguez; Racing también lo sigue."
+      },
+      {
         "tema": "recopa-postergacion",
-        "titulo": "Recopa: el jueves se define si se posterga",
-        "texto": "Boca y Rosario Central pidieron correr el triangular previsto para el 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona, y el comité de la Liga Profesional lo trata el jueves 10 en Ezeiza. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell."
+        "titulo": "Recopa: hoy se define si se posterga",
+        "texto": "El comité de la Liga Profesional trata este jueves en Ezeiza el pedido de Boca y Rosario Central de correr el triangular del 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona; según El Día, podría quedar archivado. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell."
       },
       {
         "tema": "sosa-renovacion",
         "titulo": "Sosa sigue un año más",
         "texto": "El capitán acordó de palabra extender su contrato hasta diciembre de 2027, con el aval de Medina. Falta la firma, que podría llegar a fines de esta semana."
+      },
+      {
+        "tema": "enzo-perez-libre",
+        "titulo": "Enzo Pérez, libre pero lejos del Pincha",
+        "texto": "A los 41 años deja Deportivo Maipú y quiere jugar una temporada más. Ante los rumores de un cuarto ciclo, desde el club le dijeron a El Día que no está entre las prioridades de Medina."
+      },
+      {
+        "tema": "extremos-2027",
+        "titulo": "Sobran extremos para 2027",
+        "texto": "Con Tiago Palacios y Tobio Burgos como fijos, Cetré y Fabricio Pérez podrían tener mercado, según Infocielo. Brian Aguirre volvería a Boca, dueño de su pase."
       },
       {
         "tema": "retenciones-2027",
@@ -28,24 +43,27 @@
         "tema": "nunez-mexico",
         "titulo": "Núñez tiene pretendientes en México",
         "texto": "El central jugó 35 partidos en 2026 y lo valúan en unos 5 millones de dólares. Si se va, el club tendrá que buscar otro zaguero; 0221 también lo vinculó con el Alavés de España."
-      },
-      {
-        "tema": "mercado-salidas",
-        "titulo": "Quiénes pueden salir en el mercado",
-        "texto": "Tiago Palacios y Cetré son los más buscados desde el exterior: según 0221, a Tiago lo sigue un club griego y también Boca. Además, el club trabaja en las salidas de Meza, Benedetti y Kociubinski."
-      },
-      {
-        "tema": "obregon-puebla",
-        "titulo": "Plata extra por Obregón",
-        "texto": "El delantero formado en City Bell está cerca del Puebla de México. Estudiantes conserva el 15% de su pase más un 5% por solidaridad y podría cobrar entre 280 y 400 mil dólares."
-      },
-      {
-        "tema": "palermo-carrillo",
-        "titulo": "Palermo: \"Carrillo es el mejor del país\"",
-        "texto": "En TyC Sports, el Titán dijo que Carrillo es el mejor delantero del fútbol argentino, como Lautaro en el mundo, y destacó la mística del Pincha en la Libertadores."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-10T04:07:00-03:00",
+        "texto": "Enzo Pérez queda libre, pero en el club dicen que no está en los planes.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/perez-queda-libre-pero-no-suena-en-el-pincha-deportes_1796886438"
+      },
+      {
+        "hora": "2026-12-10T00:00:00-03:00",
+        "texto": "Básquet: el Pincha le ganó 71-67 a Atenas y es campeón de la APB.",
+        "fuente": "Diario Hoy",
+        "url": "https://diariohoy.net/el-clasico/basquet-estudiantes-es-el-nuevo-campeon-de-la-apb-291140"
+      },
+      {
+        "hora": "2026-12-10T00:00:00-03:00",
+        "texto": "Pellegrini, libre de Vélez en diciembre, vuelve al radar del Pincha.",
+        "fuente": "Diario Hoy",
+        "url": "https://diariohoy.net/el-clasico/pellegrini-vuelve-al-radar-de-estudiantes-tras-el-fallido-regreso-de-2024-291127"
+      },
       {
         "hora": "2026-12-09T19:02:00-03:00",
         "texto": "Tiago Palacios, en el radar de un club griego.",
@@ -65,28 +83,28 @@
         "url": "https://www.eldia.com/deportes/incertidumbre-en-el-pincha-por-la-postergacion-de-la-recopa-de-campeones-en-la-plata-deportes_1796848277"
       },
       {
+        "hora": "2026-12-09T12:54:00-03:00",
+        "texto": "Resiembra en el UNO para llegar a punto al Apertura 2027.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/uno-con-cambios-estudiantes-trabaja-en-el-cierre-del-ano-en-la-mejora-del-hirschi"
+      },
+      {
         "hora": "2026-12-09T11:59:00-03:00",
         "texto": "Palermo elogió a Carrillo: \"Es el mejor del fútbol argentino\".",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727"
       },
       {
+        "hora": "2026-12-09T11:10:00-03:00",
+        "texto": "Los extremos, uno de los puestos a depurar para 2027.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/las-alas-de-estudiantes-uno-de-los-puestos-a-depurar-para-el-arranque-del-2027"
+      },
+      {
         "hora": "2026-12-09T10:45:00-03:00",
         "texto": "Optimismo por la renovación de José Sosa: la firma, a fin de semana.",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-jose-sosa-y-transita-optimismo-horas-clave-su-futuro-n138720"
-      },
-      {
-        "hora": "2026-12-09T09:00:00-03:00",
-        "texto": "Básquet: el Pincha juega con Atenas la final del torneo local en UNO.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/"
-      },
-      {
-        "hora": "2026-12-09T03:11:00-03:00",
-        "texto": "Retenciones: Tomás Palacios, Mancuso y Castro, los que el club quiere conservar.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/retenciones-el-pincha-quiere-renovar-contratos-deportes_1796796690"
       },
       {
         "hora": "2026-12-09T00:00:00-03:00",
@@ -99,12 +117,6 @@
         "texto": "Boca presiona para postergar la Recopa y el Pincha espera la decisión.",
         "fuente": "Infocielo",
         "url": "https://www.infocielo.com/deportes/boca-presiona-para-postergar-la-recopa-de-campeones-y-estudiantes-sigue-de-cerca-la-decision-de-la-afa"
-      },
-      {
-        "hora": "2026-12-08T00:00:00-03:00",
-        "texto": "Núñez despierta interés en México y el club piensa en otro central.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/nunez-despierta-interes-en-mexico-y-obliga-a-estudiantes-a-buscar-un-central-291062"
       }
     ]
   },
