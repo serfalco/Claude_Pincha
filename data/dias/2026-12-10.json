@@ -1,18 +1,18 @@
 {
   "fecha": "2026-12-10",
   "titular": {
-    "es": "¡Básquet campeón!",
-    "en": "Basketball champions!",
-    "pt": "¡Basquete campeão!",
-    "zh": "篮球夺冠！",
-    "hi": "बास्केटबॉल चैंपियन!"
+    "es": "Matías Pellegrini vuelve a sonar en el León",
+    "en": "Matías Pellegrini linked with a move back to the León",
+    "pt": "Matías Pellegrini volta a ser cotado no León",
+    "zh": "Matías Pellegrini再次与León产生联系",
+    "hi": "Matías Pellegrini एक बार फिर León के लिए चर्चा में हैं"
   },
   "resumen": {
-    "es": "El Pincha venció a Atenas y se consagró campeón del básquet platense. Además, hay expectativa por la definición sobre la Recopa.",
-    "en": "El Pincha beat Atenas to be crowned La Plata basketball champions. Plus, there is plenty of anticipation over the final decision regarding the Recopa.",
-    "pt": "O Pincha venceu o Atenas e sagrou-se campeão do basquete de La Plata. Além disso, há expectativa pela definição sobre a Recopa.",
-    "zh": "El Pincha击败了Atenas，加冕拉普拉塔篮球联赛冠军。此外，关于Recopa的决定备受期待。",
-    "hi": "El Pincha ने Atenas को हराकर La Plata बास्केटबॉल का खिताब जीत लिया है। इसके अलावा, Recopa के फैसले को लेकर उम्मीदें बनी हुई हैं।"
+    "es": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar para reforzar al plantel. Desde el club transitan horas clave y confían en abrochar la extensión del vínculo del capitán en los próximos días.",
+    "en": "After his contract with Vélez came to an end, the winger is back on the radar to bolster the squad. The club is going through a crucial 24 hours and remains confident of tying down the skipper's new deal over the coming days.",
+    "pt": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar para reforçar o elenco. O clube vive horas decisivas e confia em fechar a extensão do vínculo do capitão nos próximos dias.",
+    "zh": "在结束与Vélez的合同后，这位边锋再次进入了补强阵容的雷达范围。俱乐部目前正处于关键时刻，并对在未来几天内敲定队长续约充满信心。",
+    "hi": "Vélez के साथ अपना अनुबंध समाप्त होने के बाद, विंगर एक बार फिर टीम को मजबूत करने के लिए रडार पर आ गए हैं। क्लब के भीतर यह अहम घंटे चल रहे हैं और उन्हें आने वाले दिनों में कप्तान के अनुबंध को बढ़ाने पर मुहर लगने का पूरा भरोसा है।"
   },
   "ultimo": {
     "rival": "Palmeiras",
@@ -25,122 +25,123 @@
   },
   "siete": [
     {
-      "tema": "basquet-campeon",
+      "tema": "pellegrini-radar",
       "titulo": {
-        "es": "¡Estudiantes campeón del básquet platense!",
-        "en": "Estudiantes crowned La Plata basketball champions!",
-        "pt": "¡Estudiantes campeão do basquete de La Plata!",
-        "zh": "Estudiantes加冕拉普拉塔篮球冠军！",
-        "hi": "Estudiantes La Plata बास्केटबॉल का चैंपियन!"
+        "es": "Matías Pellegrini vuelve a sonar en el León",
+        "en": "Matías Pellegrini linked with a move back to the León",
+        "pt": "Matías Pellegrini volta a ser cotado no León",
+        "zh": "Matías Pellegrini再次与León产生联系",
+        "hi": "Matías Pellegrini एक बार फिर León के लिए चर्चा में हैं"
       },
       "texto": {
-        "es": "El Pincha le ganó a Atenas en UNO y se quedó con el título del Torneo Oficial de la APB.",
-        "en": "El Pincha beat Atenas at el UNO to clinch the APB Torneo Oficial title.",
-        "pt": "O Pincha venceu o Atenas no UNO e ficou com o título do Torneo Oficial da APB.",
-        "zh": "El Pincha在UNO战胜了Atenas，夺得Torneo Oficial de la APB冠军。",
-        "hi": "El Pincha ने UNO में Atenas को हराया और Torneo Oficial de la APB का खिताब अपने नाम किया।"
+        "es": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar para reforzar al plantel.",
+        "en": "After his contract with Vélez came to an end, the winger is back on the radar to bolster the squad.",
+        "pt": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar para reforçar o elenco.",
+        "zh": "在结束与Vélez的合同后，这位边锋再次进入了补强阵容的雷达范围。",
+        "hi": "Vélez के साथ अपना अनुबंध समाप्त होने के बाद, विंगर एक बार फिर टीम को मजबूत करने के लिए रडार पर आ गए हैं।"
+      }
+    },
+    {
+      "tema": "sosa-renovacion",
+      "titulo": {
+        "es": "Optimismo total por la continuidad del Principito",
+        "en": "Full optimism regarding the Principito's future",
+        "pt": "Otimismo total pela continuidade do Principito",
+        "zh": "对Principito的留队持完全乐观态度",
+        "hi": "Principito के बने रहने को लेकर पूरी तरह से है उम्मीद"
+      },
+      "texto": {
+        "es": "Desde el club transitan horas clave y confían en abrochar la extensión del vínculo del capitán en los próximos días.",
+        "en": "The club is going through a crucial 24 hours and remains confident of tying down the skipper's new deal over the coming days.",
+        "pt": "O clube vive horas decisivas e confia em fechar a extensão do vínculo do capitão nos próximos dias.",
+        "zh": "俱乐部目前正处于关键时刻，并对在未来几天内敲定队长续约充满信心。",
+        "hi": "क्लब के भीतर यह अहम घंटे चल रहे हैं और उन्हें आने वाले दिनों में कप्तान के अनुबंध को बढ़ाने पर मुहर लगने का पूरा भरोसा है।"
       }
     },
     {
       "tema": "recopa-postergacion",
       "titulo": {
         "es": "Incertidumbre por la Recopa en La Plata",
-        "en": "Recopa uncertainty in La Plata",
+        "en": "Uncertainty over the Recopa in La Plata",
         "pt": "Incerteza sobre a Recopa em La Plata",
-        "zh": "La Plata的Recopa赛程充满不确定性",
+        "zh": "La Plata的Recopa前景不明",
         "hi": "La Plata में Recopa को लेकर अनिश्चितता"
       },
       "texto": {
-        "es": "Según El Día, este jueves se define en Ezeiza si se corre el triangular de enero pedido por Boca y Central.",
-        "en": "According to El Día, a decision will be made in Ezeiza this Thursday on whether to postpone the January triangular requested by Boca and Central.",
-        "pt": "Segundo El Día, nesta quinta-feira será definido em Ezeiza se o triangular de janeiro pedido por Boca e Central será adiado.",
-        "zh": "据El Día报道，本周四将在Ezeiza决定是否推迟Boca和Central要求的1月三角赛。",
-        "hi": "El Día के अनुसार, इस गुरुवार को Ezeiza में यह तय होगा कि Boca और Central द्वारा मांगे गए जनवरी के ट्राइएंगुलर को आगे बढ़ाया जाएगा या नहीं।"
-      }
-    },
-    {
-      "tema": "sosa-renovacion",
-      "titulo": {
-        "es": "Sosa estira su vínculo hasta 2027",
-        "en": "Sosa extends his deal until 2027",
-        "pt": "Sosa estica seu vínculo até 2027",
-        "zh": "Sosa将合同延长至2027年",
-        "hi": "Sosa ने 2027 तक अपना अनुबंध बढ़ाया"
-      },
-      "texto": {
-        "es": "Hay optimismo en el club y el capitán abrochará su continuidad por una temporada más en los próximos días.",
-        "en": "There is optimism at the club and the skipper will pen a one-year extension in the coming days.",
-        "pt": "Há otimismo no clube e o capitão fechará sua continuidade por mais uma temporada nos próximos dias.",
-        "zh": "俱乐部上下充满乐观，队长将在未来几天内敲定续约一个赛季。",
-        "hi": "क्लब में आशावाद है और कप्तान आने वाले दिनों में एक और सीजन के लिए अपनी निरंतरता पर मुहर लगा देगा।"
-      }
-    },
-    {
-      "tema": "pellegrini-radar",
-      "titulo": {
-        "es": "Matías Pellegrini vuelve a sonar",
-        "en": "Matías Pellegrini linked with a move again",
-        "pt": "Matías Pellegrini volta a ser cotado",
-        "zh": "Matías Pellegrini再次与球队联系在一起",
-        "hi": "Matías Pellegrini का नाम फिर से चर्चा में"
-      },
-      "texto": {
-        "es": "Termina su contrato con Vélez y, según Infocielo y Diario Hoy, ya lo sondearon para sumarse al plantel.",
-        "en": "His contract with Vélez is up and, according to Infocielo and Diario Hoy, he has already been sounded out about joining the squad.",
-        "pt": "Ele termina seu contrato com o Vélez e, segundo o Infocielo e o Diario Hoy, já foi sondado para se juntar ao elenco.",
-        "zh": "他与Vélez的合同即将到期，据Infocielo和Diario Hoy报道，他已被试探加盟一线队的事宜。",
-        "hi": "Vélez के साथ उनका अनुबंध समाप्त हो रहा है और Infocielo तथा Diario Hoy के अनुसार, टीम में शामिल होने के लिए उनसे संपर्क किया गया है।"
+        "es": "La dirigencia sigue de cerca la decisión de la AFA ante el pedido de postergación que elevó Boca.",
+        "en": "The board are keeping a close eye on the AFA's decision following Boca's request for a postponement.",
+        "pt": "A diretoria acompanha de perto a decisão da AFA diante do pedido de adiamento feito pelo Boca.",
+        "zh": "面对Boca提出的延期请求，管理层正在密切关注AFA的决定。",
+        "hi": "Boca द्वारा स्थगन की मांग को लेकर दिए गए आवेदन पर AFA के फैसले पर प्रबंधन की पैनी नजर है।"
       }
     },
     {
       "tema": "retenciones-2027",
       "titulo": {
-        "es": "Negociaciones abiertas para retener pilares",
-        "en": "Talks underway to keep key men",
-        "pt": "Negociações abertas para reter pilares",
-        "zh": "留住核心球员的谈判正在进行",
-        "hi": "मुख्य खिलाड़ियों को रोकने के लिए बातचीत जारी"
+        "es": "Trabajo a pleno en la continuidad de piezas clave",
+        "en": "Hard graft behind the scenes to keep key men",
+        "pt": "Trabalho intenso na continuidade de peças-chave",
+        "zh": "全力以赴确保关键球员留队",
+        "hi": "अहम खिलाड़ियों को रोके रखने के लिए जोरों पर काम"
       },
       "texto": {
-        "es": "La dirigencia trabaja en las renovaciones y opciones de compra de los futbolistas clave para el próximo año.",
-        "en": "The board are working on new deals and purchase options for key players ahead of next year.",
-        "pt": "A diretoria trabalha nas renovações e opções de compra dos jogadores-chave para o próximo ano.",
-        "zh": "管理层正致力于为明年的关键球员敲定续约和买断选项。",
-        "hi": "प्रबंधन अगले साल के लिए महत्वपूर्ण खिलाड़ियों के नवीनीकरण और खरीद विकल्पों पर काम कर रहा है।"
+        "es": "La dirigencia se mueve para retener a los futbolistas más importantes de cara a la próxima temporada.",
+        "en": "The board are moving quickly to retain their most important players ahead of the upcoming campaign.",
+        "pt": "A diretoria se movimenta para manter os jogadores mais importantes visando a próxima temporada.",
+        "zh": "为了即将到来的新赛季，管理层正积极行动以留住最重要的球员。",
+        "hi": "आगामी सीज़न को ध्यान में रखते हुए प्रबंधन सबसे महत्वपूर्ण फुटबॉल खिलाड़ियों को अपने साथ बनाए रखने के लिए सक्रिय है।"
       }
     },
     {
       "tema": "nunez-mexico",
       "titulo": {
-        "es": "Interés desde México por Núñez",
-        "en": "Mexican interest in Núñez",
-        "pt": "Interesse do México por Núñez",
-        "zh": "来自墨西哥对Núñez的兴趣",
-        "hi": "Núñez के लिए मैक्सिको से रुचि"
+        "es": "Sondeos desde el exterior por Núñez",
+        "en": "Foreign interest in Núñez",
+        "pt": "Sondagens do exterior por Núñez",
+        "zh": "来自国外的球探对Núñez进行了试探",
+        "hi": "Núñez के लिए विदेशों से मिल रहे हैं संकेत"
       },
       "texto": {
-        "es": "El central despierta sondeos del exterior y su salida obligaría al Pincha a buscar otro marcador central.",
-        "en": "The centre-back is attracting enquiries from abroad and his departure would force El Pincha to look for another centre-half.",
-        "pt": "O zagueiro desperta sondagens do exterior e sua saída obrigaria o Pincha a buscar outro zagueiro central.",
-        "zh": "这位中卫引起了海外球队的询价，他的离队将迫使El Pincha寻找另一名中后卫。",
-        "hi": "सेंटर-बैक के प्रति विदेश से पूछताछ आ रही है और उनके जाने से El Pincha को एक और सेंटर-बैक की तलाश करनी होगी।"
+        "es": "El marcador central despierta interés en el fútbol mexicano y su posible salida obligaría a buscar reemplazo.",
+        "en": "The centre-back is attracting admirers in Mexican football, and a potential exit would force them to look for a replacement.",
+        "pt": "O zagueiro desperta interesse no futebol mexicano e sua possível saída obrigaria a buscar um substituto.",
+        "zh": "这位中后卫引起了墨西哥足坛的兴趣，其潜在的离队将迫使球队寻找替代者。",
+        "hi": "सेंटर-बैक मैक्सिकन फुटबॉल में रुचि जगा रहा है और उसका संभावित जाना एक विकल्प की तलाश करने के लिए मजबूर कर देगा।"
       }
     },
     {
       "tema": "enzo-perez-libre",
       "titulo": {
         "es": "Enzo Pérez queda libre pero sin llamados",
-        "en": "Enzo Pérez is a free agent but no calls yet",
+        "en": "Enzo Pérez a free agent but no phone calls yet",
         "pt": "Enzo Pérez fica livre, mas sem ligações",
-        "zh": "Enzo Pérez获得自由身但无人问津",
-        "hi": "Enzo Pérez फ्री एजेंट हैं लेकिन कोई कॉल नहीं आया"
+        "zh": "Enzo Pérez成为自由球员但无人问津",
+        "hi": "Enzo Pérez फ्री हो गए हैं लेकिन कोई कॉल नहीं आया है"
       },
       "texto": {
-        "es": "A sus 41 años busca club tras dejar Maipú, pero desde la institución aclararon que no es prioridad.",
-        "en": "At 41 he is looking for a club after leaving Maipú, though the board have clarified he is not a priority.",
-        "pt": "Aos 41 anos, ele busca clube após deixar o Maipú, mas a instituição esclareceu que ele não é prioridade.",
-        "zh": "41岁的他在离开Maipú后正在寻找俱乐部，但俱乐部方面澄清他并非优先引援对象。",
-        "hi": "Maipú छोड़ने के बाद 41 वर्ष की आयु में वह क्लब की तलाश कर रहे हैं, लेकिन संस्था की ओर से स्पष्ट किया गया है कि वह प्राथमिकता नहीं हैं।"
+        "es": "El volante busca club tras dejar Maipú, aunque desde la institución aclararon que no asoma como prioridad.",
+        "en": "The midfielder is on the lookout for a club after leaving Maipú, although officials have clarified he is not currently a priority.",
+        "pt": "O volante busca clube após deixar o Maipú, embora a instituição tenha esclarecido que ele não surge como prioridade.",
+        "zh": "这位中场在离开Maipú后正在寻找下家，不过俱乐部方面澄清他并不是引援首选。",
+        "hi": "Maipú छोड़ने के बाद मिडफील्डर क्लब की तलाश कर रहे हैं, हालांकि संस्था की ओर से यह स्पष्ट किया गया है कि वह प्राथमिकता के रूप में नहीं उभर रहे हैं।"
+      }
+    },
+    {
+      "tema": "basquet-campeon",
+      "novedad": "Estudiantes venció a Atenas y se consagró campeón del básquet platense",
+      "titulo": {
+        "es": "Básquet: Estudiantes campeón del básquet local",
+        "en": "Basketball: Estudiantes crowned local basketball champions",
+        "pt": "Basquete: Estudiantes campeão do basquete local",
+        "zh": "篮球：Estudiantes夺得当地篮球联赛冠军",
+        "hi": "बास्केटबॉल: Estudiantes स्थानीय बास्केटबॉल का चैंपियन बना"
+      },
+      "texto": {
+        "es": "El León venció a Atenas en el UNO y se quedó con el título del Torneo Oficial de la APB.",
+        "en": "El León defeated Atenas at the UNO to claim the APB Torneo Oficial title.",
+        "pt": "O León venceu o Atenas no el UNO e ficou com o título do Torneo Oficial de la APB.",
+        "zh": "León在el UNO击败了Atenas，赢得了Torneo Oficial de la APB的冠军。",
+        "hi": "León ने UNO में Atenas को हराया और Torneo Oficial de la APB का खिताब अपने नाम किया।"
       }
     }
   ],
@@ -148,10 +149,10 @@
     "id": "2026-11-13_supercampeones-2_1",
     "alt": {
       "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
-      "en": "Estudiantes players celebrate with the Supercopa Argentina winners' trophy.",
-      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina.",
-      "zh": "Estudiantes球员们与Supercopa Argentina冠军奖杯一起庆祝。",
-      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina की विजेता ट्रॉफी के साथ जश्न मना रहे हैं।"
+      "en": "Estudiantes players celebrating with the Supercopa Argentina winners' trophy.",
+      "pt": "Os jogadores do Estudiantes festejam com o troféu de campeões da Supercopa Argentina.",
+      "zh": "Estudiantes球员们正与Supercopa Argentina的冠军奖杯一同庆祝。",
+      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina के चैंपियंस ट्रॉफी के साथ जश्न मना रहे हैं।"
     }
   },
   "linea": [
@@ -161,10 +162,10 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYXBrdnpxc1pwYjRBbjgxOU5aOGloX1RieW5YQUV6aURqTVkzcm5ST1hOdE9qQUI5SWZwRk1ZbjA0dmd3QUx5UDFiVHowOXpnMS1na1NLZkVWczc3WmxBaFJGVUdaZmNUTl93bkZQb25Ed0o3WW5QUnRzUzdwcWQ2NHpTQVZIdjVldUJOOVdiME56ajU3U3dGYXJ1bVBWYnhZUF9XVm1EdFpYOVJieVVmNGlPYkI5Y1VxMkhQX09lalllS2d5MGlYZ2hINU9KUF95Wnc?oc=5",
       "texto": {
         "es": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un Verón en su club\"",
-        "en": "Andújar's glowing praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\"",
+        "en": "Andújar's massive praise for Estudiantes and their chairman: \"Everyone would love to have a Verón at their club\"",
         "pt": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón em seu clube\"",
-        "zh": "Andújar对Estudiantes及其主席的高度赞扬：“所有人都希望自己的俱乐部能有一个Verón”",
-        "hi": "Andújar की Estudiantes और उनके राष्ट्रपति की जबरदस्त तारीफ: \"हर कोई अपने क्लब में Verón जैसा व्यक्ति चाह ता है\""
+        "zh": "Andújar对Estudiantes及其主席的极高赞誉：“所有人都希望自己的俱乐部能有一个Verón”",
+        "hi": "Andújar की तरफ से Estudiantes और उनके अध्यक्ष के लिए जबरदस्त तारीफ: \"हर कोई अपने क्लब में एक Verón रखना चाहेगा\""
       }
     },
     {
@@ -173,9 +174,9 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDFNQUVIMGZzLVJVV0ZwQVdQMUNWMWxiSzZIaWl1N0lMcU1WYVBJTTFyRmZjTG1sbGt3d2xPa1NTM2RRbm9KMjJHTExDYUlPQWNTU0N5d19kVHpJUUhsaGFLOUZKSUIxbi16RFA5OEtYbUxva1pHRkhCeEEwejhwbXN3VE5MQ1RsOTc1UWp2Q1pHNDdCenRjQ1h3dUZKZEZhQkpYNHR2VFlfcVNJ?oc=5",
       "texto": {
         "es": "Estudiantes venció a Atenas y se consagró campeón del básquet platense",
-        "en": "Estudiantes beat Atenas to be crowned La Plata basketball champions",
-        "pt": "Estudiantes venceu o Atenas e sagrou-se campeão do basquete de La Plata",
-        "zh": "Estudiantes击败Atenas，加冕拉普拉塔篮球联赛冠军",
+        "en": "Estudiantes beat Atenas to be crowned champions of La Plata basketball",
+        "pt": "Estudiantes venceu o Atenas e sagrou-se campeão do basquete platense",
+        "zh": "Estudiantes击败Atenas，加冕La Plata篮球冠军",
         "hi": "Estudiantes ने Atenas को हराया और La Plata बास्केटबॉल का चैंपियन बना"
       }
     },
@@ -197,10 +198,10 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTF6TUJuaDZDbW0xX19tXzZmWkd2TndFeWJQcENXUW5ibVQ1S2lwaXJRcGpGdVRQa2VIMlI0THdUNjNQU2ZpWGVXUVRoSV9wdi1oOVJxTGlVNC1wbEdtbHBuMFI3VjZCRDVQWXdWN2dtUTJkUXg3eU9PSk43Tm1sUlFvZkhGd2I4M3hPcVp4aFB1SEZIS3RvSWRIMlBwTDlx?oc=5",
       "texto": {
         "es": "Pérez queda libre pero no suena en el Pincha",
-        "en": "Pérez is a free agent but not on El Pincha's radar",
+        "en": "Pérez is a free agent but not on the Pincha's radar",
         "pt": "Pérez fica livre, mas não é cotado no Pincha",
-        "zh": "Pérez获得自由身，但并未与El Pincha产生联系",
-        "hi": "Pérez फ्री हैं लेकिन El Pincha में चर्चा नहीं है"
+        "zh": "Pérez恢复自由身，但在Pincha没有引起波澜",
+        "hi": "Pérez फ्री हो गए हैं लेकिन Pincha में चर्चा में नहीं हैं"
       }
     },
     {
@@ -209,10 +210,10 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGgxM2FRQWYyZDl6ajdLd01WOVE5Y3VSaGcwY2VycEZLVjAtR1paMDhtOTQ0MEpaWWRYWmphdmJpdExNX2duRzBDUGl0YXlGMjJJVkJGTlhJUThmNHYzTnYxZm0wSXJLSUk1Nm5ReXdYX0NnQTBEbWJoTmxqdE5fUDJCWkpYZnFOOVRVQXNJSzhEeS14VGVPNXNqbHhvUQ?oc=5",
       "texto": {
         "es": "Estudiantes: gritó campeón del básquet platense",
-        "en": "Estudiantes: crowned La Plata basketball champions",
-        "pt": "Estudiantes: gritou campeão do basquete de La Plata",
-        "zh": "Estudiantes：高呼拉普拉塔篮球联赛冠军",
-        "hi": "Estudiantes: La Plata बास्केटबॉल के चैंपियन बने"
+        "en": "Estudiantes: crowned champions of La Plata basketball",
+        "pt": "Estudiantes: gritou campeão do basquete platense",
+        "zh": "Estudiantes：高呼夺得La Plata篮球冠军",
+        "hi": "Estudiantes: La Plata बास्केटबॉल का चैंपियन बना"
       }
     },
     {
@@ -257,10 +258,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0syNTRMX3R4V281TTJJSTYzckVISkpLWjVrVkxBSkxibk5feUQ0d2ptYkt6bjRicTNVSDVyQnplX2VWOWNrc2pVY1A1enFBd19HOGt4eWtwVjVENlFtV255bkh1N2NiQ3I1WkQ5VVVKQUVVWGNaNzB4YW1VMXdfRF9ySEFmR19MdVBKYi1MbEppX21tbkZQOEdxM2piMEp0OHFtdzE4ODJjQnBDTURHd0VFc9IBuAFBVV95cUxQblQ2cG9JWnlwcUZvTlJNbWt3bG9INjJfaUphNWJCUFh2NHRfYmJXaUk2bEhsbkRNbHdjQ1JGV05Dd2dyMU9GczdaS19KRmRwZUdLeVFRdWlMcllPZzY3SVRxWHpiSGhOQUpNcnAyS3VrU2FqOGhwQ1RZWUF1Wk5aZU5BV21PQ2R6dldHRURnNWhjaGpPQUxXSElWN0ZmUVVGMnNETi1PY3puYlh0ZGQ2UHhYUEdGTjVM?oc=5",
       "texto": {
         "es": "Pellegrini vuelve al radar de Estudiantes tras el fallido regreso de 2024",
-        "en": "Pellegrini back on Estudiantes' radar following his failed 2024 return",
-        "pt": "Pellegrini volta ao radar do Estudiantes após o falhado retorno de 2024",
-        "zh": "在2024年回归失败后，Pellegrini重新进入Estudiantes的视野",
-        "hi": "2024 की असफल वापसी के बाद Pellegrini फिर से Estudiantes के रेडार पर"
+        "en": "Pellegrini back on Estudiantes' radar following his botched return in 2024",
+        "pt": "Pellegrini volta ao radar do Estudiantes após o retorno falhado de 2024",
+        "zh": "在2024年回归未果后，Pellegrini重回Estudiantes视野",
+        "hi": "2024 की असफल वापसी के बाद Pellegrini एक बार फिर Estudiantes के रडार पर"
       }
     }
   ]

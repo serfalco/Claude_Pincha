@@ -1,48 +1,49 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-10T09:45:00-03:00",
+  "actualizado": "2026-12-10T09:51:00-03:00",
   "hoy": {
-    "titular": "¡Básquet campeón!",
+    "titular": "Matías Pellegrini vuelve a sonar en el León",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "El Pincha venció a Atenas y se consagró campeón del básquet platense. Además, hay expectativa por la definición sobre la Recopa.",
+    "resumen": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar para reforzar al plantel. Desde el club transitan horas clave y confían en abrochar la extensión del vínculo del capitán en los próximos días.",
     "siete": [
       {
-        "tema": "basquet-campeon",
-        "titulo": "¡Estudiantes campeón del básquet platense!",
-        "texto": "El Pincha le ganó a Atenas en UNO y se quedó con el título del Torneo Oficial de la APB."
+        "tema": "pellegrini-radar",
+        "titulo": "Matías Pellegrini vuelve a sonar en el León",
+        "texto": "Tras terminar su vínculo con Vélez, el extremo vuelve a estar en el radar para reforzar al plantel."
+      },
+      {
+        "tema": "sosa-renovacion",
+        "titulo": "Optimismo total por la continuidad del Principito",
+        "texto": "Desde el club transitan horas clave y confían en abrochar la extensión del vínculo del capitán en los próximos días."
       },
       {
         "tema": "recopa-postergacion",
         "titulo": "Incertidumbre por la Recopa en La Plata",
-        "texto": "Según El Día, este jueves se define en Ezeiza si se corre el triangular de enero pedido por Boca y Central."
-      },
-      {
-        "tema": "sosa-renovacion",
-        "titulo": "Sosa estira su vínculo hasta 2027",
-        "texto": "Hay optimismo en el club y el capitán abrochará su continuidad por una temporada más en los próximos días."
-      },
-      {
-        "tema": "pellegrini-radar",
-        "titulo": "Matías Pellegrini vuelve a sonar",
-        "texto": "Termina su contrato con Vélez y, según Infocielo y Diario Hoy, ya lo sondearon para sumarse al plantel."
+        "texto": "La dirigencia sigue de cerca la decisión de la AFA ante el pedido de postergación que elevó Boca."
       },
       {
         "tema": "retenciones-2027",
-        "titulo": "Negociaciones abiertas para retener pilares",
-        "texto": "La dirigencia trabaja en las renovaciones y opciones de compra de los futbolistas clave para el próximo año."
+        "titulo": "Trabajo a pleno en la continuidad de piezas clave",
+        "texto": "La dirigencia se mueve para retener a los futbolistas más importantes de cara a la próxima temporada."
       },
       {
         "tema": "nunez-mexico",
-        "titulo": "Interés desde México por Núñez",
-        "texto": "El central despierta sondeos del exterior y su salida obligaría al Pincha a buscar otro marcador central."
+        "titulo": "Sondeos desde el exterior por Núñez",
+        "texto": "El marcador central despierta interés en el fútbol mexicano y su posible salida obligaría a buscar reemplazo."
       },
       {
         "tema": "enzo-perez-libre",
         "titulo": "Enzo Pérez queda libre pero sin llamados",
-        "texto": "A sus 41 años busca club tras dejar Maipú, pero desde la institución aclararon que no es prioridad."
+        "texto": "El volante busca club tras dejar Maipú, aunque desde la institución aclararon que no asoma como prioridad."
+      },
+      {
+        "tema": "basquet-campeon",
+        "titulo": "Básquet: Estudiantes campeón del básquet local",
+        "texto": "El León venció a Atenas en el UNO y se quedó con el título del Torneo Oficial de la APB.",
+        "novedad": "Estudiantes venció a Atenas y se consagró campeón del básquet platense"
       }
     ],
     "linea": [
@@ -89,12 +90,6 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5"
       },
       {
-        "hora": "2026-12-09T20:10:00-03:00",
-        "texto": "Un jugador con pasado en el fútbol argentino podría sumarse si se dan las condiciones.",
-        "fuente": "El Crack Deportivo",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFZ6Q3lRVkRDUS1zLXVtN3hqQ09ZOWthWmIyZGR5M25xX3VOdG1hQ0hLUy1wU2x0VGxTWU5qZVpBZnc4UUlQLUZyR3o1eUJvNzltZ25JZzEybDE1V0RHaE1UN19MUU9Ra3JIMk05V0U2MzNCVFExS0pKd3N3X1hCNUVVX2g0MWpFOFFfTjNObDJYMVVfTzBDYk1aQVNmZTJHdGdJY19NMFJKNHl4WVFadzBKZmNQTjRCZ1ZCRlNFdFBCaHJHVGtKNzBNcW5peURmczlPVU9PRHJ2ZnJtbHZ1ZmVR?oc=5"
-      },
-      {
         "hora": "2026-12-09T19:02:00-03:00",
         "texto": "Tiago Palacios, en el radar de un club griego.",
         "fuente": "0221",
@@ -125,10 +120,16 @@
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaUdsV2RwN00zdnpwcWYyU1l0ZkM2YlhYUlN1MDViXzZOaWpPYlluMnB6MlNiM0ZnbUhid3hBdlI3YXYxbG5QQzZ0WVl5MFhVUlRacWxVQ0prQlV3ZExRQ1FWQzV0RENXajNXSUEyanRXWUtibEd4b09TTGlReTJjbmZXVFRjZi1UMktoT0FNYV9wS2lCS05DWnBMdmswTWZzN0xTaEdIQkJpT1hjNTJWRkVSUDBpYkM3cnFvNEZzWHdaR3V1eGUwQ25aSmlYcm9fc3UwcGRB?oc=5"
       },
       {
-        "hora": "2026-12-09T13:49:00-03:00",
-        "texto": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
-        "fuente": "Doble Amarilla",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzBrSHRvTENBMXBIWjlSUkR1YW12UFlZaFlJR09TV3gzcnJGLVVDOUczQk5rWVB1a3VYLWV6c2prcnAtRXhVemMzaE1vNVZ2OXd3R19NSWVuZGphU1NBTHRmSGlwTUplYzF3OGFyRHlxQ19iV3pRdmk2azZWeUhUc1ZqRHdmc3hUcWIzaE1zNHlVTHlqblE4RWp6NmtBbEJWUjdBLTJwNGR5TWJmMW91WDk1VjQtekhGbjJaeWVJTW14ek5ySFY2WjhGVTNoN0ly0gHfAUFVX3lxTFBYaEdJRzhYbl9yc1hWOGdPbzFMdmZNTmgyM3RTV3RidnhsSG9iSmRBSXdiOFEzU3FIX3g2SWFzeVpVRGYzZ1M5eDRQenhRbGhpYThxSGE3U0JlRmgzcWMwWGhHR2RhejN5ZWNYYnUwMVFWNnkwbF9ZVFRBdDNlam1FN0lpbEQwLXU3Tl9WOGNUcHZidERtZzAxbUtRY0dxRkI2QnY5aXNuSmNEMjFwNFJVZFNVUG0wTzVjN21GelhEYVA0REc0MENuMl9sX2dlTU5HRjEzdVVyQm1sdENwWVE?oc=5"
+        "hora": "2026-12-09T11:59:00-03:00",
+        "texto": "Martín Palermo llenó de elogios a Guido Carrillo en una reciente entrevista.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727"
+      },
+      {
+        "hora": "2026-12-09T09:00:00-03:00",
+        "texto": "Estudiantes y Atenas definieron el título de la APB en el estadio UNO.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/"
       }
     ]
   },

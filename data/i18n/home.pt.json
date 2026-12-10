@@ -1,35 +1,35 @@
 {
   "hoy": {
-    "titular": "¡Basquete campeão!",
-    "resumen": "O Pincha venceu o Atenas e sagrou-se campeão do basquete de La Plata. Além disso, há expectativa pela definição sobre a Recopa.",
+    "titular": "Matías Pellegrini volta a ser cotado no León",
+    "resumen": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar para reforçar o elenco. O clube vive horas decisivas e confia em fechar a extensão do vínculo do capitão nos próximos dias.",
     "siete": [
       {
-        "titulo": "¡Estudiantes campeão do basquete de La Plata!",
-        "texto": "O Pincha venceu o Atenas no UNO e ficou com o título do Torneo Oficial da APB."
+        "titulo": "Matías Pellegrini volta a ser cotado no León",
+        "texto": "Após encerrar seu vínculo com o Vélez, o ponta volta a estar no radar para reforçar o elenco."
+      },
+      {
+        "titulo": "Otimismo total pela continuidade do Principito",
+        "texto": "O clube vive horas decisivas e confia em fechar a extensão do vínculo do capitão nos próximos dias."
       },
       {
         "titulo": "Incerteza sobre a Recopa em La Plata",
-        "texto": "Segundo El Día, nesta quinta-feira será definido em Ezeiza se o triangular de janeiro pedido por Boca e Central será adiado."
+        "texto": "A diretoria acompanha de perto a decisão da AFA diante do pedido de adiamento feito pelo Boca."
       },
       {
-        "titulo": "Sosa estica seu vínculo até 2027",
-        "texto": "Há otimismo no clube e o capitão fechará sua continuidade por mais uma temporada nos próximos dias."
+        "titulo": "Trabalho intenso na continuidade de peças-chave",
+        "texto": "A diretoria se movimenta para manter os jogadores mais importantes visando a próxima temporada."
       },
       {
-        "titulo": "Matías Pellegrini volta a ser cotado",
-        "texto": "Ele termina seu contrato com o Vélez e, segundo o Infocielo e o Diario Hoy, já foi sondado para se juntar ao elenco."
-      },
-      {
-        "titulo": "Negociações abertas para reter pilares",
-        "texto": "A diretoria trabalha nas renovações e opções de compra dos jogadores-chave para o próximo ano."
-      },
-      {
-        "titulo": "Interesse do México por Núñez",
-        "texto": "O zagueiro desperta sondagens do exterior e sua saída obrigaria o Pincha a buscar outro zagueiro central."
+        "titulo": "Sondagens do exterior por Núñez",
+        "texto": "O zagueiro desperta interesse no futebol mexicano e sua possível saída obrigaria a buscar um substituto."
       },
       {
         "titulo": "Enzo Pérez fica livre, mas sem ligações",
-        "texto": "Aos 41 anos, ele busca clube após deixar o Maipú, mas a instituição esclareceu que ele não é prioridade."
+        "texto": "O volante busca clube após deixar o Maipú, embora a instituição tenha esclarecido que ele não surge como prioridade."
+      },
+      {
+        "titulo": "Basquete: Estudiantes campeão do basquete local",
+        "texto": "O León venceu o Atenas no el UNO e ficou com o título do Torneo Oficial de la APB."
       }
     ],
     "linea": [
@@ -37,47 +37,47 @@
         "texto": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostaria de ter um Verón em seu clube\""
       },
       {
-        "texto": "Estudiantes venceu o Atenas e sagrou-se campeão do basquete de La Plata"
+        "texto": "Estudiantes venceu o Atenas e sagrou-se campeão do basquete platense"
       },
       {
         "texto": "Pérez fica livre, mas não é cotado no Pincha"
       },
       {
-        "texto": "Estudiantes: gritou campeão do basquete de La Plata"
+        "texto": "Estudiantes: gritou campeão do basquete platense"
       },
       {
         "texto": "Basquete: Estudiantes é o novo campeão da APB"
       },
       {
-        "texto": "Pellegrini volta ao radar do Estudiantes após o falhado retorno de 2024"
+        "texto": "Pellegrini volta ao radar do Estudiantes após o retorno falhado de 2024"
       },
       {
         "texto": "Gimnasia e Estudiantes atentos: Conmebol confirmou a data do sorteio da Sul-Americana"
       },
       {
-        "texto": "Um jogador com passado no futebol argentino poderá se juntar se as condições forem dadas."
-      },
-      {
         "texto": "Tiago Palacios, no radar de um clube grego."
       },
       {
-        "texto": "Arrebentou no Estudiantes, ficou livre no Brasil e poderá voltar ao futebol argentino"
+        "texto": "Arrebentou no Estudiantes, ficou livre no Brasil e poderia voltar ao futebol argentino"
       },
       {
         "texto": "Ramón Sosa, o carrasco do Estudiantes, voltou a salvar o Palmeiras: venceu o Toluca de Mohamed no Desafío de las Américas e é semifinalista na Copa Intercontinental"
       },
       {
-        "texto": "O pedido do Boca que poderá mudar os planos do Estudiantes para a Recopa de Campeones"
+        "texto": "O pedido do Boca que poderia mudar os planos do Estudiantes para a Recopa de Campeones"
       },
       {
-        "texto": "Matías Pellegrini, da volta falhada pelo \"não\" de Domínguez a voltar a ser cotado para reforçar o Estudiantes"
+        "texto": "Matías Pellegrini, do retorno falhado pelo \"não\" de Domínguez a voltar a ser cotado para reforçar o Estudiantes"
       },
       {
-        "texto": "Joga no San Lorenzo e poderá ir para o Estudiantes ou para o Palmeiras em 2027"
+        "texto": "Martín Palermo encheu de elogios Guido Carrillo em uma entrevista recente."
+      },
+      {
+        "texto": "Estudiantes e Atenas decidiram o título da APB no estádio el UNO."
       }
     ],
     "foto": {
-      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina."
+      "alt": "Os jogadores do Estudiantes festejam com o troféu de campeões da Supercopa Argentina."
     }
   },
   "proximos": [],
