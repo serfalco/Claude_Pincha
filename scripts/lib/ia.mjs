@@ -13,9 +13,11 @@ export const proveedores = () => {
   if (env.IA_URL && env.IA_KEY)
     lista.push({ nombre: 'propio', url: env.IA_URL, key: env.IA_KEY, modelo: env.IA_MODELO, maxEntrada: Number(env.IA_MAX_ENTRADA || 100000) });
   // Workers AI de Cloudflare (plan gratis: 10.000 neuronas por día; una edición usa unas pocas miles).
-  if (env.CLOUDFLARE_ACCOUNT_ID && env.CLOUDFLARE_AI_TOKEN)
+  // El secret puede venir con texto de más (ej. el comando curl de ejemplo): se queda solo con el token.
+  const cfToken = (env.CLOUDFLARE_AI_TOKEN ?? '').match(/Bearer\s+([^\s"']+)/)?.[1] ?? (env.CLOUDFLARE_AI_TOKEN ?? '').trim();
+  if (env.CLOUDFLARE_ACCOUNT_ID && cfToken)
     for (const modelo of [env.IA_MODELO_CF || '@cf/openai/gpt-oss-120b', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'])
-      lista.push({ nombre: 'Cloudflare', url: `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions`, key: env.CLOUDFLARE_AI_TOKEN, modelo, maxEntrada: 100000, pausa: 2000 });
+      lista.push({ nombre: 'Cloudflare', url: `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions`, key: cfToken, modelo, maxEntrada: 100000, pausa: 2000 });
   if (env.GEMINI_API_KEY)
     for (const modelo of [...new Set([env.IA_MODELO || 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'])])
       lista.push({ nombre: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', key: env.GEMINI_API_KEY, modelo, maxEntrada: 200000, pausa: 13000 });
