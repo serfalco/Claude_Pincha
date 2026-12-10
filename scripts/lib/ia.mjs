@@ -1,6 +1,7 @@
 // Modelo de lenguaje para la actualización automática, sin depender de Claude. Sin dependencias.
 // Usa cualquier API compatible con OpenAI (chat/completions). Orden:
-//   1. Gemini (Google AI Studio, plan gratis): secret GEMINI_API_KEY.
+//   1. Workers AI de Cloudflare (gratis): secret CLOUDFLARE_AI_TOKEN + CLOUDFLARE_ACCOUNT_ID.
+//   1b. Gemini (Google AI Studio, plan gratis): secret GEMINI_API_KEY.
 //   2. GitHub Models: solo con USAR_GITHUB_MODELS=1 (en dic 2026 dejó de responder bien).
 //   3. Cualquier otra compatible: IA_URL + IA_KEY + IA_MODELO (Groq, OpenRouter, Workers AI…).
 // Sin ninguna → null: el script sigue en modo sin IA.
@@ -11,6 +12,10 @@ export const proveedores = () => {
   const lista = [];
   if (env.IA_URL && env.IA_KEY)
     lista.push({ nombre: 'propio', url: env.IA_URL, key: env.IA_KEY, modelo: env.IA_MODELO, maxEntrada: Number(env.IA_MAX_ENTRADA || 100000) });
+  // Workers AI de Cloudflare (plan gratis: 10.000 neuronas por día; una edición usa unas pocas miles).
+  if (env.CLOUDFLARE_ACCOUNT_ID && env.CLOUDFLARE_AI_TOKEN)
+    for (const modelo of [env.IA_MODELO_CF || '@cf/openai/gpt-oss-120b', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'])
+      lista.push({ nombre: 'Cloudflare', url: `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions`, key: env.CLOUDFLARE_AI_TOKEN, modelo, maxEntrada: 100000, pausa: 2000 });
   if (env.GEMINI_API_KEY)
     for (const modelo of [...new Set([env.IA_MODELO || 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'])])
       lista.push({ nombre: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', key: env.GEMINI_API_KEY, modelo, maxEntrada: 200000, pausa: 13000 });
