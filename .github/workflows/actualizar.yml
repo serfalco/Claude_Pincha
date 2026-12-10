@@ -12,6 +12,9 @@ name: Actualizar el sitio (sin Claude)
 on:
   schedule:
     - cron: "7 10 * * *" # 07:07 ART (GitHub puede atrasarlo varios minutos)
+    # Reintentos: si a la mañana la IA no respondió (edición "sin IA"), se vuelve a probar.
+    - cron: "7 12 * * *" # 09:07 ART
+    - cron: "7 15 * * *" # 12:07 ART
   workflow_dispatch:
     inputs:
       forzar:
@@ -38,6 +41,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
 
       - uses: actions/setup-node@v4
         with:
@@ -48,7 +53,8 @@ jobs:
         run: |
           HOY=$(TZ=America/Argentina/Buenos_Aires date +%F)
           ULT=$(node -p "require('./data/home.json').actualizado.slice(0,10)")
-          if [ "$HOY" = "$ULT" ] && [ "${{ inputs.forzar }}" != "true" ]; then
+          SINIA=$(git log -1 --format=%s -- data/home.json | grep -c "sin IA" || true)
+          if [ "$HOY" = "$ULT" ] && [ "$SINIA" = "0" ] && [ "${{ inputs.forzar }}" != "true" ]; then
             echo "saltar=1" >> "$GITHUB_OUTPUT"
             echo "Ya se actualizó hoy ($ULT): no se hace nada." | tee -a "$GITHUB_STEP_SUMMARY"
           fi

@@ -1,7 +1,7 @@
 // Modelo de lenguaje para la actualización automática, sin depender de Claude. Sin dependencias.
 // Usa cualquier API compatible con OpenAI (chat/completions). Orden:
 //   1. Gemini (Google AI Studio, plan gratis): secret GEMINI_API_KEY.
-//   2. GitHub Models (gratis con el GITHUB_TOKEN de Actions, permiso "models: read"). Límite: ~8000 tokens de entrada.
+//   2. GitHub Models: solo con USAR_GITHUB_MODELS=1 (en dic 2026 dejó de responder bien).
 //   3. Cualquier otra compatible: IA_URL + IA_KEY + IA_MODELO (Groq, OpenRouter, Workers AI…).
 // Sin ninguna → null: el script sigue en modo sin IA.
 // Devuelve la lista de opciones en orden: si una está saturada o falla, se prueba la siguiente.
@@ -12,9 +12,10 @@ export const proveedores = () => {
   if (env.IA_URL && env.IA_KEY)
     lista.push({ nombre: 'propio', url: env.IA_URL, key: env.IA_KEY, modelo: env.IA_MODELO, maxEntrada: Number(env.IA_MAX_ENTRADA || 100000) });
   if (env.GEMINI_API_KEY)
-    for (const modelo of [...new Set([env.IA_MODELO || 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-2.5-flash'])])
+    for (const modelo of [...new Set([env.IA_MODELO || 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest'])])
       lista.push({ nombre: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', key: env.GEMINI_API_KEY, modelo, maxEntrada: 200000, pausa: 13000 });
-  if (env.GITHUB_TOKEN)
+  // GitHub Models (dic 2026) responde "OK" en vez de JSON: solo si se pide explícitamente.
+  if (env.GITHUB_TOKEN && env.USAR_GITHUB_MODELS === '1')
     lista.push({ nombre: 'GitHub Models', url: 'https://models.github.ai/inference/chat/completions', key: env.GITHUB_TOKEN, modelo: env.IA_MODELO_GH || 'openai/gpt-4.1-mini', maxEntrada: 7000, pausa: 5000 });
   return lista;
 };
@@ -34,7 +35,7 @@ export const pedirConRespaldo = async (lista, armar, opciones) => {
   throw new Error(errores.join(' | ') || 'sin IA');
 };
 // Pide una respuesta JSON. Reintenta ante 429/5xx. Devuelve el objeto o tira error.
-export const pedirJSON = async (p, sistema, usuario, { intentos = 2, temperatura = 0.4 } = {}) => {
+export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura = 0.4 } = {}) => {
   let error;
   for (let i = 0; i < intentos; i++) {
     const falta = (p.pausa ?? 0) - (Date.now() - ultimaLlamada);
@@ -60,7 +61,7 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 2, temperatura
     } catch (e) {
       error = e;
       if (!e.reintentar && !(e instanceof SyntaxError) && e.name !== 'TimeoutError') break;
-      await esperar(20000 * (i + 1));
+      if (i < intentos - 1) await esperar(30000 * (i + 1));
     }
   }
   throw error;
