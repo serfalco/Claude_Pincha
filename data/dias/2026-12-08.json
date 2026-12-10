@@ -1,0 +1,29 @@
+{
+  "fecha": "2026-12-08",
+  "linea": [
+    {
+      "hora": "2026-12-08T10:37:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/boca-presiona-para-postergar-la-recopa-de-campeones-y-estudiantes-sigue-de-cerca-la-decision-de-la-afa",
+      "texto": {
+        "es": "Boca presiona para postergar la Recopa y el Pincha espera la decisión.",
+        "en": "Boca push to postpone the Recopa and the Pincha await the decision.",
+        "pt": "O Boca pressiona para adiar a Recopa e o Pincha aguarda a decisão.",
+        "zh": "Boca施压推迟Recopa，Pincha等待决定。",
+        "hi": "Boca, Recopa टालने का दबाव बना रहा है; Pincha फ़ैसले का इंतज़ार कर रहा है।"
+      }
+    },
+    {
+      "hora": "2026-12-08T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/nunez-despierta-interes-en-mexico-y-obliga-a-estudiantes-a-buscar-un-central-291062",
+      "texto": {
+        "es": "Núñez despierta interés en México y el club piensa en otro central.",
+        "en": "Núñez attracts interest from Mexico and the club are thinking about another centre-back.",
+        "pt": "Núñez desperta interesse no México e o clube pensa em outro zagueiro.",
+        "zh": "Núñez引起墨西哥球队兴趣，俱乐部考虑另寻中卫。",
+        "hi": "Núñez में मेक्सिको की दिलचस्पी, क्लब दूसरे सेंटर-बैक पर विचार कर रहा है।"
+      }
+    }
+  ]
+}

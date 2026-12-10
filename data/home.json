@@ -1,135 +1,110 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-07T07:07:00-03:00",
+  "actualizado": "2026-12-09T22:55:00-03:00",
   "hoy": {
-    "titular": "El Pincha mira a Ecuador por el Mundial 2029",
+    "titular": "Recopa en duda: el jueves se define",
     "foto": {
-      "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
-      "alt": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell."
+      "id": "2026-11-13_supercampeones-2_1",
+      "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "Estudiantes lidera por un punto a Liga de Quito en la pelea por un lugar en el Mundial de Clubes 2029, y el 13 de diciembre se define si los ecuatorianos juegan la Libertadores 2027. Además, Alario se reúne con el club para hablar de su futuro y se viene un año electoral en el Pincha.",
+    "resumen": "La Liga Profesional decide este jueves si posterga la Recopa de Campeones, prevista para enero en el Estadio Único Diego Armando Maradona, por pedido de Boca y Rosario Central. Además, José Sosa acordó seguir un año más y el club prioriza las continuidades de Tomás Palacios, Mancuso y Castro.",
     "siete": [
       {
-        "tema": "mundial-2029",
-        "titulo": "Mundial 2029: el Pincha mira a Ecuador",
-        "texto": "En el ranking Conmebol, Estudiantes tiene 62 puntos y Liga de Quito 61. El domingo 13 se juega la última fecha en Ecuador: si gana Aucas, Liga se queda sin Libertadores 2027 y no puede sumar; si Liga se mete, puede alcanzar al Pincha, que el año que viene no juega la Copa."
+        "tema": "recopa-postergacion",
+        "titulo": "Recopa: el jueves se define si se posterga",
+        "texto": "Boca y Rosario Central pidieron correr el triangular previsto para el 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona, y el comité de la Liga Profesional lo trata el jueves 10 en Ezeiza. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell."
       },
       {
-        "tema": "alario-futuro",
-        "titulo": "Alario quiere jugar más: reunión con el club",
-        "texto": "Quedó detrás de Carrillo y Gaich y en los próximos días su representación se reunirá con el departamento de fútbol. Tiene contrato hasta diciembre de 2027 y por ahora no hay una decisión sobre su salida."
+        "tema": "sosa-renovacion",
+        "titulo": "Sosa sigue un año más",
+        "texto": "El capitán acordó de palabra extender su contrato hasta diciembre de 2027, con el aval de Medina. Falta la firma, que podría llegar a fines de esta semana."
       },
       {
-        "tema": "elecciones-2027",
-        "titulo": "Se viene un año electoral en el Pincha",
-        "texto": "El mandato de Verón termina en marzo. Según Diario Hoy, en su entorno evalúan correr la Asamblea unos meses (hoy tiene una sanción de la AFA) y suenan Caiella y Alayes; la Gata Fernández ya había dicho que sueña con ser presidente."
+        "tema": "retenciones-2027",
+        "titulo": "Palacios, Mancuso y Castro, las prioridades",
+        "texto": "Son los únicos de los que terminan contrato o préstamo con el visto bueno para seguir. La opción de compra de Tomás Palacios con el Inter ronda los 6 millones; Mancuso depende de Fortaleza, que acaba de ascender; y a Castro lo quieren renovar."
       },
       {
-        "tema": "vuelven-prestamo",
-        "titulo": "Vuelven siete de préstamo",
-        "texto": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) y Dall'Aglio (Cerrito) terminan sus cesiones. Medina los evaluará en la pretemporada, que arranca el 28 de diciembre en City Bell."
+        "tema": "nunez-mexico",
+        "titulo": "Núñez tiene pretendientes en México",
+        "texto": "El central jugó 35 partidos en 2026 y lo valúan en unos 5 millones de dólares. Si se va, el club tendrá que buscar otro zaguero; 0221 también lo vinculó con el Alavés de España."
       },
       {
-        "tema": "castro-renovacion",
-        "vence": "2026-12-31",
-        "titulo": "Castro: el club acelera la renovación",
-        "texto": "Su contrato vence el 31 de diciembre y la idea es extenderlo por al menos dos temporadas más. No tiene ofertas de otros clubes y la semana que viene puede ser clave para la firma."
+        "tema": "mercado-salidas",
+        "titulo": "Quiénes pueden salir en el mercado",
+        "texto": "Tiago Palacios y Cetré son los más buscados desde el exterior: según 0221, a Tiago lo sigue un club griego y también Boca. Además, el club trabaja en las salidas de Meza, Benedetti y Kociubinski."
       },
       {
-        "tema": "matias-fernandez-atlas",
-        "titulo": "Matías Fernández, más cerca de México que del Pincha",
-        "texto": "El delantero de Independiente Rivadavia, formado en Estudiantes, quería volver, pero el club no avanzó. Atlas negocia su pase y solo faltan detalles."
+        "tema": "obregon-puebla",
+        "titulo": "Plata extra por Obregón",
+        "texto": "El delantero formado en City Bell está cerca del Puebla de México. Estudiantes conserva el 15% de su pase más un 5% por solidaridad y podría cobrar entre 280 y 400 mil dólares."
       },
       {
-        "tema": "palacios-compra",
-        "titulo": "Arrancó la negociación por Palacios",
-        "texto": "El club ya trabaja en el contrato de Tomás Palacios, que quiere seguir, y después irá por el pase al Inter: la opción de compra ronda los 6 millones de euros y el Pincha busca bajarla."
+        "tema": "palermo-carrillo",
+        "titulo": "Palermo: \"Carrillo es el mejor del país\"",
+        "texto": "En TyC Sports, el Titán dijo que Carrillo es el mejor delantero del fútbol argentino, como Lautaro en el mundo, y destacó la mística del Pincha en la Libertadores."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-07T00:00:00-03:00",
-        "texto": "Verón termina su mandato en marzo: la rosca política rumbo a las elecciones del Pincha.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/2027-ano-politico-en-el-pincha-la-gata-quiere-ser-presidente-y-caiella-suena-con-reemplazar-a-veron-291036"
-      },
-      {
-        "hora": "2026-12-06T18:10:00-03:00",
-        "texto": "Alario busca más minutos y el club evalúa su continuidad para 2027.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/lucas-alario-busca-sumar-minutos-y-estudiantes-evalua-su-continuidad-de-cara-a-2027-deportes_1796591410"
-      },
-      {
-        "hora": "2026-12-06T16:10:00-03:00",
-        "texto": "Matías Fernández quería volver, pero está cerca de Atlas de México.",
+        "hora": "2026-12-09T19:02:00-03:00",
+        "texto": "Tiago Palacios, en el radar de un club griego.",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/pese-al-deseo-volver-estudiantes-matias-fernandez-esta-cerca-continuar-su-carrera-mexico-n138625"
+        "url": "https://www.0221.com.ar/estudiantes/un-gigante-europeo-tienen-tiago-palacios-el-radar-este-mercado-pases-n138754"
       },
       {
-        "hora": "2026-12-06T12:55:00-03:00",
-        "texto": "La definición en Ecuador que el Pincha mira por el Mundial de Clubes 2029.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/la-definicion-en-ecuador-que-estudiantes-mirara-con-lupa-pensando-en-el-mundial-de-clubes"
-      },
-      {
-        "hora": "2026-12-06T11:56:00-03:00",
-        "texto": "Juveniles: cierre del año con puntaje perfecto ante Independiente Rivadavia.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/cerro-a-lo-grande/"
-      },
-      {
-        "hora": "2026-12-06T11:34:00-03:00",
-        "texto": "Rodrigo Auzmendi, en el radar del Pincha.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/duelo-inedito-de-hermanos-en-un-clasico-estudiantes-tiene-en-radar-a-rodrigo-auzmendi"
-      },
-      {
-        "hora": "2026-12-06T01:09:00-03:00",
-        "texto": "Los siete futbolistas que vuelven al Pincha tras sus préstamos.",
+        "hora": "2026-12-09T17:34:00-03:00",
+        "texto": "El 17 de diciembre se sortean las fases previas de Libertadores y Sudamericana 2027.",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/y-volver-volver-los-siete-futbolistas-que-regresan-a-estudiantes-deportes_1796530163"
+        "url": "https://www.eldia.com/deportes/gimnasia-y-estudiantes-atentos-conmebol-confirmo-la-fecha-del-sorteo-de-la-sudamericana-deportes_1796859289"
       },
       {
-        "hora": "2026-12-06T01:08:00-03:00",
-        "texto": "El Pincha acelera por la renovación de Alexis Castro.",
+        "hora": "2026-12-09T17:31:00-03:00",
+        "texto": "La Liga Profesional define el jueves si posterga la Recopa de Campeones.",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/el-pincha-acelera-por-la-renovacion-de-alexis-castro-deportes_1796530103"
+        "url": "https://www.eldia.com/deportes/incertidumbre-en-el-pincha-por-la-postergacion-de-la-recopa-de-campeones-en-la-plata-deportes_1796848277"
       },
       {
-        "hora": "2026-12-06T00:00:00-03:00",
-        "texto": "La foto de Rollheiser y Mancuso que ilusionó a los hinchas.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/la-foto-de-rollheiser-y-mancuso-que-encendio-la-ilusion-de-estudiantes-291001"
-      },
-      {
-        "hora": "2026-12-05T18:11:00-03:00",
-        "texto": "Fútbol femenino: la Sub 12 salió campeona del Clausura por penales ante Argentinos.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/leoncitas-campeonas/"
-      },
-      {
-        "hora": "2026-12-05T14:55:00-03:00",
-        "texto": "Los que vuelven de préstamo: ¿quiénes pueden quedarse?",
+        "hora": "2026-12-09T11:59:00-03:00",
+        "texto": "Palermo elogió a Carrillo: \"Es el mejor del fútbol argentino\".",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/los-futbolistas-que-vuelven-estudiantes-quienes-podrian-quedarse-n138592"
+        "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727"
       },
       {
-        "hora": "2026-12-05T14:09:00-03:00",
-        "texto": "Rollheiser y Mancuso en City Bell: la foto que hizo soñar con la vuelta del enganche.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWnBVd3hCVlJPZWhlYlk4Q19keFo5YkdCRzNrbjBGTW01OWtOd1hDWWNYLUdlTnJRdW53dmlUTDU4Sk43VmlnMkIxMmpINThuWkdMZThhbXJ1cUs0QTVwWGlfNjlJejNXakRJQnA1V0FNdVplVVU3aDdaNWxQS2NvdDVibGlZc1dFeGJ2LWVrNXRaeUZQS25jYU9LbWFRZnU5TmdZYkl1Q1JEOHdZcDJSU3FmTU1zM2lfVl9rRHNadDJhWUhTWXBHdjdaVlpsUTI1Tm5Ia2FjbUpncVpyYk1iSE14djBXUmhtMnhvVFBJUElkZzVf?oc=5"
+        "hora": "2026-12-09T10:45:00-03:00",
+        "texto": "Optimismo por la renovación de José Sosa: la firma, a fin de semana.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-jose-sosa-y-transita-optimismo-horas-clave-su-futuro-n138720"
       },
       {
-        "hora": "2026-12-05T09:08:00-03:00",
-        "texto": "Cómo se arma el mercado: renovaciones, regresos y nombres en carpeta.",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-empieza-a-diagramar-el-mercado-de-pases-renovaciones-posibles-regresos-y-nombres-en-carpeta/"
+        "hora": "2026-12-09T09:00:00-03:00",
+        "texto": "Básquet: el Pincha juega con Atenas la final del torneo local en UNO.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/"
       },
       {
-        "hora": "2026-12-05T01:04:00-03:00",
-        "texto": "Los seis puestos que el Pincha quiere reforzar para 2027.",
+        "hora": "2026-12-09T03:11:00-03:00",
+        "texto": "Retenciones: Tomás Palacios, Mancuso y Castro, los que el club quiere conservar.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/retenciones-el-pincha-quiere-renovar-contratos-deportes_1796796690"
+      },
+      {
+        "hora": "2026-12-09T00:00:00-03:00",
+        "texto": "Hasta 400 mil dólares para el Pincha por la venta de Obregón al Puebla.",
         "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/estudiantes-ya-planifica-2027-los-seis-puestos-que-busca-reforzar-el-pincha-290959"
+        "url": "https://diariohoy.net/el-clasico/otro-buen-negocio-estudiantes-aguarda-un-inesperado-ingreso-en-dolares-291099"
+      },
+      {
+        "hora": "2026-12-08T10:37:00-03:00",
+        "texto": "Boca presiona para postergar la Recopa y el Pincha espera la decisión.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/boca-presiona-para-postergar-la-recopa-de-campeones-y-estudiantes-sigue-de-cerca-la-decision-de-la-afa"
+      },
+      {
+        "hora": "2026-12-08T00:00:00-03:00",
+        "texto": "Núñez despierta interés en México y el club piensa en otro central.",
+        "fuente": "Diario Hoy",
+        "url": "https://diariohoy.net/el-clasico/nunez-despierta-interes-en-mexico-y-obliga-a-estudiantes-a-buscar-un-central-291062"
       }
     ]
   },
@@ -350,6 +325,18 @@
     }
   },
   "fuentes": [
+    "https://www.0221.com.ar/estudiantes/un-gigante-europeo-tienen-tiago-palacios-el-radar-este-mercado-pases-n138754",
+    "https://www.eldia.com/deportes/gimnasia-y-estudiantes-atentos-conmebol-confirmo-la-fecha-del-sorteo-de-la-sudamericana-deportes_1796859289",
+    "https://www.eldia.com/deportes/incertidumbre-en-el-pincha-por-la-postergacion-de-la-recopa-de-campeones-en-la-plata-deportes_1796848277",
+    "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727",
+    "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-jose-sosa-y-transita-optimismo-horas-clave-su-futuro-n138720",
+    "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/",
+    "https://www.eldia.com/deportes/retenciones-el-pincha-quiere-renovar-contratos-deportes_1796796690",
+    "https://diariohoy.net/el-clasico/otro-buen-negocio-estudiantes-aguarda-un-inesperado-ingreso-en-dolares-291099",
+    "https://www.infocielo.com/deportes/boca-presiona-para-postergar-la-recopa-de-campeones-y-estudiantes-sigue-de-cerca-la-decision-de-la-afa",
+    "https://diariohoy.net/el-clasico/nunez-despierta-interes-en-mexico-y-obliga-a-estudiantes-a-buscar-un-central-291062",
+    "https://www.eldia.com/deportes/hay-capitan-para-rato-jose-sosa-renovara-su-contrato-con-estudiantes-hasta-diciembre-de-2027-deportes_1796688329",
+    "https://www.0221.com.ar/estudiantes/quienes-son-los-jugadores-que-estudiantes-busca-transferir-este-mercado-pases-n138668",
     "https://diariohoy.net/el-clasico/2027-ano-politico-en-el-pincha-la-gata-quiere-ser-presidente-y-caiella-suena-con-reemplazar-a-veron-291036",
     "https://www.eldia.com/deportes/lucas-alario-busca-sumar-minutos-y-estudiantes-evalua-su-continuidad-de-cara-a-2027-deportes_1796591410",
     "https://www.0221.com.ar/estudiantes/pese-al-deseo-volver-estudiantes-matias-fernandez-esta-cerca-continuar-su-carrera-mexico-n138625",

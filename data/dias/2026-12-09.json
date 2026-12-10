@@ -1,0 +1,255 @@
+{
+  "fecha": "2026-12-09",
+  "titular": {
+    "es": "Recopa en duda: el jueves se define",
+    "en": "Recopa in doubt: decision on Thursday",
+    "pt": "Recopa em dúvida: decisão na quinta",
+    "zh": "Recopa存变数：周四定夺",
+    "hi": "Recopa पर संशय: गुरुवार को फ़ैसला"
+  },
+  "resumen": {
+    "es": "La Liga Profesional decide este jueves si posterga la Recopa de Campeones, prevista para enero en el Estadio Único Diego Armando Maradona, por pedido de Boca y Rosario Central. Además, José Sosa acordó seguir un año más y el club prioriza las continuidades de Tomás Palacios, Mancuso y Castro.",
+    "en": "The Liga Profesional decides on Thursday whether to postpone the Recopa de Campeones, scheduled for January at the Estadio Único Diego Armando Maradona, at the request of Boca and Rosario Central. José Sosa has also agreed to stay another year, and the club is prioritising keeping Tomás Palacios, Mancuso and Castro.",
+    "pt": "A Liga Profesional decide nesta quinta se adia a Recopa de Campeones, prevista para janeiro no Estadio Único Diego Armando Maradona, a pedido de Boca e Rosario Central. Além disso, José Sosa acertou ficar mais um ano e o clube prioriza as permanências de Tomás Palacios, Mancuso e Castro.",
+    "zh": "应Boca和Rosario Central的要求，阿根廷职业联赛将于周四决定是否推迟原定1月在Estadio Único Diego Armando Maradona举行的Recopa de Campeones。此外，José Sosa已同意再留一年，俱乐部优先续留Tomás Palacios、Mancuso和Castro。",
+    "hi": "Boca और Rosario Central के अनुरोध पर Liga Profesional गुरुवार को तय करेगी कि जनवरी में Estadio Único Diego Armando Maradona में होने वाला Recopa de Campeones टाला जाए या नहीं। इसके अलावा José Sosa एक साल और रुकने पर राज़ी हो गए हैं और क्लब Tomás Palacios, Mancuso और Castro को बनाए रखने को प्राथमिकता दे रहा है।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "recopa-postergacion",
+      "titulo": {
+        "es": "Recopa: el jueves se define si se posterga",
+        "en": "Recopa: decision on Thursday over a postponement",
+        "pt": "Recopa: quinta se decide se haverá adiamento",
+        "zh": "Recopa：周四决定是否推迟",
+        "hi": "Recopa: गुरुवार को तय होगा, टलेगा या नहीं"
+      },
+      "texto": {
+        "es": "Boca y Rosario Central pidieron correr el triangular previsto para el 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona, y el comité de la Liga Profesional lo trata el jueves 10 en Ezeiza. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell.",
+        "en": "Boca and Rosario Central asked to move the three-team tournament scheduled for 10, 13 and 16 January at the Estadio Único Diego Armando Maradona, and the Liga Profesional committee will discuss it on Thursday 10th at Ezeiza. The Pincha's pre-season is still set to start on 28 December in City Bell.",
+        "pt": "Boca e Rosario Central pediram para mudar o triangular previsto para 10, 13 e 16 de janeiro no Estadio Único Diego Armando Maradona, e o comitê da Liga Profesional discute o tema na quinta, dia 10, em Ezeiza. A pré-temporada do Pincha segue marcada para 28 de dezembro em City Bell.",
+        "zh": "Boca和Rosario Central要求推迟原定1月10日、13日和16日在Estadio Único Diego Armando Maradona进行的三队赛，职业联赛委员会将于10日周四在Ezeiza讨论。Pincha的季前备战仍定于12月28日在City Bell开始。",
+        "hi": "Boca और Rosario Central ने 10, 13 और 16 जनवरी को Estadio Único Diego Armando Maradona में होने वाले तीन टीमों के टूर्नामेंट को आगे बढ़ाने की माँग की है, और Liga Profesional की समिति गुरुवार 10 तारीख़ को Ezeiza में इस पर चर्चा करेगी। Pincha का प्री-सीज़न अब भी 28 दिसंबर को City Bell में शुरू होना तय है।"
+      }
+    },
+    {
+      "tema": "sosa-renovacion",
+      "titulo": {
+        "es": "Sosa sigue un año más",
+        "en": "Sosa stays for another year",
+        "pt": "Sosa fica mais um ano",
+        "zh": "Sosa再留一年",
+        "hi": "Sosa एक साल और रहेंगे"
+      },
+      "texto": {
+        "es": "El capitán acordó de palabra extender su contrato hasta diciembre de 2027, con el aval de Medina. Falta la firma, que podría llegar a fines de esta semana.",
+        "en": "The captain has verbally agreed to extend his contract until December 2027, with Medina's backing. The signing is still pending and could come at the end of this week.",
+        "pt": "O capitão acertou verbalmente a renovação até dezembro de 2027, com o aval de Medina. Falta a assinatura, que pode sair no fim desta semana.",
+        "zh": "队长已口头同意续约至2027年12月，并获得Medina支持。目前只差正式签字，最快本周末完成。",
+        "hi": "कप्तान ने Medina की सहमति से दिसंबर 2027 तक अनुबंध बढ़ाने पर मौखिक सहमति दे दी है। हस्ताक्षर बाक़ी हैं, जो इस हफ़्ते के आख़िर तक हो सकते हैं।"
+      }
+    },
+    {
+      "tema": "retenciones-2027",
+      "titulo": {
+        "es": "Palacios, Mancuso y Castro, las prioridades",
+        "en": "Palacios, Mancuso and Castro, the priorities",
+        "pt": "Palacios, Mancuso e Castro, as prioridades",
+        "zh": "Palacios、Mancuso和Castro是优先续留对象",
+        "hi": "Palacios, Mancuso और Castro प्राथमिकता"
+      },
+      "texto": {
+        "es": "Son los únicos de los que terminan contrato o préstamo con el visto bueno para seguir. La opción de compra de Tomás Palacios con el Inter ronda los 6 millones; Mancuso depende de Fortaleza, que acaba de ascender; y a Castro lo quieren renovar.",
+        "en": "They are the only players whose contracts or loans are ending who have been given the green light to stay. Tomás Palacios's buy option with Inter is around 6 million; Mancuso depends on Fortaleza, who have just been promoted; and the club want to renew Castro.",
+        "pt": "São os únicos com contrato ou empréstimo terminando que têm sinal verde para continuar. A opção de compra de Tomás Palacios com a Inter gira em torno de 6 milhões; Mancuso depende do Fortaleza, que acaba de subir; e o clube quer renovar com Castro.",
+        "zh": "在合同或租借即将到期的球员中，只有他们获准留队。Tomás Palacios在国际米兰的买断条款约600万；Mancuso的去留取决于刚刚升级的Fortaleza；俱乐部则希望与Castro续约。",
+        "hi": "जिन खिलाड़ियों का अनुबंध या लोन ख़त्म हो रहा है, उनमें सिर्फ़ इन्हीं तीनों को रुकने की हरी झंडी मिली है। Inter के साथ Tomás Palacios का बाय ऑप्शन क़रीब 60 लाख का है; Mancuso का मामला हाल ही में प्रमोट हुए Fortaleza पर निर्भर है; और क्लब Castro का अनुबंध बढ़ाना चाहता है।"
+      }
+    },
+    {
+      "tema": "nunez-mexico",
+      "titulo": {
+        "es": "Núñez tiene pretendientes en México",
+        "en": "Núñez has suitors in Mexico",
+        "pt": "Núñez tem pretendentes no México",
+        "zh": "Núñez受墨西哥球队追逐",
+        "hi": "Núñez में मेक्सिको की दिलचस्पी"
+      },
+      "texto": {
+        "es": "El central jugó 35 partidos en 2026 y lo valúan en unos 5 millones de dólares. Si se va, el club tendrá que buscar otro zaguero; 0221 también lo vinculó con el Alavés de España.",
+        "en": "The centre-back played 35 matches in 2026 and is valued at around 5 million dollars. If he leaves, the club will need another centre-back; 0221 has also linked him with Spain's Alavés.",
+        "pt": "O zagueiro fez 35 jogos em 2026 e é avaliado em cerca de 5 milhões de dólares. Se sair, o clube terá de buscar outro zagueiro; o 0221 também o ligou ao Alavés, da Espanha.",
+        "zh": "这名中卫2026年出场35次，身价约500万美元。若他离队，俱乐部需另寻中卫；0221还报道他与西班牙Alavés有联系。",
+        "hi": "इस सेंटर-बैक ने 2026 में 35 मैच खेले और उनकी क़ीमत क़रीब 50 लाख डॉलर आँकी गई है। अगर वह जाते हैं तो क्लब को दूसरा डिफ़ेंडर ढूँढना होगा; 0221 ने उन्हें स्पेन के Alavés से भी जोड़ा है।"
+      }
+    },
+    {
+      "tema": "mercado-salidas",
+      "titulo": {
+        "es": "Quiénes pueden salir en el mercado",
+        "en": "Who could leave in the transfer window",
+        "pt": "Quem pode sair na janela",
+        "zh": "转会窗谁可能离队",
+        "hi": "ट्रांसफ़र विंडो में कौन जा सकता है"
+      },
+      "texto": {
+        "es": "Tiago Palacios y Cetré son los más buscados desde el exterior: según 0221, a Tiago lo sigue un club griego y también Boca. Además, el club trabaja en las salidas de Meza, Benedetti y Kociubinski.",
+        "en": "Tiago Palacios and Cetré are the most sought after abroad: according to 0221, a Greek club and also Boca are following Tiago. The club is also working on the departures of Meza, Benedetti and Kociubinski.",
+        "pt": "Tiago Palacios e Cetré são os mais procurados no exterior: segundo o 0221, um clube grego e também o Boca acompanham Tiago. O clube também trabalha nas saídas de Meza, Benedetti e Kociubinski.",
+        "zh": "Tiago Palacios和Cetré最受海外球队青睐：据0221报道，一家希腊俱乐部和Boca都在关注Tiago。俱乐部还在推进Meza、Benedetti和Kociubinski的转出。",
+        "hi": "Tiago Palacios और Cetré विदेश में सबसे ज़्यादा माँग में हैं: 0221 के मुताबिक़ एक ग्रीक क्लब और Boca भी Tiago पर नज़र रखे हुए हैं। क्लब Meza, Benedetti और Kociubinski को बेचने पर भी काम कर रहा है।"
+      }
+    },
+    {
+      "tema": "obregon-puebla",
+      "titulo": {
+        "es": "Plata extra por Obregón",
+        "en": "Extra money from Obregón",
+        "pt": "Dinheiro extra por Obregón",
+        "zh": "Obregón带来额外收入",
+        "hi": "Obregón से अतिरिक्त कमाई"
+      },
+      "texto": {
+        "es": "El delantero formado en City Bell está cerca del Puebla de México. Estudiantes conserva el 15% de su pase más un 5% por solidaridad y podría cobrar entre 280 y 400 mil dólares.",
+        "en": "The City Bell academy forward is close to joining Puebla in Mexico. Estudiantes keep 15% of his rights plus 5% in solidarity payments and could receive between 280,000 and 400,000 dollars.",
+        "pt": "O atacante formado em City Bell está perto do Puebla, do México. O Estudiantes mantém 15% dos direitos mais 5% de solidariedade e pode receber entre 280 mil e 400 mil dólares.",
+        "zh": "这名City Bell青训出身的前锋即将加盟墨西哥Puebla。Estudiantes保留其15%的权益并享有5%的联合机制补偿，可能获得28万至40万美元。",
+        "hi": "City Bell अकादमी से निकले यह फ़ॉरवर्ड मेक्सिको के Puebla के क़रीब हैं। Estudiantes के पास उनके 15% अधिकार और 5% सॉलिडैरिटी हिस्सा है, जिससे 2.8 से 4 लाख डॉलर तक मिल सकते हैं।"
+      }
+    },
+    {
+      "tema": "palermo-carrillo",
+      "titulo": {
+        "es": "Palermo: \"Carrillo es el mejor del país\"",
+        "en": "Palermo: \"Carrillo is the best in the country\"",
+        "pt": "Palermo: \"Carrillo é o melhor do país\"",
+        "zh": "Palermo：“Carrillo是阿根廷最好的”",
+        "hi": "Palermo: \"Carrillo देश के सबसे अच्छे\""
+      },
+      "texto": {
+        "es": "En TyC Sports, el Titán dijo que Carrillo es el mejor delantero del fútbol argentino, como Lautaro en el mundo, y destacó la mística del Pincha en la Libertadores.",
+        "en": "On TyC Sports, the Titán said Carrillo is the best striker in Argentine football, as Lautaro is in the world, and praised the Pincha's mystique in the Libertadores.",
+        "pt": "Na TyC Sports, o Titán disse que Carrillo é o melhor atacante do futebol argentino, como Lautaro no mundo, e destacou a mística do Pincha na Libertadores.",
+        "zh": "Palermo在TyC Sports表示，Carrillo是阿根廷足坛最好的前锋，就像Lautaro在世界足坛一样，并称赞了Pincha在解放者杯中的精神。",
+        "hi": "TyC Sports पर Palermo ने कहा कि Carrillo अर्जेंटीना फ़ुटबॉल के सबसे अच्छे स्ट्राइकर हैं, जैसे दुनिया में Lautaro, और Libertadores में Pincha के जज़्बे की तारीफ़ की।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-11-13_supercampeones-2_1",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
+      "en": "Estudiantes players celebrate with the Supercopa Argentina champions trophy.",
+      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina.",
+      "zh": "Estudiantes球员手捧Supercopa Argentina冠军奖杯庆祝。",
+      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina की चैंपियन ट्रॉफी के साथ जश्न मनाते हुए।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-09T19:02:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/un-gigante-europeo-tienen-tiago-palacios-el-radar-este-mercado-pases-n138754",
+      "texto": {
+        "es": "Tiago Palacios, en el radar de un club griego.",
+        "en": "Tiago Palacios on the radar of a Greek club.",
+        "pt": "Tiago Palacios no radar de um clube grego.",
+        "zh": "Tiago Palacios进入一家希腊俱乐部视线。",
+        "hi": "Tiago Palacios एक ग्रीक क्लब की नज़र में।"
+      }
+    },
+    {
+      "hora": "2026-12-09T17:34:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/gimnasia-y-estudiantes-atentos-conmebol-confirmo-la-fecha-del-sorteo-de-la-sudamericana-deportes_1796859289",
+      "texto": {
+        "es": "El 17 de diciembre se sortean las fases previas de Libertadores y Sudamericana 2027.",
+        "en": "The draw for the qualifying rounds of the 2027 Libertadores and Sudamericana is on 17 December.",
+        "pt": "Em 17 de dezembro, o sorteio das fases preliminares da Libertadores e da Sul-Americana 2027.",
+        "zh": "2027年解放者杯和南美杯资格赛抽签定于12月17日。",
+        "hi": "2027 Libertadores और Sudamericana के क्वालिफ़ाइंग राउंड का ड्रॉ 17 दिसंबर को।"
+      }
+    },
+    {
+      "hora": "2026-12-09T17:31:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/incertidumbre-en-el-pincha-por-la-postergacion-de-la-recopa-de-campeones-en-la-plata-deportes_1796848277",
+      "texto": {
+        "es": "La Liga Profesional define el jueves si posterga la Recopa de Campeones.",
+        "en": "The Liga Profesional decides on Thursday whether to postpone the Recopa de Campeones.",
+        "pt": "A Liga Profesional decide na quinta se adia a Recopa de Campeones.",
+        "zh": "职业联赛周四决定是否推迟Recopa de Campeones。",
+        "hi": "Liga Profesional गुरुवार को तय करेगी कि Recopa de Campeones टले या नहीं।"
+      }
+    },
+    {
+      "hora": "2026-12-09T11:59:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727",
+      "texto": {
+        "es": "Palermo elogió a Carrillo: \"Es el mejor del fútbol argentino\".",
+        "en": "Palermo praised Carrillo: \"He is the best in Argentine football\".",
+        "pt": "Palermo elogiou Carrillo: \"É o melhor do futebol argentino\".",
+        "zh": "Palermo称赞Carrillo：“他是阿根廷足坛最好的”。",
+        "hi": "Palermo ने Carrillo की तारीफ़ की: \"अर्जेंटीना फ़ुटबॉल के सबसे अच्छे\"।"
+      }
+    },
+    {
+      "hora": "2026-12-09T10:45:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-jose-sosa-y-transita-optimismo-horas-clave-su-futuro-n138720",
+      "texto": {
+        "es": "Optimismo por la renovación de José Sosa: la firma, a fin de semana.",
+        "en": "Optimism over José Sosa's renewal: signing expected at the weekend.",
+        "pt": "Otimismo pela renovação de José Sosa: assinatura no fim de semana.",
+        "zh": "José Sosa续约前景乐观：周末签字。",
+        "hi": "José Sosa के नए अनुबंध पर उम्मीद: हस्ताक्षर हफ़्ते के आख़िर में।"
+      }
+    },
+    {
+      "hora": "2026-12-09T09:00:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/",
+      "texto": {
+        "es": "Básquet: el Pincha juega con Atenas la final del torneo local en UNO.",
+        "en": "Basketball: the Pincha face Atenas in the local league final at UNO.",
+        "pt": "Basquete: o Pincha enfrenta o Atenas na final do torneio local no UNO.",
+        "zh": "篮球：Pincha在UNO与Atenas争夺本地联赛冠军。",
+        "hi": "बास्केटबॉल: Pincha, UNO में Atenas के ख़िलाफ़ स्थानीय लीग फ़ाइनल खेलेगा।"
+      }
+    },
+    {
+      "hora": "2026-12-09T03:11:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/retenciones-el-pincha-quiere-renovar-contratos-deportes_1796796690",
+      "texto": {
+        "es": "Retenciones: Tomás Palacios, Mancuso y Castro, los que el club quiere conservar.",
+        "en": "Retentions: Tomás Palacios, Mancuso and Castro, the players the club want to keep.",
+        "pt": "Permanências: Tomás Palacios, Mancuso e Castro, os que o clube quer manter.",
+        "zh": "续留：Tomás Palacios、Mancuso和Castro是俱乐部想留下的球员。",
+        "hi": "रिटेंशन: Tomás Palacios, Mancuso और Castro, जिन्हें क्लब रखना चाहता है।"
+      }
+    },
+    {
+      "hora": "2026-12-09T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/otro-buen-negocio-estudiantes-aguarda-un-inesperado-ingreso-en-dolares-291099",
+      "texto": {
+        "es": "Hasta 400 mil dólares para el Pincha por la venta de Obregón al Puebla.",
+        "en": "Up to 400,000 dollars for the Pincha from Obregón's sale to Puebla.",
+        "pt": "Até 400 mil dólares para o Pincha pela venda de Obregón ao Puebla.",
+        "zh": "Obregón转会Puebla，Pincha最多可得40万美元。",
+        "hi": "Obregón की Puebla में बिक्री से Pincha को 4 लाख डॉलर तक।"
+      }
+    }
+  ]
+}

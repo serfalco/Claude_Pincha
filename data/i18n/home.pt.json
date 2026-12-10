@@ -1,82 +1,70 @@
 {
   "hoy": {
-    "titular": "O Pincha de olho no Equador pelo Mundial de Clubes 2029",
+    "titular": "Recopa em dúvida: decisão na quinta",
     "foto": {
-      "alt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell."
+      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina."
     },
-    "resumen": "O Estudiantes lidera por um ponto a LDU na briga por uma vaga no Mundial de Clubes 2029, e em 13 de dezembro se define se os equatorianos jogam a Libertadores 2027. Além disso, Alario se reúne com o clube para falar do seu futuro e vem aí um ano eleitoral no Pincha.",
+    "resumen": "A Liga Profesional decide nesta quinta se adia a Recopa de Campeones, prevista para janeiro no Estadio Único Diego Armando Maradona, a pedido de Boca e Rosario Central. Além disso, José Sosa acertou ficar mais um ano e o clube prioriza as permanências de Tomás Palacios, Mancuso e Castro.",
     "siete": [
       {
-        "titulo": "Mundial 2029: o Pincha de olho no Equador",
-        "texto": "No ranking da Conmebol, o Estudiantes tem 62 pontos e a LDU, 61. No domingo, dia 13, é disputada a última rodada no Equador: se o Aucas vencer, a LDU fica fora da Libertadores 2027 e não pode somar; se a LDU entrar, pode alcançar o Pincha, que não joga a Copa no ano que vem."
+        "titulo": "Recopa: quinta se decide se haverá adiamento",
+        "texto": "Boca e Rosario Central pediram para mudar o triangular previsto para 10, 13 e 16 de janeiro no Estadio Único Diego Armando Maradona, e o comitê da Liga Profesional discute o tema na quinta, dia 10, em Ezeiza. A pré-temporada do Pincha segue marcada para 28 de dezembro em City Bell."
       },
       {
-        "titulo": "Alario quer jogar mais: reunião com o clube",
-        "texto": "Ficou atrás de Carrillo e Gaich e, nos próximos dias, seus representantes vão se reunir com o departamento de futebol. Tem contrato até dezembro de 2027 e, por enquanto, não há decisão sobre sua saída."
+        "titulo": "Sosa fica mais um ano",
+        "texto": "O capitão acertou verbalmente a renovação até dezembro de 2027, com o aval de Medina. Falta a assinatura, que pode sair no fim desta semana."
       },
       {
-        "titulo": "Vem aí um ano eleitoral no Pincha",
-        "texto": "O mandato de Verón termina em março. Segundo o Diario Hoy, seu entorno avalia adiar a Assembleia por alguns meses (hoje ele cumpre uma suspensão da AFA), e os nomes de Caiella e Alayes aparecem; Gata Fernández já tinha dito que sonha em ser presidente."
+        "titulo": "Palacios, Mancuso e Castro, as prioridades",
+        "texto": "São os únicos com contrato ou empréstimo terminando que têm sinal verde para continuar. A opção de compra de Tomás Palacios com a Inter gira em torno de 6 milhões; Mancuso depende do Fortaleza, que acaba de subir; e o clube quer renovar com Castro."
       },
       {
-        "titulo": "Sete voltam de empréstimo",
-        "texto": "Mansilla (Unión), Palavecino (Aldosivi), Naya (Central Córdoba), Arfaras (San Martín de Tucumán), Zozaya (Magallanes), Guasone (Cerro) e Dall'Aglio (Cerrito) encerram seus empréstimos. Medina vai avaliá-los na pré-temporada, que começa em 28 de dezembro em City Bell."
+        "titulo": "Núñez tem pretendentes no México",
+        "texto": "O zagueiro fez 35 jogos em 2026 e é avaliado em cerca de 5 milhões de dólares. Se sair, o clube terá de buscar outro zagueiro; o 0221 também o ligou ao Alavés, da Espanha."
       },
       {
-        "titulo": "Castro: clube acelera a renovação",
-        "texto": "O contrato vence em 31 de dezembro e a ideia é estendê-lo por pelo menos mais duas temporadas. Ele não tem propostas de outros clubes e a próxima semana pode ser decisiva para a assinatura."
+        "titulo": "Quem pode sair na janela",
+        "texto": "Tiago Palacios e Cetré são os mais procurados no exterior: segundo o 0221, um clube grego e também o Boca acompanham Tiago. O clube também trabalha nas saídas de Meza, Benedetti e Kociubinski."
       },
       {
-        "titulo": "Matías Fernández, mais perto do México que do Pincha",
-        "texto": "O atacante do Independiente Rivadavia, formado no Estudiantes, queria voltar, mas o clube não avançou. O Atlas negocia sua transferência e só faltam detalhes."
+        "titulo": "Dinheiro extra por Obregón",
+        "texto": "O atacante formado em City Bell está perto do Puebla, do México. O Estudiantes mantém 15% dos direitos mais 5% de solidariedade e pode receber entre 280 mil e 400 mil dólares."
       },
       {
-        "titulo": "Começou a negociação por Palacios",
-        "texto": "O clube já trabalha no contrato de Tomás Palacios, que quer ficar, e depois vai negociar o passe com a Inter: a opção de compra gira em torno de 6 milhões de euros e o Pincha quer reduzi-la."
+        "titulo": "Palermo: \"Carrillo é o melhor do país\"",
+        "texto": "Na TyC Sports, o Titán disse que Carrillo é o melhor atacante do futebol argentino, como Lautaro no mundo, e destacou a mística do Pincha na Libertadores."
       }
     ],
     "linea": [
       {
-        "texto": "O mandato de Verón termina em março: a articulação política rumo às eleições do Pincha."
+        "texto": "Tiago Palacios no radar de um clube grego."
       },
       {
-        "texto": "Alario quer mais minutos e o clube avalia sua permanência para 2027."
+        "texto": "Em 17 de dezembro, o sorteio das fases preliminares da Libertadores e da Sul-Americana 2027."
       },
       {
-        "texto": "Matías Fernández queria voltar, mas está perto do Atlas, do México."
+        "texto": "A Liga Profesional decide na quinta se adia a Recopa de Campeones."
       },
       {
-        "texto": "A definição no Equador que o Pincha acompanha de olho no Mundial de Clubes 2029."
+        "texto": "Palermo elogiou Carrillo: \"É o melhor do futebol argentino\"."
       },
       {
-        "texto": "Base: fim de ano com aproveitamento perfeito contra o Independiente Rivadavia."
+        "texto": "Otimismo pela renovação de José Sosa: assinatura no fim de semana."
       },
       {
-        "texto": "Rodrigo Auzmendi no radar do Pincha."
+        "texto": "Basquete: o Pincha enfrenta o Atenas na final do torneio local no UNO."
       },
       {
-        "texto": "Os sete jogadores que voltam ao Pincha após os empréstimos."
+        "texto": "Permanências: Tomás Palacios, Mancuso e Castro, os que o clube quer manter."
       },
       {
-        "texto": "O Pincha acelera a renovação de Alexis Castro."
+        "texto": "Até 400 mil dólares para o Pincha pela venda de Obregón ao Puebla."
       },
       {
-        "texto": "A foto de Rollheiser e Mancuso que animou os torcedores."
+        "texto": "O Boca pressiona para adiar a Recopa e o Pincha aguarda a decisão."
       },
       {
-        "texto": "Futebol feminino: o Sub-12 foi campeão do Clausura nos pênaltis contra o Argentinos."
-      },
-      {
-        "texto": "Os que voltam de empréstimo: quem pode ficar?"
-      },
-      {
-        "texto": "Rollheiser e Mancuso em City Bell: a foto que fez sonhar com a volta do meia."
-      },
-      {
-        "texto": "Como se monta o mercado: renovações, retornos e nomes na mira."
-      },
-      {
-        "texto": "As seis posições que o Pincha quer reforçar para 2027."
+        "texto": "Núñez desperta interesse no México e o clube pensa em outro zagueiro."
       }
     ]
   },
