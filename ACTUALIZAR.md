@@ -80,7 +80,7 @@ Lo que el club publica en estas redes lo levantan rápido los medios de abajo: b
 - Liga Profesional / AFA para fixture y horarios oficiales.
 
 **Medios (confirmación y velocidad)**
-- La Plata: El Día (RSS propio de Estudiantes, que a veces se traba días enteros: por eso también se lee vía Google Noticias), 0221 (RSS propio), Punto Capital (RSS), Infocielo y Diario Hoy (vía Google Noticias por sitio). Cielosport bloquea el acceso automático y no figura en Google Noticias: no se puede leer.
+- La Plata: El Día (RSS propio de Estudiantes, que a veces se traba días enteros: por eso también se lee vía Google Noticias), 0221 (RSS propio), Punto Capital (RSS), Infocielo/Cielosports (se lee directo la sección infocielo.com/cielosports/estudiantes; si falla, vía Google Noticias por sitio) y Diario Hoy (vía Google Noticias por sitio). cielosports.com bloquea el acceso automático y redirige a esa sección de Infocielo.
 - Nacionales: La Nación / Canchallena, Olé, TyC Sports, ESPN, Infobae, 442 Perfil, El Gráfico.
 - Tablas y números: futbolargentino.com, promediosinfo.com.
 

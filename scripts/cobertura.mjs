@@ -37,6 +37,12 @@ export const FUENTES = [
   // Entradas y socios aparte: en la búsqueda general quedan tapadas por las notas del partido, y ahí es donde
   // más cambia el estado (una venta que se agota en minutos).
   gnews('entradas-gn', 'Google Noticias', 'Estudiantes+(entradas+OR+plateas+OR+agotadas+OR+socios)'),
+  // Cielosports (deportes de Infocielo): cielosports.com bloquea el acceso automático y redirige a la sección
+  // de Infocielo. Se lee esa página directo (no tiene RSS) y, si falla, queda Google Noticias por sitio abajo.
+  {
+    id: 'infocielo-web', nombre: 'Infocielo', tipo: 'medio', filtrar: true, local: true,
+    html: 'https://www.infocielo.com', url: 'https://www.infocielo.com/cielosports/estudiantes',
+  },
   gnews('infocielo', 'Infocielo', 'site:infocielo.com+Estudiantes', true),
   gnews('diariohoy', 'Diario Hoy', 'site:diariohoy.net+Estudiantes', true),
   gnews('ole', 'Olé', 'site:ole.com.ar+Estudiantes'),
@@ -106,6 +112,29 @@ const bajar = async (url) => {
   return r.text();
 };
 
+// Sección HTML sin RSS (Infocielo): la portada de la sección no trae fechas, así que se abre cada nota
+// y se toman título, fecha y resumen de sus metadatos.
+const meta = (html, prop) =>
+  html.match(new RegExp(`<meta[^>]+(?:property|name|itemprop)=["']${prop}["'][^>]*content=["']([^"']*)["']`, 'i'))?.[1] ??
+  html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]*(?:property|name|itemprop)=["']${prop}["']`, 'i'))?.[1];
+export const linksSeccion = (html, base, max = 15) => [
+  ...new Set([...html.matchAll(/href=["']((?:https?:\/\/(?:www\.)?infocielo\.com)?\/deportes\/[a-z0-9-]{12,})["'#?]/gi)]
+    .map(([, u]) => new URL(u, base).href)),
+].slice(0, max);
+export const notaHTML = (html, url) => ({
+  titulo: limpiar(meta(html, 'og:title') ?? campo(html, 'title')).replace(/\s+[|–-]\s+(Infocielo|Cielosports?)$/i, ''),
+  url,
+  fecha: new Date(meta(html, 'article:published_time') ?? html.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1] ??
+    meta(html, 'article:modified_time') ?? ''),
+  resumen: limpiar(meta(html, 'og:description') ?? meta(html, 'description')).slice(0, 280),
+});
+const desdeHTML = async (f) => {
+  const links = linksSeccion(await bajar(f.url), f.html);
+  if (!links.length) throw new Error('la sección no trajo links a notas (¿cambió la página?)');
+  const notas = await Promise.all(links.map((u) => bajar(u).then((h) => notaHTML(h, u), () => undefined)));
+  return notas.filter(Boolean);
+};
+
 const leer = async (f) => {
   try {
     let crudos, aviso;
@@ -116,7 +145,8 @@ const leer = async (f) => {
         aviso = `API falló (${e.message}), se usó el RSS`;
         crudos = parsear(await bajar(f.rss));
       }
-    } else crudos = parsear(await bajar(f.url));
+    } else if (f.html) crudos = await desdeHTML(f);
+    else crudos = parsear(await bajar(f.url));
     let items = crudos.filter((n) => n.titulo && n.url && !Number.isNaN(n.fecha.getTime()));
     if (f.agregador) {
       items = items.map((n) => {
