@@ -1,0 +1,55 @@
+// Modelo de lenguaje para la actualización automática, sin depender de Claude. Sin dependencias.
+// Usa cualquier API compatible con OpenAI (chat/completions). Orden:
+//   1. Gemini (Google AI Studio, plan gratis): secret GEMINI_API_KEY.
+//   2. GitHub Models (gratis con el GITHUB_TOKEN de Actions, permiso "models: read"). Límite: ~8000 tokens de entrada.
+//   3. Cualquier otra compatible: IA_URL + IA_KEY + IA_MODELO (Groq, OpenRouter, Workers AI…).
+// Sin ninguna → null: el script sigue en modo sin IA.
+export const proveedor = () => {
+  const env = process.env;
+  if (env.SIN_IA === '1') return null;
+  if (env.IA_URL && env.IA_KEY)
+    return { nombre: 'propio', url: env.IA_URL, key: env.IA_KEY, modelo: env.IA_MODELO, maxEntrada: Number(env.IA_MAX_ENTRADA || 100000) };
+  if (env.GEMINI_API_KEY)
+    return { nombre: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', key: env.GEMINI_API_KEY, modelo: env.IA_MODELO || 'gemini-flash-latest', maxEntrada: 200000, pausa: 13000 };
+  if (env.GITHUB_TOKEN)
+    return { nombre: 'GitHub Models', url: 'https://models.github.ai/inference/chat/completions', key: env.GITHUB_TOKEN, modelo: env.IA_MODELO_GH || 'openai/gpt-4.1-mini', maxEntrada: 7000, pausa: 5000 };
+  return null;
+};
+
+const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+// Aproximación: ~3,5 caracteres por token en español.
+export const tokens = (s) => Math.ceil(s.length / 3.5);
+
+let ultimaLlamada = 0;
+// Pide una respuesta JSON. Reintenta ante 429/5xx. Devuelve el objeto o tira error.
+export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura = 0.4 } = {}) => {
+  let error;
+  for (let i = 0; i < intentos; i++) {
+    const falta = (p.pausa ?? 0) - (Date.now() - ultimaLlamada);
+    if (falta > 0) await esperar(falta);
+    ultimaLlamada = Date.now();
+    try {
+      const r = await fetch(p.url, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', authorization: `Bearer ${p.key}` },
+        body: JSON.stringify({
+          model: p.modelo, temperature: temperatura, response_format: { type: 'json_object' },
+          messages: [{ role: 'system', content: sistema }, { role: 'user', content: usuario }],
+        }),
+        signal: AbortSignal.timeout(180000),
+      });
+      if (r.status === 429 || r.status >= 500) throw Object.assign(new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`), { reintentar: true });
+      if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`);
+      const j = await r.json();
+      const txt = j.choices?.[0]?.message?.content ?? '';
+      const a = txt.indexOf('{'), b = txt.lastIndexOf('}');
+      if (a < 0 || b < a) throw Object.assign(new Error(`respuesta sin JSON: ${txt.slice(0, 200)}`), { reintentar: true });
+      return JSON.parse(txt.slice(a, b + 1));
+    } catch (e) {
+      error = e;
+      if (!e.reintentar && !(e instanceof SyntaxError) && e.name !== 'TimeoutError') break;
+      await esperar(20000 * (i + 1));
+    }
+  }
+  throw error;
+};

@@ -1,0 +1,114 @@
+name: Actualizar el sitio (sin Claude)
+
+# Actualización diaria de El Pincha Hoy hecha 100 % en GitHub, sin tokens de Claude.
+# Datos (ESPN + futbolargentino) y notas (RSS del club y los medios) con scripts propios;
+# los textos (Las 7, titular, Notipinchas, traducciones) con una IA gratis (scripts/lib/ia.mjs):
+#   - secret GEMINI_API_KEY (Google AI Studio, gratis)  → se usa primero
+#   - si no hay, GitHub Models con el GITHUB_TOKEN (gratis, sin configurar nada)
+#   - si ninguna anda, modo respaldo: datos + Notipinchas + titulares atribuidos al medio.
+# Si Claude ya actualizó hoy, no hace nada (salvo "forzar").
+# El build valida todo (rotación, plazos, bajas, fotos): si falla, no se publica.
+
+on:
+  schedule:
+    - cron: "7 10 * * *" # 07:07 ART (GitHub puede atrasarlo varios minutos)
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Actualizar aunque hoy ya se haya actualizado"
+        type: boolean
+        default: false
+      sin_ia:
+        description: "Modo respaldo, sin IA"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # commit y push
+  models: read # GitHub Models con el GITHUB_TOKEN
+  actions: write # disparar "Publicar en X" después del push
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: ¿Ya se actualizó hoy?
+        id: hoy
+        run: |
+          HOY=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          ULT=$(node -p "require('./data/home.json').actualizado.slice(0,10)")
+          if [ "$HOY" = "$ULT" ] && [ "${{ inputs.forzar }}" != "true" ]; then
+            echo "saltar=1" >> "$GITHUB_OUTPUT"
+            echo "Ya se actualizó hoy ($ULT): no se hace nada." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Herramientas para las imágenes (Pillow con AVIF, fuentes)
+        if: steps.hoy.outputs.saltar != '1'
+        run: |
+          pip install -U pillow --break-system-packages -q || pip install -U pillow -q
+          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || true
+          sudo mkdir -p /usr/share/fonts/truetype/google-fonts
+          sudo curl -sfL -o /usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf || true
+
+      - name: Fotos nuevas del club (con más de 7 días)
+        if: steps.hoy.outputs.saltar != '1'
+        run: npm run fotos || echo "::warning::npm run fotos falló"
+
+      - name: Partidos y tabla (ESPN + futbolargentino)
+        if: steps.hoy.outputs.saltar != '1'
+        run: npm run datos -- --aplicar || echo "::warning::npm run datos falló"
+
+      - name: Notas del club y los medios (RSS)
+        if: steps.hoy.outputs.saltar != '1'
+        run: npm run cobertura
+
+      - name: Armar la edición del día
+        if: steps.hoy.outputs.saltar != '1'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IA_MODELO: ${{ vars.IA_MODELO }}
+          SIN_IA: ${{ inputs.sin_ia && '1' || '' }}
+        run: node scripts/auto.mjs
+
+      - name: Archivar el día e imágenes
+        if: steps.hoy.outputs.saltar != '1'
+        run: npm run archivar
+
+      - name: Build (valida todo; si falla no se publica)
+        if: steps.hoy.outputs.saltar != '1'
+        run: npm run build
+
+      - name: Publicar (commit y push)
+        if: steps.hoy.outputs.saltar != '1'
+        run: |
+          git config user.name "El Pincha Hoy (automático)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data imagenes
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -q -F cobertura/mensaje.txt
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          echo "publicado=1" >> "$GITHUB_ENV"
+
+      # Un push hecho con GITHUB_TOKEN no dispara otros workflows: se dispara a mano el post de X.
+      - name: Programar el post de X
+        if: env.publicado == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run publicar-x.yml -f prueba=false || echo "::warning::no se pudo disparar Publicar en X"
+
+      - name: Avisar a los buscadores (IndexNow)
+        if: env.publicado == '1'
+        run: sleep 180 && npm run indexnow || true

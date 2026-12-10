@@ -1,0 +1,342 @@
+// Actualización automática SIN Claude: la corre GitHub Actions (.github/workflows/actualizar.yml) todos los días.
+// Antes: npm run datos -- --aplicar && npm run cobertura. Después: npm run archivar && npm run build.
+//
+// Qué hace:
+// 1. Partidos: último resultado y próximos desde cobertura/datos.json, solo si ESPN y futbolargentino coinciden.
+// 2. Notipinchas (hoy.linea): las notas de las últimas 72 h de la cobertura, máx. 3 por medio, máx. 14.
+// 3. Las 7 del Pincha, titular, resumen y foto: con un modelo de IA gratis (scripts/lib/ia.mjs), que solo puede
+//    usar las notas de la cobertura. Las reglas de rotación, plazos y bajas las aplica este script, no la IA.
+// 4. Traducciones (en, pt, zh, hi) con la misma IA. Si una falla, ese idioma muestra el español (nunca texto viejo).
+// Sin IA (sin clave o si falla): partidos + Notipinchas con los títulos de los medios, y las Siete se arman con lo
+// que sigue vigente de ayer más titulares atribuidos al medio. Es un respaldo: el sitio no queda congelado.
+//
+// Uso: node scripts/auto.mjs [--sin-ia] [--prueba]   (--prueba: no escribe nada, muestra el resultado)
+import { readFile, writeFile, readdir, access, appendFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import site from '../site.config.mjs';
+import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
+import { proveedor, pedirJSON, tokens } from './lib/ia.mjs';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const existe = (p) => access(join(root, p)).then(() => true, () => false);
+const leer = async (rel, def) => ((await existe(rel)) ? JSON.parse(await readFile(join(root, rel), 'utf8')) : def);
+const guardar = (rel, obj) => writeFile(join(root, rel), `${JSON.stringify(obj, null, 2)}\n`);
+const prueba = process.argv.includes('--prueba');
+const log = [];
+const anotar = (s) => { log.push(s); console.log(s); };
+
+const sinTildes = (s = '') => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const slug = (s) => sinTildes(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40).replace(/-$/, '');
+const horaAR = (d) => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: site.zonaHoraria, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    .formatToParts(new Date(d)).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:00-03:00`;
+};
+const recortar = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*$/, '')}…`);
+
+// ---------- Datos ----------
+const IDIOMAS = site.idiomas.slice(1);
+const home = await leer('data/home.json');
+const trads = Object.fromEntries(await Promise.all(IDIOMAS.map(async (l) => [l, await leer(`data/i18n/home.${l}.json`, {})])));
+const plantel = await leer('data/plantel.json', { bajas: [] });
+const cob = await leer('cobertura/ultimas.json', { notas: [] });
+const datos = await leer('cobertura/datos.json', {});
+const banco = await leer('imagenes/indice.json');
+const ahora = horaAR(Date.now());
+const hoyF = ahora.slice(0, 10);
+const archivos = (await readdir(join(root, 'data/dias'))).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f.slice(0, 10) < hoyF).sort().reverse();
+const previos = await Promise.all(archivos.slice(0, 30).map((f) => leer(`data/dias/${f}`)));
+const es = (o) => (typeof o === 'string' ? o : o?.es ?? '');
+
+// ---------- 1. Partidos (dos fuentes o nada) ----------
+const torneoNuestro = (n = '', fecha) => {
+  const s = sinTildes(n);
+  if (/libertadores/.test(s)) return 'Copa Libertadores';
+  if (/sudamericana/.test(s)) return 'Copa Sudamericana';
+  if (/copa argentina|argentina cup/.test(s)) return 'Copa Argentina';
+  if (/supercopa|super ?cup/.test(s)) return 'Supercopa Argentina';
+  if (/recopa|campeones|champions/.test(s)) return 'Recopa de Campeones';
+  if (/liga profesional|primera|argentine|torneo/.test(s)) return `Torneo ${Number(fecha.slice(5, 7)) <= 6 ? 'Apertura' : 'Clausura'} ${fecha.slice(0, 4)}`;
+  return n;
+};
+const fa = datos.partidosFutbolargentino ?? [];
+const mismoDia = (a, b) => a.rival === b.rival && a.fecha.slice(0, 10) === b.fecha.slice(0, 10);
+let cambioTorneos = false;
+const u = datos.ultimo;
+if (u && /FULL_TIME|FINAL/.test(u.estado ?? '')) {
+  const x = fa.find((p) => mismoDia(p, u));
+  const confirmado = x && x.jugado && x.golesPropios === u.golesPropios && x.golesRival === u.golesRival;
+  const h = home.ultimo;
+  const distinto = !mismoDia(u, h) || h.golesPropios !== u.golesPropios || h.golesRival !== u.golesRival;
+  if (distinto && confirmado && u.fecha >= h.fecha) {
+    const previo = home.proximos.find((p) => mismoDia(p, u));
+    home.ultimo = {
+      rival: u.rival, golesPropios: u.golesPropios, golesRival: u.golesRival, fecha: u.fecha,
+      torneo: previo ? [previo.torneo, previo.instancia].filter(Boolean).join(' · ') : torneoNuestro(u.torneo, u.fecha),
+      condicion: u.condicion,
+      goles: u.goles?.length === u.golesPropios ? u.goles : [],
+    };
+    cambioTorneos = true;
+    anotar(`Último resultado: ${u.rival} ${u.golesPropios}-${u.golesRival} (ESPN + futbolargentino)`);
+  } else if (distinto) anotar(`Último resultado: ESPN dice ${u.rival} ${u.golesPropios}-${u.golesRival} pero no está confirmado por futbolargentino: no se toca`);
+}
+{
+  const antes = JSON.stringify(home.proximos);
+  let lista = home.proximos.filter((p) => p.fecha > ahora);
+  for (const p of datos.proximos ?? []) {
+    if (!fa.some((x) => x.rival === p.rival && x.fecha === p.fecha)) { anotar(`Próximo: ${p.rival} ${p.fecha.slice(0, 16)} solo en ESPN (o con otra hora): no se toca`); continue; }
+    const i = lista.findIndex((x) => mismoDia(x, p));
+    if (i >= 0) lista[i] = { ...lista[i], fecha: p.fecha };
+    else lista.push({ rival: p.rival, fecha: p.fecha, torneo: torneoNuestro(p.torneo, p.fecha), condicion: p.condicion, ...(p.estadio ? { estadio: p.estadio } : {}) });
+  }
+  lista = lista.sort((a, b) => a.fecha.localeCompare(b.fecha)).slice(0, 4);
+  if (JSON.stringify(lista) !== antes) {
+    home.proximos = lista;
+    cambioTorneos = true;
+    anotar(`Próximos: ${lista.map((p) => `${p.rival} ${p.fecha.slice(8, 10)}/${p.fecha.slice(5, 7)}`).join(', ') || 'ninguno confirmado'}`);
+  }
+}
+
+// ---------- 2. Notipinchas (hoy.linea) ----------
+const medio = (n) => (n.tipo === 'club' ? 'Club' : n.fuente.replace(/^Diario Hoy.*/i, 'Diario Hoy').replace(/^Diario El D[ií]a.*/i, 'El Día'));
+const viejaPorUrl = new Map((home.hoy.linea ?? []).map((n, i) => [n.url, { n, i }]));
+const notas = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3);
+const linea = [];
+const porMedio = {};
+for (const n of notas) {
+  const f = medio(n);
+  if ((porMedio[f] ?? 0) >= 3 || linea.length >= 14) continue;
+  porMedio[f] = (porMedio[f] ?? 0) + 1;
+  const vieja = viejaPorUrl.get(n.url);
+  linea.push({ hora: horaAR(n.fecha), texto: vieja?.n.texto ?? n.titulo, fuente: f, url: n.url, _nueva: !vieja, _vieja: vieja?.i, _nota: n });
+}
+anotar(`Notipinchas: ${linea.length} notas (${Object.entries(porMedio).map(([f, c]) => `${f} ${c}`).join(' · ')})`);
+
+// ---------- 3. Las Siete: candidatas, reglas y orden ----------
+const { edadDe, temaEn, diaAntes } = rotacion(hoyF, previos);
+const novedadUsada = (n) => previos.some((d) => (d.siete ?? []).some((x) => x.tema === n.tema && x.novedad === n.novedad));
+const otrosUsados = new Set(previos.flatMap((d) => (d.siete ?? []).filter((n) => OTRO_DEPORTE.test(es(n.titulo))).map((n) => slug(es(n.titulo)))));
+const vedados = [...new Set(previos.slice(0, DESCANSO_NOTICIA + 1).flatMap((d) => (d.siete ?? []).map((n) => n.tema)))]
+  .filter((t) => t && !temaEn(diaAntes(hoyF, 1), t) && [...Array(DESCANSO_NOTICIA - 1)].some((_, j) => temaEn(diaAntes(hoyF, j + 2), t)));
+
+// Filtra y ordena: cada candidata va al primer puesto libre >= su edad (baja un puesto por día);
+// lo que tiene "vence" puede ir arriba. Devuelve { siete, descartes }.
+const elegirSiete = (cands) => {
+  const descartes = [];
+  const fuera = (n, motivo) => descartes.push(`"${n.titulo}": ${motivo}`);
+  const vistos = new Set();
+  const validas = [];
+  let otros = 0;
+  for (const c of cands) {
+    if (!c?.titulo?.trim() || !c?.texto?.trim()) continue;
+    const n = { tema: slug(c.tema || c.titulo), titulo: c.titulo.trim(), texto: c.texto.trim() };
+    if (c.vence && !Number.isNaN(Date.parse(c.vence))) n.vence = c.vence;
+    if (c.novedad?.trim()) n.novedad = c.novedad.trim();
+    if (vistos.has(n.tema)) { fuera(n, 'tema repetido'); continue; }
+    if (n.novedad && novedadUsada(n)) delete n.novedad;
+    const edad = edadDe(n);
+    if (edad > MAX_DIAS_NOTICIA) { fuera(n, `lleva ${edad - 1} días (máx. ${MAX_DIAS_NOTICIA})`); continue; }
+    if (edad === 1 && !n.novedad && vedados.includes(n.tema)) { fuera(n, 'salió hace poco (descanso)'); continue; }
+    if (n.vence && Date.parse(n.vence) <= Date.parse(ahora)) { fuera(n, 'ya venció'); continue; }
+    if (CON_PLAZO.test(`${n.titulo} ${n.texto}`) && !n.vence) { fuera(n, 'habla de un plazo sin "vence"'); continue; }
+    if (OTRO_DEPORTE.test(n.titulo)) {
+      if (otros >= 1 || otrosUsados.has(slug(n.titulo))) { fuera(n, 'otro deporte o inferiores (máx. 1, una sola vez)'); continue; }
+    }
+    try { validarVerificacion({ actualizado: ahora, hoy: { siete: [n] } }, plantel); } catch (e) { fuera(n, `contradice data/plantel.json`); continue; }
+    if (OTRO_DEPORTE.test(n.titulo)) otros++;
+    vistos.add(n.tema);
+    validas.push({ n, edad });
+  }
+  const puestos = Array(7).fill(null);
+  for (const { n, edad } of validas) {
+    const desde = n.vence ? 0 : edad - 1;
+    const i = puestos.findIndex((x, k) => k >= desde && !x);
+    if (i >= 0) puestos[i] = n; else fuera(n, `día ${edad}: no hay lugar del puesto ${edad} para abajo`);
+  }
+  return { siete: puestos.filter(Boolean).length === 7 ? puestos : null, parcial: puestos.filter(Boolean), descartes };
+};
+
+// Respaldo sin IA: titulares atribuidos al medio (nunca sin decir de dónde salen).
+const candidatasSinIA = () => notas.filter((n) => !OTRO_DEPORTE.test(n.titulo)).map((n) => {
+  const limpio = n.tipo === 'club' ? (n.texto || n.resumen || '').split(/(?<=\.)\s/)[0] : '';
+  return { tema: slug(n.titulo.split(/\s+/).filter((w) => w.length > 3).slice(0, 4).join(' ')), titulo: recortar(n.titulo.replace(/[.:]$/, ''), 90), texto: limpio && limpio.length < 240 ? `${limpio} (${medio(n) === 'Club' ? 'el club' : medio(n)})` : `Lo cuenta ${medio(n) === 'Club' ? 'el club en su web' : medio(n)}.` };
+});
+
+// ---------- Foto de Hoy ----------
+const actual = home.hoy.foto?.id;
+let seguidos = 0;
+for (const d of previos) { if (d.foto?.id === actual) seguidos++; else break; }
+const limiteFoto = diaAntes(hoyF, FOTO_SIN_REPETIR_DIAS);
+const usadas = new Set(previos.filter((d) => d.fecha >= limiteFoto).map((d) => d.foto?.id).filter(Boolean));
+const espera = (banco.esperaDias ?? 7) * 864e5;
+const fotosPosibles = banco.imagenes.filter((img) => img.alt?.trim() && img.publicada && Date.now() - Date.parse(`${img.publicada}T00:00:00-03:00`) >= espera && img.id !== actual && !usadas.has(img.id));
+const cambiarFoto = actual && seguidos >= MAX_DIAS_FOTO;
+
+// ---------- IA ----------
+const ia = process.argv.includes('--sin-ia') ? null : proveedor();
+const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
+Reglas que no se negocian:
+- NUNCA inventes. Usá SOLO lo que dicen las notas que te paso (y los datos de partidos/plantel). Si algo no está, no lo pongas.
+- Textos propios: reescribí con tus palabras, nunca copies frases de las notas.
+- Si un dato está en duda o lo dice un solo medio, decilo así ("según El Día…").
+- Lo que tiene plazo (venta de entradas, ventana de socios, inscripción) lleva "vence" con fecha y hora ISO -03:00 en que deja de ser cierto. Una venta "hasta agotar" se da por agotada salvo que una nota diga que sigue.
+- No contradigas data/plantel.json (bajas): si alguien figura "afuera" no puede estar "en duda".
+- Otros deportes e inferiores (básquet, vóley, Reserva…): solo si no hay nada del fútbol profesional; el título empieza con el deporte ("Básquet: …").
+- Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
+- No publiques cuotas ni precios de socio.
+Respondé SOLO un objeto JSON válido.`;
+
+const contexto = (lim = { notas: 60, txt: 500 }) => ({
+  hoy: ahora,
+  partidos: { ultimo: home.ultimo, proximos: home.proximos },
+  plantel: (plantel.bajas ?? []).map(({ jugador, equipo, estado, motivo, detalle }) => ({ jugador, equipo, estado, motivo, detalle })),
+  siete_de_ayer: (home.hoy.siete ?? []).map((n) => ({ tema: n.tema, titulo: n.titulo, texto: n.texto, ...(n.vence ? { vence: n.vence } : {}), dias_seguidos_si_sigue: edadDe(n) })),
+  temas_que_no_pueden_volver_hoy: vedados,
+  notas: notas.slice(0, lim.notas).map((n, i) => ({ n: i + 1, fecha: horaAR(n.fecha), medio: medio(n), titulo: n.titulo, ...(n.tipo === 'club' ? { texto: (n.texto ?? n.resumen ?? '').slice(0, lim.txt) } : n.via ? {} : { resumen: (n.resumen ?? '').slice(0, 200) }), ...(n.confirman ? { confirman: n.confirman } : {}) })),
+  notipinchas_a_resumir: linea.map((n, i) => ({ i, medio: n.fuente, titulo: n._nota.titulo })),
+  ...(cambiarFoto || !actual ? { fotos_posibles: fotosPosibles.slice(0, 40).map((f) => ({ id: f.id, alt: f.alt, nota: f.nota })) } : {}),
+});
+const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
+{
+ "titular": "titular del día, corto (máx. 60 caracteres)",
+ "resumen": "2 frases con lo más importante del día",
+ "siete": [ 10 noticias candidatas, ordenadas de más a menos importante para el hincha: { "tema": "slug-estable", "titulo": "corto y concreto, se entiende solo", "texto": "1-2 frases con la info completa", "vence": "ISO opcional", "novedad": "opcional" } ],
+ "linea": [ una frase propia por cada ítem de notipinchas_a_resumir, en el mismo orden (misma cantidad) ],
+ "foto": "id de fotos_posibles que acompañe el tema del día (solo si viene fotos_posibles), o null"
+}
+Sobre "siete":
+- Si una noticia de siete_de_ayer sigue siendo la misma historia, usá EXACTAMENTE el mismo "tema" (aunque cambies el título). Si dias_seguidos_si_sigue es 8 o más, no la incluyas.
+- "novedad" solo si hoy hay un hecho NUEVO confirmado en las notas sobre un tema de ayer (una frase: "Correa recibió el alta"). Si no, no lo pongas.
+- No uses ningún tema de temas_que_no_pueden_volver_hoy.
+- Priorizá: entradas/socios en curso, fútbol profesional (lesiones, mercado, declaraciones, calendario), y recién al final otros deportes.
+- No repitas lo que ya muestra el sitio aparte: fecha/hora del próximo partido y el último resultado.
+- "tema": minúsculas, sin tildes, palabras unidas por guiones (ej. "correa-lesion").`;
+
+let salida;
+let modo = 'sin IA';
+if (ia) {
+  try {
+    let lim = { notas: 60, txt: 500 };
+    let usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
+    while (tokens(REGLAS + usuario) > ia.maxEntrada && lim.notas > 8) {
+      lim = { notas: Math.floor(lim.notas * 0.7), txt: Math.floor(lim.txt * 0.6) };
+      usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
+    }
+    salida = await pedirJSON(ia, REGLAS, usuario);
+    modo = `IA (${ia.nombre} · ${ia.modelo})`;
+  } catch (e) {
+    anotar(`⚠ IA (${ia.nombre}) falló: ${e.message}. Sigue sin IA.`);
+  }
+} else anotar('Sin IA configurada (GEMINI_API_KEY o GITHUB_TOKEN): modo respaldo.');
+
+// Siete: lo de la IA; si no alcanza, se completa con lo vigente de ayer y titulares atribuidos.
+const deAyer = (home.hoy.siete ?? []).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
+let eleccion = elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : deAyer)]);
+if (!eleccion.siete) {
+  const relleno = [...(salida ? deAyer : []), ...candidatasSinIA()];
+  eleccion = elegirSiete([...eleccion.parcial.map((n) => ({ ...n })), ...(salida?.siete ?? []), ...relleno]);
+  if (salida) anotar('⚠ La IA no dio 7 noticias válidas: se completó con lo de ayer y titulares de los medios.');
+}
+eleccion.descartes.slice(0, 15).forEach((d) => anotar(`  descartada ${d}`));
+if (!eleccion.siete) {
+  anotar(`✗ No se pudieron armar 7 noticias válidas (hay ${eleccion.parcial.length}). No se publica.`);
+  await resumenFinal();
+  process.exit(1);
+}
+const siete = eleccion.siete;
+
+// Titular, resumen, Notipinchas
+if (salida?.titular?.trim() && salida?.resumen?.trim()) {
+  home.hoy.titular = recortar(salida.titular.trim(), 80);
+  home.hoy.resumen = salida.resumen.trim();
+} else {
+  home.hoy.titular = recortar(siete[0].titulo, 80);
+  home.hoy.resumen = siete.slice(0, 2).map((n) => n.texto.replace(/\s*\([^)]*\)$/, '')).join(' ');
+}
+if (Array.isArray(salida?.linea) && salida.linea.length === linea.length)
+  linea.forEach((n, i) => { if (n._nueva && typeof salida.linea[i] === 'string' && salida.linea[i].trim()) n.texto = salida.linea[i].trim(); });
+home.hoy.siete = siete;
+home.hoy.linea = linea.map(({ hora, texto, fuente, url }) => ({ hora, texto, fuente, url }));
+
+// Foto
+if (cambiarFoto || !actual) {
+  const elegida = fotosPosibles.find((f) => f.id === salida?.foto)
+    ?? fotosPosibles.find((f) => f.categoria === 'estadio-uno') ?? fotosPosibles[0];
+  if (elegida) {
+    for (const img of banco.imagenes) {
+      if (img.id === actual) img.usos = (img.usos ?? []).filter((x) => x !== 'hoy');
+      if (img.id === elegida.id) img.usos = [...new Set([...(img.usos ?? []), 'hoy'])];
+    }
+    home.hoy.foto = { id: elegida.id, alt: elegida.alt };
+    anotar(`Foto de Hoy: ${elegida.id}`);
+  } else {
+    delete home.hoy.foto;
+    anotar('⚠ No hay foto disponible con alt en imagenes/indice.json (no usada en 14 días): hoy va sin foto. Cargá "alt" a más fotos del banco.');
+  }
+}
+home.actualizado = ahora;
+
+// ---------- 4. Traducciones ----------
+const PAUTAS = {
+  en: 'inglés británico de fútbol (matchday, fixture, home/away)',
+  pt: 'portugués de Brasil (rodada, mandante)',
+  zh: 'chino simplificado (zh-CN), registro de prensa deportiva; clubes y jugadores en letras latinas, salvo nombres ya establecidos',
+  hi: 'hindi (hi-IN) en devanagari, registro de prensa deportiva; términos de fútbol como se usan en India (फ़ाइनल, राउंड, अंक); clubes y jugadores en letras latinas',
+};
+const base = {
+  titular: home.hoy.titular, resumen: home.hoy.resumen, foto_alt: home.hoy.foto?.alt ?? '',
+  siete: siete.map((n) => ({ titulo: n.titulo, texto: n.texto })), linea: home.hoy.linea.map((n) => n.texto),
+};
+for (const l of IDIOMAS) {
+  const t = trads[l];
+  t.hoy ??= {};
+  let tr;
+  if (ia && salida) {
+    try {
+      tr = await pedirJSON(ia,
+        `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma; montos en pesos como ARS. Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`,
+        JSON.stringify(base), { temperatura: 0.2 });
+      const ok = tr && typeof tr.titular === 'string' && typeof tr.resumen === 'string' && tr.siete?.length === base.siete.length && tr.linea?.length === base.linea.length
+        && tr.siete.every((x) => x?.titulo && x?.texto) && tr.linea.every((x) => typeof x === 'string' && x.trim());
+      if (!ok) throw new Error('la traducción no respeta la estructura');
+    } catch (e) {
+      anotar(`⚠ Traducción ${l}: ${e.message}. Ese idioma muestra el español de hoy.`);
+      tr = undefined;
+    }
+  }
+  if (tr) {
+    t.hoy = { titular: tr.titular, resumen: tr.resumen, siete: tr.siete.map(({ titulo, texto }) => ({ titulo, texto })), linea: tr.linea.map((texto) => ({ texto })), ...(home.hoy.foto ? { foto: { alt: tr.foto_alt || home.hoy.foto.alt } } : {}) };
+  } else {
+    // Sin traducción: nunca dejar textos viejos en otro idioma (se combinan por posición). Lo que ya estaba
+    // traducido y sigue igual (Notipinchas de ayer) se conserva; el resto queda en español.
+    const vieja = t.hoy;
+    t.hoy = {
+      siete: [],
+      linea: linea.map((n) => (n._vieja != null && vieja.linea?.[n._vieja] ? vieja.linea[n._vieja] : {})),
+      ...(home.hoy.foto && home.hoy.foto.id === actual && vieja.foto ? { foto: vieja.foto } : {}),
+    };
+  }
+  if (cambioTorneos) {
+    // Los nombres de torneos no se traducen: se copian tal cual.
+    t.ultimo = { ...(t.ultimo ?? {}), torneo: home.ultimo.torneo };
+    t.proximos = home.proximos.map((p) => ({ torneo: p.torneo, ...(p.instancia ? { instancia: p.instancia } : {}) }));
+  }
+}
+
+// ---------- Guardar ----------
+anotar(`Modo: ${modo}`);
+anotar(`Titular: ${home.hoy.titular}`);
+siete.forEach((n, i) => anotar(`  ${i + 1}. ${n.titulo} [${n.tema}, día ${edadDe(n)}${n.vence ? `, vence ${n.vence.slice(0, 16)}` : ''}]`));
+if (!prueba) {
+  await guardar('data/home.json', home);
+  for (const l of IDIOMAS) await guardar(`data/i18n/home.${l}.json`, trads[l]);
+  await guardar('imagenes/indice.json', banco);
+  await writeFile(join(root, 'cobertura/mensaje.txt'), `Actualización ${ahora.slice(0, 10)} ${ahora.slice(11, 16)} (automática, ${modo}): ${home.hoy.titular}\n`);
+} else console.log('\n(--prueba: no se escribió nada)');
+await resumenFinal();
+
+async function resumenFinal() {
+  if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## Actualización automática\n\n${log.map((l) => `- ${l.trim()}`).join('\n')}\n`);
+}

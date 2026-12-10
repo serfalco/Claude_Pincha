@@ -79,7 +79,7 @@ export const validarHome = (data) => {
 //   noticias del fútbol profesional, y nunca la misma dos días (ni el día siguiente ni otro).
 // Edad de cada noticia de las Siete: días seguidos que lleva su tema (hoy = 1). Una "novedad" la reinicia.
 // La usan la validación (rotación) y la portada (etiquetas Nueva / Novedad / Sigue).
-const rotacion = (hoyF, previos) => {
+export const rotacion = (hoyF, previos) => {
   const diaAntes = (f, n) => new Date(Date.parse(`${f}T12:00:00Z`) - n * 864e5).toISOString().slice(0, 10);
   const porFecha = new Map(previos.map((d) => [d.fecha, d]));
   const temaEn = (f, tema) => (porFecha.get(f)?.siete ?? []).find((n) => n.tema === tema);
