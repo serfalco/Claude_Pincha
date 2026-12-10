@@ -142,20 +142,26 @@ const elegirSiete = (cands) => {
     if (edad === 1 && !n.novedad && vedados.includes(n.tema)) { fuera(n, 'salió hace poco (descanso)'); continue; }
     if (n.vence && Date.parse(n.vence) <= Date.parse(ahora)) { fuera(n, 'ya venció'); continue; }
     if (CON_PLAZO.test(`${n.titulo} ${n.texto}`) && !n.vence) { fuera(n, 'habla de un plazo sin "vence"'); continue; }
-    if (OTRO_DEPORTE.test(n.titulo)) {
+    if (OTRO_DEPORTE.test(`${n.titulo} ${n.texto}`)) {
+      const dep = `${n.titulo} ${n.texto}`.match(OTRO_DEPORTE)[0];
+      const nombreDep = /b[aá]squet|basket/i.test(dep) ? 'Básquet' : dep[0].toUpperCase() + dep.slice(1).toLowerCase();
+      if (!OTRO_DEPORTE.test(n.titulo.split(':')[0])) n.titulo = `${nombreDep}: ${n.titulo.replace(/^¡|!$/g, '')}`;
+      n._otro = true;
       if (otros >= 1 || otrosUsados.has(slug(n.titulo))) { fuera(n, 'otro deporte o inferiores (máx. 1, una sola vez)'); continue; }
     }
     try { validarVerificacion({ actualizado: ahora, hoy: { siete: [n] } }, plantel); } catch (e) { fuera(n, `contradice data/plantel.json`); continue; }
-    if (OTRO_DEPORTE.test(n.titulo)) otros++;
+    if (n._otro) otros++;
     vistos.add(n.tema);
     validas.push({ n, edad });
   }
   const puestos = Array(7).fill(null);
   for (const { n, edad } of validas) {
-    const desde = n.vence ? 0 : edad - 1;
+    // Otros deportes e inferiores: solo el último puesto (lo primero es el fútbol profesional).
+    const desde = n._otro ? 6 : n.vence ? 0 : edad - 1;
     const i = puestos.findIndex((x, k) => k >= desde && !x);
     if (i >= 0) puestos[i] = n; else fuera(n, `día ${edad}: no hay lugar del puesto ${edad} para abajo`);
   }
+  puestos.forEach((n) => n && delete n._otro);
   return { siete: puestos.filter(Boolean).length === 7 ? puestos : null, parcial: puestos.filter(Boolean), descartes };
 };
 
@@ -185,7 +191,8 @@ Reglas que no se negocian:
 - Si un dato está en duda o lo dice un solo medio, decilo así ("según El Día…").
 - Lo que tiene plazo (venta de entradas, ventana de socios, inscripción) lleva "vence" con fecha y hora ISO -03:00 en que deja de ser cierto. Una venta "hasta agotar" se da por agotada salvo que una nota diga que sigue.
 - No contradigas data/plantel.json (bajas): si alguien figura "afuera" no puede estar "en duda".
-- Otros deportes e inferiores (básquet, vóley, Reserva…): solo si no hay nada del fútbol profesional; el título empieza con el deporte ("Básquet: …").
+- Otros deportes e inferiores (básquet, vóley, Reserva…): como mucho UNA y al final, solo si no hay nada del fútbol profesional; el título empieza con el deporte ("Básquet: …"). Nunca de titular.
+- No agregues lugares, fechas, cifras ni nombres que no estén en las notas.
 - Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
 - No publiques cuotas ni precios de socio.
 Respondé SOLO un objeto JSON válido.`;
@@ -205,7 +212,7 @@ const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
  "titular": "titular del día, corto (máx. 60 caracteres)",
  "resumen": "2 frases con lo más importante del día",
  "siete": [ 10 noticias candidatas, ordenadas de más a menos importante para el hincha: { "tema": "slug-estable", "titulo": "corto y concreto, se entiende solo", "texto": "1-2 frases con la info completa", "vence": "ISO opcional", "novedad": "opcional" } ],
- "linea": [ una frase propia por cada ítem de notipinchas_a_resumir, en el mismo orden (misma cantidad) ],
+ "linea": [ { "i": número de notipinchas_a_resumir, "texto": una frase propia que resuma esa nota } … uno por cada ítem ],
  "foto": "id de fotos_posibles que acompañe el tema del día (solo si viene fotos_posibles), o null"
 }
 Sobre "siete":
@@ -254,15 +261,18 @@ if (!eleccion.siete) {
 const siete = eleccion.siete;
 
 // Titular, resumen, Notipinchas
-if (salida?.titular?.trim() && salida?.resumen?.trim()) {
+if (salida?.titular?.trim() && salida?.resumen?.trim() && !OTRO_DEPORTE.test(salida.titular)) {
   home.hoy.titular = recortar(salida.titular.trim(), 80);
   home.hoy.resumen = salida.resumen.trim();
 } else {
   home.hoy.titular = recortar(siete[0].titulo, 80);
   home.hoy.resumen = siete.slice(0, 2).map((n) => n.texto.replace(/\s*\([^)]*\)$/, '')).join(' ');
 }
-if (Array.isArray(salida?.linea) && salida.linea.length === linea.length)
-  linea.forEach((n, i) => { if (n._nueva && typeof salida.linea[i] === 'string' && salida.linea[i].trim()) n.texto = salida.linea[i].trim(); });
+if (Array.isArray(salida?.linea))
+  for (const x of salida.linea) {
+    const n = linea[x?.i];
+    if (n?._nueva && typeof x.texto === 'string' && x.texto.trim()) n.texto = x.texto.trim();
+  }
 home.hoy.siete = siete;
 home.hoy.linea = linea.map(({ hora, texto, fuente, url }) => ({ hora, texto, fuente, url }));
 
