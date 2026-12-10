@@ -103,7 +103,10 @@ if (u && /FULL_TIME|FINAL/.test(u.estado ?? '')) {
 // ---------- 2. Notipinchas (hoy.linea) ----------
 const medio = (n) => (n.tipo === 'club' ? 'Club' : n.fuente.replace(/^Diario Hoy.*/i, 'Diario Hoy').replace(/^Diario El D[ií]a.*/i, 'El Día'));
 const viejaPorUrl = new Map((home.hoy.linea ?? []).map((n, i) => [n.url, { n, i }]));
-const notas = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3);
+// Criterio del dueño (CRITERIO.md): solo fútbol de Estudiantes; nada de otros deportes ni institucional.
+const INSTITUCIONAL = /\bsocios?\b|\bcuotas?\b|\branking\b|ventanas?|\bentradas?\b|plateas?|\babonos?\b|asamblea|elecciones|\bbalance\b|comisi[oó]n directiva|estatuto|\bfilial(es)?\b|sumate/i;
+const fueraDeCriterio = (t) => OTRO_DEPORTE.test(t) || INSTITUCIONAL.test(t);
+const notas = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !n.socios && !fueraDeCriterio(n.titulo));
 const linea = [];
 const porMedio = {};
 for (const n of notas) {
@@ -136,6 +139,7 @@ const elegirSiete = (cands) => {
     if (c.vence && !Number.isNaN(Date.parse(c.vence))) n.vence = c.vence;
     if (c.novedad?.trim()) n.novedad = c.novedad.trim();
     if (vistos.has(n.tema)) { fuera(n, 'tema repetido'); continue; }
+    if (fueraDeCriterio(`${n.titulo} ${n.texto}`)) { fuera(n, 'fuera del criterio (otro deporte o institucional)'); continue; }
     if (n.novedad && novedadUsada(n)) delete n.novedad;
     const edad = edadDe(n);
     if (edad > MAX_DIAS_NOTICIA) { fuera(n, `lleva ${edad - 1} días (máx. ${MAX_DIAS_NOTICIA})`); continue; }
@@ -185,6 +189,7 @@ const cambiarFoto = actual && seguidos >= MAX_DIAS_FOTO;
 // ---------- IA ----------
 const opcionesIA = process.argv.includes('--sin-ia') ? [] : proveedores();
 let ia = null; // la opción que respondió
+const CRITERIO = (await existe('CRITERIO.md')) ? await readFile(join(root, 'CRITERIO.md'), 'utf8') : '';
 const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
 Reglas que no se negocian:
 - NUNCA inventes. Usá SOLO lo que dicen las notas que te paso (y los datos de partidos/plantel). Si algo no está, no lo pongas.
@@ -196,6 +201,8 @@ Reglas que no se negocian:
 - No agregues lugares, fechas, cifras ni nombres que no estén en las notas.
 - Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
 - No publiques cuotas ni precios de socio.
+Criterio del dueño del sitio (manda sobre todo lo anterior):
+${CRITERIO}
 Respondé SOLO un objeto JSON válido.`;
 
 const contexto = (lim = { notas: 60, txt: 500 }) => ({
@@ -220,7 +227,7 @@ Sobre "siete":
 - Si una noticia de siete_de_ayer sigue siendo la misma historia, usá EXACTAMENTE el mismo "tema" (aunque cambies el título). Si dias_seguidos_si_sigue es 8 o más, no la incluyas.
 - "novedad" solo si hoy hay un hecho NUEVO confirmado en las notas sobre un tema de ayer (una frase: "Correa recibió el alta"). Si no, no lo pongas.
 - No uses ningún tema de temas_que_no_pueden_volver_hoy.
-- Priorizá: entradas/socios en curso, fútbol profesional (lesiones, mercado, declaraciones, calendario), y recién al final otros deportes.
+- Solo fútbol profesional de Estudiantes (lesiones, mercado, declaraciones, calendario, rivales). Nada de otros deportes ni temas institucionales o de socios.
 - No repitas lo que ya muestra el sitio aparte: fecha/hora del próximo partido y el último resultado.
 - "tema": minúsculas, sin tildes, palabras unidas por guiones (ej. "correa-lesion").`;
 
