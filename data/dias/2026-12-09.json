@@ -156,6 +156,18 @@
   ],
   "linea": [
     {
+      "hora": "2026-12-09T20:34:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5",
+      "texto": {
+        "es": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
+        "en": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
+        "pt": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
+        "zh": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
+        "hi": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana"
+      }
+    },
+    {
       "hora": "2026-12-09T19:02:00-03:00",
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/un-gigante-europeo-tienen-tiago-palacios-el-radar-este-mercado-pases-n138754",
@@ -165,6 +177,18 @@
         "pt": "Tiago Palacios no radar de um clube grego.",
         "zh": "Tiago Palacios进入一家希腊俱乐部视线。",
         "hi": "Tiago Palacios एक ग्रीक क्लब की नज़र में।"
+      }
+    },
+    {
+      "hora": "2026-12-09T18:18:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlBlc3MtYkhrWnMyNU03Y0M2dmNIRktKbHMtWjNmaEpoQjlobFNDV3VESXNfelJfeGQzTktSUHpHWFMwV3hDZ2ZmQ2lBZzJRbXRWV21objNDem9RdDR2Z25WaTd6NHhzT2E5YTBoanZqZ3NKRzB6X3lMN19OdHg0X3lISDFyWXFjYmJXOHRJVVFOMjdfcG5HRnRsbWdneF9zd1VuTkhVV2pwWWRHSVRILVlqLWRBbng4?oc=5",
+      "texto": {
+        "es": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino",
+        "en": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino",
+        "pt": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino",
+        "zh": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino",
+        "hi": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino"
       }
     },
     {
@@ -189,6 +213,54 @@
         "pt": "A Liga Profesional decide na quinta se adia a Recopa de Campeones.",
         "zh": "职业联赛周四决定是否推迟Recopa de Campeones。",
         "hi": "Liga Profesional गुरुवार को तय करेगी कि Recopa de Campeones टले या नहीं।"
+      }
+    },
+    {
+      "hora": "2026-12-09T16:57:00-03:00",
+      "fuente": "Clarín",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOEI3dmJMZF9PV2xpTEZIVnR4NHFaZldiQ1QxVWlGaW8xOFBIZ0cxM1lEaWN0ZnFDZXVWLXBJSU9tQjFjeVEzQ2plUHN6T0QzS2VndUdkem9VdHowdWtUcHdVU2lyNjZyVzRkaGU4OFNXTFFmOG51YkJDelE5cWhNNEdUajVpdncxeVVNeE0xY0R0WFVldHZfSWV2X1pvV0laazJDRW0wR08xVHFzeGJ3MnJCc25DU2d5dFJWM1BjZ3lEQ2p3V21KckRTTFlzWTd1RDJpNkhWZkRmOEpEdmFOMFB4OWlxSE1TOVZDaFh3VjZ3VFdqM2k2T3JlNW5zQi1hYlVaWVliSHRmdFE?oc=5",
+      "texto": {
+        "es": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
+        "en": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
+        "pt": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
+        "zh": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
+        "hi": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental"
+      }
+    },
+    {
+      "hora": "2026-12-09T15:51:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-inesperado-pedido-que-boca-hizo-afa-y-podria-alterar-los-planes-estudiantes-n138739",
+      "texto": {
+        "es": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
+        "en": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
+        "pt": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
+        "zh": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
+        "hi": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones"
+      }
+    },
+    {
+      "hora": "2026-12-09T13:54:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaUdsV2RwN00zdnpwcWYyU1l0ZkM2YlhYUlN1MDViXzZOaWpPYlluMnB6MlNiM0ZnbUhid3hBdlI3YXYxbG5QQzZ0WVl5MFhVUlRacWxVQ0prQlV3ZExRQ1FWQzV0RENXajNXSUEyanRXWUtibEd4b09TTGlReTJjbmZXVFRjZi1UMktoT0FNYV9wS2lCS05DWnBMdmswTWZzN0xTaEdIQkJpT1hjNTJWRkVSUDBpYkM3cnFvNEZzWHdaR3V1eGUwQ25aSmlYcm9fc3UwcGRB?oc=5",
+      "texto": {
+        "es": "Matías Pellegrini, de la vuelta fallida por el \"no\" de Domínguez a volver a sonar para reforzar Estudiantes",
+        "en": "Matías Pellegrini, de la vuelta fallida por el \"no\" de Domínguez a volver a sonar para reforzar Estudiantes",
+        "pt": "Matías Pellegrini, de la vuelta fallida por el \"no\" de Domínguez a volver a sonar para reforzar Estudiantes",
+        "zh": "Matías Pellegrini, de la vuelta fallida por el \"no\" de Domínguez a volver a sonar para reforzar Estudiantes",
+        "hi": "Matías Pellegrini, de la vuelta fallida por el \"no\" de Domínguez a volver a sonar para reforzar Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-09T13:49:00-03:00",
+      "fuente": "Doble Amarilla",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzBrSHRvTENBMXBIWjlSUkR1YW12UFlZaFlJR09TV3gzcnJGLVVDOUczQk5rWVB1a3VYLWV6c2prcnAtRXhVemMzaE1vNVZ2OXd3R19NSWVuZGphU1NBTHRmSGlwTUplYzF3OGFyRHlxQ19iV3pRdmk2azZWeUhUc1ZqRHdmc3hUcWIzaE1zNHlVTHlqblE4RWp6NmtBbEJWUjdBLTJwNGR5TWJmMW91WDk1VjQtekhGbjJaeWVJTW14ek5ySFY2WjhGVTNoN0ly0gHfAUFVX3lxTFBYaEdJRzhYbl9yc1hWOGdPbzFMdmZNTmgyM3RTV3RidnhsSG9iSmRBSXdiOFEzU3FIX3g2SWFzeVpVRGYzZ1M5eDRQenhRbGhpYThxSGE3U0JlRmgzcWMwWGhHR2RhejN5ZWNYYnUwMVFWNnkwbF9ZVFRBdDNlam1FN0lpbEQwLXU3Tl9WOGNUcHZidERtZzAxbUtRY0dxRkI2QnY5aXNuSmNEMjFwNFJVZFNVUG0wTzVjN21GelhEYVA0REc0MENuMl9sX2dlTU5HRjEzdVVyQm1sdENwWVE?oc=5",
+      "texto": {
+        "es": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
+        "en": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
+        "pt": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
+        "zh": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
+        "hi": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027"
       }
     },
     {

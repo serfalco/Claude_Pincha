@@ -1,13 +1,13 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-10T07:07:00-03:00",
+  "actualizado": "2026-12-10T09:35:00-03:00",
   "hoy": {
-    "titular": "Recopa: hoy se define si se posterga",
+    "titular": "Pellegrini vuelve a sonar",
     "foto": {
       "id": "2026-11-13_supercampeones-2_1",
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina."
     },
-    "resumen": "El comité de la Liga Profesional trata hoy en Ezeiza el pedido de Boca y Rosario Central de postergar la Recopa de Campeones prevista para enero. En el mercado, Matías Pellegrini vuelve a sonar para el Pincha y el club se desliga de un regreso de Enzo Pérez.",
+    "resumen": "El extremo termina contrato con Vélez el 31 de diciembre y, según Infocielo y Diario Hoy, el Pincha ya sondeó su situación para el plantel de Medina. En 2024 su vuelta se cayó por decisión de Domínguez; Racing también lo sigue. El comité de la Liga Profesional trata este jueves en Ezeiza el pedido de Boca y Rosario Central de correr el triangular del 10, 13 y 16 de enero en el Estadio Único Diego Armando Maradona; según El Día, podría quedar archivado. La pretemporada del Pincha sigue fijada para el 28 de diciembre en City Bell.",
     "siete": [
       {
         "tema": "pellegrini-radar",
@@ -47,22 +47,46 @@
     ],
     "linea": [
       {
+        "hora": "2026-12-10T08:39:00-03:00",
+        "texto": "El tremendo elogio de Andújar a Estudiantes y su presidente: \"Todos quisieran tener un Verón en su club\"",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYXBrdnpxc1pwYjRBbjgxOU5aOGloX1RieW5YQUV6aURqTVkzcm5ST1hOdE9qQUI5SWZwRk1ZbjA0dmd3QUx5UDFiVHowOXpnMS1na1NLZkVWczc3WmxBaFJGVUdaZmNUTl93bkZQb25Ed0o3WW5QUnRzUzdwcWQ2NHpTQVZIdjVldUJOOVdiME56ajU3U3dGYXJ1bVBWYnhZUF9XVm1EdFpYOVJieVVmNGlPYkI5Y1VxMkhQX09lalllS2d5MGlYZ2hINU9KUF95Wnc?oc=5"
+      },
+      {
+        "hora": "2026-12-10T08:02:00-03:00",
+        "texto": "Estudiantes venció a Atenas y se consagró campeón del básquet platense",
+        "fuente": "Punto Capital",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDFNQUVIMGZzLVJVV0ZwQVdQMUNWMWxiSzZIaWl1N0lMcU1WYVBJTTFyRmZjTG1sbGt3d2xPa1NTM2RRbm9KMjJHTExDYUlPQWNTU0N5d19kVHpJUUhsaGFLOUZKSUIxbi16RFA5OEtYbUxva1pHRkhCeEEwejhwbXN3VE5MQ1RsOTc1UWp2Q1pHNDdCenRjQ1h3dUZKZEZhQkpYNHR2VFlfcVNJ?oc=5"
+      },
+      {
         "hora": "2026-12-10T04:07:00-03:00",
-        "texto": "Enzo Pérez queda libre, pero en el club dicen que no está en los planes.",
+        "texto": "Pérez queda libre pero no suena en el Pincha",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/perez-queda-libre-pero-no-suena-en-el-pincha-deportes_1796886438"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTF6TUJuaDZDbW0xX19tXzZmWkd2TndFeWJQcENXUW5ibVQ1S2lwaXJRcGpGdVRQa2VIMlI0THdUNjNQU2ZpWGVXUVRoSV9wdi1oOVJxTGlVNC1wbEdtbHBuMFI3VjZCRDVQWXdWN2dtUTJkUXg3eU9PSk43Tm1sUlFvZkhGd2I4M3hPcVp4aFB1SEZIS3RvSWRIMlBwTDlx?oc=5"
+      },
+      {
+        "hora": "2026-12-10T03:55:00-03:00",
+        "texto": "Estudiantes: gritó campeón del básquet platense",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGgxM2FRQWYyZDl6ajdLd01WOVE5Y3VSaGcwY2VycEZLVjAtR1paMDhtOTQ0MEpaWWRYWmphdmJpdExNX2duRzBDUGl0YXlGMjJJVkJGTlhJUThmNHYzTnYxZm0wSXJLSUk1Nm5ReXdYX0NnQTBEbWJoTmxqdE5fUDJCWkpYZnFOOVRVQXNJSzhEeS14VGVPNXNqbHhvUQ?oc=5"
       },
       {
         "hora": "2026-12-10T00:00:00-03:00",
-        "texto": "Básquet: el Pincha le ganó 71-67 a Atenas y es campeón de la APB.",
+        "texto": "Básquet: Estudiantes es el nuevo campeón de la APB",
         "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/basquet-estudiantes-es-el-nuevo-campeon-de-la-apb-291140"
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXpTekRGQW56WjFWcW1EODFNY1NmTVhKV0EteHZTQ0tIU1kzd2FsNDR6UFVieE5ESTJGMEY0X3d6aFFiejlKY09aZ2VvS2Y3S3hvTnhTby12RUNiYTFkN3pZNU1QVjNvN3hoUU9TRURjZEhJNGtoUTlpdERZWlFEa3RpMGhkY0V1emtrRjBYOEZtSFHSAZgBQVVfeXFMTTExLS1EVHRzSnhSZzItNEdXNmZPaTh1Wm5ZWmxhY3hKdXFzQ003ZEwyRkNPbFRPZHNJVm0teGQzdmpfdFRMR0lVeHZPZW91eTRSQ19qWUowMG1tVmYwVzlfUGFaenoyc2NZLS1abF9jS1dFd0dUTS00X3lZTFNqMTg1a2x6ZWo3bTZ2YXpjNXYtaXJMUUpkOW8?oc=5"
       },
       {
         "hora": "2026-12-10T00:00:00-03:00",
-        "texto": "Pellegrini, libre de Vélez en diciembre, vuelve al radar del Pincha.",
+        "texto": "Pellegrini vuelve al radar de Estudiantes tras el fallido regreso de 2024",
         "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/pellegrini-vuelve-al-radar-de-estudiantes-tras-el-fallido-regreso-de-2024-291127"
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0syNTRMX3R4V281TTJJSTYzckVISkpLWjVrVkxBSkxibk5feUQ0d2ptYkt6bjRicTNVSDVyQnplX2VWOWNrc2pVY1A1enFBd19HOGt4eWtwVjVENlFtV255bkh1N2NiQ3I1WkQ5VVVKQUVVWGNaNzB4YW1VMXdfRF9ySEFmR19MdVBKYi1MbEppX21tbkZQOEdxM2piMEp0OHFtdzE4ODJjQnBDTURHd0VFc9IBuAFBVV95cUxQblQ2cG9JWnlwcUZvTlJNbWt3bG9INjJfaUphNWJCUFh2NHRfYmJXaUk2bEhsbkRNbHdjQ1JGV05Dd2dyMU9GczdaS19KRmRwZUdLeVFRdWlMcllPZzY3SVRxWHpiSGhOQUpNcnAyS3VrU2FqOGhwQ1RZWUF1Wk5aZU5BV21PQ2R6dldHRURnNWhjaGpPQUxXSElWN0ZmUVVGMnNETi1PY3puYlh0ZGQ2UHhYUEdGTjVM?oc=5"
+      },
+      {
+        "hora": "2026-12-09T20:34:00-03:00",
+        "texto": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5"
       },
       {
         "hora": "2026-12-09T19:02:00-03:00",
@@ -71,52 +95,40 @@
         "url": "https://www.0221.com.ar/estudiantes/un-gigante-europeo-tienen-tiago-palacios-el-radar-este-mercado-pases-n138754"
       },
       {
-        "hora": "2026-12-09T17:34:00-03:00",
-        "texto": "El 17 de diciembre se sortean las fases previas de Libertadores y Sudamericana 2027.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/gimnasia-y-estudiantes-atentos-conmebol-confirmo-la-fecha-del-sorteo-de-la-sudamericana-deportes_1796859289"
-      },
-      {
-        "hora": "2026-12-09T17:31:00-03:00",
-        "texto": "La Liga Profesional define el jueves si posterga la Recopa de Campeones.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/incertidumbre-en-el-pincha-por-la-postergacion-de-la-recopa-de-campeones-en-la-plata-deportes_1796848277"
-      },
-      {
-        "hora": "2026-12-09T12:54:00-03:00",
-        "texto": "Resiembra en el UNO para llegar a punto al Apertura 2027.",
+        "hora": "2026-12-09T18:18:00-03:00",
+        "texto": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino",
         "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/uno-con-cambios-estudiantes-trabaja-en-el-cierre-del-ano-en-la-mejora-del-hirschi"
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlBlc3MtYkhrWnMyNU03Y0M2dmNIRktKbHMtWjNmaEpoQjlobFNDV3VESXNfelJfeGQzTktSUHpHWFMwV3hDZ2ZmQ2lBZzJRbXRWV21objNDem9RdDR2Z25WaTd6NHhzT2E5YTBoanZqZ3NKRzB6X3lMN19OdHg0X3lISDFyWXFjYmJXOHRJVVFOMjdfcG5HRnRsbWdneF9zd1VuTkhVV2pwWWRHSVRILVlqLWRBbng4?oc=5"
+      },
+      {
+        "hora": "2026-12-09T16:57:00-03:00",
+        "texto": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
+        "fuente": "Clarín",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOEI3dmJMZF9PV2xpTEZIVnR4NHFaZldiQ1QxVWlGaW8xOFBIZ0cxM1lEaWN0ZnFDZXVWLXBJSU9tQjFjeVEzQ2plUHN6T0QzS2VndUdkem9VdHowdWtUcHdVU2lyNjZyVzRkaGU4OFNXTFFmOG51YkJDelE5cWhNNEdUajVpdncxeVVNeE0xY0R0WFVldHZfSWV2X1pvV0laazJDRW0wR08xVHFzeGJ3MnJCc25DU2d5dFJWM1BjZ3lEQ2p3V21KckRTTFlzWTd1RDJpNkhWZkRmOEpEdmFOMFB4OWlxSE1TOVZDaFh3VjZ3VFdqM2k2T3JlNW5zQi1hYlVaWVliSHRmdFE?oc=5"
+      },
+      {
+        "hora": "2026-12-09T15:51:00-03:00",
+        "texto": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/el-inesperado-pedido-que-boca-hizo-afa-y-podria-alterar-los-planes-estudiantes-n138739"
+      },
+      {
+        "hora": "2026-12-09T13:54:00-03:00",
+        "texto": "Matías Pellegrini, de la vuelta fallida por el \"no\" de Domínguez a volver a sonar para reforzar Estudiantes",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaUdsV2RwN00zdnpwcWYyU1l0ZkM2YlhYUlN1MDViXzZOaWpPYlluMnB6MlNiM0ZnbUhid3hBdlI3YXYxbG5QQzZ0WVl5MFhVUlRacWxVQ0prQlV3ZExRQ1FWQzV0RENXajNXSUEyanRXWUtibEd4b09TTGlReTJjbmZXVFRjZi1UMktoT0FNYV9wS2lCS05DWnBMdmswTWZzN0xTaEdIQkJpT1hjNTJWRkVSUDBpYkM3cnFvNEZzWHdaR3V1eGUwQ25aSmlYcm9fc3UwcGRB?oc=5"
+      },
+      {
+        "hora": "2026-12-09T13:49:00-03:00",
+        "texto": "Juega en San Lorenzo y podría irse a Estudiantes o a Palmeiras en 2027",
+        "fuente": "Doble Amarilla",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzBrSHRvTENBMXBIWjlSUkR1YW12UFlZaFlJR09TV3gzcnJGLVVDOUczQk5rWVB1a3VYLWV6c2prcnAtRXhVemMzaE1vNVZ2OXd3R19NSWVuZGphU1NBTHRmSGlwTUplYzF3OGFyRHlxQ19iV3pRdmk2azZWeUhUc1ZqRHdmc3hUcWIzaE1zNHlVTHlqblE4RWp6NmtBbEJWUjdBLTJwNGR5TWJmMW91WDk1VjQtekhGbjJaeWVJTW14ek5ySFY2WjhGVTNoN0ly0gHfAUFVX3lxTFBYaEdJRzhYbl9yc1hWOGdPbzFMdmZNTmgyM3RTV3RidnhsSG9iSmRBSXdiOFEzU3FIX3g2SWFzeVpVRGYzZ1M5eDRQenhRbGhpYThxSGE3U0JlRmgzcWMwWGhHR2RhejN5ZWNYYnUwMVFWNnkwbF9ZVFRBdDNlam1FN0lpbEQwLXU3Tl9WOGNUcHZidERtZzAxbUtRY0dxRkI2QnY5aXNuSmNEMjFwNFJVZFNVUG0wTzVjN21GelhEYVA0REc0MENuMl9sX2dlTU5HRjEzdVVyQm1sdENwWVE?oc=5"
       },
       {
         "hora": "2026-12-09T11:59:00-03:00",
         "texto": "Palermo elogió a Carrillo: \"Es el mejor del fútbol argentino\".",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727"
-      },
-      {
-        "hora": "2026-12-09T11:10:00-03:00",
-        "texto": "Los extremos, uno de los puestos a depurar para 2027.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/las-alas-de-estudiantes-uno-de-los-puestos-a-depurar-para-el-arranque-del-2027"
-      },
-      {
-        "hora": "2026-12-09T10:45:00-03:00",
-        "texto": "Optimismo por la renovación de José Sosa: la firma, a fin de semana.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-jose-sosa-y-transita-optimismo-horas-clave-su-futuro-n138720"
-      },
-      {
-        "hora": "2026-12-09T00:00:00-03:00",
-        "texto": "Hasta 400 mil dólares para el Pincha por la venta de Obregón al Puebla.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/otro-buen-negocio-estudiantes-aguarda-un-inesperado-ingreso-en-dolares-291099"
-      },
-      {
-        "hora": "2026-12-08T10:37:00-03:00",
-        "texto": "Boca presiona para postergar la Recopa y el Pincha espera la decisión.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/boca-presiona-para-postergar-la-recopa-de-campeones-y-estudiantes-sigue-de-cerca-la-decision-de-la-afa"
       }
     ]
   },

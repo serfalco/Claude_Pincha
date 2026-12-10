@@ -1,78 +1,29 @@
 {
   "hoy": {
-    "titular": "Recopa: hoje se decide o adiamento",
-    "foto": {
-      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina."
-    },
-    "resumen": "O comitê da Liga Profesional analisa hoje em Ezeiza o pedido de Boca e Rosario Central para adiar a Recopa de Campeones prevista para janeiro. No mercado, Matías Pellegrini volta a ser ligado ao Pincha e o clube descarta a volta de Enzo Pérez.",
-    "siete": [
-      {
-        "titulo": "Pellegrini volta a ser cogitado",
-        "texto": "O ponta termina contrato com o Vélez em 31 de dezembro e, segundo Infocielo e Diario Hoy, o Pincha já sondou sua situação para o elenco de Medina. Em 2024 a volta caiu por decisão de Domínguez; o Racing também o acompanha."
-      },
-      {
-        "titulo": "Recopa: hoje se decide o adiamento",
-        "texto": "O comitê da Liga Profesional analisa nesta quinta em Ezeiza o pedido de Boca e Rosario Central para adiar o triangular de 10, 13 e 16 de janeiro no Estadio Único Diego Armando Maradona; segundo o El Día, pode ser arquivado. A pré-temporada do Pincha segue marcada para 28 de dezembro em City Bell."
-      },
-      {
-        "titulo": "Sosa fica mais um ano",
-        "texto": "O capitão acertou verbalmente a renovação até dezembro de 2027, com o aval de Medina. Falta a assinatura, que pode sair no fim desta semana."
-      },
-      {
-        "titulo": "Enzo Pérez livre, mas longe do Pincha",
-        "texto": "Aos 41 anos, deixa o Deportivo Maipú e quer jogar mais uma temporada. Diante dos rumores de uma quarta passagem, o clube disse ao El Día que ele não está entre as prioridades de Medina."
-      },
-      {
-        "titulo": "Pontas demais para 2027",
-        "texto": "Com Tiago Palacios e Tobio Burgos como titulares, Cetré e Fabricio Pérez podem ter mercado, segundo o Infocielo. Brian Aguirre voltaria ao Boca, dono do seu passe."
-      },
-      {
-        "titulo": "Palacios, Mancuso e Castro, as prioridades",
-        "texto": "São os únicos com contrato ou empréstimo terminando que têm sinal verde para continuar. A opção de compra de Tomás Palacios com a Inter gira em torno de 6 milhões; Mancuso depende do Fortaleza, que acaba de subir; e o clube quer renovar com Castro."
-      },
-      {
-        "titulo": "Núñez tem pretendentes no México",
-        "texto": "O zagueiro fez 35 jogos em 2026 e é avaliado em cerca de 5 milhões de dólares. Se sair, o clube terá de buscar outro zagueiro; o 0221 também o ligou ao Alavés, da Espanha."
-      }
-    ],
+    "siete": [],
     "linea": [
-      {
-        "texto": "Enzo Pérez fica livre, mas o clube diz que ele não está nos planos."
-      },
-      {
-        "texto": "Basquete: o Pincha venceu o Atenas por 71 a 67 e é campeão da APB."
-      },
-      {
-        "texto": "Pellegrini, livre do Vélez em dezembro, volta ao radar do Pincha."
-      },
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
       {
         "texto": "Tiago Palacios no radar de um clube grego."
       },
-      {
-        "texto": "Em 17 de dezembro, o sorteio das fases preliminares da Libertadores e da Sul-Americana 2027."
-      },
-      {
-        "texto": "A Liga Profesional decide na quinta se adia a Recopa de Campeones."
-      },
-      {
-        "texto": "Ressemeadura no UNO para chegar em ponto ao Apertura 2027."
-      },
+      {},
+      {},
+      {},
+      {},
+      {},
       {
         "texto": "Palermo elogiou Carrillo: \"É o melhor do futebol argentino\"."
-      },
-      {
-        "texto": "Os pontas, uma das posições a enxugar para 2027."
-      },
-      {
-        "texto": "Otimismo pela renovação de José Sosa: assinatura no fim de semana."
-      },
-      {
-        "texto": "Até 400 mil dólares para o Pincha pela venda de Obregón ao Puebla."
-      },
-      {
-        "texto": "O Boca pressiona para adiar a Recopa e o Pincha aguarda a decisão."
       }
-    ]
+    ],
+    "foto": {
+      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeão da Supercopa Argentina."
+    }
   },
   "proximos": [],
   "ultimo": {
