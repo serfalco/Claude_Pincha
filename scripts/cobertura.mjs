@@ -57,6 +57,9 @@ export const FUENTES = [
 const MEDIOS = { 'punto capital noticias': 'Punto Capital', 'la nacion': 'La Nación', 'clarin.com': 'Clarín', 'ole': 'Olé', 'diario el dia': 'El Día', 'diario el dia de la plata': 'El Día', 'eldia.com': 'El Día', 'tycsports.com': 'TyC Sports', 'perfil.com': 'Perfil' };
 const medio = (m) => MEDIOS[m.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()] ?? m;
 
+// Medios de reserva: se leen, pero solo se usan si no hay nada más (criterio del dueño, dic 2026).
+const RESERVA = /^diario hoy/i;
+
 const SI = /\b(estudiantes de la plata|estudiantes lp|el pincha|los pinchas|pincharratas?|edlp|el le[oó]n)\b/i;
 const ESTUDIANTES = /\bestudiantes\b/i;
 // Otros "Estudiantes" que no son el nuestro.
@@ -176,7 +179,10 @@ const main = async () => {
       const nota = { ...n, fecha: n.fecha.toISOString(), fuente: n.medio ?? f.nombre, via: n.medio ? f.nombre : undefined, tipo: f.tipo, socios: n.socios ?? SOCIOS.test(`${n.titulo} ${n.resumen}`) };
       const prev = vistos.get(k);
       // Si dos fuentes cuentan lo mismo, queda la oficial (o la primera) y se anota la confirmación.
-      if (prev) prev.confirman = [...new Set([...(prev.confirman ?? []), nota.fuente])];
+      // Un medio de reserva (Diario Hoy) nunca le gana a otro: si lo cuenta otro, queda el otro.
+      if (prev && RESERVA.test(prev.fuente) && !RESERVA.test(nota.fuente)) {
+        vistos.set(k, { ...nota, confirman: [...new Set([...(prev.confirman ?? []), prev.fuente])] });
+      } else if (prev) prev.confirman = [...new Set([...(prev.confirman ?? []), nota.fuente])];
       else vistos.set(k, nota);
     }
   }
