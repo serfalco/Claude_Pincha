@@ -34,7 +34,7 @@ let ultimaLlamada = 0;
 export const pedirConRespaldo = async (lista, armar, opciones) => {
   const errores = [];
   for (const p of lista) {
-    try { const [sis, usu] = armar(p); return { r: await pedirJSON(p, sis, usu, opciones), p }; }
+    try { const [sis, usu] = armar(p); const r = await pedirJSON(p, sis, usu, opciones); if (errores.length) console.log(`⚠ IA de respaldo: ${errores.join(' | ')}`); return { r, p, errores }; }
     catch (e) { errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
   }
   throw new Error(errores.join(' | ') || 'sin IA');
@@ -51,7 +51,7 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
         method: 'POST',
         headers: { 'content-type': 'application/json', authorization: `Bearer ${p.key}` },
         body: JSON.stringify({
-          model: p.modelo, temperature: temperatura, response_format: { type: 'json_object' },
+          model: p.modelo, temperature: temperatura, max_tokens: 8000, response_format: { type: 'json_object' },
           messages: [{ role: 'system', content: sistema }, { role: 'user', content: usuario }],
         }),
         signal: AbortSignal.timeout(180000),

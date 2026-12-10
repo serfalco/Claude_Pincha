@@ -243,8 +243,9 @@ if (opcionesIA.length) {
       }
       return [REGLAS, usuario];
     };
-    const { r, p } = await pedirConRespaldo(opcionesIA, armar);
+    const { r, p, errores } = await pedirConRespaldo(opcionesIA, armar);
     salida = r; ia = p;
+    if (errores.length) anotar(`⚠ Fallaron antes: ${errores.join(' | ')}`);
     modo = `IA (${ia.nombre} · ${ia.modelo})`;
   } catch (e) {
     anotar(`⚠ La IA no respondió (${e.message}). Sigue sin IA.`);
