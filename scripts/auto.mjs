@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 
 import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
-import { proveedor, pedirJSON, tokens } from './lib/ia.mjs';
+import { proveedores, pedirConRespaldo, tokens } from './lib/ia.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const existe = (p) => access(join(root, p)).then(() => true, () => false);
@@ -39,6 +39,7 @@ const recortar = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*
 // ---------- Datos ----------
 const IDIOMAS = site.idiomas.slice(1);
 const home = await leer('data/home.json');
+const homeAntes = structuredClone(home.hoy);
 const trads = Object.fromEntries(await Promise.all(IDIOMAS.map(async (l) => [l, await leer(`data/i18n/home.${l}.json`, {})])));
 const plantel = await leer('data/plantel.json', { bajas: [] });
 const cob = await leer('cobertura/ultimas.json', { notas: [] });
@@ -175,7 +176,8 @@ const fotosPosibles = banco.imagenes.filter((img) => img.alt?.trim() && img.publ
 const cambiarFoto = actual && seguidos >= MAX_DIAS_FOTO;
 
 // ---------- IA ----------
-const ia = process.argv.includes('--sin-ia') ? null : proveedor();
+const opcionesIA = process.argv.includes('--sin-ia') ? [] : proveedores();
+let ia = null; // la opción que respondió
 const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
 Reglas que no se negocian:
 - NUNCA inventes. Usá SOLO lo que dicen las notas que te paso (y los datos de partidos/plantel). Si algo no está, no lo pongas.
@@ -216,18 +218,22 @@ Sobre "siete":
 
 let salida;
 let modo = 'sin IA';
-if (ia) {
+if (opcionesIA.length) {
   try {
-    let lim = { notas: 60, txt: 500 };
-    let usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
-    while (tokens(REGLAS + usuario) > ia.maxEntrada && lim.notas > 8) {
-      lim = { notas: Math.floor(lim.notas * 0.7), txt: Math.floor(lim.txt * 0.6) };
-      usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
-    }
-    salida = await pedirJSON(ia, REGLAS, usuario);
+    const armar = (p) => {
+      let lim = { notas: 60, txt: 500 };
+      let usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
+      while (tokens(REGLAS + usuario) > p.maxEntrada && lim.notas > 8) {
+        lim = { notas: Math.floor(lim.notas * 0.7), txt: Math.floor(lim.txt * 0.6) };
+        usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
+      }
+      return [REGLAS, usuario];
+    };
+    const { r, p } = await pedirConRespaldo(opcionesIA, armar);
+    salida = r; ia = p;
     modo = `IA (${ia.nombre} · ${ia.modelo})`;
   } catch (e) {
-    anotar(`⚠ IA (${ia.nombre}) falló: ${e.message}. Sigue sin IA.`);
+    anotar(`⚠ La IA no respondió (${e.message}). Sigue sin IA.`);
   }
 } else anotar('Sin IA configurada (GEMINI_API_KEY o GITHUB_TOKEN): modo respaldo.');
 
@@ -295,9 +301,9 @@ for (const l of IDIOMAS) {
   let tr;
   if (ia && salida) {
     try {
-      tr = await pedirJSON(ia,
-        `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma; montos en pesos como ARS. Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`,
-        JSON.stringify(base), { temperatura: 0.2 });
+      const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma; montos en pesos como ARS. Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
+      // Primero la opción que ya respondió; si se satura, las demás.
+      ({ r: tr } = await pedirConRespaldo([ia, ...opcionesIA.filter((x) => x !== ia)], () => [sis, JSON.stringify(base)], { temperatura: 0.2 }));
       const ok = tr && typeof tr.titular === 'string' && typeof tr.resumen === 'string' && tr.siete?.length === base.siete.length && tr.linea?.length === base.linea.length
         && tr.siete.every((x) => x?.titulo && x?.texto) && tr.linea.every((x) => typeof x === 'string' && x.trim());
       if (!ok) throw new Error('la traducción no respeta la estructura');
@@ -312,8 +318,11 @@ for (const l of IDIOMAS) {
     // Sin traducción: nunca dejar textos viejos en otro idioma (se combinan por posición). Lo que ya estaba
     // traducido y sigue igual (Notipinchas de ayer) se conserva; el resto queda en español.
     const vieja = t.hoy;
+    const viejaSiete = new Map((homeAntes.siete ?? []).map((n, i) => [`${n.tema}|${n.titulo}|${n.texto}`, vieja.siete?.[i]]));
     t.hoy = {
-      siete: [],
+      ...(home.hoy.titular === homeAntes.titular && vieja.titular ? { titular: vieja.titular } : {}),
+      ...(home.hoy.resumen === homeAntes.resumen && vieja.resumen ? { resumen: vieja.resumen } : {}),
+      siete: siete.map((n) => viejaSiete.get(`${n.tema}|${n.titulo}|${n.texto}`) ?? {}),
       linea: linea.map((n) => (n._vieja != null && vieja.linea?.[n._vieja] ? vieja.linea[n._vieja] : {})),
       ...(home.hoy.foto && home.hoy.foto.id === actual && vieja.foto ? { foto: vieja.foto } : {}),
     };
