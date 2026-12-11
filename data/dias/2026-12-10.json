@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-11-13_supercampeones-2_1",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
+      "en": "Estudiantes players celebrate with the champions’ trophy of the Supercopa Argentina.",
+      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina.",
+      "zh": "Estudiantes的球员们举着Supercopa Argentina冠军奖杯庆祝。",
+      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina के चैंपियंस ट्रॉफी के साथ जश्न मनाते हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "sosa-renovacion",
@@ -146,17 +156,127 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-11-13_supercampeones-2_1",
-    "alt": {
-      "es": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
-      "en": "Estudiantes players celebrate with the champions’ trophy of the Supercopa Argentina.",
-      "pt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina.",
-      "zh": "Estudiantes的球员们举着Supercopa Argentina冠军奖杯庆祝。",
-      "hi": "Estudiantes के खिलाड़ी Supercopa Argentina के चैंपियंस ट्रॉफी के साथ जश्न मनाते हैं।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-10T21:52:00-03:00",
+      "fuente": "Planeta Boca Juniors",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHFHcFZoaHMyQnNya19fQV9sLXdLd2pMeENLRzJZQjhUQjZrMEJ2ZWRfVzBBU010OHI3OU9mOGl0OTdCMjF6blgxU2ZDVW1zaEM0c0xHX1hmRTFuOEpQZ19UaVc2aUYxdVc4NXpaUFlaSU9tM2lXSlNxNDdYMEpEV0tVUF9zSkUwS29sUGRIdU52SVc3RlVDdmRzX1Y2TlFqRXo0d3pSdU5mNW04?oc=5",
+      "texto": {
+        "es": "Boca está interesado en fichar al delantero número 10 de Estudiantes.",
+        "en": "Boca are interested in signing Estudiantes' No 10 striker.",
+        "pt": "Boca está interessado em contratar o atacante número 10 do Estudiantes.",
+        "zh": "Boca对签下Estudiantes的10号前锋感兴趣。",
+        "hi": "Boca Estudiantes के फ़ॉरवर्ड नंबर १० को साइन करने में रुचि रखता है।"
+      }
+    },
+    {
+      "hora": "2026-12-10T21:21:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/me-gustaria-que-el-club-pueda-crecer-en-infraestructura/",
+      "texto": {
+        "es": "Verón declaró que el club necesita crecer en infraestructura.",
+        "en": "Verón stated that the club needs to grow its infrastructure.",
+        "pt": "Verón declarou que o clube precisa crescer em infraestrutura.",
+        "zh": "Verón表示俱乐部需要在基础设施方面发展。",
+        "hi": "Verón ने कहा कि क्लब को बुनियादी ढाँचे में विकास की जरूरत है।"
+      }
+    },
+    {
+      "hora": "2026-12-10T20:49:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-apunto-contra-la-afa-la-suspension-la-recopa-campeones-n138819",
+      "texto": {
+        "es": "Verón criticó a la AFA por la suspensión de la Recopa de Campeones.",
+        "en": "Verón criticised the AFA for the suspension of the Recopa de Campeones.",
+        "pt": "Verón criticou a AFA pela suspensão da Recopa de Campeones.",
+        "zh": "Verón批评AFA暂停Recopa de Campeones。",
+        "hi": "Verón ने Recopa de Campeones के स्थगन के लिए AFA की आलोचना की।"
+      }
+    },
+    {
+      "hora": "2026-12-10T18:41:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVVKR1AwZEdnektEb2NtUE9Ra19MRVpmU3JSd05IZjBrLUdEc0xSdDlRN0h1dlJ3VDVCZjREalVJaVRISE9MUXoyYldmSnhETGFibmoxdVdnRURqd01abzlsLTVSeG5XZkpCaEtZcERXVEhWakgxWEE5OF80bThRR3dfSjFaYThKdEtUSmhXMjY5THZQblFqakt6Zks3WDIxNWp4dnJoUlQtTy1JWFFKOVgzaFBzLVRXT3pLdzkwUUE?oc=5",
+      "texto": {
+        "es": "Se analiza la situación del arquero Marchesín, libre de Boca y con rumores de llegada a Estudiantes.",
+        "en": "Marchesín's situation is being examined, free from Boca and with rumours of a move to Estudiantes.",
+        "pt": "Analisa-se a situação do goleiro Marchesín, livre do Boca e com rumores de chegada ao Estudiantes.",
+        "zh": "正在分析门将Marchesín的情况，他已脱离Boca，并有传闻将加盟Estudiantes。",
+        "hi": "Marchesín, जो Boca से मुक्त है, की स्थिति का विश्लेषण किया जा रहा है और Estudiantes में आने की अफवाहें हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-10T17:44:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-posible-reemplazante-jonathan-schunke-su-salida-estudiantes-n138799",
+      "texto": {
+        "es": "El club busca un reemplazo para Jonathan Schunke en el cuerpo técnico.",
+        "en": "The club is seeking a replacement for Jonathan Schunke on the coaching staff.",
+        "pt": "O clube busca um substituto para Jonathan Schunke no corpo técnico.",
+        "zh": "俱乐部在教练组中寻找Jonathan Schunke的替代人选。",
+        "hi": "क्लब तकनीकी स्टाफ में Jonathan Schunke के लिए प्रतिस्थापन खोज रहा है।"
+      }
+    },
+    {
+      "hora": "2026-12-10T17:12:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVkRCVWxyWE5nRnNXbFh4UHdHZTZ1UEZfTG05MFB6dllRcDdlYzZoQml6OEQtR0lRVnl3THlmMjdxaFdNMDg2cHo0eGhnN0dhaW9aZHE2OEhUUkc3WFU4aGNXQmZKdWRwU2tNcU1sT1hoaEltVTBYSjBVYWZxMXVPaFQyUlNKMHhBbThBUjc3MVJjOHhTcC1uMTYtNS10THVRajJudlVaemV6cWxad0RMQTI0ZXgwQVA2WlRpNnFXS2kwaVhPMTI2aHFSNTNkSm1zNlRlSi1qcTg?oc=5",
+      "texto": {
+        "es": "La AFA habría propuesto una fecha tentativa para la Recopa de Campeones.",
+        "en": "The AFA has reportedly proposed a tentative date for the Recopa de Campeones.",
+        "pt": "A AFA teria proposto uma data tentativa para a Recopa de Campeones.",
+        "zh": "AFA可能已提出Recopa de Campeones的暂定日期。",
+        "hi": "AFA ने Recopa de Campeones के लिए एक संभावित तिथि प्रस्तावित की है।"
+      }
+    },
+    {
+      "hora": "2026-12-10T16:21:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/bicampeones/",
+      "texto": {
+        "es": "Estudiantes se consagró bicampeón del básquet local.",
+        "en": "Estudiantes were crowned back‑to‑back local basketball champions.",
+        "pt": "Estudiantes se consagrou bicampeão do basquete local.",
+        "zh": "Estudiantes成为本地篮球双冠王。",
+        "hi": "Estudiantes स्थानीय बास्केटबॉल में द्विचैंपियन बन गया।"
+      }
+    },
+    {
+      "hora": "2026-12-10T16:21:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/las-decisiones-mercado-que-tomo-estudiantes-armar-su-ataque-2027-n138792",
+      "texto": {
+        "es": "Estudiantes planifica refuerzos ofensivos para la temporada 2027.",
+        "en": "Estudiantes are planning offensive reinforcements for the 2027 season.",
+        "pt": "Estudiantes planeja reforços ofensivos para a temporada 2027.",
+        "zh": "Estudiantes计划在2027赛季进行进攻性增援。",
+        "hi": "Estudiantes २०२७ सीज़न के लिए आक्रमणात्मक रिफ़ॉर्म्स की योजना बना रहा है।"
+      }
+    },
+    {
+      "hora": "2026-12-10T14:52:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWNUY2RHU2U5TktCU0VxckVfWWIxR0wwd3JzSXdmQXRPVEZGUUVlSWYzMGswY3VGalVFeTRqY18tUkNQYzZaS3hwX0dmWXNoeDh5RkN4N1lockhsYm9hdldKSXQ5S25OLWFDbmJPOTdvajlNOGhZaFBSYlp1NGo5eXhWWXJSOHZsWEhfbnItcV9Td0VvMm91c09oQVI5aGsyOENnRjNmR1pzT1czTEdHbmJnVFF0MnhqTlktZkZiUDFSVUgt?oc=5",
+      "texto": {
+        "es": "La posible llegada de Nelson Vivas a Tigre podría afectar la estructura del fútbol del Pincha.",
+        "en": "The possible arrival of Nelson Vivas at Tigre could affect the Pincha's football structure.",
+        "pt": "A possível chegada de Nelson Vivas ao Tigre poderia afetar a estrutura do futebol do Pincha.",
+        "zh": "Nelson Vivas可能加盟Tigre，这可能影响Pincha足球结构。",
+        "hi": "Nelson Vivas की Tigre में संभावित आगमन Pincha के फुटबॉल संरचना को प्रभावित कर सकता है।"
+      }
+    },
+    {
+      "hora": "2026-12-10T13:18:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaENwc1ltVlVkU1V3WWdrdEhqTnVvVFB6cEc3U1BBanVKaHVwS0hLN0FzRHFwMnFBUHZnbTAwTFdjRUV5anhVUGhpN04yOUZBLW55Rkw4QnZBVEtDQmhfNlhETlJzTmNVaHdrZnltUnhXb3IwRVpibXcwQWxqbTZPNEVJcHhYUUdaUHZtSHRhNF9KSkJ1eEc3T0Z2U25vRGN5OThQMHNfekVrMzQyYWtpcEg1OXhZU1E?oc=5",
+      "texto": {
+        "es": "La Recopa quedó pospuesta y no se jugará en enero como se esperaba.",
+        "en": "The Recopa was postponed and will not be played in January as expected.",
+        "pt": "A Recopa ficou adiada e não será jogada em janeiro como se esperava.",
+        "zh": "Recopa已延期，未能如预期在1月进行。",
+        "hi": "Recopa स्थगित हो गई और जनवरी में नहीं खेलेगी जैसा कि उम्मीद थी।"
+      }
+    },
     {
       "hora": "2026-12-10T08:39:00-03:00",
       "fuente": "Infocielo",
@@ -203,6 +323,18 @@
         "pt": "Pérez fica livre mas não aparece no Pincha",
         "zh": "Pérez 成为自由球员，但在 Pincha 并未出现。",
         "hi": "पेरेज़ फ्री हो जाते हैं लेकिन Pincha में नहीं सुनाई देते"
+      }
+    },
+    {
+      "hora": "2026-12-10T04:07:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQmE3WkJNbk1GYmpLS1pMaWJNSkZ6aE1ybmkyNjlFQ1BoeDQtbnktRjktUmNfQktWQ3B2TTZYZ0lPWlBYY0ZqdzdBTzVlMUVzMHhObjhETUozaUlFbFo0MXVNMWcwbFJCVEF0MEFfVFV6MUxublFrcEZnNUloVWVIQXU1MmV1ZDlNTGNUYVI5UHZJZFFkUUl6LXJZTQ?oc=5",
+      "texto": {
+        "es": "Enzo Pérez está sin club y Estudiantes no lo considera.",
+        "en": "Enzo Pérez is without a club and Estudiantes are not considering him.",
+        "pt": "Enzo Pérez está sem clube e Estudiantes não o considera.",
+        "zh": "Enzo Pérez暂无俱乐部，Estudiantes不考虑他。",
+        "hi": "Enzo Pérez बिना क्लब के है और Estudiantes उसे नहीं ले रहा है।"
       }
     },
     {

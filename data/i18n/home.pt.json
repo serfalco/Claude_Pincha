@@ -1,83 +1,83 @@
 {
   "hoy": {
-    "titular": "Pellegrini e Sosa na agenda, Recopa no ar",
-    "resumen": "O clube continua trabalhando na renovação de José Sosa e em reter peças‑chave como Pellegrini e Núñez, enquanto a Recopa de Campeões está em dúvida por causa da solicitação do Boca. Além disso, Andújar elogiou o Pincha e seu presidente, e Tiago Palacios volta ao radar de um gigante europeu.",
+    "titular": "Recopa adiada, Sosa renovado e Verón exige da AFA",
+    "resumen": "A AFA adiou a Recopa de Campeones e Estudiantes não a jogará em janeiro. Enquanto isso, José Sosa assinou até 2027 e Verón pressionou o organismo pela reprogramação.",
     "siete": [
       {
-        "titulo": "José Sosa assinará até dezembro de 2027",
-        "texto": "O clube avança na renovação do capitão, com horas chave e otimismo para fechar o acordo esta semana."
+        "titulo": "Boca aponta ao 10 do Pincha",
+        "texto": "O gigante argentino mostrou interesse em contratar o atacante número 10 do Estudiantes."
       },
       {
-        "titulo": "Pellegrini volta ao radar albirrojo",
-        "texto": "O extremo volta a ser considerado como possível reforço para o próximo ano após a tentativa fracassada de 2024."
+        "titulo": "José Sosa renovou até 2027",
+        "texto": "O capitão assinou uma extensão que o manterá no clube pelo menos até dezembro de 2027."
       },
       {
-        "titulo": "Recopa em dúvida por pedido do Boca",
-        "texto": "A AFA avaliará a solicitação do Boca de adiar o certame, o que pode obrigar o Pincha a ajustar seu calendário."
+        "titulo": "Recopa de Campeones adiada",
+        "texto": "A AFA decidiu adiar a final e ainda não define uma nova data, o que complica a agenda do Pincha."
       },
       {
-        "titulo": "Enzo Pérez fica livre, sem interesse do Pincha",
-        "texto": "O volante terminou seu vínculo e, embora procure clube, o Estudiantes não o tem em sua lista de objetivos."
+        "titulo": "Clube trabalha nas retenções 2027",
+        "texto": "A diretoria busca garantir a continuidade de peças‑chave para a próxima temporada."
       },
       {
-        "titulo": "Tiago Palacios chama a atenção de um gigante europeu",
-        "texto": "O atacante aparece como alvo de um clube europeu para o próximo mercado de transferências."
+        "titulo": "Pellegrini volta ao radar",
+        "texto": "O extremo está novamente na lista de possíveis reforços para o próximo ano."
       },
       {
-        "titulo": "Núñez atrai clubes mexicanos",
-        "texto": "O defensor está na mira de equipes do México, o que obriga o clube a buscar um substituto."
+        "titulo": "Tiago Palacios na mira europeia",
+        "texto": "Um clube europeu o tem como alvo para o mercado de transferências."
       },
       {
-        "titulo": "Clube trabalha para reter peças‑chave 2027",
-        "texto": "A diretoria movimenta fichas para garantir a continuidade dos jogadores mais importantes para o próximo ano."
+        "titulo": "Núñez atrai clubes do México",
+        "texto": "O defensor está sendo observado por vários clubes mexicanos."
       }
     ],
     "linea": [
       {
-        "texto": "O tremendo elogio de Andújar ao Estudiantes e seu presidente: \"Todos gostariam de ter um Verón em seu clube\""
+        "texto": "Boca está interessado em contratar o atacante número 10 do Estudiantes."
       },
       {
-        "texto": "Pérez fica livre mas não aparece no Pincha"
+        "texto": "Verón declarou que o clube precisa crescer em infraestrutura."
       },
       {
-        "texto": "Pellegrini volta ao radar do Estudiantes após o retorno fracassado de 2024"
+        "texto": "Verón criticou a AFA pela suspensão da Recopa de Campeones."
       },
       {
-        "texto": "Gimnasia e Estudiantes atentos: a Conmebol confirmou a data do sorteio da Sudamericana"
+        "texto": "Analisa-se a situação do goleiro Marchesín, livre do Boca e com rumores de chegada ao Estudiantes."
       },
       {
-        "texto": "Tiago Palacios, no radar de um clube grego."
+        "texto": "O clube busca um substituto para Jonathan Schunke no corpo técnico."
       },
       {
-        "texto": "Ele arrasou no Estudiantes, ficou livre no Brasil e pode voltar ao futebol argentino"
+        "texto": "A AFA teria proposto uma data tentativa para a Recopa de Campeones."
       },
       {
-        "texto": "Incerteza no Pincha pela postergação da Recopa de Campeões em La Plata"
+        "texto": "Estudiantes se consagrou bicampeão do basquete local."
       },
       {
-        "texto": "O verdugo albirrojo na copa segue seu caminho"
+        "texto": "Estudiantes planeja reforços ofensivos para a temporada 2027."
       },
       {
-        "texto": "O pedido do Boca que pode mudar os planos do Estudiantes para a Recopa de Campeões"
+        "texto": "A possível chegada de Nelson Vivas ao Tigre poderia afetar a estrutura do futebol do Pincha."
       },
       {
-        "texto": "Matías Pellegrini, da volta fracassada pelo \"não\" de Domínguez, volta a ser cogitado para reforçar o Estudiantes"
+        "texto": "A Recopa ficou adiada e não será jogada em janeiro como se esperava."
       },
       {
-        "texto": "Joga no San Lorenzo e pode ir para o Estudiantes ou para o Palmeiras em 2027"
+        "texto": "Enzo Pérez está sem clube e Estudiantes não o considera."
       },
       {
-        "texto": "Martín Palermo encheu de elogios a Guido Carrillo em entrevista recente."
+        "texto": "Gimnasia y Estudiantes atentos: Conmebol confirmou a data do sorteio da Sudamericana."
+      },
+      {
+        "texto": "O verdugo albirrojo na copa segue seu caminho no plano internacional."
       },
       {
         "texto": "Estudiantes e Atenas definiram o título da APB no estádio UNO."
-      },
-      {
-        "texto": "Estudiantes espera uma entrada inesperada em dólares por um jogador que saiu há três anos."
       }
     ],
     "foto": {
-      "alt": "Os jogadores do Estudiantes comemoram com o troféu de campeões da Supercopa Argentina."
+      "alt": "Os titulares de Estudiantes posam no Maracaná antes da semifinal com Flamengo."
     }
   },
   "proximos": [],

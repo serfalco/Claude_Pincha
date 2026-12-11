@@ -2225,7 +2225,9 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/IMG_8915.JPG-1024x768.jpeg",
       "alt": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo.",
-      "usos": []
+      "usos": [
+        "hoy"
+      ]
     },
     {
       "id": "2026-10-26_a-levantarse-quedan-cosas-importantes_1",
@@ -2589,9 +2591,7 @@
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/11/IMG_2193.JPG-1024x768.jpeg",
       "mediaId": 166201,
       "alt": "Los jugadores de Estudiantes festejan con el trofeo de campeones de la Supercopa Argentina.",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.5,
         0.5
