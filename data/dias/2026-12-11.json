@@ -1,18 +1,18 @@
 {
   "fecha": "2026-12-11",
   "titular": {
-    "es": "Recopa pospuesta, Sosa renovado y Verón exige a la AFA",
-    "en": "Recopa postponed, Sosa renewed and Verón presses the AFA",
-    "pt": "Recopa adiada, Sosa renovado e Verón exige da AFA",
-    "zh": "Recopa延期，Sosa续约，Verón要求AFA",
-    "hi": "Recopa स्थगित, Sosa नवीनीकृत और Verón AFA से मांग करता है"
+    "es": "Marchesín suena para el arco y Verón apunta contra la AFA",
+    "en": "Marchesín linked with the goal and Verón takes aim at the AFA",
+    "pt": "Marchesín é cogitado para o gol e Verón critica a AFA",
+    "zh": "Marchesín有望加盟补强门将位置，Verón炮轰AFA",
+    "hi": "गोलकीपर के लिए Marchesín का नाम, Verón ने AFA पर निशाना साधा"
   },
   "resumen": {
-    "es": "La AFA pospuso la Recopa de Campeones y Estudiantes no la jugará en enero. Mientras tanto, José Sosa firmó hasta 2027 y Verón presionó al organismo por la reprogramación.",
-    "en": "The AFA postponed the Recopa de Campeones and Estudiantes will not contest it in January. Meanwhile, José Sosa signed until 2027 and Verón urged the body to re‑schedule it.",
-    "pt": "A AFA adiou a Recopa de Campeones e Estudiantes não a jogará em janeiro. Enquanto isso, José Sosa assinou até 2027 e Verón pressionou o organismo pela reprogramação.",
-    "zh": "AFA将Recopa de Campeones延期，Estudiantes将不会在1月进行比赛。与此同时，José Sosa签约至2027年，Verón向组织施压要求重新安排。",
-    "hi": "AFA ने Recopa de Campeones को स्थगित कर दिया और Estudiantes जनवरी में इसे नहीं खेलेगा। इसी बीच, José Sosa ने २०२७ तक का अनुबंध पर हस्ताक्षर किए और Verón ने पुनःनिर्धारण के लिए संस्था पर दबाव डाला।"
+    "es": "Estudiantes busca un arquero de experiencia y Agustín Marchesín, que se va de Boca, es una de las opciones. Verón criticó a la AFA por la postergación de la Recopa y habló de terminar el UNO.",
+    "en": "Estudiantes are after an experienced goalkeeper and Agustín Marchesín, leaving Boca, is one of the options. Verón criticised the AFA over the Recopa postponement and spoke about finishing the UNO.",
+    "pt": "O Estudiantes busca um goleiro experiente e Agustín Marchesín, que deixa o Boca, é uma das opções. Verón criticou a AFA pelo adiamento da Recopa e falou em terminar o UNO.",
+    "zh": "Estudiantes正在寻找一名经验丰富的门将，即将离开Boca的Agustín Marchesín是人选之一。Verón批评AFA推迟Recopa，并谈到要完成UNO球场的建设。",
+    "hi": "Estudiantes एक अनुभवी गोलकीपर की तलाश में है और Boca छोड़ रहे Agustín Marchesín विकल्पों में से एक हैं। Verón ने Recopa टलने पर AFA की आलोचना की और UNO को पूरा करने की बात कही।"
   },
   "ultimo": {
     "rival": "Palmeiras",
@@ -25,122 +25,123 @@
   },
   "siete": [
     {
-      "tema": "boca-busca-10",
+      "tema": "recopa-postergacion",
+      "novedad": "Verón apuntó contra la AFA por la postergación",
       "titulo": {
-        "es": "Boca apunta al 10 del Pincha",
-        "en": "Boca targets the Pincha's No 10",
-        "pt": "Boca aponta ao 10 do Pincha",
-        "zh": "Boca瞄准Pincha的10号",
-        "hi": "Boca Pincha के १० पर निशाना साध रहा है"
+        "es": "Recopa: Verón apuntó contra la AFA",
+        "en": "Recopa: Verón takes aim at the AFA",
+        "pt": "Recopa: Verón critica a AFA",
+        "zh": "Recopa：Verón炮轰AFA",
+        "hi": "Recopa: Verón ने AFA पर निशाना साधा"
       },
       "texto": {
-        "es": "El gigante argentino mostró interés en fichar al delantero número 10 de Estudiantes.",
-        "en": "The Argentine giant showed interest in signing Estudiantes' No 10 striker.",
-        "pt": "O gigante argentino mostrou interesse em contratar o atacante número 10 do Estudiantes.",
-        "zh": "这家阿根廷巨头对签下Estudiantes的10号前锋表现出兴趣。",
-        "hi": "अर्जेंटीना का दिग्गज Estudiantes के फ़ॉरवर्ड नंबर १० में रुचि दिखा रहा है।"
+        "es": "La AFA postergó la Recopa de Campeones con Boca y Central: no se juega en enero y todavía no tiene fecha confirmada. Verón criticó a la AFA por la suspensión.",
+        "en": "The AFA postponed the Recopa de Campeones with Boca and Central: it will not be played in January and still has no confirmed date. Verón criticised the AFA over the suspension.",
+        "pt": "A AFA adiou a Recopa de Campeones com Boca e Central: não será disputada em janeiro e ainda não tem data confirmada. Verón criticou a AFA pela suspensão.",
+        "zh": "AFA推迟了与Boca和Central争夺的Recopa de Campeones：比赛不会在1月进行，新日期仍未确定。Verón批评AFA暂停该赛事。",
+        "hi": "AFA ने Boca और Central के साथ होने वाले Recopa de Campeones को टाल दिया: यह जनवरी में नहीं खेला जाएगा और अभी तक नई तारीख तय नहीं है। Verón ने इस स्थगन पर AFA की आलोचना की।"
       }
     },
     {
       "tema": "sosa-renovacion",
       "titulo": {
-        "es": "José Sosa renovó hasta 2027",
-        "en": "José Sosa renewed until 2027",
-        "pt": "José Sosa renovou até 2027",
-        "zh": "José Sosa续约至2027年",
-        "hi": "José Sosa ने २०२७ तक नवीनीकरण किया"
+        "es": "El Principito sigue un año más",
+        "en": "El Principito stays one more year",
+        "pt": "El Principito fica mais um ano",
+        "zh": "El Principito再留一年",
+        "hi": "El Principito एक साल और रहेंगे"
       },
       "texto": {
-        "es": "El capitán firmó una extensión que lo mantendrá en el club al menos hasta diciembre de 2027.",
-        "en": "The captain signed an extension that will keep him at the club at least until December 2027.",
-        "pt": "O capitão assinou uma extensão que o manterá no clube pelo menos até dezembro de 2027.",
-        "zh": "队长签署了一份续约，将至少让他留在俱乐部至2027年12月。",
-        "hi": "कप्तान ने एक विस्तार पर हस्ताक्षर किए जो उसे कम से कम दिसंबर २०२७ तक क्लब में रखेगा।"
+        "es": "José Sosa continuará en el Pincha otra temporada. El acuerdo prevé que a mitad de año las partes vuelvan a sentarse para ver cómo sigue.",
+        "en": "José Sosa will remain at the Pincha for another season. The deal foresees both sides sitting down again mid-year to review how to continue.",
+        "pt": "José Sosa continuará no Pincha por mais uma temporada. O acordo prevê que no meio do ano as partes voltem a conversar para ver como seguir.",
+        "zh": "José Sosa将在Pincha再效力一个赛季。协议规定双方将在年中再次商谈后续安排。",
+        "hi": "José Sosa एक और सीज़न Pincha में रहेंगे। समझौते के मुताबिक़ साल के बीच में दोनों पक्ष फिर बैठकर आगे का फ़ैसला करेंगे।"
       }
     },
     {
-      "tema": "recopa-postergacion",
+      "tema": "marchesin-arco",
       "titulo": {
-        "es": "Recopa de Campeones pospuesta",
-        "en": "Recopa de Campeones postponed",
-        "pt": "Recopa de Campeones adiada",
-        "zh": "Recopa de Campeones延期",
-        "hi": "Recopa de Campeones स्थगित"
+        "es": "Marchesín, opción para el arco",
+        "en": "Marchesín, an option in goal",
+        "pt": "Marchesín, opção para o gol",
+        "zh": "Marchesín成门将人选",
+        "hi": "गोल के लिए Marchesín एक विकल्प"
       },
       "texto": {
-        "es": "La AFA decidió aplazar la final y aún no define una nueva fecha, lo que complica la agenda del Pincha.",
-        "en": "The AFA decided to postpone the final and has yet to set a new date, complicating the Pincha's schedule.",
-        "pt": "A AFA decidiu adiar a final e ainda não define uma nova data, o que complica a agenda do Pincha.",
-        "zh": "AFA决定推迟决赛，仍未确定新日期，这使Pincha的赛程变得复杂。",
-        "hi": "AFA ने फ़ाइनल को स्थगित करने का फैसला किया और अभी तक नई तिथि तय नहीं की, जिससे Pincha की एजेंडा जटिल हो गई है।"
+        "es": "Estudiantes busca jerarquía para el arco y Agustín Marchesín, que queda libre en Boca y viene de una larga lesión, es uno de los nombres que suenan.",
+        "en": "Estudiantes want a top-level goalkeeper and Agustín Marchesín, released by Boca and returning from a long injury, is one of the names linked.",
+        "pt": "O Estudiantes busca um goleiro de peso e Agustín Marchesín, livre no Boca e voltando de uma longa lesão, é um dos nomes cogitados.",
+        "zh": "Estudiantes希望引进一名高水平门将，与Boca合同到期、刚从长期伤病中恢复的Agustín Marchesín是传闻人选之一。",
+        "hi": "Estudiantes एक बड़े गोलकीपर की तलाश में है और Boca से फ़्री हो रहे, लंबी चोट से लौट रहे Agustín Marchesín चर्चा में आए नामों में हैं।"
       }
     },
     {
-      "tema": "retenciones-2027",
+      "tema": "schunke-vivas",
       "titulo": {
-        "es": "Club trabaja en retenciones 2027",
-        "en": "Club works on 2027 retentions",
-        "pt": "Clube trabalha nas retenções 2027",
-        "zh": "俱乐部在2027年进行续约工作",
-        "hi": "Club २०२७ में रिटेंशन पर काम कर रहा है"
+        "es": "Schunke se iría con Vivas a Tigre",
+        "en": "Schunke set to join Vivas at Tigre",
+        "pt": "Schunke deve ir com Vivas ao Tigre",
+        "zh": "Schunke或随Vivas前往Tigre",
+        "hi": "Schunke, Vivas के साथ Tigre जा सकते हैं"
       },
       "texto": {
-        "es": "La dirigencia busca asegurar la continuidad de piezas clave para la próxima temporada.",
-        "en": "The board is looking to secure the continuity of key players for the next season.",
-        "pt": "A diretoria busca garantir a continuidade de peças‑chave para a próxima temporada.",
-        "zh": "管理层寻求确保关键球员在下赛季的持续性。",
-        "hi": "प्रबंधन मुख्य खिलाड़ियों की निरंतरता सुनिश्चित करने के लिए अगले सीज़न के लिए काम कर रहा है।"
+        "es": "Restan detalles para que Jonatan Schunke se sume al cuerpo técnico de Nelson Vivas en Tigre. El club ya trabaja en su reemplazo.",
+        "en": "Only details remain for Jonatan Schunke to join Nelson Vivas's coaching staff at Tigre. The club are already working on his replacement.",
+        "pt": "Faltam detalhes para Jonatan Schunke integrar a comissão técnica de Nelson Vivas no Tigre. O clube já trabalha em sua substituição.",
+        "zh": "Jonatan Schunke加入Nelson Vivas在Tigre的教练组只差细节。俱乐部已在物色接替人选。",
+        "hi": "Jonatan Schunke के Tigre में Nelson Vivas के कोचिंग स्टाफ़ से जुड़ने में बस औपचारिकताएँ बाक़ी हैं। क्लब उनकी जगह लेने वाले की तलाश में है।"
+      }
+    },
+    {
+      "tema": "veron-infraestructura",
+      "titulo": {
+        "es": "Verón: terminar el UNO y crecer",
+        "en": "Verón: finish the UNO and grow",
+        "pt": "Verón: terminar o UNO e crescer",
+        "zh": "Verón：完成UNO，继续发展",
+        "hi": "Verón: UNO पूरा करना और आगे बढ़ना"
+      },
+      "texto": {
+        "es": "El presidente dijo que quiere que el club crezca en infraestructura: terminar el estadio, sumar espacio en el Country, donde hay lista de espera, y proyectar un nuevo predio.",
+        "en": "The president said he wants the club to grow in infrastructure: finish the stadium, add space at the Country, where there is a waiting list, and plan a new training ground.",
+        "pt": "O presidente disse que quer ver o clube crescer em infraestrutura: terminar o estádio, ganhar espaço no Country, onde há lista de espera, e projetar um novo CT.",
+        "zh": "主席表示希望俱乐部在基础设施上继续发展：完成球场建设、扩充有候补名单的Country场地，并规划新的训练基地。",
+        "hi": "अध्यक्ष ने कहा कि वे चाहते हैं कि क्लब बुनियादी ढांचे में आगे बढ़े: स्टेडियम पूरा करना, Country में जगह बढ़ाना जहाँ वेटिंग लिस्ट है, और नया ट्रेनिंग ग्राउंड बनाना।"
       }
     },
     {
       "tema": "pellegrini-radar",
       "titulo": {
-        "es": "Pellegrini vuelve al radar",
-        "en": "Pellegrini back on the radar",
-        "pt": "Pellegrini volta ao radar",
-        "zh": "Pellegrini重新进入视野",
-        "hi": "Pellegrini रडार पर वापस आया"
+        "es": "Pellegrini, otra vez en carpeta",
+        "en": "Pellegrini back in the frame",
+        "pt": "Pellegrini, de novo na pauta",
+        "zh": "Pellegrini再次进入考虑范围",
+        "hi": "Pellegrini फिर चर्चा में"
       },
       "texto": {
-        "es": "El extremo está nuevamente en la lista de posibles refuerzos para el próximo año.",
-        "en": "The winger is once again on the list of potential reinforcements for the coming year.",
-        "pt": "O extremo está novamente na lista de possíveis reforços para o próximo ano.",
-        "zh": "这名边锋再次出现在下年度潜在增援名单中。",
-        "hi": "विंगर फिर से अगले साल के संभावित रिफ़ॉर्म्स की सूची में है।"
+        "es": "El extremo vuelve a sonar para reforzar al equipo de Medina, después del regreso que no se dio en 2024.",
+        "en": "The winger is once again linked with strengthening Medina's side, after the return that fell through in 2024.",
+        "pt": "O ponta volta a ser cogitado para reforçar o time de Medina, depois do retorno que não aconteceu em 2024.",
+        "zh": "这名边锋再度传出将加盟Medina的球队，此前他在2024年的回归未能实现。",
+        "hi": "2024 में वापसी न हो पाने के बाद यह विंगर फिर से Medina की टीम को मज़बूत करने के लिए चर्चा में है।"
       }
     },
     {
       "tema": "tiago-palacios-radar",
       "titulo": {
-        "es": "Tiago Palacios en mira europea",
-        "en": "Tiago Palacios on European radar",
-        "pt": "Tiago Palacios na mira europeia",
-        "zh": "Tiago Palacios受到欧洲关注",
-        "hi": "Tiago Palacios यूरोप में लक्ष्य"
+        "es": "Tiago Palacios, en el radar europeo",
+        "en": "Tiago Palacios on Europe's radar",
+        "pt": "Tiago Palacios no radar europeu",
+        "zh": "Tiago Palacios受欧洲关注",
+        "hi": "Tiago Palacios यूरोप के रडार पर"
       },
       "texto": {
-        "es": "Un club europeo lo tiene como objetivo para el mercado de pases.",
-        "en": "A European club has him as a target in the transfer market.",
-        "pt": "Um clube europeu o tem como alvo para o mercado de transferências.",
-        "zh": "一家欧洲俱乐部将其视为转会市场的目标。",
-        "hi": "एक यूरोपीय क्लब उसे ट्रांसफ़र मार्केट के लिए लक्ष्य बना रहा है।"
-      }
-    },
-    {
-      "tema": "nunez-mexico",
-      "titulo": {
-        "es": "Núñez atrae a equipos de México",
-        "en": "Núñez attracts Mexican clubs",
-        "pt": "Núñez atrai clubes do México",
-        "zh": "Núñez吸引墨西哥球队",
-        "hi": "Núñez मेक्सिको की टीमों को आकर्षित कर रहा है"
-      },
-      "texto": {
-        "es": "El defensor está siendo observado por varios clubes mexicanos.",
-        "en": "The defender is being watched by several Mexican clubs.",
-        "pt": "O defensor está sendo observado por vários clubes mexicanos.",
-        "zh": "这名后卫正受到多家墨西哥俱乐部的关注。",
-        "hi": "डिफेंडर को कई मेक्सिकन क्लबों द्वारा देखा जा रहा है।"
+        "es": "Según 0221, un club grande de Europa sigue a Tiago Palacios de cara a este mercado de pases.",
+        "en": "According to 0221, a major European club is tracking Tiago Palacios ahead of this transfer window.",
+        "pt": "Segundo o 0221, um grande clube europeu acompanha Tiago Palacios para esta janela de transferências.",
+        "zh": "据0221报道，一家欧洲豪门在本次转会窗前关注Tiago Palacios。",
+        "hi": "0221 के मुताबिक़, यूरोप का एक बड़ा क्लब इस ट्रांसफ़र विंडो से पहले Tiago Palacios पर नज़र रखे हुए है।"
       }
     }
   ],
@@ -154,5 +155,18 @@
       "hi": "Estudiantes के प्रमुख खिलाड़ी Maracaná में Flamengo के साथ सेमीफ़ाइनल से पहले पोज़ दे रहे हैं।"
     }
   },
-  "linea": []
+  "linea": [
+    {
+      "hora": "2026-12-11T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEtJdk1OTURRRUxLdTloaUNkZkZTbEI0ZUJneGljOXlvX2pnaE91c0hZWC1nalpRQnJqdW1kVkFjeVI2OXdJZWV5b01DSWpHekhwTE44YVFLZ2pkQ2twbE1rSnZHcEFVLWRfYXg0b3BCTWZ5YjlPXzVVeERNTVpoOERWczR4SEh0bDBOeWxlNGFjelkyRlQ0Z2NxRnRsSzhYTkI00gGoAUFVX3lxTFByMzgwSWJ5TkZiT1MtNzlZNWZCNWwyWFdUSzRzRE1oekh3Nk5DV3JldHlpc1FFYWpTcTBhQWZIRGc5dHZFYzIxWjl4aUM5TjlIREFxYzBQaXBhMUdnTUVXUzJLa2FuRGRYRDJydlp0MG1jWTZGTWNITlBkQnhualkwN0VXVVRVU2lpTTY3THRCNlpXZVpVcHU4c2tLMlloLUdZNWFxUV9fdA?oc=5",
+      "texto": {
+        "es": "Estudiantes busca un arquero de jerarquía y apunta a Marchesín.",
+        "en": "Estudiantes want a top-level goalkeeper and are targeting Marchesín.",
+        "pt": "O Estudiantes busca um goleiro de peso e mira Marchesín.",
+        "zh": "Estudiantes寻找高水平门将，目标指向Marchesín。",
+        "hi": "Estudiantes बड़े गोलकीपर की तलाश में, नज़र Marchesín पर।"
+      }
+    }
+  ]
 }

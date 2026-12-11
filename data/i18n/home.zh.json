@@ -1,79 +1,76 @@
 {
   "hoy": {
-    "titular": "Recopa延期，Sosa续约，Verón要求AFA",
-    "resumen": "AFA将Recopa de Campeones延期，Estudiantes将不会在1月进行比赛。与此同时，José Sosa签约至2027年，Verón向组织施压要求重新安排。",
+    "titular": "Marchesín有望加盟补强门将位置，Verón炮轰AFA",
+    "resumen": "Estudiantes正在寻找一名经验丰富的门将，即将离开Boca的Agustín Marchesín是人选之一。Verón批评AFA推迟Recopa，并谈到要完成UNO球场的建设。",
     "siete": [
       {
-        "titulo": "Boca瞄准Pincha的10号",
-        "texto": "这家阿根廷巨头对签下Estudiantes的10号前锋表现出兴趣。"
+        "titulo": "Recopa：Verón炮轰AFA",
+        "texto": "AFA推迟了与Boca和Central争夺的Recopa de Campeones：比赛不会在1月进行，新日期仍未确定。Verón批评AFA暂停该赛事。"
       },
       {
-        "titulo": "José Sosa续约至2027年",
-        "texto": "队长签署了一份续约，将至少让他留在俱乐部至2027年12月。"
+        "titulo": "El Principito再留一年",
+        "texto": "José Sosa将在Pincha再效力一个赛季。协议规定双方将在年中再次商谈后续安排。"
       },
       {
-        "titulo": "Recopa de Campeones延期",
-        "texto": "AFA决定推迟决赛，仍未确定新日期，这使Pincha的赛程变得复杂。"
+        "titulo": "Marchesín成门将人选",
+        "texto": "Estudiantes希望引进一名高水平门将，与Boca合同到期、刚从长期伤病中恢复的Agustín Marchesín是传闻人选之一。"
       },
       {
-        "titulo": "俱乐部在2027年进行续约工作",
-        "texto": "管理层寻求确保关键球员在下赛季的持续性。"
+        "titulo": "Schunke或随Vivas前往Tigre",
+        "texto": "Jonatan Schunke加入Nelson Vivas在Tigre的教练组只差细节。俱乐部已在物色接替人选。"
       },
       {
-        "titulo": "Pellegrini重新进入视野",
-        "texto": "这名边锋再次出现在下年度潜在增援名单中。"
+        "titulo": "Verón：完成UNO，继续发展",
+        "texto": "主席表示希望俱乐部在基础设施上继续发展：完成球场建设、扩充有候补名单的Country场地，并规划新的训练基地。"
       },
       {
-        "titulo": "Tiago Palacios受到欧洲关注",
-        "texto": "一家欧洲俱乐部将其视为转会市场的目标。"
+        "titulo": "Pellegrini再次进入考虑范围",
+        "texto": "这名边锋再度传出将加盟Medina的球队，此前他在2024年的回归未能实现。"
       },
       {
-        "titulo": "Núñez吸引墨西哥球队",
-        "texto": "这名后卫正受到多家墨西哥俱乐部的关注。"
+        "titulo": "Tiago Palacios受欧洲关注",
+        "texto": "据0221报道，一家欧洲豪门在本次转会窗前关注Tiago Palacios。"
       }
     ],
     "linea": [
       {
-        "texto": "Boca对签下Estudiantes的10号前锋感兴趣。"
+        "texto": "Estudiantes寻找高水平门将，目标指向Marchesín。"
       },
       {
-        "texto": "Verón表示俱乐部需要在基础设施方面发展。"
+        "texto": "Verón：“我希望俱乐部能在基础设施上发展。”"
       },
       {
-        "texto": "Verón批评AFA暂停Recopa de Campeones。"
+        "texto": "Verón就Recopa de Campeones暂停一事炮轰AFA。"
       },
       {
-        "texto": "正在分析门将Marchesín的情况，他已脱离Boca，并有传闻将加盟Estudiantes。"
+        "texto": "即将离开Boca、传闻加盟Pincha的门将Marchesín近况如何。"
       },
       {
-        "texto": "俱乐部在教练组中寻找Jonathan Schunke的替代人选。"
+        "texto": "Schunke将加入Vivas的教练组，俱乐部正在寻找接班人。"
       },
       {
-        "texto": "AFA可能已提出Recopa de Campeones的暂定日期。"
+        "texto": "俱乐部为打造2027年锋线所做的决定。"
       },
       {
-        "texto": "Estudiantes成为本地篮球双冠王。"
+        "texto": "Vivas执教Tigre可能改变Pincha足球部门的架构。"
       },
       {
-        "texto": "Estudiantes计划在2027赛季进行进攻性增援。"
+        "texto": "Recopa延期，Estudiantes不会在1月出战。"
       },
       {
-        "texto": "Nelson Vivas可能加盟Tigre，这可能影响Pincha足球结构。"
+        "texto": "José Sosa再留一年：协议细节。"
       },
       {
-        "texto": "Recopa已延期，未能如预期在1月进行。"
+        "texto": "Enzo Pérez成为自由球员，但与Pincha无关。"
       },
       {
-        "texto": "Enzo Pérez暂无俱乐部，Estudiantes不考虑他。"
+        "texto": "Pellegrini在2024年回归未果后再度进入视野。"
       },
       {
-        "texto": "Gimnasia与Estudiantes保持关注：Conmebol确认了Sudamericana抽签日期。"
+        "texto": "南美足联确定了南美杯抽签日期。"
       },
       {
-        "texto": "红白队的强硬者继续在国际舞台上前进。"
-      },
-      {
-        "texto": "Estudiantes与Atenas在UNO体育场决定了APB的冠军。"
+        "texto": "决赛的“刽子手”Ramón Sosa继续在帕尔梅拉斯（Palmeiras）闪耀。"
       }
     ],
     "foto": {

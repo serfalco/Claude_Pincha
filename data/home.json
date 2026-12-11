@@ -1,134 +1,129 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-11T04:35:00-03:00",
+  "actualizado": "2026-12-11T07:25:00-03:00",
   "hoy": {
-    "titular": "Recopa pospuesta, Sosa renovado y Verón exige a la AFA",
+    "titular": "Marchesín suena para el arco y Verón apunta contra la AFA",
     "foto": {
       "id": "2026-10-23_maracanazo-y-a-la-final_1",
       "alt": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo."
     },
-    "resumen": "La AFA pospuso la Recopa de Campeones y Estudiantes no la jugará en enero. Mientras tanto, José Sosa firmó hasta 2027 y Verón presionó al organismo por la reprogramación.",
+    "resumen": "Estudiantes busca un arquero de experiencia y Agustín Marchesín, que se va de Boca, es una de las opciones. Verón criticó a la AFA por la postergación de la Recopa y habló de terminar el UNO.",
     "siete": [
       {
-        "tema": "boca-busca-10",
-        "titulo": "Boca apunta al 10 del Pincha",
-        "texto": "El gigante argentino mostró interés en fichar al delantero número 10 de Estudiantes."
+        "tema": "recopa-postergacion",
+        "titulo": "Recopa: Verón apuntó contra la AFA",
+        "texto": "La AFA postergó la Recopa de Campeones con Boca y Central: no se juega en enero y todavía no tiene fecha confirmada. Verón criticó a la AFA por la suspensión.",
+        "novedad": "Verón apuntó contra la AFA por la postergación"
       },
       {
         "tema": "sosa-renovacion",
-        "titulo": "José Sosa renovó hasta 2027",
-        "texto": "El capitán firmó una extensión que lo mantendrá en el club al menos hasta diciembre de 2027."
+        "titulo": "El Principito sigue un año más",
+        "texto": "José Sosa continuará en el Pincha otra temporada. El acuerdo prevé que a mitad de año las partes vuelvan a sentarse para ver cómo sigue."
       },
       {
-        "tema": "recopa-postergacion",
-        "titulo": "Recopa de Campeones pospuesta",
-        "texto": "La AFA decidió aplazar la final y aún no define una nueva fecha, lo que complica la agenda del Pincha."
+        "tema": "marchesin-arco",
+        "titulo": "Marchesín, opción para el arco",
+        "texto": "Estudiantes busca jerarquía para el arco y Agustín Marchesín, que queda libre en Boca y viene de una larga lesión, es uno de los nombres que suenan."
       },
       {
-        "tema": "retenciones-2027",
-        "titulo": "Club trabaja en retenciones 2027",
-        "texto": "La dirigencia busca asegurar la continuidad de piezas clave para la próxima temporada."
+        "tema": "schunke-vivas",
+        "titulo": "Schunke se iría con Vivas a Tigre",
+        "texto": "Restan detalles para que Jonatan Schunke se sume al cuerpo técnico de Nelson Vivas en Tigre. El club ya trabaja en su reemplazo."
+      },
+      {
+        "tema": "veron-infraestructura",
+        "titulo": "Verón: terminar el UNO y crecer",
+        "texto": "El presidente dijo que quiere que el club crezca en infraestructura: terminar el estadio, sumar espacio en el Country, donde hay lista de espera, y proyectar un nuevo predio."
       },
       {
         "tema": "pellegrini-radar",
-        "titulo": "Pellegrini vuelve al radar",
-        "texto": "El extremo está nuevamente en la lista de posibles refuerzos para el próximo año."
+        "titulo": "Pellegrini, otra vez en carpeta",
+        "texto": "El extremo vuelve a sonar para reforzar al equipo de Medina, después del regreso que no se dio en 2024."
       },
       {
         "tema": "tiago-palacios-radar",
-        "titulo": "Tiago Palacios en mira europea",
-        "texto": "Un club europeo lo tiene como objetivo para el mercado de pases."
-      },
-      {
-        "tema": "nunez-mexico",
-        "titulo": "Núñez atrae a equipos de México",
-        "texto": "El defensor está siendo observado por varios clubes mexicanos."
+        "titulo": "Tiago Palacios, en el radar europeo",
+        "texto": "Según 0221, un club grande de Europa sigue a Tiago Palacios de cara a este mercado de pases."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-10T21:52:00-03:00",
-        "texto": "Boca está interesado en fichar al delantero número 10 de Estudiantes.",
-        "fuente": "Planeta Boca Juniors",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHFHcFZoaHMyQnNya19fQV9sLXdLd2pMeENLRzJZQjhUQjZrMEJ2ZWRfVzBBU010OHI3OU9mOGl0OTdCMjF6blgxU2ZDVW1zaEM0c0xHX1hmRTFuOEpQZ19UaVc2aUYxdVc4NXpaUFlaSU9tM2lXSlNxNDdYMEpEV0tVUF9zSkUwS29sUGRIdU52SVc3RlVDdmRzX1Y2TlFqRXo0d3pSdU5mNW04?oc=5"
+        "hora": "2026-12-11T00:00:00-03:00",
+        "texto": "Estudiantes busca un arquero de jerarquía y apunta a Marchesín.",
+        "fuente": "Diario Hoy",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEtJdk1OTURRRUxLdTloaUNkZkZTbEI0ZUJneGljOXlvX2pnaE91c0hZWC1nalpRQnJqdW1kVkFjeVI2OXdJZWV5b01DSWpHekhwTE44YVFLZ2pkQ2twbE1rSnZHcEFVLWRfYXg0b3BCTWZ5YjlPXzVVeERNTVpoOERWczR4SEh0bDBOeWxlNGFjelkyRlQ0Z2NxRnRsSzhYTkI00gGoAUFVX3lxTFByMzgwSWJ5TkZiT1MtNzlZNWZCNWwyWFdUSzRzRE1oekh3Nk5DV3JldHlpc1FFYWpTcTBhQWZIRGc5dHZFYzIxWjl4aUM5TjlIREFxYzBQaXBhMUdnTUVXUzJLa2FuRGRYRDJydlp0MG1jWTZGTWNITlBkQnhualkwN0VXVVRVU2lpTTY3THRCNlpXZVpVcHU4c2tLMlloLUdZNWFxUV9fdA?oc=5"
       },
       {
         "hora": "2026-12-10T21:21:00-03:00",
-        "texto": "Verón declaró que el club necesita crecer en infraestructura.",
+        "texto": "Verón: \"Me gustaría que el club pueda crecer en infraestructura\".",
         "fuente": "Club",
         "url": "https://estudiantesdelaplata.com/me-gustaria-que-el-club-pueda-crecer-en-infraestructura/"
       },
       {
         "hora": "2026-12-10T20:49:00-03:00",
-        "texto": "Verón criticó a la AFA por la suspensión de la Recopa de Campeones.",
+        "texto": "Verón apuntó contra la AFA por la suspensión de la Recopa de Campeones.",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-apunto-contra-la-afa-la-suspension-la-recopa-campeones-n138819"
       },
       {
         "hora": "2026-12-10T18:41:00-03:00",
-        "texto": "Se analiza la situación del arquero Marchesín, libre de Boca y con rumores de llegada a Estudiantes.",
+        "texto": "Cómo está Marchesín, el arquero que se va de Boca y suena en el Pincha.",
         "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVVKR1AwZEdnektEb2NtUE9Ra19MRVpmU3JSd05IZjBrLUdEc0xSdDlRN0h1dlJ3VDVCZjREalVJaVRISE9MUXoyYldmSnhETGFibmoxdVdnRURqd01abzlsLTVSeG5XZkpCaEtZcERXVEhWakgxWEE5OF80bThRR3dfSjFaYThKdEtUSmhXMjY5THZQblFqakt6Zks3WDIxNWp4dnJoUlQtTy1JWFFKOVgzaFBzLVRXT3pLdzkwUUE?oc=5"
+        "url": "https://www.infocielo.com/deportes/como-esta-marchesin-el-arquero-de-experiencia-que-se-va-de-boca-y-suena-para-estudiantes"
       },
       {
         "hora": "2026-12-10T17:44:00-03:00",
-        "texto": "El club busca un reemplazo para Jonathan Schunke en el cuerpo técnico.",
+        "texto": "Schunke se sumaría al cuerpo técnico de Vivas y el club busca sucesor.",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/el-posible-reemplazante-jonathan-schunke-su-salida-estudiantes-n138799"
       },
       {
-        "hora": "2026-12-10T17:12:00-03:00",
-        "texto": "La AFA habría propuesto una fecha tentativa para la Recopa de Campeones.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVkRCVWxyWE5nRnNXbFh4UHdHZTZ1UEZfTG05MFB6dllRcDdlYzZoQml6OEQtR0lRVnl3THlmMjdxaFdNMDg2cHo0eGhnN0dhaW9aZHE2OEhUUkc3WFU4aGNXQmZKdWRwU2tNcU1sT1hoaEltVTBYSjBVYWZxMXVPaFQyUlNKMHhBbThBUjc3MVJjOHhTcC1uMTYtNS10THVRajJudlVaemV6cWxad0RMQTI0ZXgwQVA2WlRpNnFXS2kwaVhPMTI2aHFSNTNkSm1zNlRlSi1qcTg?oc=5"
-      },
-      {
         "hora": "2026-12-10T16:21:00-03:00",
-        "texto": "Estudiantes se consagró bicampeón del básquet local.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/bicampeones/"
-      },
-      {
-        "hora": "2026-12-10T16:21:00-03:00",
-        "texto": "Estudiantes planifica refuerzos ofensivos para la temporada 2027.",
+        "texto": "Las decisiones del club para armar el ataque 2027.",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/las-decisiones-mercado-que-tomo-estudiantes-armar-su-ataque-2027-n138792"
       },
       {
         "hora": "2026-12-10T14:52:00-03:00",
-        "texto": "La posible llegada de Nelson Vivas a Tigre podría afectar la estructura del fútbol del Pincha.",
+        "texto": "La llegada de Vivas a Tigre podría cambiar la estructura del fútbol del Pincha.",
         "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWNUY2RHU2U5TktCU0VxckVfWWIxR0wwd3JzSXdmQXRPVEZGUUVlSWYzMGswY3VGalVFeTRqY18tUkNQYzZaS3hwX0dmWXNoeDh5RkN4N1lockhsYm9hdldKSXQ5S25OLWFDbmJPOTdvajlNOGhZaFBSYlp1NGo5eXhWWXJSOHZsWEhfbnItcV9Td0VvMm91c09oQVI5aGsyOENnRjNmR1pzT1czTEdHbmJnVFF0MnhqTlktZkZiUDFSVUgt?oc=5"
+        "url": "https://www.infocielo.com/deportes/la-llegada-de-nelson-vivas-a-tigre-podria-modificar-la-estructura-del-futbol-de-estudiantes"
       },
       {
         "hora": "2026-12-10T13:18:00-03:00",
-        "texto": "La Recopa quedó pospuesta y no se jugará en enero como se esperaba.",
+        "texto": "Se postergó la Recopa y Estudiantes no la jugará en enero.",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaENwc1ltVlVkU1V3WWdrdEhqTnVvVFB6cEc3U1BBanVKaHVwS0hLN0FzRHFwMnFBUHZnbTAwTFdjRUV5anhVUGhpN04yOUZBLW55Rkw4QnZBVEtDQmhfNlhETlJzTmNVaHdrZnltUnhXb3IwRVpibXcwQWxqbTZPNEVJcHhYUUdaUHZtSHRhNF9KSkJ1eEc3T0Z2U25vRGN5OThQMHNfekVrMzQyYWtpcEg1OXhZU1E?oc=5"
       },
       {
+        "hora": "2026-12-10T12:54:00-03:00",
+        "texto": "José Sosa seguirá un año más: los detalles del acuerdo.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/jose-sosa-seguira-un-ano-mas-en-estudiantes-los-detalles-del-acuerdo-y-la-intencion-de-seguir-ganando-titulos"
+      },
+      {
         "hora": "2026-12-10T04:07:00-03:00",
-        "texto": "Enzo Pérez está sin club y Estudiantes no lo considera.",
+        "texto": "Enzo Pérez queda libre, pero no suena en el Pincha.",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQmE3WkJNbk1GYmpLS1pMaWJNSkZ6aE1ybmkyNjlFQ1BoeDQtbnktRjktUmNfQktWQ3B2TTZYZ0lPWlBYY0ZqdzdBTzVlMUVzMHhObjhETUozaUlFbFo0MXVNMWcwbFJCVEF0MEFfVFV6MUxublFrcEZnNUloVWVIQXU1MmV1ZDlNTGNUYVI5UHZJZFFkUUl6LXJZTQ?oc=5"
       },
       {
+        "hora": "2026-12-10T00:00:00-03:00",
+        "texto": "Pellegrini vuelve al radar tras el regreso fallido de 2024.",
+        "fuente": "Diario Hoy",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0syNTRMX3R4V281TTJJSTYzckVISkpLWjVrVkxBSkxibk5feUQ0d2ptYkt6bjRicTNVSDVyQnplX2VWOWNrc2pVY1A1enFBd19HOGt4eWtwVjVENlFtV255bkh1N2NiQ3I1WkQ5VVVKQUVVWGNaNzB4YW1VMXdfRF9ySEFmR19MdVBKYi1MbEppX21tbkZQOEdxM2piMEp0OHFtdzE4ODJjQnBDTURHd0VFc9IBuAFBVV95cUxQblQ2cG9JWnlwcUZvTlJNbWt3bG9INjJfaUphNWJCUFh2NHRfYmJXaUk2bEhsbkRNbHdjQ1JGV05Dd2dyMU9GczdaS19KRmRwZUdLeVFRdWlMcllPZzY3SVRxWHpiSGhOQUpNcnAyS3VrU2FqOGhwQ1RZWUF1Wk5aZU5BV21PQ2R6dldHRURnNWhjaGpPQUxXSElWN0ZmUVVGMnNETi1PY3puYlh0ZGQ2UHhYUEdGTjVM?oc=5"
+      },
+      {
         "hora": "2026-12-09T20:34:00-03:00",
-        "texto": "Gimnasia y Estudiantes atentos: Conmebol confirmó la fecha del sorteo de la Sudamericana",
+        "texto": "La Conmebol confirmó la fecha del sorteo de la Sudamericana.",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVo4bW1CbGR4QTdGOUZsLVV6amFZd3Z3R0ZJbzk3cU9nb3VidkM4WkdWVkdhS0lhQkRUbTgtRGhFMG4tWXhCdkZtVkdHQTJ1d21pdjNhMldTdnRscWJTY29KV3VQVnFTa1RxQjJadXBSV1ZZZGVWRmtOdEoxa0VCQi15cXlvNlBlZnJCaGJGTW0zWXY0d1NwMjBpYlBacmt5Vm51aDNVeDFOVU1jR1ZaUUlpNFhnb0RsLUotNU9YU18wWjVGN2lFdFlTeHllSWVFcGloYg?oc=5"
       },
       {
         "hora": "2026-12-09T16:57:00-03:00",
-        "texto": "El verdugo albirrojo en la copa sigue su camino en el plano internacional.",
+        "texto": "Ramón Sosa, el verdugo de la final, sigue brillando con Palmeiras.",
         "fuente": "Clarín",
         "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOEI3dmJMZF9PV2xpTEZIVnR4NHFaZldiQ1QxVWlGaW8xOFBIZ0cxM1lEaWN0ZnFDZXVWLXBJSU9tQjFjeVEzQ2plUHN6T0QzS2VndUdkem9VdHowdWtUcHdVU2lyNjZyVzRkaGU4OFNXTFFmOG51YkJDelE5cWhNNEdUajVpdncxeVVNeE0xY0R0WFVldHZfSWV2X1pvV0laazJDRW0wR08xVHFzeGJ3MnJCc25DU2d5dFJWM1BjZ3lEQ2p3V21KckRTTFlzWTd1RDJpNkhWZkRmOEpEdmFOMFB4OWlxSE1TOVZDaFh3VjZ3VFdqM2k2T3JlNW5zQi1hYlVaWVliSHRmdFE?oc=5"
-      },
-      {
-        "hora": "2026-12-09T09:00:00-03:00",
-        "texto": "Estudiantes y Atenas definieron el título de la APB en el estadio UNO.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/se-define-el-titulo-de-la-apb/"
       }
     ]
   },

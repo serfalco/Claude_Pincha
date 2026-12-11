@@ -174,11 +174,11 @@
       "fuente": "Club",
       "url": "https://estudiantesdelaplata.com/me-gustaria-que-el-club-pueda-crecer-en-infraestructura/",
       "texto": {
-        "es": "Verón declaró que el club necesita crecer en infraestructura.",
-        "en": "Verón stated that the club needs to grow its infrastructure.",
-        "pt": "Verón declarou que o clube precisa crescer em infraestrutura.",
-        "zh": "Verón表示俱乐部需要在基础设施方面发展。",
-        "hi": "Verón ने कहा कि क्लब को बुनियादी ढाँचे में विकास की जरूरत है।"
+        "es": "Verón: \"Me gustaría que el club pueda crecer en infraestructura\".",
+        "en": "Verón: \"I would like the club to grow in infrastructure\".",
+        "pt": "Verón: \"Gostaria que o clube pudesse crescer em infraestrutura\".",
+        "zh": "Verón：“我希望俱乐部能在基础设施上发展。”",
+        "hi": "Verón: \"मैं चाहूँगा कि क्लब बुनियादी ढांचे में आगे बढ़े।\""
       }
     },
     {
@@ -186,11 +186,11 @@
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-apunto-contra-la-afa-la-suspension-la-recopa-campeones-n138819",
       "texto": {
-        "es": "Verón criticó a la AFA por la suspensión de la Recopa de Campeones.",
-        "en": "Verón criticised the AFA for the suspension of the Recopa de Campeones.",
+        "es": "Verón apuntó contra la AFA por la suspensión de la Recopa de Campeones.",
+        "en": "Verón hit out at the AFA over the suspension of the Recopa de Campeones.",
         "pt": "Verón criticou a AFA pela suspensão da Recopa de Campeones.",
-        "zh": "Verón批评AFA暂停Recopa de Campeones。",
-        "hi": "Verón ने Recopa de Campeones के स्थगन के लिए AFA की आलोचना की।"
+        "zh": "Verón就Recopa de Campeones暂停一事炮轰AFA。",
+        "hi": "Recopa de Campeones के स्थगन पर Verón ने AFA पर निशाना साधा।"
       }
     },
     {
@@ -206,15 +206,27 @@
       }
     },
     {
+      "hora": "2026-12-10T18:41:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/como-esta-marchesin-el-arquero-de-experiencia-que-se-va-de-boca-y-suena-para-estudiantes",
+      "texto": {
+        "es": "Cómo está Marchesín, el arquero que se va de Boca y suena en el Pincha.",
+        "en": "How Marchesín is doing: the goalkeeper leaving Boca who is linked with the Pincha.",
+        "pt": "Como está Marchesín, o goleiro que deixa o Boca e é cogitado no Pincha.",
+        "zh": "即将离开Boca、传闻加盟Pincha的门将Marchesín近况如何。",
+        "hi": "Boca छोड़ रहे और Pincha से जुड़े गोलकीपर Marchesín का हाल।"
+      }
+    },
+    {
       "hora": "2026-12-10T17:44:00-03:00",
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/el-posible-reemplazante-jonathan-schunke-su-salida-estudiantes-n138799",
       "texto": {
-        "es": "El club busca un reemplazo para Jonathan Schunke en el cuerpo técnico.",
-        "en": "The club is seeking a replacement for Jonathan Schunke on the coaching staff.",
-        "pt": "O clube busca um substituto para Jonathan Schunke no corpo técnico.",
-        "zh": "俱乐部在教练组中寻找Jonathan Schunke的替代人选。",
-        "hi": "क्लब तकनीकी स्टाफ में Jonathan Schunke के लिए प्रतिस्थापन खोज रहा है।"
+        "es": "Schunke se sumaría al cuerpo técnico de Vivas y el club busca sucesor.",
+        "en": "Schunke would join Vivas's coaching staff and the club are seeking a successor.",
+        "pt": "Schunke iria para a comissão técnica de Vivas e o clube busca um sucessor.",
+        "zh": "Schunke将加入Vivas的教练组，俱乐部正在寻找接班人。",
+        "hi": "Schunke, Vivas के कोचिंग स्टाफ़ में जा सकते हैं; क्लब उत्तराधिकारी ढूँढ रहा है।"
       }
     },
     {
@@ -246,11 +258,11 @@
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/las-decisiones-mercado-que-tomo-estudiantes-armar-su-ataque-2027-n138792",
       "texto": {
-        "es": "Estudiantes planifica refuerzos ofensivos para la temporada 2027.",
-        "en": "Estudiantes are planning offensive reinforcements for the 2027 season.",
-        "pt": "Estudiantes planeja reforços ofensivos para a temporada 2027.",
-        "zh": "Estudiantes计划在2027赛季进行进攻性增援。",
-        "hi": "Estudiantes २०२७ सीज़न के लिए आक्रमणात्मक रिफ़ॉर्म्स की योजना बना रहा है।"
+        "es": "Las decisiones del club para armar el ataque 2027.",
+        "en": "The club's decisions to build the 2027 attack.",
+        "pt": "As decisões do clube para montar o ataque de 2027.",
+        "zh": "俱乐部为打造2027年锋线所做的决定。",
+        "hi": "2027 की फ़ॉरवर्ड लाइन बनाने के लिए क्लब के फ़ैसले।"
       }
     },
     {
@@ -266,15 +278,39 @@
       }
     },
     {
+      "hora": "2026-12-10T14:52:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/la-llegada-de-nelson-vivas-a-tigre-podria-modificar-la-estructura-del-futbol-de-estudiantes",
+      "texto": {
+        "es": "La llegada de Vivas a Tigre podría cambiar la estructura del fútbol del Pincha.",
+        "en": "Vivas's move to Tigre could change the structure of the Pincha's football department.",
+        "pt": "A ida de Vivas ao Tigre pode mudar a estrutura do futebol do Pincha.",
+        "zh": "Vivas执教Tigre可能改变Pincha足球部门的架构。",
+        "hi": "Vivas का Tigre जाना Pincha के फ़ुटबॉल ढांचे को बदल सकता है।"
+      }
+    },
+    {
       "hora": "2026-12-10T13:18:00-03:00",
       "fuente": "El Día",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaENwc1ltVlVkU1V3WWdrdEhqTnVvVFB6cEc3U1BBanVKaHVwS0hLN0FzRHFwMnFBUHZnbTAwTFdjRUV5anhVUGhpN04yOUZBLW55Rkw4QnZBVEtDQmhfNlhETlJzTmNVaHdrZnltUnhXb3IwRVpibXcwQWxqbTZPNEVJcHhYUUdaUHZtSHRhNF9KSkJ1eEc3T0Z2U25vRGN5OThQMHNfekVrMzQyYWtpcEg1OXhZU1E?oc=5",
       "texto": {
-        "es": "La Recopa quedó pospuesta y no se jugará en enero como se esperaba.",
-        "en": "The Recopa was postponed and will not be played in January as expected.",
-        "pt": "A Recopa ficou adiada e não será jogada em janeiro como se esperava.",
-        "zh": "Recopa已延期，未能如预期在1月进行。",
-        "hi": "Recopa स्थगित हो गई और जनवरी में नहीं खेलेगी जैसा कि उम्मीद थी।"
+        "es": "Se postergó la Recopa y Estudiantes no la jugará en enero.",
+        "en": "The Recopa was postponed and Estudiantes will not play it in January.",
+        "pt": "A Recopa foi adiada e o Estudiantes não a jogará em janeiro.",
+        "zh": "Recopa延期，Estudiantes不会在1月出战。",
+        "hi": "Recopa टल गया, Estudiantes जनवरी में नहीं खेलेगा।"
+      }
+    },
+    {
+      "hora": "2026-12-10T12:54:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/jose-sosa-seguira-un-ano-mas-en-estudiantes-los-detalles-del-acuerdo-y-la-intencion-de-seguir-ganando-titulos",
+      "texto": {
+        "es": "José Sosa seguirá un año más: los detalles del acuerdo.",
+        "en": "José Sosa will stay one more year: the details of the deal.",
+        "pt": "José Sosa fica mais um ano: os detalhes do acordo.",
+        "zh": "José Sosa再留一年：协议细节。",
+        "hi": "José Sosa एक साल और रहेंगे: समझौते का ब्योरा।"
       }
     },
     {
@@ -330,11 +366,11 @@
       "fuente": "El Día",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQmE3WkJNbk1GYmpLS1pMaWJNSkZ6aE1ybmkyNjlFQ1BoeDQtbnktRjktUmNfQktWQ3B2TTZYZ0lPWlBYY0ZqdzdBTzVlMUVzMHhObjhETUozaUlFbFo0MXVNMWcwbFJCVEF0MEFfVFV6MUxublFrcEZnNUloVWVIQXU1MmV1ZDlNTGNUYVI5UHZJZFFkUUl6LXJZTQ?oc=5",
       "texto": {
-        "es": "Enzo Pérez está sin club y Estudiantes no lo considera.",
-        "en": "Enzo Pérez is without a club and Estudiantes are not considering him.",
-        "pt": "Enzo Pérez está sem clube e Estudiantes não o considera.",
-        "zh": "Enzo Pérez暂无俱乐部，Estudiantes不考虑他。",
-        "hi": "Enzo Pérez बिना क्लब के है और Estudiantes उसे नहीं ले रहा है।"
+        "es": "Enzo Pérez queda libre, pero no suena en el Pincha.",
+        "en": "Enzo Pérez becomes a free agent, but is not linked with the Pincha.",
+        "pt": "Enzo Pérez fica livre, mas não é cogitado no Pincha.",
+        "zh": "Enzo Pérez成为自由球员，但与Pincha无关。",
+        "hi": "Enzo Pérez फ़्री एजेंट बने, लेकिन Pincha की दिलचस्पी नहीं।"
       }
     },
     {
@@ -390,11 +426,11 @@
       "fuente": "Diario Hoy",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0syNTRMX3R4V281TTJJSTYzckVISkpLWjVrVkxBSkxibk5feUQ0d2ptYkt6bjRicTNVSDVyQnplX2VWOWNrc2pVY1A1enFBd19HOGt4eWtwVjVENlFtV255bkh1N2NiQ3I1WkQ5VVVKQUVVWGNaNzB4YW1VMXdfRF9ySEFmR19MdVBKYi1MbEppX21tbkZQOEdxM2piMEp0OHFtdzE4ODJjQnBDTURHd0VFc9IBuAFBVV95cUxQblQ2cG9JWnlwcUZvTlJNbWt3bG9INjJfaUphNWJCUFh2NHRfYmJXaUk2bEhsbkRNbHdjQ1JGV05Dd2dyMU9GczdaS19KRmRwZUdLeVFRdWlMcllPZzY3SVRxWHpiSGhOQUpNcnAyS3VrU2FqOGhwQ1RZWUF1Wk5aZU5BV21PQ2R6dldHRURnNWhjaGpPQUxXSElWN0ZmUVVGMnNETi1PY3puYlh0ZGQ2UHhYUEdGTjVM?oc=5",
       "texto": {
-        "es": "Pellegrini vuelve al radar de Estudiantes tras el fallido regreso de 2024",
-        "en": "Pellegrini back on Estudiantes’ radar after the failed 2024 return",
-        "pt": "Pellegrini volta ao radar do Estudiantes após o retorno fracassado de 2024",
-        "zh": "Pellegrini 在2024年失败的回归后，重新进入 Estudiantes 的视野。",
-        "hi": "पेल्लेग्रिनी Estudiantes के रडार पर लौटते हैं २०२४ के विफल वापसी के बाद"
+        "es": "Pellegrini vuelve al radar tras el regreso fallido de 2024.",
+        "en": "Pellegrini back on the radar after the failed return of 2024.",
+        "pt": "Pellegrini volta ao radar após o retorno frustrado de 2024.",
+        "zh": "Pellegrini在2024年回归未果后再度进入视野。",
+        "hi": "2024 की नाकाम वापसी के बाद Pellegrini फिर रडार पर।"
       }
     }
   ]
