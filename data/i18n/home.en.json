@@ -1,83 +1,80 @@
 {
   "hoy": {
-    "titular": "Verón confirms new stadium and the Recopa remains postponed",
-    "resumen": "Juan Sebastián Verón announced the intention to build a new stadium for Estudiantes, while the AFA keeps the Recopa de Campeones without a date. In addition, the club continues working on the renewal of José Sosa and on several signings for 2027.",
+    "titular": "Approach for Baltasar rejected and Schunke departs",
+    "resumen": "The board turned down a European approach for Baltasar Rodríguez and bid farewell to Jonatan Schunke, who is joining Vivas at Tigre. Meanwhile the Pincha are building their 2027 attack: Corcho Rodríguez, Tomás Molina and Nacho Russo are all being linked.",
     "siete": [
       {
-        "titulo": "Verón confirms new stadium",
-        "texto": "President Verón announced that the club will seek to build its own stadium, expanding the Pincha's infrastructure."
+        "titulo": "Europe's approach for Baltasar rejected",
+        "texto": "Clubs in Europe asked about terms for Baltasar Rodríguez (CSKA Moscow, according to Diario Hoy) and the board said no."
       },
       {
-        "titulo": "Recopa remains without a date",
-        "texto": "The AFA maintains the postponement of the Recopa de Campeones; there is still no set fixture."
+        "titulo": "Schunke leaves with the club's farewell",
+        "texto": "After three years in charge of the reserves, Jonatan Schunke is leaving to join Nelson Vivas's staff at Tigre. The club said goodbye with a message."
       },
       {
-        "titulo": "Sosa will stay for one more year",
-        "texto": "José Sosa renewed his contract for one season, with a review at mid‑year."
+        "titulo": "Corcho Rodríguez, an option for a return",
+        "texto": "Jorge \"Corcho\" Rodríguez has agreed an early exit from Monterrey and is among the Pincha's options for 2027. No deal has been confirmed yet."
       },
       {
-        "titulo": "Corcho Rodríguez out of the squad",
-        "texto": "Baltasar Rodríguez received a suspension after the sending‑off against Flamengo and will miss the next match."
+        "titulo": "Terms requested for Tomás Molina",
+        "texto": "Estudiantes have asked about the Argentinos Juniors centre-forward to strengthen the 2027 attack. For now it is only an enquiry."
       },
       {
-        "titulo": "Estudiantes seeks terms for Tomás Molina",
-        "texto": "The club is negotiating the possible arrival of the Argentinos Juniors striker, aiming to bolster the attack for 2027."
+        "titulo": "Pierani to go out on loan",
+        "texto": "The 20-year-old defender played five matches this year: the club, the coaching staff and the player agreed to find him a move to get minutes."
       },
       {
-        "titulo": "Marchesín, option for the goal",
-        "texto": "Former Boca goalkeeper Agustín Marchesín, now free after injury, is among the keepers being considered by Estudiantes."
+        "titulo": "Nacho Russo, another attacking option",
+        "texto": "The son of Miguel Ángel Russo is among the alternatives the club is weighing up for the attack. It is an option, not a negotiation."
       },
       {
-        "titulo": "Schunke could join the coaching staff",
-        "texto": "Final details are being ironed out for Jonatan Schunke to join Nelson Vivas at Tigre."
+        "titulo": "Verón and the dream of a new stadium",
+        "texto": "The president confirmed that, in the future, the club will look to build a new stadium, while continuing to grow its infrastructure."
       }
     ],
     "linea": [
       {
-        "texto": "The board responded emphatically to the million‑dollar poll that reached the club."
+        "texto": "According to Diario Hoy, the club turned down an approach from CSKA Moscow for Baltasar Rodríguez."
       },
       {
-        "texto": "Pierani, with only five matches, is going out on loan to seek minutes."
+        "texto": "The club bid farewell to Jonatan Schunke, who leaves the reserves after three years to join Vivas."
       },
       {
-        "texto": "Corcho Rodríguez is away from the squad after the sending‑off against Flamengo."
+        "texto": "A big-money approach arrived from Europe for one player and the board made its position clear."
       },
       {
-        "texto": "Estudiantes demanded conditions for the possible signing of Tomás Molina."
+        "texto": "Pierani, with five matches this year, will go out on loan to get minutes."
       },
       {
-        "texto": "The names the club has in its sights to strengthen the attack for 2027 were released."
+        "texto": "VAVEL sees Corcho Rodríguez's return to the Pincha as very close."
       },
       {
-        "texto": "Universities and Estudiantes toured La Plata remembering the victims of the dictatorship."
+        "texto": "Estudiantes asked about terms for Tomás Molina, Argentinos' number nine."
       },
       {
-        "texto": "Nacho Russo emerges as one of the options to bolster the attack."
+        "texto": "One by one, the strikers the club is assessing for 2027."
       },
       {
-        "texto": "Verón confirmed that the club will seek to build a new stadium."
+        "texto": "Verón confirmed that the club will look to build a new stadium in the future."
       },
       {
-        "texto": "Key data from the Libertadores final against Palmeiras were presented."
+        "texto": "The club is weighing up a possible sale of Tiago Palacios."
       },
       {
-        "texto": "UCALP closed the academic mobility programme for international students 2026."
+        "texto": "Boca are reportedly interested in the Pincha's number 10."
       },
       {
-        "texto": "A possible sale of the youngster Tiago Palacio is being considered."
+        "texto": "Verón: \"I'd like the club to be able to grow in infrastructure\"."
       },
       {
-        "texto": "The channel that will broadcast the clash against Independiente Rivadavia in the Supercopa Internacional."
+        "texto": "Verón took aim at the AFA over the postponement of the Recopa de Campeones."
       },
       {
-        "texto": "Boca are interested in Estudiantes' number 10 striker."
-      },
-      {
-        "texto": "Verón: \"I would like the club to be able to grow in infrastructure\"."
+        "texto": "The Recopa de Campeones has been postponed and the Pincha will not play it in January."
       }
     ],
     "foto": {
-      "alt": "The Estudiantes starters pose at the Maracaná ahead of the semi-final against Flamengo."
+      "alt": "The Estudiantes coaching staff talk during a training session in City Bell."
     }
   },
   "proximos": [],

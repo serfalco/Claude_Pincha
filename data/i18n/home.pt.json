@@ -1,83 +1,80 @@
 {
   "hoy": {
-    "titular": "Verón confirma novo estádio e a Recopa continua adiada",
-    "resumen": "Juan Sebastián Verón anunciou a intenção de construir um novo estádio para Estudiantes, enquanto a AFA mantém a Recopa de Campeones sem data. Além disso, o clube continua trabalhando na renovação de José Sosa e em vários reforços para 2027.",
+    "titular": "Sondagem por Baltasar recusada e Schunke se despede",
+    "resumen": "A diretoria recusou uma sondagem europeia por Baltasar Rodríguez e se despediu de Jonatan Schunke, que vai trabalhar com Vivas no Tigre. Enquanto isso, o Pincha monta o ataque de 2027: Corcho Rodríguez, Tomás Molina e Nacho Russo estão na pauta.",
     "siete": [
       {
-        "titulo": "Verón confirma novo estádio",
-        "texto": "O presidente Verón anunciou que o clube buscará construir um estádio próprio, ampliando a infraestrutura do Pincha."
+        "titulo": "Recusada sondagem europeia por Baltasar",
+        "texto": "Da Europa perguntaram as condições de Baltasar Rodríguez (segundo o Diario Hoy, o CSKA de Moscou) e a diretoria disse não."
       },
       {
-        "titulo": "Recopa continua sem data",
-        "texto": "A AFA mantém o adiamento da Recopa de Campeones; ainda não há calendário definido."
+        "titulo": "Schunke sai com despedida do clube",
+        "texto": "Depois de três anos no comando do time de reservas, Jonatan Schunke deixa o clube para integrar a comissão técnica de Nelson Vivas no Tigre. O clube se despediu com uma mensagem."
       },
       {
-        "titulo": "Sosa continuará por mais um ano",
-        "texto": "José Sosa renovou seu contrato por uma temporada, com revisão na metade do ano."
+        "titulo": "Corcho Rodríguez, opção para voltar",
+        "texto": "Jorge \"Corcho\" Rodríguez acertou a saída antecipada do Monterrey e aparece entre as opções do Pincha para 2027. Ainda não há acordo confirmado."
       },
       {
-        "titulo": "Corcho Rodríguez fora do elenco",
-        "texto": "Baltasar Rodríguez recebeu suspensão após a expulsão contra Flamengo e ficará fora da próxima partida."
+        "titulo": "Pedem condições por Tomás Molina",
+        "texto": "O Estudiantes perguntou pelo centroavante do Argentinos Juniors para reforçar o ataque de 2027. Por enquanto é só uma consulta."
       },
       {
-        "titulo": "Estudiantes pede condições por Tomás Molina",
-        "texto": "O clube negocia a possível chegada do atacante do Argentinos Juniors, buscando reforçar a linha de ataque em 2027."
+        "titulo": "Pierani sairá por empréstimo",
+        "texto": "O zagueiro de 20 anos jogou cinco partidas no ano: clube, comissão técnica e jogador combinaram buscar uma saída para ele ganhar minutos."
       },
       {
-        "titulo": "Marchesín, opção para o gol",
-        "texto": "O ex-Boca Agustín Marchesín, livre após lesão, está entre os goleiros que o Estudiantes estuda."
+        "titulo": "Nacho Russo, outra opção no ataque",
+        "texto": "O filho de Miguel Ángel Russo está entre as alternativas que o clube analisa para o ataque. É uma opção, não uma negociação."
       },
       {
-        "titulo": "Schunke poderia se juntar ao corpo técnico",
-        "texto": "Estão sendo afinados os últimos detalhes para que Jonatan Schunke acompanhe Nelson Vivas no Tigre."
+        "titulo": "Verón e o sonho de um estádio novo",
+        "texto": "O presidente confirmou que, no futuro, o clube vai buscar construir um novo estádio, além de seguir crescendo em infraestrutura."
       }
     ],
     "linea": [
       {
-        "texto": "A diretoria respondeu rotundamente à pesquisa milionária que chegou ao clube."
+        "texto": "Segundo o Diario Hoy, o clube recusou uma sondagem do CSKA de Moscou por Baltasar Rodríguez."
       },
       {
-        "texto": "Pierani, com apenas cinco partidas, sai a empréstimo para buscar minutos."
+        "texto": "O clube se despediu de Jonatan Schunke, que deixa as reservas após três anos para trabalhar com Vivas."
       },
       {
-        "texto": "Corcho Rodríguez está afastado do elenco após a expulsão contra Flamengo."
+        "texto": "Chegou da Europa uma sondagem milionária por um jogador e a diretoria fixou sua posição."
       },
       {
-        "texto": "Estudiantes exigiu condições para a possível contratação de Tomás Molina."
+        "texto": "Pierani, com cinco jogos no ano, sairá por empréstimo para ganhar minutos."
       },
       {
-        "texto": "Foram publicados os nomes que o clube tem em mira para reforçar a linha de ataque em 2027."
+        "texto": "O VAVEL vê muito perto a volta de Corcho Rodríguez ao Pincha."
       },
       {
-        "texto": "Universidades e Estudiantes percorreram La Plata lembrando as vítimas da ditadura."
+        "texto": "O Estudiantes pediu condições por Tomás Molina, o camisa 9 do Argentinos."
       },
       {
-        "texto": "Nacho Russo aparece como uma das opções para reforçar o ataque."
+        "texto": "Um por um, os atacantes que o clube avalia para 2027."
       },
       {
-        "texto": "Verón confirmou que o clube buscará construir um novo estádio."
+        "texto": "Verón confirmou que no futuro o clube buscará construir um novo estádio."
       },
       {
-        "texto": "Foram apresentados os dados chave da final da Libertadores contra Palmeiras."
+        "texto": "O clube analisa uma possível venda de Tiago Palacios."
       },
       {
-        "texto": "A UCALP deu fim à mobilidade acadêmica de estudantes internacionais 2026."
-      },
-      {
-        "texto": "Está sendo cogida a possível venda do jovem Tiago Palacio."
-      },
-      {
-        "texto": "O canal que transmitirá o duelo contra Independencia Rivadavia na Supercopa Internacional."
-      },
-      {
-        "texto": "Boca está interessado no atacante número 10 do Estudiantes."
+        "texto": "No Boca falam de interesse pelo camisa 10 do Pincha."
       },
       {
         "texto": "Verón: \"Gostaria que o clube pudesse crescer em infraestrutura\"."
+      },
+      {
+        "texto": "Verón criticou a AFA pelo adiamento da Recopa de Campeones."
+      },
+      {
+        "texto": "A Recopa de Campeones foi adiada e o Pincha não a jogará em janeiro."
       }
     ],
     "foto": {
-      "alt": "Os titulares de Estudiantes posam no Maracaná antes da semifinal com Flamengo."
+      "alt": "A comissão técnica do Estudiantes conversa durante um treino em City Bell."
     }
   },
   "proximos": [],

@@ -158,15 +158,15 @@
   ],
   "linea": [
     {
-      "hora": "2026-12-10T23:37:00-03:00",
+      "hora": "2026-12-10T21:52:00-03:00",
       "fuente": "Planeta Boca Juniors",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHFHcFZoaHMyQnNya19fQV9sLXdLd2pMeENLRzJZQjhUQjZrMEJ2ZWRfVzBBU010OHI3OU9mOGl0OTdCMjF6blgxU2ZDVW1zaEM0c0xHX1hmRTFuOEpQZ19UaVc2aUYxdVc4NXpaUFlaSU9tM2lXSlNxNDdYMEpEV0tVUF9zSkUwS29sUGRIdU52SVc3RlVDdmRzX1Y2TlFqRXo0d3pSdU5mNW04?oc=5",
       "texto": {
-        "es": "Boca está interesado en el delantero número 10 de Estudiantes.",
-        "en": "Boca are interested in Estudiantes' number 10 striker.",
-        "pt": "Boca está interessado no atacante número 10 do Estudiantes.",
-        "zh": "Boca 对 Estudiantes 的 10 号前锋感兴趣。",
-        "hi": "Boca Estudiantes के फॉरवर्ड नंबर १० में रुचि रखता है।"
+        "es": "Desde Boca hablan de interés por el 10 del Pincha.",
+        "en": "Boca are reportedly interested in the Pincha's number 10.",
+        "pt": "No Boca falam de interesse pelo camisa 10 do Pincha.",
+        "zh": "Boca方面传出对Pincha十号球员感兴趣。",
+        "hi": "Boca की ओर से Pincha के नंबर 10 में दिलचस्पी की बात।"
       }
     },
     {
@@ -175,10 +175,10 @@
       "url": "https://estudiantesdelaplata.com/me-gustaria-que-el-club-pueda-crecer-en-infraestructura/",
       "texto": {
         "es": "Verón: \"Me gustaría que el club pueda crecer en infraestructura\".",
-        "en": "Verón: \"I would like the club to be able to grow in infrastructure\".",
+        "en": "Verón: \"I'd like the club to be able to grow in infrastructure\".",
         "pt": "Verón: \"Gostaria que o clube pudesse crescer em infraestrutura\".",
-        "zh": "Verón：“我希望俱乐部在基础设施上能够成长”。",
-        "hi": "Verón: \"मैं चाहता हूँ कि क्लब बुनियादी ढाँचा में बढ़ सके\"।"
+        "zh": "Verón：“希望俱乐部能在基础设施上不断发展”。",
+        "hi": "Verón: \"मैं चाहता हूँ कि क्लब इंफ्रास्ट्रक्चर में आगे बढ़े\"।"
       }
     },
     {
@@ -186,11 +186,11 @@
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-apunto-contra-la-afa-la-suspension-la-recopa-campeones-n138819",
       "texto": {
-        "es": "Verón apuntó contra la AFA por la suspensión de la Recopa de Campeones.",
-        "en": "Verón hit out at the AFA over the suspension of the Recopa de Campeones.",
-        "pt": "Verón criticou a AFA pela suspensão da Recopa de Campeones.",
-        "zh": "Verón就Recopa de Campeones暂停一事炮轰AFA。",
-        "hi": "Recopa de Campeones के स्थगन पर Verón ने AFA पर निशाना साधा।"
+        "es": "Verón apuntó contra la AFA por la postergación de la Recopa de Campeones.",
+        "en": "Verón took aim at the AFA over the postponement of the Recopa de Campeones.",
+        "pt": "Verón criticou a AFA pelo adiamento da Recopa de Campeones.",
+        "zh": "Verón就Recopa de Campeones延期一事炮轰AFA。",
+        "hi": "Verón ने Recopa de Campeones टलने पर AFA पर निशाना साधा।"
       }
     },
     {
@@ -294,11 +294,11 @@
       "fuente": "El Día",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaENwc1ltVlVkU1V3WWdrdEhqTnVvVFB6cEc3U1BBanVKaHVwS0hLN0FzRHFwMnFBUHZnbTAwTFdjRUV5anhVUGhpN04yOUZBLW55Rkw4QnZBVEtDQmhfNlhETlJzTmNVaHdrZnltUnhXb3IwRVpibXcwQWxqbTZPNEVJcHhYUUdaUHZtSHRhNF9KSkJ1eEc3T0Z2U25vRGN5OThQMHNfekVrMzQyYWtpcEg1OXhZU1E?oc=5",
       "texto": {
-        "es": "Se postergó la Recopa y Estudiantes no la jugará en enero.",
-        "en": "The Recopa was postponed and Estudiantes will not play it in January.",
-        "pt": "A Recopa foi adiada e o Estudiantes não a jogará em janeiro.",
-        "zh": "Recopa延期，Estudiantes不会在1月出战。",
-        "hi": "Recopa टल गया, Estudiantes जनवरी में नहीं खेलेगा।"
+        "es": "La Recopa de Campeones se postergó y el Pincha no la jugará en enero.",
+        "en": "The Recopa de Campeones has been postponed and the Pincha will not play it in January.",
+        "pt": "A Recopa de Campeones foi adiada e o Pincha não a jogará em janeiro.",
+        "zh": "Recopa de Campeones延期，Pincha不会在一月出战。",
+        "hi": "Recopa de Campeones टल गया और Pincha इसे जनवरी में नहीं खेलेगा।"
       }
     },
     {

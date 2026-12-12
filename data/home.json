@@ -1,127 +1,109 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-12T00:17:00-03:00",
+  "actualizado": "2026-12-12T07:30:00-03:00",
   "hoy": {
-    "titular": "Verón confirma nuevo estadio y la Recopa sigue postergada",
+    "titular": "Rechazaron un sondeo por Baltasar y se fue Schunke",
     "foto": {
-      "id": "2026-10-23_maracanazo-y-a-la-final_1",
-      "alt": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo."
+      "id": "2026-10-21_medina-los-lleva-a-todos_1",
+      "alt": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell."
     },
-    "resumen": "Juan Sebastián Verón anunció la intención de construir un nuevo estadio para Estudiantes, mientras la AFA mantiene la Recopa de Campeones sin fecha. Además, el club sigue trabajando en la renovación de José Sosa y en varios refuerzos para 2027.",
+    "resumen": "La dirigencia le dijo que no a un sondeo europeo por Baltasar Rodríguez y despidió a Jonatan Schunke, que se va con Vivas a Tigre. Mientras tanto, el Pincha arma el ataque 2027: suenan el Corcho Rodríguez, Tomás Molina y Nacho Russo.",
     "siete": [
       {
-        "tema": "veron-infraestructura",
-        "titulo": "Verón confirma nuevo estadio",
-        "texto": "El presidente Verón anunció que el club buscará construir un estadio propio, ampliando la infraestructura del Pincha.",
-        "novedad": "Verón confirmó la construcción de un nuevo estadio"
-      },
-      {
-        "tema": "recopa-postergacion",
-        "titulo": "Recopa sigue sin fecha",
-        "texto": "La AFA mantiene la postergación de la Recopa de Campeones; aún no hay calendario definido."
-      },
-      {
-        "tema": "sosa-renovacion",
-        "titulo": "Sosa seguirá un año más",
-        "texto": "José Sosa renovó su contrato por una temporada, con revisión a mitad de año."
-      },
-      {
-        "tema": "corcho-rodriguez",
-        "titulo": "Corcho Rodríguez fuera del plantel",
-        "texto": "Baltasar Rodríguez recibió suspensión tras la expulsión contra Flamengo y quedará fuera del próximo partido."
-      },
-      {
-        "tema": "tomas-molina",
-        "titulo": "Estudiantes pide condiciones por Tomás Molina",
-        "texto": "El club negocia la posible llegada del delantero de Argentinos Juniors, buscando reforzar la delantera 2027."
-      },
-      {
-        "tema": "marchesin-arco",
-        "titulo": "Marchesín, opción para el arco",
-        "texto": "El ex Boca Agustín Marchesín, libre tras lesión, está entre los arqueros que estudia Estudiantes."
+        "tema": "baltasar-sondeo",
+        "titulo": "No a un sondeo europeo por Baltasar",
+        "texto": "Desde Europa preguntaron condiciones por Baltasar Rodríguez (según Diario Hoy, el CSKA de Moscú) y la dirigencia dijo que no."
       },
       {
         "tema": "schunke-vivas",
-        "titulo": "Schunke podría sumarse al cuerpo técnico",
-        "texto": "Se afinan los últimos detalles para que Jonatan Schunke acompañe a Nelson Vivas en Tigre."
+        "titulo": "Se fue Schunke: el club lo despidió",
+        "texto": "Después de tres años al frente de la Reserva, Jonatan Schunke deja el club para sumarse al cuerpo técnico de Nelson Vivas en Tigre. El club lo despidió con un mensaje.",
+        "novedad": "El club confirmó su salida y lo despidió"
+      },
+      {
+        "tema": "corcho-rodriguez",
+        "titulo": "El Corcho Rodríguez, opción para volver",
+        "texto": "Jorge \"Corcho\" Rodríguez acordó dejar Monterrey antes de tiempo y aparece entre las opciones del Pincha para 2027. Todavía no hay acuerdo confirmado."
+      },
+      {
+        "tema": "tomas-molina",
+        "titulo": "Piden condiciones por Tomás Molina",
+        "texto": "Estudiantes preguntó por el centrodelantero de Argentinos Juniors para reforzar el ataque de 2027. Por ahora es una consulta."
+      },
+      {
+        "tema": "pierani-prestamo",
+        "titulo": "Pierani saldrá a préstamo",
+        "texto": "El defensor de 20 años jugó cinco partidos en el año: el club, el cuerpo técnico y el jugador acordaron buscarle una salida para que sume minutos."
+      },
+      {
+        "tema": "nacho-russo",
+        "titulo": "Nacho Russo, otra variante arriba",
+        "texto": "El hijo de Miguel Ángel Russo aparece entre las alternativas que analiza el club para el ataque. Es una opción, no una negociación."
+      },
+      {
+        "tema": "veron-infraestructura",
+        "titulo": "Verón y el sueño de un estadio nuevo",
+        "texto": "El presidente confirmó que, a futuro, el club buscará construir un nuevo estadio, además de seguir creciendo en infraestructura."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-11T19:46:00-03:00",
-        "texto": "La dirigencia respondió rotundamente al sondeo millonario que llegó al club.",
+        "hora": "2026-12-12T00:00:00-03:00",
+        "texto": "Según Diario Hoy, el club le dijo que no a un sondeo del CSKA de Moscú por Baltasar Rodríguez.",
+        "fuente": "Diario Hoy",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkdnZC1LTGY0YTdGd0QzVFhWVWlNV3ZyaXhPUHFITlUwQXZRYmdxc21nSlpJVFhRRnpqRi1kZERpV2FOTkRjSXhXQndzZzl2aDBzMUxhaTgxa25NaHRtRFJQMjVxUVFMSVE4dUhPNlBQOTB5VUZKNURBLU5IMmVWTjlqOWt1c3R0ZzNWUjUwc0E0cFNkVEV3WFR4ME5NLVNiRExiRTdVaTRpYjJWbWpJ0gG0AUFVX3lxTFBuaEFHRVJzR19lWDl0ZHo0SXRCd2JadzVac2NGQVc2dmJjRXVyQ2JhNFdzODBPVHQwdEo2dzhiTGxfVFBLWlNrU0x5VGZmZ2NXMzg1UjRiRnNId2p4ZHN5YjZtMFFkU2JDYXAtTmF6QnBBNFpMTnBCaXBqSDM3X1RMR25CQ0JfRGI0NUFteDlSTUNmNmM3S0pzR1BkQk1lazB1YWRoNnBVVkV0RGhkU2tZSFdjdw?oc=5"
+      },
+      {
+        "hora": "2026-12-11T21:21:00-03:00",
+        "texto": "El club despidió a Jonatan Schunke, que deja la Reserva tras tres años para sumarse a Vivas.",
         "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE1pNm5TSXBsQ3Vzc2tvV2M0SkxNanduQkV6STZzYUZMY1B5WUJ4bGcxbmtsakNlZzZvRkNrRWk0cHlmWWtCWUpBbjhQc0FIRk5zNnRCTm4xYi1OLWJldUdSZk9Mdjc1N2hwamRlNVl6UXVqbWktYXU5MjVSUFBQS2NCZXNucGVoUll4d283SHNyYXVUT0h4eUdsZ3kyRmV0cFRvWHllV0VoZVF6UUUtazNLeWw0UnRKQklV?oc=5"
+        "url": "https://www.infocielo.com/deportes/estudiantes-es-tu-casa-la-emotiva-despedida-del-pincha-al-flaco-schunke-que-deja-la-reserva-para-trabajar-con-vivas"
+      },
+      {
+        "hora": "2026-12-11T19:46:00-03:00",
+        "texto": "Llegó un sondeo millonario desde Europa por un jugador y la dirigencia fijó su postura.",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/el-sondeo-millonario-que-llego-a-estudiantes-y-la-tajante-respuesta-de-la-dirigencia"
       },
       {
         "hora": "2026-12-11T18:05:00-03:00",
-        "texto": "Pierani, con solo cinco partidos, sale a préstamo para buscar minutos.",
+        "texto": "Pierani, con cinco partidos en el año, saldrá a préstamo para sumar minutos.",
         "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUgzSk1iMVVsbTlYT1gyQW1RQ0MtOUloeXc0OF90bjJKLVNNcnJBNnJRTGxsaHpld2VKc1ZSMllkSDNSMllpZW5oSXR6ajdtejRyS25JWVZHeFZxTUtKb2g3T2hnSjI4c2V5VlJ0czlFcDZkeHo4SGpkQk1OM0dEekZsUVoyc1JZRnhxTl9Tb2VCSXFucXJDd0FOSHQzTVN6Y0h4Uy00QXpNamkwSGRQbmVMSVp6emJyNGFucHExcVFXSkZrNUE?oc=5"
+        "url": "https://www.infocielo.com/deportes/jugo-cinco-partidos-en-el-ano-y-ahora-sale-a-prestamo-la-situacion-de-pierani-en-estudiantes"
       },
       {
         "hora": "2026-12-11T17:24:00-03:00",
-        "texto": "Corcho Rodríguez está alejado del plantel tras la expulsión contra Flamengo.",
+        "texto": "VAVEL ve muy cerca la vuelta del Corcho Rodríguez al Pincha.",
         "fuente": "VAVEL.com",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXdTS3BfZnZ6Tl9zblUtWlUzVEZnc0hxVGhic1hiU1BGRFhSeWFJTThHa29MaXZsOVdmRFRlckluY2pyZ0xZeUhmN0pMQkpwT3RNVjl4dXQ0Um9OMkIxLW1IdWhrTjM4S2RUUW96cDQ5QmQ2bHhfZzg5VDFUa1NKRWtMd01QUFBSNGl1WFpDdGZxUV92M3ktc0FVaUI2Z3U4NGpNLUpzVVZxNWtGRzNiVHJ0aG1HcDd2WGd0Yktndk5BeGt4dWtSVTh0ZDBrcTZZWGc?oc=5"
       },
       {
         "hora": "2026-12-11T15:37:00-03:00",
-        "texto": "Estudiantes exigió condiciones para la posible contratación de Tomás Molina.",
+        "texto": "Estudiantes pidió condiciones por Tomás Molina, el nueve de Argentinos.",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/estudiantes-pidio-condiciones-tomas-molina-el-delantero-argentinos-juniors-n138856"
       },
       {
         "hora": "2026-12-11T14:44:00-03:00",
-        "texto": "Se publicaron los nombres que el club tiene en la mira para reforzar la delantera en 2027.",
+        "texto": "Uno por uno, los delanteros que evalúa el club para 2027.",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUZnVWt1SUFhY2pYaGZPSHNEUWpod0xQa1BpR2tydDljTkJ3X0JoX05pQ0lwaTB5M3FhWWQ4UkZZOEF0cUZfV241cHdpR3d3VVpIZkZxV0hNYmV5VV9uVUJVWE5td0xaRmNESmprakRjWWxMd3VzcFVaTXoxYzY1ekZ3YlJidEZXRm5vZzZJTjdOanVmZ2U4ckoyemVnUWVFWWJnRmM3NU4yMk9PcUk1d19mMDFfVTlTdGdNT1cyTXlMV0FuaTVSMmFKNHo?oc=5"
       },
       {
-        "hora": "2026-12-11T14:05:00-03:00",
-        "texto": "Universidades y Estudiantes recorrieron La Plata recordando a las víctimas de la dictadura.",
-        "fuente": "Punto Capital",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMkQ0VlRrelZzNjJycWRHenhSQ1lxdE9SbzZPaHJaWVNvNnNxM2NYYzluclVYemRjclE4ZmItWWNXcXlaSklZQzhjYlhSRmVxaFhpSHdWUU5vMTVyTG9YUHlNVVdOUDFFSkFpUjJGUkttclBHN1Y4NUNPOTJVTldYVDVET1hRZW51Yk9MbkZXWERLRWhnelQzeGVmaFk1ZlQ1MFVmOHZwVm10djFrcHdfbmlaM1VTSDNqUHZkcTRITFBLUllBVlBXNTZJUkd0RnRFUVg0WUhXeDFEVU9XSTl4d1pB?oc=5"
-      },
-      {
-        "hora": "2026-12-11T14:04:00-03:00",
-        "texto": "Nacho Russo aparece como una de las opciones para reforzar el ataque.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ0VucngxOGxuVXg4emNiSWQzUks4SkNhUjVFaEdmMUtSVW5YR3NHbnY4d0J6V1ZVdFQyaDlKU2U5QWp6bmZMNUN4RWNtelZ1bVc1X3dqRk04LU5WSloyLTRwYkk5eFdVNEphMEViV09tYjhfWnpZOVJLSzFuMm54Q2pKRWRDNVh0Z0pBdTVUb04yYkVMaWJfOEMzY2l4eXBEZFFNZDZBcVRJcGV5TzNDMS1nZ0N3cGltZUx0eGR5RUVxQ05LX0lVYnozUHZTclNCYVNrNUFNYTRic0doR3c?oc=5"
-      },
-      {
         "hora": "2026-12-11T11:19:00-03:00",
-        "texto": "Verón confirmó que el club buscará construir un nuevo estadio.",
+        "texto": "Verón confirmó que a futuro el club buscará construir un nuevo estadio.",
         "fuente": "0221",
         "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-confirmo-que-buscaran-construir-un-nuevo-estadio-estudiantes-n138834"
       },
       {
-        "hora": "2026-12-11T11:00:00-03:00",
-        "texto": "Se presentaron los datos clave de la final de la Libertadores contra Palmeiras.",
-        "fuente": "Señal Colombia",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbko0a1gzMHN5Z05wX3FqdHJaVjVLNGpnVEtRSXlQSTdpUl83b3pXMUVXUFRQdklHbmd1QjlJMWpKYlVfUDlld0NBM3JPMDFKWE0wVDJLTnJYNGNUYzRTNF9yUDFEMzBod1o4dlRidEJJOG1MV25VTG9Rbms3SDhwTDFvZkl6RTc3Sk9FYmxFcVhUOXFja1ZTdWlrNG5od2Vo0gGkAUFVX3lxTE02OTNBY2Ywanc0Rmtac3VVYWpWTi1uRkZ1eXBqQVJHc2RxbkFKR2FFcFJqX2drTFVXX3lqSHdiUkZpVWZSZjhzcUpnZUR5eWJXWEFQX2JDYWRoV004RGo4UWxrMG5OdnlVcTVXMlo3aTZjMk5TeTQ5VjJ0RlNBM0ZGMkhaWjRDOUw2ZkZ5UGgzYTRDMlJDeDZDV2hQaF9Yc2FnNF9O?oc=5"
-      },
-      {
-        "hora": "2026-12-11T09:48:00-03:00",
-        "texto": "La UCALP dio cierre a la movilidad académica de estudiantes internacionales 2026.",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/la-ucalp-despidio-a-los-estudiantes-internacionales-que-participaron-de-la-movilidad-academica-2026/"
-      },
-      {
-        "hora": "2026-12-11T08:00:00-03:00",
-        "texto": "Se baraja la posible venta del joven Tiago Palacio.",
+        "hora": "2026-12-11T08:00:43-03:00",
+        "texto": "El club analiza una posible venta de Tiago Palacios.",
         "fuente": "Punto Capital",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSThPazYyNmU5V3oxc2hPbnJnemhHWGxTY2l4UFJKajAyWTFyYmd1QS11SnpZZU5VS0dOMmc2ajROZUt2M2hyUFlRRzZpRjNwb19zZDVaalRKaDZKOVNJOWJzckY2YmFlMXBwanVGZ3NBZHdyUS0zeS1UU1FOX1dLZzNsWVdMTTg1SW90UXFkRFBWeFZHc05R?oc=5"
       },
       {
-        "hora": "2026-12-11T06:12:00-03:00",
-        "texto": "El canal que transmitirá el duelo contra Independiente Rivadavia en la Supercopa Internacional.",
-        "fuente": "DeporTV",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUl4NkZFZ3ZlZnBaOXRYM2d1d0FzSlR2bE1la05rTWt3d0Eydi1qNVViMmR6dVBkR1RpcnpRUHNoN2dVeThMYWZnaERpVllLWlZTVXNBZ1hzcWRMYm55MVVJOEJqNUpIMlhGdzZzTUNIczVTS3hlSFNiamFlaktlZkplSjJ3Q3NFX1AtUmpqakdma1hHMXgtcVJqR2Z5QWJRcHhRRnh2Y0FCRHVjb2NxYXZsMTNIaU5MRTFnXzF1QWhxc1BtcjQ3VmRaSkhPQQ?oc=5"
-      },
-      {
-        "hora": "2026-12-10T23:37:00-03:00",
-        "texto": "Boca está interesado en el delantero número 10 de Estudiantes.",
+        "hora": "2026-12-10T21:52:00-03:00",
+        "texto": "Desde Boca hablan de interés por el 10 del Pincha.",
         "fuente": "Planeta Boca Juniors",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHFHcFZoaHMyQnNya19fQV9sLXdLd2pMeENLRzJZQjhUQjZrMEJ2ZWRfVzBBU010OHI3OU9mOGl0OTdCMjF6blgxU2ZDVW1zaEM0c0xHX1hmRTFuOEpQZ19UaVc2aUYxdVc4NXpaUFlaSU9tM2lXSlNxNDdYMEpEV0tVUF9zSkUwS29sUGRIdU52SVc3RlVDdmRzX1Y2TlFqRXo0d3pSdU5mNW04?oc=5"
       },
@@ -130,6 +112,18 @@
         "texto": "Verón: \"Me gustaría que el club pueda crecer en infraestructura\".",
         "fuente": "Club",
         "url": "https://estudiantesdelaplata.com/me-gustaria-que-el-club-pueda-crecer-en-infraestructura/"
+      },
+      {
+        "hora": "2026-12-10T20:49:00-03:00",
+        "texto": "Verón apuntó contra la AFA por la postergación de la Recopa de Campeones.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-apunto-contra-la-afa-la-suspension-la-recopa-campeones-n138819"
+      },
+      {
+        "hora": "2026-12-10T13:18:00-03:00",
+        "texto": "La Recopa de Campeones se postergó y el Pincha no la jugará en enero.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaENwc1ltVlVkU1V3WWdrdEhqTnVvVFB6cEc3U1BBanVKaHVwS0hLN0FzRHFwMnFBUHZnbTAwTFdjRUV5anhVUGhpN04yOUZBLW55Rkw4QnZBVEtDQmhfNlhETlJzTmNVaHdrZnltUnhXb3IwRVpibXcwQWxqbTZPNEVJcHhYUUdaUHZtSHRhNF9KSkJ1eEc3T0Z2U25vRGN5OThQMHNfekVrMzQyYWtpcEg1OXhZU1E?oc=5"
       }
     ]
   },

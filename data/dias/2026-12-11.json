@@ -157,6 +157,18 @@
   ],
   "linea": [
     {
+      "hora": "2026-12-11T21:21:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/estudiantes-es-tu-casa-la-emotiva-despedida-del-pincha-al-flaco-schunke-que-deja-la-reserva-para-trabajar-con-vivas",
+      "texto": {
+        "es": "El club despidió a Jonatan Schunke, que deja la Reserva tras tres años para sumarse a Vivas.",
+        "en": "The club bid farewell to Jonatan Schunke, who leaves the reserves after three years to join Vivas.",
+        "pt": "O clube se despediu de Jonatan Schunke, que deixa as reservas após três anos para trabalhar com Vivas.",
+        "zh": "俱乐部送别Jonatan Schunke，他在执教预备队三年后将加入Vivas的团队。",
+        "hi": "क्लब ने Jonatan Schunke को विदाई दी, जो तीन साल बाद रिज़र्व छोड़कर Vivas से जुड़ रहे हैं।"
+      }
+    },
+    {
       "hora": "2026-12-11T19:46:00-03:00",
       "fuente": "Infocielo",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE1pNm5TSXBsQ3Vzc2tvV2M0SkxNanduQkV6STZzYUZMY1B5WUJ4bGcxbmtsakNlZzZvRkNrRWk0cHlmWWtCWUpBbjhQc0FIRk5zNnRCTm4xYi1OLWJldUdSZk9Mdjc1N2hwamRlNVl6UXVqbWktYXU5MjVSUFBQS2NCZXNucGVoUll4d283SHNyYXVUT0h4eUdsZ3kyRmV0cFRvWHllV0VoZVF6UUUtazNLeWw0UnRKQklV?oc=5",
@@ -166,6 +178,18 @@
         "pt": "A diretoria respondeu rotundamente à pesquisa milionária que chegou ao clube.",
         "zh": "俱乐部高层对到来的百万调查作出强硬回应。",
         "hi": "प्रबंधन ने क्लब तक पहुंचे मिलियन सर्वेक्षण पर दृढ़ता से प्रतिक्रिया दी।"
+      }
+    },
+    {
+      "hora": "2026-12-11T19:46:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/el-sondeo-millonario-que-llego-a-estudiantes-y-la-tajante-respuesta-de-la-dirigencia",
+      "texto": {
+        "es": "Llegó un sondeo millonario desde Europa por un jugador y la dirigencia fijó su postura.",
+        "en": "A big-money approach arrived from Europe for one player and the board made its position clear.",
+        "pt": "Chegou da Europa uma sondagem milionária por um jogador e a diretoria fixou sua posição.",
+        "zh": "欧洲方面就一名球员发出高额试探，俱乐部高层表明了立场。",
+        "hi": "यूरोप से एक खिलाड़ी के लिए बड़ी पूछताछ आई और प्रबंधन ने अपना रुख़ साफ़ किया।"
       }
     },
     {
@@ -181,15 +205,27 @@
       }
     },
     {
+      "hora": "2026-12-11T18:05:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://www.infocielo.com/deportes/jugo-cinco-partidos-en-el-ano-y-ahora-sale-a-prestamo-la-situacion-de-pierani-en-estudiantes",
+      "texto": {
+        "es": "Pierani, con cinco partidos en el año, saldrá a préstamo para sumar minutos.",
+        "en": "Pierani, with five matches this year, will go out on loan to get minutes.",
+        "pt": "Pierani, com cinco jogos no ano, sairá por empréstimo para ganhar minutos.",
+        "zh": "本年度仅出场五次的Pierani将被外租以获得出场时间。",
+        "hi": "इस साल पाँच मैच खेलने वाले Pierani मिनट पाने के लिए लोन पर जाएंगे।"
+      }
+    },
+    {
       "hora": "2026-12-11T17:24:00-03:00",
       "fuente": "VAVEL.com",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXdTS3BfZnZ6Tl9zblUtWlUzVEZnc0hxVGhic1hiU1BGRFhSeWFJTThHa29MaXZsOVdmRFRlckluY2pyZ0xZeUhmN0pMQkpwT3RNVjl4dXQ0Um9OMkIxLW1IdWhrTjM4S2RUUW96cDQ5QmQ2bHhfZzg5VDFUa1NKRWtMd01QUFBSNGl1WFpDdGZxUV92M3ktc0FVaUI2Z3U4NGpNLUpzVVZxNWtGRzNiVHJ0aG1HcDd2WGd0Yktndk5BeGt4dWtSVTh0ZDBrcTZZWGc?oc=5",
       "texto": {
-        "es": "Corcho Rodríguez está alejado del plantel tras la expulsión contra Flamengo.",
-        "en": "Corcho Rodríguez is away from the squad after the sending‑off against Flamengo.",
-        "pt": "Corcho Rodríguez está afastado do elenco após a expulsão contra Flamengo.",
-        "zh": "Corcho Rodríguez 在对阵 Flamengo 的驱逐后被排除在阵容之外。",
-        "hi": "Corcho Rodríguez Flamengo के खिलाफ एक्स्पल्शन के बाद प्लांटेल से दूर है।"
+        "es": "VAVEL ve muy cerca la vuelta del Corcho Rodríguez al Pincha.",
+        "en": "VAVEL sees Corcho Rodríguez's return to the Pincha as very close.",
+        "pt": "O VAVEL vê muito perto a volta de Corcho Rodríguez ao Pincha.",
+        "zh": "VAVEL认为Corcho Rodríguez回归Pincha已非常接近。",
+        "hi": "VAVEL के मुताबिक़ Corcho Rodríguez की Pincha में वापसी बहुत क़रीब है।"
       }
     },
     {
@@ -197,11 +233,11 @@
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/estudiantes-pidio-condiciones-tomas-molina-el-delantero-argentinos-juniors-n138856",
       "texto": {
-        "es": "Estudiantes exigió condiciones para la posible contratación de Tomás Molina.",
-        "en": "Estudiantes demanded conditions for the possible signing of Tomás Molina.",
-        "pt": "Estudiantes exigiu condições para a possível contratação de Tomás Molina.",
-        "zh": "Estudiantes 为可能签下 Tomás Molina 提出条件。",
-        "hi": "Estudiantes ने Tomás Molina की संभावित भर्ती के लिए शर्तें मांगी।"
+        "es": "Estudiantes pidió condiciones por Tomás Molina, el nueve de Argentinos.",
+        "en": "Estudiantes asked about terms for Tomás Molina, Argentinos' number nine.",
+        "pt": "O Estudiantes pediu condições por Tomás Molina, o camisa 9 do Argentinos.",
+        "zh": "Estudiantes询问了Argentinos九号Tomás Molina的转会条件。",
+        "hi": "Estudiantes ने Argentinos के नंबर 9 Tomás Molina के लिए शर्तें पूछीं।"
       }
     },
     {
@@ -209,11 +245,11 @@
       "fuente": "El Día",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUZnVWt1SUFhY2pYaGZPSHNEUWpod0xQa1BpR2tydDljTkJ3X0JoX05pQ0lwaTB5M3FhWWQ4UkZZOEF0cUZfV241cHdpR3d3VVpIZkZxV0hNYmV5VV9uVUJVWE5td0xaRmNESmprakRjWWxMd3VzcFVaTXoxYzY1ekZ3YlJidEZXRm5vZzZJTjdOanVmZ2U4ckoyemVnUWVFWWJnRmM3NU4yMk9PcUk1d19mMDFfVTlTdGdNT1cyTXlMV0FuaTVSMmFKNHo?oc=5",
       "texto": {
-        "es": "Se publicaron los nombres que el club tiene en la mira para reforzar la delantera en 2027.",
-        "en": "The names the club has in its sights to strengthen the attack for 2027 were released.",
-        "pt": "Foram publicados os nomes que o clube tem em mira para reforçar a linha de ataque em 2027.",
-        "zh": "俱乐部公布了计划在 2027 年加强前锋线的目标球员名单。",
-        "hi": "क्लब ने २०२७ में फॉरवर्ड लाइन को सुदृढ़ करने के लिए जिन नामों को देखा है, उन्हें प्रकाशित किया।"
+        "es": "Uno por uno, los delanteros que evalúa el club para 2027.",
+        "en": "One by one, the strikers the club is assessing for 2027.",
+        "pt": "Um por um, os atacantes que o clube avalia para 2027.",
+        "zh": "逐一盘点俱乐部为2027年考察的前锋。",
+        "hi": "एक-एक करके, वे स्ट्राइकर जिन पर क्लब 2027 के लिए विचार कर रहा है।"
       }
     },
     {
@@ -245,11 +281,11 @@
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-confirmo-que-buscaran-construir-un-nuevo-estadio-estudiantes-n138834",
       "texto": {
-        "es": "Verón confirmó que el club buscará construir un nuevo estadio.",
-        "en": "Verón confirmed that the club will seek to build a new stadium.",
-        "pt": "Verón confirmou que o clube buscará construir um novo estádio.",
-        "zh": "Verón 确认俱乐部将寻求建造新球场。",
-        "hi": "Verón ने पुष्टि की कि क्लब नया स्टेडियम बनाने की कोशिश करेगा।"
+        "es": "Verón confirmó que a futuro el club buscará construir un nuevo estadio.",
+        "en": "Verón confirmed that the club will look to build a new stadium in the future.",
+        "pt": "Verón confirmou que no futuro o clube buscará construir um novo estádio.",
+        "zh": "Verón证实俱乐部未来将寻求建造新球场。",
+        "hi": "Verón ने पुष्टि की कि भविष्य में क्लब नया स्टेडियम बनाने की कोशिश करेगा।"
       }
     },
     {
@@ -277,15 +313,15 @@
       }
     },
     {
-      "hora": "2026-12-11T08:00:00-03:00",
+      "hora": "2026-12-11T08:00:43-03:00",
       "fuente": "Punto Capital",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSThPazYyNmU5V3oxc2hPbnJnemhHWGxTY2l4UFJKajAyWTFyYmd1QS11SnpZZU5VS0dOMmc2ajROZUt2M2hyUFlRRzZpRjNwb19zZDVaalRKaDZKOVNJOWJzckY2YmFlMXBwanVGZ3NBZHdyUS0zeS1UU1FOX1dLZzNsWVdMTTg1SW90UXFkRFBWeFZHc05R?oc=5",
       "texto": {
-        "es": "Se baraja la posible venta del joven Tiago Palacio.",
-        "en": "A possible sale of the youngster Tiago Palacio is being considered.",
-        "pt": "Está sendo cogida a possível venda do jovem Tiago Palacio.",
-        "zh": "正在考虑出售年轻球员 Tiago Palacio 的可能性。",
-        "hi": "युवा Tiago Palacio की संभावित बिक्री पर विचार किया जा रहा है।"
+        "es": "El club analiza una posible venta de Tiago Palacios.",
+        "en": "The club is weighing up a possible sale of Tiago Palacios.",
+        "pt": "O clube analisa uma possível venda de Tiago Palacios.",
+        "zh": "俱乐部正在考虑出售Tiago Palacios的可能性。",
+        "hi": "क्लब Tiago Palacios की संभावित बिक्री पर विचार कर रहा है।"
       }
     },
     {
