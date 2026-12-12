@@ -21,6 +21,7 @@ BANCO = RAIZ / 'imagenes'
 WEB = BANCO / 'web'
 OG = WEB / 'og'
 PLACA = WEB / 'placa'
+PLACA_ACTIVA = False  # True para volver a generar la placa de las 7
 DIAS = RAIZ / 'data' / 'dias'
 HOME = RAIZ / 'data' / 'home.json'
 
@@ -233,7 +234,7 @@ def main():
 
     # Placa de "Las 7 del Pincha" del día de la home (se regenera si cambian los títulos o la foto).
     siete = home.get('hoy', {}).get('siete', [])
-    if len(siete) == 7:
+    if PLACA_ACTIVA and len(siete) == 7:  # placa para estados: pausada por pedido del dueño (12/12/2026)
         import hashlib
         fecha = home['actualizado'][:10]
         fid = home['hoy'].get('foto', {}).get('id')

@@ -17,16 +17,10 @@ export default {
   siete: "Pincha七条",
   sieteMarca: 'El Pincha Hoy',
   sieteLema: 'Pincha的要闻，不必翻遍上千家媒体。',
-  // Portada: "Las 7 del Pincha" (plegable, con etiquetas y WhatsApp). Ver src/components/hoy.mjs.
+  // Portada: "Las 7 del Pincha" (plegable). Ver src/components/hoy.mjs.
   sieteMarcaPortada: "每天早上7点（阿根廷时间）",
   sieteLemaPortada: "点开每条即可阅读。",
   sieteManana: "明早7点，再来七条。",
-  sieteEtiquetas: { nueva: "新", novedad: "更新", sigue: "持续", ultimo: "最后一天" },
-  sieteWaLabel: "通过WhatsApp分享",
-  sieteWaTodasLabel: "通过WhatsApp分享全部七条",
-  siete7Placa: "",
-  sieteWaUna: (n, titulo, url) => `今日Pincha七条（${n}/7）：${titulo}\n${url}`,
-  sieteWaTodas: (titulos, url) => `今日Pincha七条：\n${titulos.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\n阅读全文：${url}`,
   foto: '图片',
   gol: { ec: '乌龙', pen: '点球' },
   hoyCorto: '今天',

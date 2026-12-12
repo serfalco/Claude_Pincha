@@ -17,16 +17,10 @@ export default {
   siete: "Pincha की 7 ख़बरें",
   sieteMarca: 'El Pincha Hoy',
   sieteLema: 'Pincha की ज़रूरी ख़बरें, हज़ार अख़बार खंगाले बिना।',
-  // Portada: "Las 7 del Pincha" (plegable, con etiquetas y WhatsApp). Ver src/components/hoy.mjs.
+  // Portada: "Las 7 del Pincha" (plegable). Ver src/components/hoy.mjs.
   sieteMarcaPortada: "हर सुबह 7 बजे, अर्जेंटीना समय",
   sieteLemaPortada: "पढ़ने के लिए हर ख़बर पर टैप करें।",
   sieteManana: "कल सुबह 7 बजे, फिर 7 ख़बरें।",
-  sieteEtiquetas: { nueva: "नई", novedad: "अपडेट", sigue: "जारी", ultimo: "आख़िरी दिन" },
-  sieteWaLabel: "WhatsApp पर भेजें",
-  sieteWaTodasLabel: "सातों WhatsApp पर भेजें",
-  siete7Placa: "",
-  sieteWaUna: (n, titulo, url) => `आज की Pincha 7 (${n}/7): ${titulo}\n${url}`,
-  sieteWaTodas: (titulos, url) => `आज की Pincha 7:\n${titulos.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\nयहाँ पढ़ें: ${url}`,
   foto: 'फ़ोटो',
   gol: { ec: 'आत्मघाती', pen: 'पेनल्टी' },
   hoyCorto: 'आज',

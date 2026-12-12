@@ -17,16 +17,10 @@ export default {
   siete: "As 7 do Pincha",
   sieteMarca: 'El Pincha Hoy',
   sieteLema: 'O que importa do Pincha, sem procurar em mil jornais.',
-  // Portada: "Las 7 del Pincha" (plegable, con etiquetas y WhatsApp). Ver src/components/hoy.mjs.
+  // Portada: "Las 7 del Pincha" (plegable). Ver src/components/hoy.mjs.
   sieteMarcaPortada: "Todo dia às 7, horário argentino",
   sieteLemaPortada: "Toque em cada uma para ler.",
   sieteManana: "Amanhã às 7, mais 7.",
-  sieteEtiquetas: { nueva: "Nova", novedad: "Novidade", sigue: "Continua", ultimo: "Último dia" },
-  sieteWaLabel: "Mande pelo WhatsApp",
-  sieteWaTodasLabel: "Mande as 7 pelo WhatsApp",
-  siete7Placa: "",
-  sieteWaUna: (n, titulo, url) => `As 7 do Pincha de hoje (${n}/7): ${titulo}\n${url}`,
-  sieteWaTodas: (titulos, url) => `As 7 do Pincha de hoje:\n${titulos.map((x, i) => `${i + 1}. ${x}`).join('\n')}\n\nLeia em ${url}`,
   foto: 'Foto',
   gol: { ec: 'contra', pen: 'pên.' },
   hoyCorto: 'Hoje',
