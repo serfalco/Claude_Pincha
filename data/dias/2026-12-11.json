@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-23_maracanazo-y-a-la-final_1",
+    "alt": {
+      "es": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo.",
+      "en": "Estudiantes' starters pose at the Maracaná before the semi‑final against Flamengo.",
+      "pt": "Os titulares de Estudiantes posam no Maracaná antes da semifinal com Flamengo.",
+      "zh": "Estudiantes的首发球员在Maracaná拍照，赛前将对阵Flamengo的半决赛。",
+      "hi": "Estudiantes के प्रमुख खिलाड़ी Maracaná में Flamengo के साथ सेमीफ़ाइनल से पहले पोज़ दे रहे हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "recopa-postergacion",
@@ -145,17 +155,151 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-23_maracanazo-y-a-la-final_1",
-    "alt": {
-      "es": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo.",
-      "en": "Estudiantes' starters pose at the Maracaná before the semi‑final against Flamengo.",
-      "pt": "Os titulares de Estudiantes posam no Maracaná antes da semifinal com Flamengo.",
-      "zh": "Estudiantes的首发球员在Maracaná拍照，赛前将对阵Flamengo的半决赛。",
-      "hi": "Estudiantes के प्रमुख खिलाड़ी Maracaná में Flamengo के साथ सेमीफ़ाइनल से पहले पोज़ दे रहे हैं।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-11T19:46:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE1pNm5TSXBsQ3Vzc2tvV2M0SkxNanduQkV6STZzYUZMY1B5WUJ4bGcxbmtsakNlZzZvRkNrRWk0cHlmWWtCWUpBbjhQc0FIRk5zNnRCTm4xYi1OLWJldUdSZk9Mdjc1N2hwamRlNVl6UXVqbWktYXU5MjVSUFBQS2NCZXNucGVoUll4d283SHNyYXVUT0h4eUdsZ3kyRmV0cFRvWHllV0VoZVF6UUUtazNLeWw0UnRKQklV?oc=5",
+      "texto": {
+        "es": "La dirigencia respondió rotundamente al sondeo millonario que llegó al club.",
+        "en": "The board responded emphatically to the million‑dollar poll that reached the club.",
+        "pt": "A diretoria respondeu rotundamente à pesquisa milionária que chegou ao clube.",
+        "zh": "俱乐部高层对到来的百万调查作出强硬回应。",
+        "hi": "प्रबंधन ने क्लब तक पहुंचे मिलियन सर्वेक्षण पर दृढ़ता से प्रतिक्रिया दी।"
+      }
+    },
+    {
+      "hora": "2026-12-11T18:05:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUgzSk1iMVVsbTlYT1gyQW1RQ0MtOUloeXc0OF90bjJKLVNNcnJBNnJRTGxsaHpld2VKc1ZSMllkSDNSMllpZW5oSXR6ajdtejRyS25JWVZHeFZxTUtKb2g3T2hnSjI4c2V5VlJ0czlFcDZkeHo4SGpkQk1OM0dEekZsUVoyc1JZRnhxTl9Tb2VCSXFucXJDd0FOSHQzTVN6Y0h4Uy00QXpNamkwSGRQbmVMSVp6emJyNGFucHExcVFXSkZrNUE?oc=5",
+      "texto": {
+        "es": "Pierani, con solo cinco partidos, sale a préstamo para buscar minutos.",
+        "en": "Pierani, with only five matches, is going out on loan to seek minutes.",
+        "pt": "Pierani, com apenas cinco partidas, sai a empréstimo para buscar minutos.",
+        "zh": "Pierani 仅出场五场，即将租借以争取上场时间。",
+        "hi": "Pierani, केवल पाँच मैचों के साथ, मिनट खोजने के लिए ऋण पर जाता है।"
+      }
+    },
+    {
+      "hora": "2026-12-11T17:24:00-03:00",
+      "fuente": "VAVEL.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXdTS3BfZnZ6Tl9zblUtWlUzVEZnc0hxVGhic1hiU1BGRFhSeWFJTThHa29MaXZsOVdmRFRlckluY2pyZ0xZeUhmN0pMQkpwT3RNVjl4dXQ0Um9OMkIxLW1IdWhrTjM4S2RUUW96cDQ5QmQ2bHhfZzg5VDFUa1NKRWtMd01QUFBSNGl1WFpDdGZxUV92M3ktc0FVaUI2Z3U4NGpNLUpzVVZxNWtGRzNiVHJ0aG1HcDd2WGd0Yktndk5BeGt4dWtSVTh0ZDBrcTZZWGc?oc=5",
+      "texto": {
+        "es": "Corcho Rodríguez está alejado del plantel tras la expulsión contra Flamengo.",
+        "en": "Corcho Rodríguez is away from the squad after the sending‑off against Flamengo.",
+        "pt": "Corcho Rodríguez está afastado do elenco após a expulsão contra Flamengo.",
+        "zh": "Corcho Rodríguez 在对阵 Flamengo 的驱逐后被排除在阵容之外。",
+        "hi": "Corcho Rodríguez Flamengo के खिलाफ एक्स्पल्शन के बाद प्लांटेल से दूर है।"
+      }
+    },
+    {
+      "hora": "2026-12-11T15:37:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-pidio-condiciones-tomas-molina-el-delantero-argentinos-juniors-n138856",
+      "texto": {
+        "es": "Estudiantes exigió condiciones para la posible contratación de Tomás Molina.",
+        "en": "Estudiantes demanded conditions for the possible signing of Tomás Molina.",
+        "pt": "Estudiantes exigiu condições para a possível contratação de Tomás Molina.",
+        "zh": "Estudiantes 为可能签下 Tomás Molina 提出条件。",
+        "hi": "Estudiantes ने Tomás Molina की संभावित भर्ती के लिए शर्तें मांगी।"
+      }
+    },
+    {
+      "hora": "2026-12-11T14:44:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUZnVWt1SUFhY2pYaGZPSHNEUWpod0xQa1BpR2tydDljTkJ3X0JoX05pQ0lwaTB5M3FhWWQ4UkZZOEF0cUZfV241cHdpR3d3VVpIZkZxV0hNYmV5VV9uVUJVWE5td0xaRmNESmprakRjWWxMd3VzcFVaTXoxYzY1ekZ3YlJidEZXRm5vZzZJTjdOanVmZ2U4ckoyemVnUWVFWWJnRmM3NU4yMk9PcUk1d19mMDFfVTlTdGdNT1cyTXlMV0FuaTVSMmFKNHo?oc=5",
+      "texto": {
+        "es": "Se publicaron los nombres que el club tiene en la mira para reforzar la delantera en 2027.",
+        "en": "The names the club has in its sights to strengthen the attack for 2027 were released.",
+        "pt": "Foram publicados os nomes que o clube tem em mira para reforçar a linha de ataque em 2027.",
+        "zh": "俱乐部公布了计划在 2027 年加强前锋线的目标球员名单。",
+        "hi": "क्लब ने २०२७ में फॉरवर्ड लाइन को सुदृढ़ करने के लिए जिन नामों को देखा है, उन्हें प्रकाशित किया।"
+      }
+    },
+    {
+      "hora": "2026-12-11T14:05:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMkQ0VlRrelZzNjJycWRHenhSQ1lxdE9SbzZPaHJaWVNvNnNxM2NYYzluclVYemRjclE4ZmItWWNXcXlaSklZQzhjYlhSRmVxaFhpSHdWUU5vMTVyTG9YUHlNVVdOUDFFSkFpUjJGUkttclBHN1Y4NUNPOTJVTldYVDVET1hRZW51Yk9MbkZXWERLRWhnelQzeGVmaFk1ZlQ1MFVmOHZwVm10djFrcHdfbmlaM1VTSDNqUHZkcTRITFBLUllBVlBXNTZJUkd0RnRFUVg0WUhXeDFEVU9XSTl4d1pB?oc=5",
+      "texto": {
+        "es": "Universidades y Estudiantes recorrieron La Plata recordando a las víctimas de la dictadura.",
+        "en": "Universities and Estudiantes toured La Plata remembering the victims of the dictatorship.",
+        "pt": "Universidades e Estudiantes percorreram La Plata lembrando as vítimas da ditadura.",
+        "zh": "Universidades 与 Estudiantes 在 La Plata 巡游，缅怀独裁时期的受害者。",
+        "hi": "Universidades और Estudiantes ने La Plata का दौरा किया, तानाशाही के पीड़ितों को याद करते हुए।"
+      }
+    },
+    {
+      "hora": "2026-12-11T14:04:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ0VucngxOGxuVXg4emNiSWQzUks4SkNhUjVFaEdmMUtSVW5YR3NHbnY4d0J6V1ZVdFQyaDlKU2U5QWp6bmZMNUN4RWNtelZ1bVc1X3dqRk04LU5WSloyLTRwYkk5eFdVNEphMEViV09tYjhfWnpZOVJLSzFuMm54Q2pKRWRDNVh0Z0pBdTVUb04yYkVMaWJfOEMzY2l4eXBEZFFNZDZBcVRJcGV5TzNDMS1nZ0N3cGltZUx0eGR5RUVxQ05LX0lVYnozUHZTclNCYVNrNUFNYTRic0doR3c?oc=5",
+      "texto": {
+        "es": "Nacho Russo aparece como una de las opciones para reforzar el ataque.",
+        "en": "Nacho Russo emerges as one of the options to bolster the attack.",
+        "pt": "Nacho Russo aparece como uma das opções para reforçar o ataque.",
+        "zh": "Nacho Russo 出现在加强进攻的候选名单中。",
+        "hi": "Nacho Russo आक्रमण को सुदृढ़ करने के विकल्पों में से एक के रूप में सामने आता है।"
+      }
+    },
+    {
+      "hora": "2026-12-11T11:19:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-confirmo-que-buscaran-construir-un-nuevo-estadio-estudiantes-n138834",
+      "texto": {
+        "es": "Verón confirmó que el club buscará construir un nuevo estadio.",
+        "en": "Verón confirmed that the club will seek to build a new stadium.",
+        "pt": "Verón confirmou que o clube buscará construir um novo estádio.",
+        "zh": "Verón 确认俱乐部将寻求建造新球场。",
+        "hi": "Verón ने पुष्टि की कि क्लब नया स्टेडियम बनाने की कोशिश करेगा।"
+      }
+    },
+    {
+      "hora": "2026-12-11T11:00:00-03:00",
+      "fuente": "Señal Colombia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbko0a1gzMHN5Z05wX3FqdHJaVjVLNGpnVEtRSXlQSTdpUl83b3pXMUVXUFRQdklHbmd1QjlJMWpKYlVfUDlld0NBM3JPMDFKWE0wVDJLTnJYNGNUYzRTNF9yUDFEMzBod1o4dlRidEJJOG1MV25VTG9Rbms3SDhwTDFvZkl6RTc3Sk9FYmxFcVhUOXFja1ZTdWlrNG5od2Vo0gGkAUFVX3lxTE02OTNBY2Ywanc0Rmtac3VVYWpWTi1uRkZ1eXBqQVJHc2RxbkFKR2FFcFJqX2drTFVXX3lqSHdiUkZpVWZSZjhzcUpnZUR5eWJXWEFQX2JDYWRoV004RGo4UWxrMG5OdnlVcTVXMlo3aTZjMk5TeTQ5VjJ0RlNBM0ZGMkhaWjRDOUw2ZkZ5UGgzYTRDMlJDeDZDV2hQaF9Yc2FnNF9O?oc=5",
+      "texto": {
+        "es": "Se presentaron los datos clave de la final de la Libertadores contra Palmeiras.",
+        "en": "Key data from the Libertadores final against Palmeiras were presented.",
+        "pt": "Foram apresentados os dados chave da final da Libertadores contra Palmeiras.",
+        "zh": "公布了对阵 Palmeiras 的 Libertadores 决赛关键数据。",
+        "hi": "Libertadores के फ़ाइनल के प्रमुख डेटा Palmeiras के खिलाफ प्रस्तुत किए गए।"
+      }
+    },
+    {
+      "hora": "2026-12-11T09:48:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/la-ucalp-despidio-a-los-estudiantes-internacionales-que-participaron-de-la-movilidad-academica-2026/",
+      "texto": {
+        "es": "La UCALP dio cierre a la movilidad académica de estudiantes internacionales 2026.",
+        "en": "UCALP closed the academic mobility programme for international students 2026.",
+        "pt": "A UCALP deu fim à mobilidade acadêmica de estudantes internacionais 2026.",
+        "zh": "UCALP 宣布结束 2026 年国际学生的学术流动项目。",
+        "hi": "UCALP ने २०२६ में अंतरराष्ट्रीय छात्रों की शैक्षणिक गतिशीलता को समाप्त किया।"
+      }
+    },
+    {
+      "hora": "2026-12-11T08:00:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSThPazYyNmU5V3oxc2hPbnJnemhHWGxTY2l4UFJKajAyWTFyYmd1QS11SnpZZU5VS0dOMmc2ajROZUt2M2hyUFlRRzZpRjNwb19zZDVaalRKaDZKOVNJOWJzckY2YmFlMXBwanVGZ3NBZHdyUS0zeS1UU1FOX1dLZzNsWVdMTTg1SW90UXFkRFBWeFZHc05R?oc=5",
+      "texto": {
+        "es": "Se baraja la posible venta del joven Tiago Palacio.",
+        "en": "A possible sale of the youngster Tiago Palacio is being considered.",
+        "pt": "Está sendo cogida a possível venda do jovem Tiago Palacio.",
+        "zh": "正在考虑出售年轻球员 Tiago Palacio 的可能性。",
+        "hi": "युवा Tiago Palacio की संभावित बिक्री पर विचार किया जा रहा है।"
+      }
+    },
+    {
+      "hora": "2026-12-11T06:12:00-03:00",
+      "fuente": "DeporTV",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUl4NkZFZ3ZlZnBaOXRYM2d1d0FzSlR2bE1la05rTWt3d0Eydi1qNVViMmR6dVBkR1RpcnpRUHNoN2dVeThMYWZnaERpVllLWlZTVXNBZ1hzcWRMYm55MVVJOEJqNUpIMlhGdzZzTUNIczVTS3hlSFNiamFlaktlZkplSjJ3Q3NFX1AtUmpqakdma1hHMXgtcVJqR2Z5QWJRcHhRRnh2Y0FCRHVjb2NxYXZsMTNIaU5MRTFnXzF1QWhxc1BtcjQ3VmRaSkhPQQ?oc=5",
+      "texto": {
+        "es": "El canal que transmitirá el duelo contra Independiente Rivadavia en la Supercopa Internacional.",
+        "en": "The channel that will broadcast the clash against Independiente Rivadavia in the Supercopa Internacional.",
+        "pt": "O canal que transmitirá o duelo contra Independencia Rivadavia na Supercopa Internacional.",
+        "zh": "将转播对阵 Independiente Rivadavia 的 Supercopa Internacional 赛事的频道已确定。",
+        "hi": "चैनल जो Independiente Rivadavia के खिलाफ Supercopa Internacional में मुकाबला प्रसारित करेगा।"
+      }
+    },
     {
       "hora": "2026-12-11T00:00:00-03:00",
       "fuente": "Diario Hoy",

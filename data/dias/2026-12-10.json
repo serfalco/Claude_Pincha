@@ -158,15 +158,15 @@
   ],
   "linea": [
     {
-      "hora": "2026-12-10T21:52:00-03:00",
+      "hora": "2026-12-10T23:37:00-03:00",
       "fuente": "Planeta Boca Juniors",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHFHcFZoaHMyQnNya19fQV9sLXdLd2pMeENLRzJZQjhUQjZrMEJ2ZWRfVzBBU010OHI3OU9mOGl0OTdCMjF6blgxU2ZDVW1zaEM0c0xHX1hmRTFuOEpQZ19UaVc2aUYxdVc4NXpaUFlaSU9tM2lXSlNxNDdYMEpEV0tVUF9zSkUwS29sUGRIdU52SVc3RlVDdmRzX1Y2TlFqRXo0d3pSdU5mNW04?oc=5",
       "texto": {
-        "es": "Boca está interesado en fichar al delantero número 10 de Estudiantes.",
-        "en": "Boca are interested in signing Estudiantes' No 10 striker.",
-        "pt": "Boca está interessado em contratar o atacante número 10 do Estudiantes.",
-        "zh": "Boca对签下Estudiantes的10号前锋感兴趣。",
-        "hi": "Boca Estudiantes के फ़ॉरवर्ड नंबर १० को साइन करने में रुचि रखता है।"
+        "es": "Boca está interesado en el delantero número 10 de Estudiantes.",
+        "en": "Boca are interested in Estudiantes' number 10 striker.",
+        "pt": "Boca está interessado no atacante número 10 do Estudiantes.",
+        "zh": "Boca 对 Estudiantes 的 10 号前锋感兴趣。",
+        "hi": "Boca Estudiantes के फॉरवर्ड नंबर १० में रुचि रखता है।"
       }
     },
     {
@@ -175,10 +175,10 @@
       "url": "https://estudiantesdelaplata.com/me-gustaria-que-el-club-pueda-crecer-en-infraestructura/",
       "texto": {
         "es": "Verón: \"Me gustaría que el club pueda crecer en infraestructura\".",
-        "en": "Verón: \"I would like the club to grow in infrastructure\".",
+        "en": "Verón: \"I would like the club to be able to grow in infrastructure\".",
         "pt": "Verón: \"Gostaria que o clube pudesse crescer em infraestrutura\".",
-        "zh": "Verón：“我希望俱乐部能在基础设施上发展。”",
-        "hi": "Verón: \"मैं चाहूँगा कि क्लब बुनियादी ढांचे में आगे बढ़े।\""
+        "zh": "Verón：“我希望俱乐部在基础设施上能够成长”。",
+        "hi": "Verón: \"मैं चाहता हूँ कि क्लब बुनियादी ढाँचा में बढ़ सके\"।"
       }
     },
     {

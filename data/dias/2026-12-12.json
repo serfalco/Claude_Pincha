@@ -1,0 +1,159 @@
+{
+  "fecha": "2026-12-12",
+  "titular": {
+    "es": "Verón confirma nuevo estadio y la Recopa sigue postergada",
+    "en": "Verón confirms new stadium and the Recopa remains postponed",
+    "pt": "Verón confirma novo estádio e a Recopa continua adiada",
+    "zh": "Verón 确认新球场，Recopa 仍被推迟",
+    "hi": "Verón ने नया स्टेडियम पुष्टि किया और Recopa अभी भी स्थगित है"
+  },
+  "resumen": {
+    "es": "Juan Sebastián Verón anunció la intención de construir un nuevo estadio para Estudiantes, mientras la AFA mantiene la Recopa de Campeones sin fecha. Además, el club sigue trabajando en la renovación de José Sosa y en varios refuerzos para 2027.",
+    "en": "Juan Sebastián Verón announced the intention to build a new stadium for Estudiantes, while the AFA keeps the Recopa de Campeones without a date. In addition, the club continues working on the renewal of José Sosa and on several signings for 2027.",
+    "pt": "Juan Sebastián Verón anunciou a intenção de construir um novo estádio para Estudiantes, enquanto a AFA mantém a Recopa de Campeones sem data. Além disso, o clube continua trabalhando na renovação de José Sosa e em vários reforços para 2027.",
+    "zh": "Juan Sebastián Verón 宣布计划为 Estudiantes 建造新球场，同时 AFA 仍未确定 Recopa de Campeones 的日期。此外，俱乐部继续推进 José Sosa 的续约以及为 2027 年的多项引援。",
+    "hi": "Juan Sebastián Verón ने Estudiantes के लिए नया स्टेडियम बनाने का इरादा घोषित किया, जबकि AFA Recopa de Campeones को बिना तारीख के बनाए रखती है। इसके अलावा, क्लब José Sosa के नवीनीकरण और २०२७ के लिए कई सुदृढ़ीकरणों पर काम कर रहा है।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "veron-infraestructura",
+      "novedad": "Verón confirmó la construcción de un nuevo estadio",
+      "titulo": {
+        "es": "Verón confirma nuevo estadio",
+        "en": "Verón confirms new stadium",
+        "pt": "Verón confirma novo estádio",
+        "zh": "Verón 确认新球场",
+        "hi": "Verón ने नया स्टेडियम पुष्टि किया"
+      },
+      "texto": {
+        "es": "El presidente Verón anunció que el club buscará construir un estadio propio, ampliando la infraestructura del Pincha.",
+        "en": "President Verón announced that the club will seek to build its own stadium, expanding the Pincha's infrastructure.",
+        "pt": "O presidente Verón anunciou que o clube buscará construir um estádio próprio, ampliando a infraestrutura do Pincha.",
+        "zh": "主席 Verón 宣布俱乐部将寻求建造自有球场，扩大 Pincha 的基础设施。",
+        "hi": "President Verón ने घोषणा की कि क्लब अपना खुद का स्टेडियम बनाने की कोशिश करेगा, Pincha की बुनियादी ढाँचा का विस्तार करते हुए।"
+      }
+    },
+    {
+      "tema": "recopa-postergacion",
+      "titulo": {
+        "es": "Recopa sigue sin fecha",
+        "en": "Recopa remains without a date",
+        "pt": "Recopa continua sem data",
+        "zh": "Recopa 仍无日期",
+        "hi": "Recopa अभी भी बिना तारीख के है"
+      },
+      "texto": {
+        "es": "La AFA mantiene la postergación de la Recopa de Campeones; aún no hay calendario definido.",
+        "en": "The AFA maintains the postponement of the Recopa de Campeones; there is still no set fixture.",
+        "pt": "A AFA mantém o adiamento da Recopa de Campeones; ainda não há calendário definido.",
+        "zh": "AFA 维持 Recopa de Campeones 的延期；仍未确定日程。",
+        "hi": "AFA Recopa de Campeones की स्थगन को बनाए रखती है; अभी तक कोई निर्धारित कैलेंडर नहीं है।"
+      }
+    },
+    {
+      "tema": "sosa-renovacion",
+      "titulo": {
+        "es": "Sosa seguirá un año más",
+        "en": "Sosa will stay for one more year",
+        "pt": "Sosa continuará por mais um ano",
+        "zh": "Sosa 将再续一年",
+        "hi": "Sosa एक साल और रहेगा"
+      },
+      "texto": {
+        "es": "José Sosa renovó su contrato por una temporada, con revisión a mitad de año.",
+        "en": "José Sosa renewed his contract for one season, with a review at mid‑year.",
+        "pt": "José Sosa renovou seu contrato por uma temporada, com revisão na metade do ano.",
+        "zh": "José Sosa 将合同续签一个赛季，且在赛季中期进行审查。",
+        "hi": "José Sosa ने अपना अनुबंध एक सीजन के लिए नवीनीकृत किया, साल के मध्य में समीक्षा के साथ।"
+      }
+    },
+    {
+      "tema": "corcho-rodriguez",
+      "titulo": {
+        "es": "Corcho Rodríguez fuera del plantel",
+        "en": "Corcho Rodríguez out of the squad",
+        "pt": "Corcho Rodríguez fora do elenco",
+        "zh": "Corcho Rodríguez 被排除在阵容外",
+        "hi": "Corcho Rodríguez प्लांटेल से बाहर"
+      },
+      "texto": {
+        "es": "Baltasar Rodríguez recibió suspensión tras la expulsión contra Flamengo y quedará fuera del próximo partido.",
+        "en": "Baltasar Rodríguez received a suspension after the sending‑off against Flamengo and will miss the next match.",
+        "pt": "Baltasar Rodríguez recebeu suspensão após a expulsão contra Flamengo e ficará fora da próxima partida.",
+        "zh": "Baltasar Rodríguez 在对阵 Flamengo 的驱逐后被禁赛，将缺席下一场比赛。",
+        "hi": "Baltasar Rodríguez को Flamengo के खिलाफ एक्स्पल्शन के बाद निलंबन मिला और वह अगले मैच से बाहर रहेगा।"
+      }
+    },
+    {
+      "tema": "tomas-molina",
+      "titulo": {
+        "es": "Estudiantes pide condiciones por Tomás Molina",
+        "en": "Estudiantes seeks terms for Tomás Molina",
+        "pt": "Estudiantes pede condições por Tomás Molina",
+        "zh": "Estudiantes 为 Tomás Molina 设定条件",
+        "hi": "Estudiantes Tomás Molina के लिए शर्तें मांगता है"
+      },
+      "texto": {
+        "es": "El club negocia la posible llegada del delantero de Argentinos Juniors, buscando reforzar la delantera 2027.",
+        "en": "The club is negotiating the possible arrival of the Argentinos Juniors striker, aiming to bolster the attack for 2027.",
+        "pt": "O clube negocia a possível chegada do atacante do Argentinos Juniors, buscando reforçar a linha de ataque em 2027.",
+        "zh": "俱乐部正在洽谈 Argentinos Juniors 前锋 Tomás Molina 的可能加盟，以加强 2027 年的前锋线。",
+        "hi": "क्लब Argentinos Juniors के फॉरवर्ड Tomás Molina की संभावित आगमन पर बातचीत कर रहा है, २०२७ में फॉरवर्ड लाइन को सुदृढ़ करने की कोशिश में।"
+      }
+    },
+    {
+      "tema": "marchesin-arco",
+      "titulo": {
+        "es": "Marchesín, opción para el arco",
+        "en": "Marchesín, option for the goal",
+        "pt": "Marchesín, opção para o gol",
+        "zh": "Marchesín，门将选项",
+        "hi": "Marchesín, गोलकीपर के लिए विकल्प"
+      },
+      "texto": {
+        "es": "El ex Boca Agustín Marchesín, libre tras lesión, está entre los arqueros que estudia Estudiantes.",
+        "en": "Former Boca goalkeeper Agustín Marchesín, now free after injury, is among the keepers being considered by Estudiantes.",
+        "pt": "O ex-Boca Agustín Marchesín, livre após lesão, está entre os goleiros que o Estudiantes estuda.",
+        "zh": "前 Boca 球员 Agustín Marchesín 在伤愈后自由身，是 Estudiantes 考虑的门将之一。",
+        "hi": "पूर्व Boca के Agustín Marchesín, चोट के बाद फ्री, Estudiantes द्वारा अध्ययन किए जा रहे गोलकीपरों में से एक हैं।"
+      }
+    },
+    {
+      "tema": "schunke-vivas",
+      "titulo": {
+        "es": "Schunke podría sumarse al cuerpo técnico",
+        "en": "Schunke could join the coaching staff",
+        "pt": "Schunke poderia se juntar ao corpo técnico",
+        "zh": "Schunke 可能加入技术团队",
+        "hi": "Schunke तकनीकी स्टाफ में जुड़ सकते हैं"
+      },
+      "texto": {
+        "es": "Se afinan los últimos detalles para que Jonatan Schunke acompañe a Nelson Vivas en Tigre.",
+        "en": "Final details are being ironed out for Jonatan Schunke to join Nelson Vivas at Tigre.",
+        "pt": "Estão sendo afinados os últimos detalhes para que Jonatan Schunke acompanhe Nelson Vivas no Tigre.",
+        "zh": "正在敲定最后细节，使 Jonatan Schunke 能在 Tigre 与 Nelson Vivas 共事。",
+        "hi": "अंतिम विवरणों को ठीक किया जा रहा है ताकि Jonatan Schunke Tigre में Nelson Vivas के साथ जुड़ सकें।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-23_maracanazo-y-a-la-final_1",
+    "alt": {
+      "es": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo.",
+      "en": "The Estudiantes starters pose at the Maracaná ahead of the semi-final against Flamengo.",
+      "pt": "Os titulares de Estudiantes posam no Maracaná antes da semifinal com Flamengo.",
+      "zh": "Estudiantes 领袖们在 Maracaná 前合影，准备与 Flamengo 的半决赛。",
+      "hi": "Estudiantes के प्रमुख Maracaná में Flamengo के साथ सेमीफ़ाइनल से पहले पोज़ देते हैं।"
+    }
+  },
+  "linea": []
+}

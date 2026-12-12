@@ -1,80 +1,83 @@
 {
   "hoy": {
-    "titular": "Marchesín linked with the goal and Verón takes aim at the AFA",
-    "resumen": "Estudiantes are after an experienced goalkeeper and Agustín Marchesín, leaving Boca, is one of the options. Verón criticised the AFA over the Recopa postponement and spoke about finishing the UNO.",
+    "titular": "Verón confirms new stadium and the Recopa remains postponed",
+    "resumen": "Juan Sebastián Verón announced the intention to build a new stadium for Estudiantes, while the AFA keeps the Recopa de Campeones without a date. In addition, the club continues working on the renewal of José Sosa and on several signings for 2027.",
     "siete": [
       {
-        "titulo": "Recopa: Verón takes aim at the AFA",
-        "texto": "The AFA postponed the Recopa de Campeones with Boca and Central: it will not be played in January and still has no confirmed date. Verón criticised the AFA over the suspension."
+        "titulo": "Verón confirms new stadium",
+        "texto": "President Verón announced that the club will seek to build its own stadium, expanding the Pincha's infrastructure."
       },
       {
-        "titulo": "El Principito stays one more year",
-        "texto": "José Sosa will remain at the Pincha for another season. The deal foresees both sides sitting down again mid-year to review how to continue."
+        "titulo": "Recopa remains without a date",
+        "texto": "The AFA maintains the postponement of the Recopa de Campeones; there is still no set fixture."
       },
       {
-        "titulo": "Marchesín, an option in goal",
-        "texto": "Estudiantes want a top-level goalkeeper and Agustín Marchesín, released by Boca and returning from a long injury, is one of the names linked."
+        "titulo": "Sosa will stay for one more year",
+        "texto": "José Sosa renewed his contract for one season, with a review at mid‑year."
       },
       {
-        "titulo": "Schunke set to join Vivas at Tigre",
-        "texto": "Only details remain for Jonatan Schunke to join Nelson Vivas's coaching staff at Tigre. The club are already working on his replacement."
+        "titulo": "Corcho Rodríguez out of the squad",
+        "texto": "Baltasar Rodríguez received a suspension after the sending‑off against Flamengo and will miss the next match."
       },
       {
-        "titulo": "Verón: finish the UNO and grow",
-        "texto": "The president said he wants the club to grow in infrastructure: finish the stadium, add space at the Country, where there is a waiting list, and plan a new training ground."
+        "titulo": "Estudiantes seeks terms for Tomás Molina",
+        "texto": "The club is negotiating the possible arrival of the Argentinos Juniors striker, aiming to bolster the attack for 2027."
       },
       {
-        "titulo": "Pellegrini back in the frame",
-        "texto": "The winger is once again linked with strengthening Medina's side, after the return that fell through in 2024."
+        "titulo": "Marchesín, option for the goal",
+        "texto": "Former Boca goalkeeper Agustín Marchesín, now free after injury, is among the keepers being considered by Estudiantes."
       },
       {
-        "titulo": "Tiago Palacios on Europe's radar",
-        "texto": "According to 0221, a major European club is tracking Tiago Palacios ahead of this transfer window."
+        "titulo": "Schunke could join the coaching staff",
+        "texto": "Final details are being ironed out for Jonatan Schunke to join Nelson Vivas at Tigre."
       }
     ],
     "linea": [
       {
-        "texto": "Estudiantes want a top-level goalkeeper and are targeting Marchesín."
+        "texto": "The board responded emphatically to the million‑dollar poll that reached the club."
       },
       {
-        "texto": "Verón: \"I would like the club to grow in infrastructure\"."
+        "texto": "Pierani, with only five matches, is going out on loan to seek minutes."
       },
       {
-        "texto": "Verón hit out at the AFA over the suspension of the Recopa de Campeones."
+        "texto": "Corcho Rodríguez is away from the squad after the sending‑off against Flamengo."
       },
       {
-        "texto": "How Marchesín is doing: the goalkeeper leaving Boca who is linked with the Pincha."
+        "texto": "Estudiantes demanded conditions for the possible signing of Tomás Molina."
       },
       {
-        "texto": "Schunke would join Vivas's coaching staff and the club are seeking a successor."
+        "texto": "The names the club has in its sights to strengthen the attack for 2027 were released."
       },
       {
-        "texto": "The club's decisions to build the 2027 attack."
+        "texto": "Universities and Estudiantes toured La Plata remembering the victims of the dictatorship."
       },
       {
-        "texto": "Vivas's move to Tigre could change the structure of the Pincha's football department."
+        "texto": "Nacho Russo emerges as one of the options to bolster the attack."
       },
       {
-        "texto": "The Recopa was postponed and Estudiantes will not play it in January."
+        "texto": "Verón confirmed that the club will seek to build a new stadium."
       },
       {
-        "texto": "José Sosa will stay one more year: the details of the deal."
+        "texto": "Key data from the Libertadores final against Palmeiras were presented."
       },
       {
-        "texto": "Enzo Pérez becomes a free agent, but is not linked with the Pincha."
+        "texto": "UCALP closed the academic mobility programme for international students 2026."
       },
       {
-        "texto": "Pellegrini back on the radar after the failed return of 2024."
+        "texto": "A possible sale of the youngster Tiago Palacio is being considered."
       },
       {
-        "texto": "CONMEBOL confirmed the date of the Copa Sudamericana draw."
+        "texto": "The channel that will broadcast the clash against Independiente Rivadavia in the Supercopa Internacional."
       },
       {
-        "texto": "Ramón Sosa, the final's match-winner, keeps shining for Palmeiras."
+        "texto": "Boca are interested in Estudiantes' number 10 striker."
+      },
+      {
+        "texto": "Verón: \"I would like the club to be able to grow in infrastructure\"."
       }
     ],
     "foto": {
-      "alt": "Estudiantes' starters pose at the Maracaná before the semi‑final against Flamengo."
+      "alt": "The Estudiantes starters pose at the Maracaná ahead of the semi-final against Flamengo."
     }
   },
   "proximos": [],
