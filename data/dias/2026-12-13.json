@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-13",
+  "titular": {
+    "es": "Baltasar rechazó oferta, Verón avanza con estadio y mercado",
+    "en": "Baltasar turned down offer, Verón pushes ahead with stadium and transfer market",
+    "pt": "Baltasar recusou proposta, Verón avança com estádio e mercado",
+    "zh": "Baltasar 拒绝报价，Verón 推进体育场和转会市场",
+    "hi": "Baltasar ने प्रस्ताव को अस्वीकार किया, Verón ने स्टेडियम और बाजार में प्रगति की"
+  },
+  "resumen": {
+    "es": "El club dijo no a la propuesta millonaria por Baltasar Rodríguez y confirmó que buscará un estadio propio. Además, sigue trabajando en el mercado de pases con nombres como Cristian Gallardo y Tomás Molina.",
+    "en": "The club said no to the million‑ARS proposal for Baltasar Rodríguez and confirmed it will seek a home stadium. Moreover, it continues working in the transfer market with names such as Cristian Gallardo and Tomás Molina.",
+    "pt": "O clube disse não à proposta milionária por Baltasar Rodríguez e confirmou que buscará um estádio próprio. Além disso, continua trabalhando no mercado de transferências com nomes como Cristian Gallardo e Tomás Molina.",
+    "zh": "俱乐部对 Baltasar Rodríguez 的百万提议说不，并确认将寻找自有体育场。此外，仍在转会市场上与 Cristian Gallardo 和 Tomás Molina 等人合作。",
+    "hi": "क्लब ने Baltasar Rodríguez के लिए मिलियन-रुपया प्रस्ताव को नहीं कहा और पुष्टि की कि वह अपना स्टेडियम खोजेगा। इसके अलावा, वह Cristian Gallardo और Tomás Molina जैसे नामों के साथ ट्रांसफ़र बाजार में काम करता रहता है।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "baltasar-sondeo",
+      "novedad": "Rechazo de la oferta",
+      "titulo": {
+        "es": "Baltasar rechazó oferta europea",
+        "en": "Baltasar turned down European offer",
+        "pt": "Baltasar recusou oferta europeia",
+        "zh": "Baltasar 拒绝欧洲报价",
+        "hi": "Baltasar ने यूरोपीय प्रस्ताव को अस्वीकार किया"
+      },
+      "texto": {
+        "es": "Tras un sondeo millonario, la dirigencia dijo no a la propuesta y mantendrá al lateral.",
+        "en": "After a million‑ARS enquiry, the board said no to the proposal and will retain the full‑back.",
+        "pt": "Após uma sondagem milionária, a diretoria disse não à proposta e manterá o lateral.",
+        "zh": "在一次百万调查后，管理层对提议说不，并将保留这名后卫。",
+        "hi": "एक मिलियन-रुपया सर्वेक्षण के बाद, प्रबंधन ने प्रस्ताव को नहीं कहा और लेटरल को बनाए रखेगा।"
+      }
+    },
+    {
+      "tema": "veron-infraestructura",
+      "novedad": "Confirmó la búsqueda de un nuevo estadio",
+      "titulo": {
+        "es": "Verón confirmó nuevo estadio",
+        "en": "Verón confirmed new stadium",
+        "pt": "Verón confirmou novo estádio",
+        "zh": "Verón 确认新体育场",
+        "hi": "Verón ने नया स्टेडियम की पुष्टि की"
+      },
+      "texto": {
+        "es": "El presidente aseguró que el club buscará construir un estadio propio en el futuro.",
+        "en": "The president assured that the club will look to build its own stadium in the future.",
+        "pt": "O presidente assegurou que o clube buscará construir um estádio próprio no futuro.",
+        "zh": "主席保证俱乐部将在未来建设自有体育场。",
+        "hi": "राष्ट्रपति ने आश्वासन दिया कि क्लब भविष्य में अपना स्टेडियम बनाने की तलाश करेगा।"
+      }
+    },
+    {
+      "tema": "eros-mancuso-retencion",
+      "titulo": {
+        "es": "Estudiantes prioriza retener a Eros Mancuso",
+        "en": "Estudiantes prioritises retaining Eros Mancuso",
+        "pt": "Estudiantes prioriza reter Eros Mancuso",
+        "zh": "Estudiantes 优先保留 Eros Mancuso",
+        "hi": "Estudiantes ने Eros Mancuso को बनाए रखने को प्राथमिकता दी"
+      },
+      "texto": {
+        "es": "El club explicó que su objetivo es mantener al mediocampista para reforzar el plantel.",
+        "en": "The club explained that its aim is to keep the midfielder to strengthen the squad.",
+        "pt": "O clube explicou que seu objetivo é manter o meio-campista para reforçar o elenco.",
+        "zh": "俱乐部解释说其目标是保留中场球员，以加强阵容。",
+        "hi": "क्लब ने बताया कि उनका लक्ष्य मिडफ़ील्डर को बनाए रखना है ताकि टीम को मजबूत किया जा सके।"
+      }
+    },
+    {
+      "tema": "cristian-gallardo-cercania",
+      "titulo": {
+        "es": "Cerca la firma de Cristian Gallardo",
+        "en": "Cristian Gallardo close to signing",
+        "pt": "Quase a assinatura de Cristian Gallardo",
+        "zh": "Cristian Gallardo 的签约临近",
+        "hi": "Cristian Gallardo के हस्ताक्षर के करीब"
+      },
+      "texto": {
+        "es": "El equipo está a una firma de cerrar al delantero como primera incorporación del mercado.",
+        "en": "The side is one signature away from sealing the forward as the first addition of the transfer window.",
+        "pt": "A equipe está a uma assinatura de fechar o atacante como primeira contratação do mercado.",
+        "zh": "球队距离签下这名前锋仅一步，作为转会市场的首位引援。",
+        "hi": "टीम एक हस्ताक्षर दूर है ताकि फ़ॉरवर्ड को बाजार की पहली भर्ती के रूप में बंद किया जा सके।"
+      }
+    },
+    {
+      "tema": "tomas-molina",
+      "titulo": {
+        "es": "Tomás Molina, objetivo de ataque",
+        "en": "Tomás Molina, attacking target",
+        "pt": "Tomás Molina, alvo de ataque",
+        "zh": "Tomás Molina，进攻目标",
+        "hi": "Tomás Molina, आक्रमण लक्ष्य"
+      },
+      "texto": {
+        "es": "Estudiantes pidió condiciones por el delantero de Argentinos Juniors para 2027.",
+        "en": "Estudiantes have requested terms for the Argentinos Juniors striker for 2027.",
+        "pt": "Estudiantes pediu condições pelo atacante do Argentinos Juniors para 2027.",
+        "zh": "Estudiantes 为 Argentinos Juniors 的前锋提出条件，目标是 2027 年签约。",
+        "hi": "Estudiantes ने Argentinos Juniors के फ़ॉरवर्ड के लिए २०२७ के लिए शर्तें मांगी।"
+      }
+    },
+    {
+      "tema": "schunke-vivas",
+      "titulo": {
+        "es": "Schunke dejó Estudiantes",
+        "en": "Schunke left Estudiantes",
+        "pt": "Schunke deixou Estudiantes",
+        "zh": "Schunke 离开 Estudiantes",
+        "hi": "Schunke ने Estudiantes छोड़ दिया"
+      },
+      "texto": {
+        "es": "Jonatan Schunke se despidió del club para sumarse al cuerpo técnico de Nelson Vivas en Tigre.",
+        "en": "Jonatan Schunke bid farewell to the club to join Nelson Vivas's coaching staff at Tigre.",
+        "pt": "Jonatan Schunke se despediu do clube para se juntar ao corpo técnico de Nelson Vivas no Tigre.",
+        "zh": "Jonatan Schunke 与俱乐部告别，加入 Tigre 的 Nelson Vivas 技术团队。",
+        "hi": "Jonatan Schunke ने क्लब से विदा ली ताकि वह Tigre में Nelson Vivas की तकनीकी स्टाफ में शामिल हो सके।"
+      }
+    },
+    {
+      "tema": "corcho-rodriguez",
+      "titulo": {
+        "es": "Corcho Rodríguez vuelve a ser opción",
+        "en": "Corcho Rodríguez back on the cards",
+        "pt": "Corcho Rodríguez volta a ser opção",
+        "zh": "Corcho Rodríguez 再次成为选项",
+        "hi": "Corcho Rodríguez फिर से विकल्प बनता है"
+      },
+      "texto": {
+        "es": "El exdelantero acordó dejar Monterrey antes de tiempo y vuelve al radar del Pincha.",
+        "en": "The former striker agreed to depart Monterrey early and is back on the Pincha’s radar.",
+        "pt": "O ex-atacante concordou em deixar o Monterrey antes do prazo e volta ao radar do Pincha.",
+        "zh": "这位前锋同意提前离开 Monterrey，并重新进入 Pincha 的视野。",
+        "hi": "पूर्व फ़ॉरवर्ड ने समय से पहले Monterrey छोड़ने पर सहमति जताई और Pincha के रडार पर फिर से आया।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-21_medina-los-lleva-a-todos_1",
+    "alt": {
+      "es": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
+      "en": "The Estudiantes coaching staff converse during a training session in City Bell.",
+      "pt": "O corpo técnico do Estudiantes conversa durante um treino em City Bell.",
+      "zh": "Estudiantes 的技术团队在 City Bell 训练期间交谈。",
+      "hi": "Estudiantes की तकनीकी स्टाफ City Bell में एक प्रशिक्षण के दौरान बातचीत कर रहा है।"
+    }
+  },
+  "linea": []
+}

@@ -1,80 +1,83 @@
 {
   "hoy": {
-    "titular": "拒绝对Baltasar的试探报价，Schunke离队",
-    "resumen": "俱乐部高层拒绝了欧洲球队对Baltasar Rodríguez的试探，并送别了将随Vivas前往Tigre的Jonatan Schunke。与此同时，Pincha正在搭建2027年的锋线：Corcho Rodríguez、Tomás Molina和Nacho Russo都在考虑之列。",
+    "titular": "Baltasar 拒绝报价，Verón 推进体育场和转会市场",
+    "resumen": "俱乐部对 Baltasar Rodríguez 的百万提议说不，并确认将寻找自有体育场。此外，仍在转会市场上与 Cristian Gallardo 和 Tomás Molina 等人合作。",
     "siete": [
       {
-        "titulo": "拒绝欧洲球队对Baltasar的试探",
-        "texto": "欧洲方面询问了Baltasar Rodríguez的转会条件（据Diario Hoy报道为莫斯科中央陆军），俱乐部高层予以拒绝。"
+        "titulo": "Baltasar 拒绝欧洲报价",
+        "texto": "在一次百万调查后，管理层对提议说不，并将保留这名后卫。"
       },
       {
-        "titulo": "Schunke离队，俱乐部发文送别",
-        "texto": "执教预备队三年后，Jonatan Schunke将离开俱乐部，加入Nelson Vivas在Tigre的教练组。俱乐部发文向他道别。"
+        "titulo": "Verón 确认新体育场",
+        "texto": "主席保证俱乐部将在未来建设自有体育场。"
       },
       {
-        "titulo": "Corcho Rodríguez或将回归",
-        "texto": "Jorge \"Corcho\" Rodríguez已与蒙特雷商定提前离队，是Pincha 2027年的人选之一。目前尚未确认达成协议。"
+        "titulo": "Estudiantes 优先保留 Eros Mancuso",
+        "texto": "俱乐部解释说其目标是保留中场球员，以加强阵容。"
       },
       {
-        "titulo": "询问Tomás Molina的转会条件",
-        "texto": "Estudiantes询问了Argentinos Juniors中锋的情况，以加强2027年的进攻。目前只是问询。"
+        "titulo": "Cristian Gallardo 的签约临近",
+        "texto": "球队距离签下这名前锋仅一步，作为转会市场的首位引援。"
       },
       {
-        "titulo": "Pierani将被外租",
-        "texto": "这名20岁的后卫本年度仅出场五次：俱乐部、教练组和球员本人商定为他寻找出路，以获得出场时间。"
+        "titulo": "Tomás Molina，进攻目标",
+        "texto": "Estudiantes 为 Argentinos Juniors 的前锋提出条件，目标是 2027 年签约。"
       },
       {
-        "titulo": "Nacho Russo，锋线另一选择",
-        "texto": "Miguel Ángel Russo之子是俱乐部为锋线考虑的人选之一。这只是一个选项，并非谈判。"
+        "titulo": "Schunke 离开 Estudiantes",
+        "texto": "Jonatan Schunke 与俱乐部告别，加入 Tigre 的 Nelson Vivas 技术团队。"
       },
       {
-        "titulo": "Verón与新球场的梦想",
-        "texto": "主席证实，俱乐部未来将寻求建造一座新球场，同时继续扩建基础设施。"
+        "titulo": "Corcho Rodríguez 再次成为选项",
+        "texto": "这位前锋同意提前离开 Monterrey，并重新进入 Pincha 的视野。"
       }
     ],
     "linea": [
       {
-        "texto": "据Diario Hoy报道，俱乐部拒绝了莫斯科中央陆军对Baltasar Rodríguez的试探。"
+        "texto": "Estudiantes 寻求保留 Eros Mancuso，以加强中场。"
       },
       {
-        "texto": "俱乐部送别Jonatan Schunke，他在执教预备队三年后将加入Vivas的团队。"
+        "texto": "俱乐部拒绝了针对 Baltasar Rodríguez 的欧洲百万报价。"
       },
       {
-        "texto": "欧洲方面就一名球员发出高额试探，俱乐部高层表明了立场。"
+        "texto": "Cristian Gallardo 的加盟即将完成，仍缺签字。"
       },
       {
-        "texto": "本年度仅出场五次的Pierani将被外租以获得出场时间。"
+        "texto": "Cristian Gallardo 距离成为 Estudiantes 球员仅差一签。"
       },
       {
-        "texto": "VAVEL认为Corcho Rodríguez回归Pincha已非常接近。"
+        "texto": "Estudiantes 在等待 Central 时表现出强烈渴望，助长了伪经典。"
       },
       {
-        "texto": "Estudiantes询问了Argentinos九号Tomás Molina的转会条件。"
+        "texto": "Estudiantes 的篮球队晋级省级 Final Four。"
       },
       {
-        "texto": "逐一盘点俱乐部为2027年考察的前锋。"
+        "texto": "Estudiantes 为 Argentinos 的前锋 Tomás Molina 提出条件。"
       },
       {
-        "texto": "Verón证实俱乐部未来将寻求建造新球场。"
+        "texto": "俱乐部逐一评估 2027 年的前锋。"
       },
       {
-        "texto": "俱乐部正在考虑出售Tiago Palacios的可能性。"
+        "texto": "在与大学的活动中纪念了独裁时期的受害者。"
       },
       {
-        "texto": "Boca方面传出对Pincha十号球员感兴趣。"
+        "texto": "Verón 确认俱乐部将在未来建设新体育场。"
       },
       {
-        "texto": "Verón：“希望俱乐部能在基础设施上不断发展”。"
+        "texto": "UCALP 向参与 2026 年流动项目的国际学生告别。"
       },
       {
-        "texto": "Verón就Recopa de Campeones延期一事炮轰AFA。"
+        "texto": "俱乐部正在分析可能出售 Tiago Palacios 的方案。"
       },
       {
-        "texto": "Recopa de Campeones延期，Pincha不会在一月出战。"
+        "texto": "宣布了观看 Estudiantes 对阵 Independiente Rivadavia 的 Supercopa Internacional 的频道和时间。"
+      },
+      {
+        "texto": "公布了 Palmeiras 与 Estudiantes 之间的 Libertadores 决赛关键数据。"
       }
     ],
     "foto": {
-      "alt": "Estudiantes教练组在City Bell训练时交谈。"
+      "alt": "Estudiantes 的技术团队在 City Bell 训练期间交谈。"
     }
   },
   "proximos": [],

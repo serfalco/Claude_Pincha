@@ -1,80 +1,83 @@
 {
   "hoy": {
-    "titular": "Approach for Baltasar rejected and Schunke departs",
-    "resumen": "The board turned down a European approach for Baltasar Rodríguez and bid farewell to Jonatan Schunke, who is joining Vivas at Tigre. Meanwhile the Pincha are building their 2027 attack: Corcho Rodríguez, Tomás Molina and Nacho Russo are all being linked.",
+    "titular": "Baltasar turned down offer, Verón pushes ahead with stadium and transfer market",
+    "resumen": "The club said no to the million‑ARS proposal for Baltasar Rodríguez and confirmed it will seek a home stadium. Moreover, it continues working in the transfer market with names such as Cristian Gallardo and Tomás Molina.",
     "siete": [
       {
-        "titulo": "Europe's approach for Baltasar rejected",
-        "texto": "Clubs in Europe asked about terms for Baltasar Rodríguez (CSKA Moscow, according to Diario Hoy) and the board said no."
+        "titulo": "Baltasar turned down European offer",
+        "texto": "After a million‑ARS enquiry, the board said no to the proposal and will retain the full‑back."
       },
       {
-        "titulo": "Schunke leaves with the club's farewell",
-        "texto": "After three years in charge of the reserves, Jonatan Schunke is leaving to join Nelson Vivas's staff at Tigre. The club said goodbye with a message."
+        "titulo": "Verón confirmed new stadium",
+        "texto": "The president assured that the club will look to build its own stadium in the future."
       },
       {
-        "titulo": "Corcho Rodríguez, an option for a return",
-        "texto": "Jorge \"Corcho\" Rodríguez has agreed an early exit from Monterrey and is among the Pincha's options for 2027. No deal has been confirmed yet."
+        "titulo": "Estudiantes prioritises retaining Eros Mancuso",
+        "texto": "The club explained that its aim is to keep the midfielder to strengthen the squad."
       },
       {
-        "titulo": "Terms requested for Tomás Molina",
-        "texto": "Estudiantes have asked about the Argentinos Juniors centre-forward to strengthen the 2027 attack. For now it is only an enquiry."
+        "titulo": "Cristian Gallardo close to signing",
+        "texto": "The side is one signature away from sealing the forward as the first addition of the transfer window."
       },
       {
-        "titulo": "Pierani to go out on loan",
-        "texto": "The 20-year-old defender played five matches this year: the club, the coaching staff and the player agreed to find him a move to get minutes."
+        "titulo": "Tomás Molina, attacking target",
+        "texto": "Estudiantes have requested terms for the Argentinos Juniors striker for 2027."
       },
       {
-        "titulo": "Nacho Russo, another attacking option",
-        "texto": "The son of Miguel Ángel Russo is among the alternatives the club is weighing up for the attack. It is an option, not a negotiation."
+        "titulo": "Schunke left Estudiantes",
+        "texto": "Jonatan Schunke bid farewell to the club to join Nelson Vivas's coaching staff at Tigre."
       },
       {
-        "titulo": "Verón and the dream of a new stadium",
-        "texto": "The president confirmed that, in the future, the club will look to build a new stadium, while continuing to grow its infrastructure."
+        "titulo": "Corcho Rodríguez back on the cards",
+        "texto": "The former striker agreed to depart Monterrey early and is back on the Pincha’s radar."
       }
     ],
     "linea": [
       {
-        "texto": "According to Diario Hoy, the club turned down an approach from CSKA Moscow for Baltasar Rodríguez."
+        "texto": "Estudiantes seek to retain Eros Mancuso to bolster the midfield."
       },
       {
-        "texto": "The club bid farewell to Jonatan Schunke, who leaves the reserves after three years to join Vivas."
+        "texto": "Club turned down the European million‑ARS offer for Baltasar Rodríguez."
       },
       {
-        "texto": "A big-money approach arrived from Europe for one player and the board made its position clear."
+        "texto": "They are close to finalising the signing of Cristian Gallardo, pending the signature."
       },
       {
-        "texto": "Pierani, with five matches this year, will go out on loan to get minutes."
+        "texto": "Cristian Gallardo is one signature away from becoming an Estudiantes player."
       },
       {
-        "texto": "VAVEL sees Corcho Rodríguez's return to the Pincha as very close."
+        "texto": "Estudiantes display their hunger while awaiting Central, feeding the pseudo‑classic."
       },
       {
-        "texto": "Estudiantes asked about terms for Tomás Molina, Argentinos' number nine."
+        "texto": "Estudiantes basketball progresses to the provincial Final Four."
       },
       {
-        "texto": "One by one, the strikers the club is assessing for 2027."
+        "texto": "Estudiantes have asked for terms for Tomás Molina, Argentinos’ number nine."
       },
       {
-        "texto": "Verón confirmed that the club will look to build a new stadium in the future."
+        "texto": "One by one, the forwards the club is evaluating for 2027."
       },
       {
-        "texto": "The club is weighing up a possible sale of Tiago Palacios."
+        "texto": "The victims of the dictatorship were remembered during a university‑hosted matchday."
       },
       {
-        "texto": "Boca are reportedly interested in the Pincha's number 10."
+        "texto": "Verón confirmed that in the future the club will look to construct a new stadium."
       },
       {
-        "texto": "Verón: \"I'd like the club to be able to grow in infrastructure\"."
+        "texto": "UCALP bid farewell to the international students who took part in the 2026 mobility programme."
       },
       {
-        "texto": "Verón took aim at the AFA over the postponement of the Recopa de Campeones."
+        "texto": "The club is analysing a possible sale of Tiago Palacios."
       },
       {
-        "texto": "The Recopa de Campeones has been postponed and the Pincha will not play it in January."
+        "texto": "The channel and broadcast time were announced to watch the Estudiantes vs. Independiente Rivadavia fixture in the Supercopa Internacional."
+      },
+      {
+        "texto": "Key data from the Libertadores final between Palmeiras and Estudiantes were presented."
       }
     ],
     "foto": {
-      "alt": "The Estudiantes coaching staff talk during a training session in City Bell."
+      "alt": "The Estudiantes coaching staff converse during a training session in City Bell."
     }
   },
   "proximos": [],

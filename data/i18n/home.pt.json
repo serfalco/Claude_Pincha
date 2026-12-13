@@ -1,80 +1,83 @@
 {
   "hoy": {
-    "titular": "Sondagem por Baltasar recusada e Schunke se despede",
-    "resumen": "A diretoria recusou uma sondagem europeia por Baltasar Rodríguez e se despediu de Jonatan Schunke, que vai trabalhar com Vivas no Tigre. Enquanto isso, o Pincha monta o ataque de 2027: Corcho Rodríguez, Tomás Molina e Nacho Russo estão na pauta.",
+    "titular": "Baltasar recusou proposta, Verón avança com estádio e mercado",
+    "resumen": "O clube disse não à proposta milionária por Baltasar Rodríguez e confirmou que buscará um estádio próprio. Além disso, continua trabalhando no mercado de transferências com nomes como Cristian Gallardo e Tomás Molina.",
     "siete": [
       {
-        "titulo": "Recusada sondagem europeia por Baltasar",
-        "texto": "Da Europa perguntaram as condições de Baltasar Rodríguez (segundo o Diario Hoy, o CSKA de Moscou) e a diretoria disse não."
+        "titulo": "Baltasar recusou oferta europeia",
+        "texto": "Após uma sondagem milionária, a diretoria disse não à proposta e manterá o lateral."
       },
       {
-        "titulo": "Schunke sai com despedida do clube",
-        "texto": "Depois de três anos no comando do time de reservas, Jonatan Schunke deixa o clube para integrar a comissão técnica de Nelson Vivas no Tigre. O clube se despediu com uma mensagem."
+        "titulo": "Verón confirmou novo estádio",
+        "texto": "O presidente assegurou que o clube buscará construir um estádio próprio no futuro."
       },
       {
-        "titulo": "Corcho Rodríguez, opção para voltar",
-        "texto": "Jorge \"Corcho\" Rodríguez acertou a saída antecipada do Monterrey e aparece entre as opções do Pincha para 2027. Ainda não há acordo confirmado."
+        "titulo": "Estudiantes prioriza reter Eros Mancuso",
+        "texto": "O clube explicou que seu objetivo é manter o meio-campista para reforçar o elenco."
       },
       {
-        "titulo": "Pedem condições por Tomás Molina",
-        "texto": "O Estudiantes perguntou pelo centroavante do Argentinos Juniors para reforçar o ataque de 2027. Por enquanto é só uma consulta."
+        "titulo": "Quase a assinatura de Cristian Gallardo",
+        "texto": "A equipe está a uma assinatura de fechar o atacante como primeira contratação do mercado."
       },
       {
-        "titulo": "Pierani sairá por empréstimo",
-        "texto": "O zagueiro de 20 anos jogou cinco partidas no ano: clube, comissão técnica e jogador combinaram buscar uma saída para ele ganhar minutos."
+        "titulo": "Tomás Molina, alvo de ataque",
+        "texto": "Estudiantes pediu condições pelo atacante do Argentinos Juniors para 2027."
       },
       {
-        "titulo": "Nacho Russo, outra opção no ataque",
-        "texto": "O filho de Miguel Ángel Russo está entre as alternativas que o clube analisa para o ataque. É uma opção, não uma negociação."
+        "titulo": "Schunke deixou Estudiantes",
+        "texto": "Jonatan Schunke se despediu do clube para se juntar ao corpo técnico de Nelson Vivas no Tigre."
       },
       {
-        "titulo": "Verón e o sonho de um estádio novo",
-        "texto": "O presidente confirmou que, no futuro, o clube vai buscar construir um novo estádio, além de seguir crescendo em infraestrutura."
+        "titulo": "Corcho Rodríguez volta a ser opção",
+        "texto": "O ex-atacante concordou em deixar o Monterrey antes do prazo e volta ao radar do Pincha."
       }
     ],
     "linea": [
       {
-        "texto": "Segundo o Diario Hoy, o clube recusou uma sondagem do CSKA de Moscou por Baltasar Rodríguez."
+        "texto": "Estudiantes busca reter Eros Mancuso para reforçar o meio-campo."
       },
       {
-        "texto": "O clube se despediu de Jonatan Schunke, que deixa as reservas após três anos para trabalhar com Vivas."
+        "texto": "Clube recusou a proposta milionária europeia por Baltasar Rodríguez."
       },
       {
-        "texto": "Chegou da Europa uma sondagem milionária por um jogador e a diretoria fixou sua posição."
+        "texto": "Estão perto de fechar a incorporação de Cristian Gallardo, falta a assinatura."
       },
       {
-        "texto": "Pierani, com cinco jogos no ano, sairá por empréstimo para ganhar minutos."
+        "texto": "Cristian Gallardo está a uma assinatura de ser jogador do Estudiantes."
       },
       {
-        "texto": "O VAVEL vê muito perto a volta de Corcho Rodríguez ao Pincha."
+        "texto": "Estudiantes mostra sua voracidade diante da espera do Central, alimentando o pseudo clássico."
       },
       {
-        "texto": "O Estudiantes pediu condições por Tomás Molina, o camisa 9 do Argentinos."
+        "texto": "O basquete do Estudiantes avança ao Final Four provincial."
+      },
+      {
+        "texto": "Estudiantes pediu condições por Tomás Molina, o número nove do Argentinos."
       },
       {
         "texto": "Um por um, os atacantes que o clube avalia para 2027."
       },
       {
-        "texto": "Verón confirmou que no futuro o clube buscará construir um novo estádio."
+        "texto": "Lembraram as vítimas da ditadura em uma jornada com universidades."
+      },
+      {
+        "texto": "Verón confirmou que, no futuro, o clube buscará construir um novo estádio."
+      },
+      {
+        "texto": "A UCALP despediu os estudantes internacionais que participaram da mobilidade 2026."
       },
       {
         "texto": "O clube analisa uma possível venda de Tiago Palacios."
       },
       {
-        "texto": "No Boca falam de interesse pelo camisa 10 do Pincha."
+        "texto": "Foi anunciado o canal e horário para assistir Estudiantes vs. Independiente Rivadavia na Supercopa Internacional."
       },
       {
-        "texto": "Verón: \"Gostaria que o clube pudesse crescer em infraestrutura\"."
-      },
-      {
-        "texto": "Verón criticou a AFA pelo adiamento da Recopa de Campeones."
-      },
-      {
-        "texto": "A Recopa de Campeones foi adiada e o Pincha não a jogará em janeiro."
+        "texto": "Foram apresentados dados chave da final da Libertadores entre Palmeiras e Estudiantes."
       }
     ],
     "foto": {
-      "alt": "A comissão técnica do Estudiantes conversa durante um treino em City Bell."
+      "alt": "O corpo técnico do Estudiantes conversa durante um treino em City Bell."
     }
   },
   "proximos": [],
