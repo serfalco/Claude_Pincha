@@ -1,83 +1,80 @@
 {
   "hoy": {
-    "titular": "Baltasar recusou proposta, Verón avança com estádio e mercado",
-    "resumen": "O clube disse não à proposta milionária por Baltasar Rodríguez e confirmou que buscará um estádio próprio. Além disso, continua trabalhando no mercado de transferências com nomes como Cristian Gallardo e Tomás Molina.",
+    "titular": "Gallardo a um passo de ser o primeiro reforço",
+    "resumen": "O Estudiantes encaminhou a chegada de Cristian Gallardo, meio-campista de 19 anos do San Lorenzo e capitão da seleção sub-20, embora ainda faltem detalhes. Enquanto isso, o clube recusou uma oferta da Europa por Baltasar Rodríguez e quer manter Eros Mancuso.",
     "siete": [
       {
-        "titulo": "Baltasar recusou oferta europeia",
-        "texto": "Após uma sondagem milionária, a diretoria disse não à proposta e manterá o lateral."
+        "titulo": "Gallardo a um passo do Pincha",
+        "texto": "O meio-campista de 19 anos, capitão da seleção argentina sub-20 e revelado no San Lorenzo, está com a chegada encaminhada: seria o primeiro reforço para 2027. Faltam alguns detalhes, então ainda não é oficial."
       },
       {
-        "titulo": "Verón confirmou novo estádio",
-        "texto": "O presidente assegurou que o clube buscará construir um estádio próprio no futuro."
+        "titulo": "Baltasar fica: não à Europa",
+        "texto": "Chegou uma oferta milionária da Europa por Baltasar Rodríguez (o Diario Hoy fala do CSKA de Moscou) e a diretoria recusou."
       },
       {
-        "titulo": "Estudiantes prioriza reter Eros Mancuso",
-        "texto": "O clube explicou que seu objetivo é manter o meio-campista para reforçar o elenco."
+        "titulo": "Prioridade: manter Mancuso",
+        "texto": "O clube vai se esforçar para que Eros Mancuso fique: considera-o fundamental pela direita, setor que pode mudar com a possível saída de Eric Meza e o crescimento de Matías Magdaleno."
       },
       {
-        "titulo": "Quase a assinatura de Cristian Gallardo",
-        "texto": "A equipe está a uma assinatura de fechar o atacante como primeira contratação do mercado."
+        "titulo": "Consulta por Tomás Molina",
+        "texto": "O Estudiantes perguntou pelo centroavante do Argentinos Juniors para reforçar o ataque de 2027. Por enquanto é só uma consulta."
       },
       {
-        "titulo": "Tomás Molina, alvo de ataque",
-        "texto": "Estudiantes pediu condições pelo atacante do Argentinos Juniors para 2027."
+        "titulo": "Corcho Rodríguez, opção para voltar",
+        "texto": "Jorge \"Corcho\" Rodríguez acertou deixar o Monterrey antes do prazo e aparece entre as opções do Pincha para 2027. Não há acordo confirmado."
       },
       {
-        "titulo": "Schunke deixou Estudiantes",
-        "texto": "Jonatan Schunke se despediu do clube para se juntar ao corpo técnico de Nelson Vivas no Tigre."
+        "titulo": "Central, o novo \"pseudoclássico\"",
+        "texto": "O Infocielo analisa o contraste entre as finais que o Pincha vem disputando e a espera do Rosario Central, um duelo que já é visto como rivalidade de época."
       },
       {
-        "titulo": "Corcho Rodríguez volta a ser opção",
-        "texto": "O ex-atacante concordou em deixar o Monterrey antes do prazo e volta ao radar do Pincha."
+        "titulo": "O UNO recebe o Tan Biónica",
+        "texto": "A casa do Pincha se preparou para receber o show com que o Tan Biónica encerra o seu ano."
       }
     ],
     "linea": [
       {
-        "texto": "Estudiantes busca reter Eros Mancuso para reforçar o meio-campo."
+        "texto": "Cristian Gallardo a um passo de assinar com o Estudiantes."
       },
       {
-        "texto": "Clube recusou a proposta milionária europeia por Baltasar Rodríguez."
+        "texto": "O Pincha está a um passo de fechar o primeiro reforço."
       },
       {
-        "texto": "Estão perto de fechar a incorporação de Cristian Gallardo, falta a assinatura."
+        "texto": "O Estudiantes avançou por Cristian Gallardo como primeiro reforço de 2027."
       },
       {
-        "texto": "Cristian Gallardo está a uma assinatura de ser jogador do Estudiantes."
+        "texto": "Por que o clube quer manter Eros Mancuso."
       },
       {
-        "texto": "Estudiantes mostra sua voracidade diante da espera do Central, alimentando o pseudo clássico."
+        "texto": "Oferta milionária da Europa por Baltasar Rodríguez: o clube disse não."
       },
       {
-        "texto": "O basquete do Estudiantes avança ao Final Four provincial."
+        "texto": "O que falta para fechar com Cristian Gallardo."
       },
       {
-        "texto": "Estudiantes pediu condições por Tomás Molina, o número nove do Argentinos."
+        "texto": "Gallardo, capitão da sub-20, ficou a uma assinatura de ser Pincha."
+      },
+      {
+        "texto": "O contraste de finais com o Central que alimenta um novo \"pseudoclássico\"."
+      },
+      {
+        "texto": "Segundo o Diario Hoy, a sondagem por Baltasar foi do CSKA de Moscou."
+      },
+      {
+        "texto": "O Estudiantes pediu condições por Tomás Molina, o camisa 9 do Argentinos."
       },
       {
         "texto": "Um por um, os atacantes que o clube avalia para 2027."
       },
       {
-        "texto": "Lembraram as vítimas da ditadura em uma jornada com universidades."
+        "texto": "Verón confirmou que o clube buscará construir um novo estádio no futuro."
       },
       {
-        "texto": "Verón confirmou que, no futuro, o clube buscará construir um novo estádio."
-      },
-      {
-        "texto": "A UCALP despediu os estudantes internacionais que participaram da mobilidade 2026."
-      },
-      {
-        "texto": "O clube analisa uma possível venda de Tiago Palacios."
-      },
-      {
-        "texto": "Foi anunciado o canal e horário para assistir Estudiantes vs. Independiente Rivadavia na Supercopa Internacional."
-      },
-      {
-        "texto": "Foram apresentados dados chave da final da Libertadores entre Palmeiras e Estudiantes."
+        "texto": "O clube avalia uma possível venda de Tiago Palacio."
       }
     ],
     "foto": {
-      "alt": "O corpo técnico do Estudiantes conversa durante um treino em City Bell."
+      "alt": "Torcedores do Estudiantes apoiam da arquibancada do UNO."
     }
   },
   "proximos": [],

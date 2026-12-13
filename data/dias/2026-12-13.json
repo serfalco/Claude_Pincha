@@ -1,18 +1,18 @@
 {
   "fecha": "2026-12-13",
   "titular": {
-    "es": "Baltasar rechazó oferta, Verón avanza con estadio y mercado",
-    "en": "Baltasar turned down offer, Verón pushes ahead with stadium and transfer market",
-    "pt": "Baltasar recusou proposta, Verón avança com estádio e mercado",
-    "zh": "Baltasar 拒绝报价，Verón 推进体育场和转会市场",
-    "hi": "Baltasar ने प्रस्ताव को अस्वीकार किया, Verón ने स्टेडियम और बाजार में प्रगति की"
+    "es": "Gallardo, a un paso de ser el primer refuerzo",
+    "en": "Gallardo one step away from being the first signing",
+    "pt": "Gallardo a um passo de ser o primeiro reforço",
+    "zh": "Gallardo距离成为首位新援仅一步之遥",
+    "hi": "पहला साइनिंग बनने से एक क़दम दूर Gallardo"
   },
   "resumen": {
-    "es": "El club dijo no a la propuesta millonaria por Baltasar Rodríguez y confirmó que buscará un estadio propio. Además, sigue trabajando en el mercado de pases con nombres como Cristian Gallardo y Tomás Molina.",
-    "en": "The club said no to the million‑ARS proposal for Baltasar Rodríguez and confirmed it will seek a home stadium. Moreover, it continues working in the transfer market with names such as Cristian Gallardo and Tomás Molina.",
-    "pt": "O clube disse não à proposta milionária por Baltasar Rodríguez e confirmou que buscará um estádio próprio. Além disso, continua trabalhando no mercado de transferências com nomes como Cristian Gallardo e Tomás Molina.",
-    "zh": "俱乐部对 Baltasar Rodríguez 的百万提议说不，并确认将寻找自有体育场。此外，仍在转会市场上与 Cristian Gallardo 和 Tomás Molina 等人合作。",
-    "hi": "क्लब ने Baltasar Rodríguez के लिए मिलियन-रुपया प्रस्ताव को नहीं कहा और पुष्टि की कि वह अपना स्टेडियम खोजेगा। इसके अलावा, वह Cristian Gallardo और Tomás Molina जैसे नामों के साथ ट्रांसफ़र बाजार में काम करता रहता है।"
+    "es": "Estudiantes tiene encaminada la llegada de Cristian Gallardo, mediocampista de 19 años de San Lorenzo y capitán de la Sub 20, aunque todavía falta cerrar detalles. Mientras, el club rechazó una oferta de Europa por Baltasar Rodríguez y quiere retener a Eros Mancuso.",
+    "en": "Estudiantes are closing in on Cristian Gallardo, a 19-year-old San Lorenzo midfielder and Argentina Under-20 captain, though a few details are still to be settled. Meanwhile, the club turned down a European offer for Baltasar Rodríguez and want to keep Eros Mancuso.",
+    "pt": "O Estudiantes encaminhou a chegada de Cristian Gallardo, meio-campista de 19 anos do San Lorenzo e capitão da seleção sub-20, embora ainda faltem detalhes. Enquanto isso, o clube recusou uma oferta da Europa por Baltasar Rodríguez e quer manter Eros Mancuso.",
+    "zh": "Estudiantes已基本谈妥Cristian Gallardo的加盟，这位19岁的San Lorenzo中场是阿根廷U20国家队队长，但仍有细节待敲定。与此同时，俱乐部拒绝了欧洲球队对Baltasar Rodríguez的报价，并希望留住Eros Mancuso。",
+    "hi": "Estudiantes ने Cristian Gallardo के आने की बात लगभग पक्की कर ली है, जो San Lorenzo के 19 साल के मिडफ़ील्डर और अर्जेंटीना अंडर-20 के कप्तान हैं, हालाँकि कुछ बातें अभी तय होनी बाक़ी हैं। इस बीच क्लब ने Baltasar Rodríguez के लिए यूरोप का ऑफ़र ठुकरा दिया और Eros Mancuso को रोकना चाहता है।"
   },
   "ultimo": {
     "rival": "Palmeiras",
@@ -25,136 +25,171 @@
   },
   "siete": [
     {
-      "tema": "baltasar-sondeo",
-      "novedad": "Rechazo de la oferta",
+      "tema": "gallardo-san-lorenzo",
       "titulo": {
-        "es": "Baltasar rechazó oferta europea",
-        "en": "Baltasar turned down European offer",
-        "pt": "Baltasar recusou oferta europeia",
-        "zh": "Baltasar 拒绝欧洲报价",
-        "hi": "Baltasar ने यूरोपीय प्रस्ताव को अस्वीकार किया"
+        "es": "Gallardo, a un paso del Pincha",
+        "en": "Gallardo one step away from the Pincha",
+        "pt": "Gallardo a um passo do Pincha",
+        "zh": "Gallardo距离加盟Pincha仅一步之遥",
+        "hi": "Pincha से एक क़दम दूर Gallardo"
       },
       "texto": {
-        "es": "Tras un sondeo millonario, la dirigencia dijo no a la propuesta y mantendrá al lateral.",
-        "en": "After a million‑ARS enquiry, the board said no to the proposal and will retain the full‑back.",
-        "pt": "Após uma sondagem milionária, a diretoria disse não à proposta e manterá o lateral.",
-        "zh": "在一次百万调查后，管理层对提议说不，并将保留这名后卫。",
-        "hi": "एक मिलियन-रुपया सर्वेक्षण के बाद, प्रबंधन ने प्रस्ताव को नहीं कहा और लेटरल को बनाए रखेगा।"
+        "es": "El mediocampista de 19 años, capitán de la Selección Sub 20 y surgido en San Lorenzo, tiene encaminada su llegada: sería el primer refuerzo para 2027. Falta cerrar algunos detalles, así que todavía no es oficial.",
+        "en": "The 19-year-old midfielder, Argentina Under-20 captain and a San Lorenzo product, is on course to join: he would be the first signing for 2027. A few details remain, so it is not official yet.",
+        "pt": "O meio-campista de 19 anos, capitão da seleção argentina sub-20 e revelado no San Lorenzo, está com a chegada encaminhada: seria o primeiro reforço para 2027. Faltam alguns detalhes, então ainda não é oficial.",
+        "zh": "这位19岁的中场是阿根廷U20国家队队长，出自San Lorenzo青训，加盟已基本谈妥，将成为2027年首位新援。仍有部分细节待敲定，尚未官宣。",
+        "hi": "19 साल के मिडफ़ील्डर, अर्जेंटीना अंडर-20 के कप्तान और San Lorenzo से निकले Gallardo का आना लगभग तय है: वे 2027 के पहले साइनिंग होंगे। कुछ बातें बाक़ी हैं, इसलिए अभी आधिकारिक नहीं।"
       }
     },
     {
-      "tema": "veron-infraestructura",
-      "novedad": "Confirmó la búsqueda de un nuevo estadio",
+      "tema": "baltasar-sondeo",
       "titulo": {
-        "es": "Verón confirmó nuevo estadio",
-        "en": "Verón confirmed new stadium",
-        "pt": "Verón confirmou novo estádio",
-        "zh": "Verón 确认新体育场",
-        "hi": "Verón ने नया स्टेडियम की पुष्टि की"
+        "es": "Baltasar se queda: no a Europa",
+        "en": "Baltasar stays: no to Europe",
+        "pt": "Baltasar fica: não à Europa",
+        "zh": "Baltasar留队：拒绝欧洲报价",
+        "hi": "Baltasar रुकेंगे: यूरोप को ना"
       },
       "texto": {
-        "es": "El presidente aseguró que el club buscará construir un estadio propio en el futuro.",
-        "en": "The president assured that the club will look to build its own stadium in the future.",
-        "pt": "O presidente assegurou que o clube buscará construir um estádio próprio no futuro.",
-        "zh": "主席保证俱乐部将在未来建设自有体育场。",
-        "hi": "राष्ट्रपति ने आश्वासन दिया कि क्लब भविष्य में अपना स्टेडियम बनाने की तलाश करेगा।"
+        "es": "Llegó una oferta millonaria desde Europa por Baltasar Rodríguez (Diario Hoy habla del CSKA de Moscú) y la dirigencia la rechazó.",
+        "en": "A big-money offer arrived from Europe for Baltasar Rodríguez (Diario Hoy says it was CSKA Moscow) and the board turned it down.",
+        "pt": "Chegou uma oferta milionária da Europa por Baltasar Rodríguez (o Diario Hoy fala do CSKA de Moscou) e a diretoria recusou.",
+        "zh": "欧洲球队为Baltasar Rodríguez开出高额报价（据Diario Hoy报道为莫斯科中央陆军），俱乐部高层予以拒绝。",
+        "hi": "Baltasar Rodríguez के लिए यूरोप से भारी-भरकम ऑफ़र आया (Diario Hoy के मुताबिक़ CSKA मॉस्को) और प्रबंधन ने उसे ठुकरा दिया।"
       }
     },
     {
       "tema": "eros-mancuso-retencion",
       "titulo": {
-        "es": "Estudiantes prioriza retener a Eros Mancuso",
-        "en": "Estudiantes prioritises retaining Eros Mancuso",
-        "pt": "Estudiantes prioriza reter Eros Mancuso",
-        "zh": "Estudiantes 优先保留 Eros Mancuso",
-        "hi": "Estudiantes ने Eros Mancuso को बनाए रखने को प्राथमिकता दी"
+        "es": "La prioridad: retener a Mancuso",
+        "en": "Priority: keeping Mancuso",
+        "pt": "Prioridade: manter Mancuso",
+        "zh": "首要任务：留住Mancuso",
+        "hi": "प्राथमिकता: Mancuso को रोकना"
       },
       "texto": {
-        "es": "El club explicó que su objetivo es mantener al mediocampista para reforzar el plantel.",
-        "en": "The club explained that its aim is to keep the midfielder to strengthen the squad.",
-        "pt": "O clube explicou que seu objetivo é manter o meio-campista para reforçar o elenco.",
-        "zh": "俱乐部解释说其目标是保留中场球员，以加强阵容。",
-        "hi": "क्लब ने बताया कि उनका लक्ष्य मिडफ़ील्डर को बनाए रखना है ताकि टीम को मजबूत किया जा सके।"
-      }
-    },
-    {
-      "tema": "cristian-gallardo-cercania",
-      "titulo": {
-        "es": "Cerca la firma de Cristian Gallardo",
-        "en": "Cristian Gallardo close to signing",
-        "pt": "Quase a assinatura de Cristian Gallardo",
-        "zh": "Cristian Gallardo 的签约临近",
-        "hi": "Cristian Gallardo के हस्ताक्षर के करीब"
-      },
-      "texto": {
-        "es": "El equipo está a una firma de cerrar al delantero como primera incorporación del mercado.",
-        "en": "The side is one signature away from sealing the forward as the first addition of the transfer window.",
-        "pt": "A equipe está a uma assinatura de fechar o atacante como primeira contratação do mercado.",
-        "zh": "球队距离签下这名前锋仅一步，作为转会市场的首位引援。",
-        "hi": "टीम एक हस्ताक्षर दूर है ताकि फ़ॉरवर्ड को बाजार की पहली भर्ती के रूप में बंद किया जा सके।"
+        "es": "El club hará un esfuerzo para que Eros Mancuso siga: lo considera clave por la derecha, un sector que podría cambiar por la posible salida de Eric Meza y el crecimiento de Matías Magdaleno.",
+        "en": "The club will make an effort to keep Eros Mancuso: they see him as key on the right, a flank that could change with Eric Meza's possible exit and Matías Magdaleno's progress.",
+        "pt": "O clube vai se esforçar para que Eros Mancuso fique: considera-o fundamental pela direita, setor que pode mudar com a possível saída de Eric Meza e o crescimento de Matías Magdaleno.",
+        "zh": "俱乐部将努力留住Eros Mancuso：认为他是右路关键人物，而Eric Meza可能离队、Matías Magdaleno正在成长，右路或将调整。",
+        "hi": "क्लब Eros Mancuso को रोकने की पूरी कोशिश करेगा: उन्हें दाईं ओर अहम मानता है, जहाँ Eric Meza के संभावित जाने और Matías Magdaleno के उभरने से बदलाव हो सकता है।"
       }
     },
     {
       "tema": "tomas-molina",
       "titulo": {
-        "es": "Tomás Molina, objetivo de ataque",
-        "en": "Tomás Molina, attacking target",
-        "pt": "Tomás Molina, alvo de ataque",
-        "zh": "Tomás Molina，进攻目标",
-        "hi": "Tomás Molina, आक्रमण लक्ष्य"
+        "es": "Piden condiciones por Tomás Molina",
+        "en": "Enquiry made for Tomás Molina",
+        "pt": "Consulta por Tomás Molina",
+        "zh": "询问Tomás Molina的转会条件",
+        "hi": "Tomás Molina के लिए शर्तें पूछीं"
       },
       "texto": {
-        "es": "Estudiantes pidió condiciones por el delantero de Argentinos Juniors para 2027.",
-        "en": "Estudiantes have requested terms for the Argentinos Juniors striker for 2027.",
-        "pt": "Estudiantes pediu condições pelo atacante do Argentinos Juniors para 2027.",
-        "zh": "Estudiantes 为 Argentinos Juniors 的前锋提出条件，目标是 2027 年签约。",
-        "hi": "Estudiantes ने Argentinos Juniors के फ़ॉरवर्ड के लिए २०२७ के लिए शर्तें मांगी।"
-      }
-    },
-    {
-      "tema": "schunke-vivas",
-      "titulo": {
-        "es": "Schunke dejó Estudiantes",
-        "en": "Schunke left Estudiantes",
-        "pt": "Schunke deixou Estudiantes",
-        "zh": "Schunke 离开 Estudiantes",
-        "hi": "Schunke ने Estudiantes छोड़ दिया"
-      },
-      "texto": {
-        "es": "Jonatan Schunke se despidió del club para sumarse al cuerpo técnico de Nelson Vivas en Tigre.",
-        "en": "Jonatan Schunke bid farewell to the club to join Nelson Vivas's coaching staff at Tigre.",
-        "pt": "Jonatan Schunke se despediu do clube para se juntar ao corpo técnico de Nelson Vivas no Tigre.",
-        "zh": "Jonatan Schunke 与俱乐部告别，加入 Tigre 的 Nelson Vivas 技术团队。",
-        "hi": "Jonatan Schunke ने क्लब से विदा ली ताकि वह Tigre में Nelson Vivas की तकनीकी स्टाफ में शामिल हो सके।"
+        "es": "Estudiantes preguntó por el centrodelantero de Argentinos Juniors para reforzar el ataque de 2027. Por ahora es una consulta.",
+        "en": "Estudiantes asked about the Argentinos Juniors centre-forward to bolster the 2027 attack. For now it is only an enquiry.",
+        "pt": "O Estudiantes perguntou pelo centroavante do Argentinos Juniors para reforçar o ataque de 2027. Por enquanto é só uma consulta.",
+        "zh": "Estudiantes询问了Argentinos Juniors中锋的转会条件，以加强2027年的锋线。目前仅为询价。",
+        "hi": "Estudiantes ने 2027 की अटैक लाइन मज़बूत करने के लिए Argentinos Juniors के सेंटर-फ़ॉरवर्ड के बारे में पूछा। फ़िलहाल यह सिर्फ़ पूछताछ है।"
       }
     },
     {
       "tema": "corcho-rodriguez",
       "titulo": {
-        "es": "Corcho Rodríguez vuelve a ser opción",
-        "en": "Corcho Rodríguez back on the cards",
-        "pt": "Corcho Rodríguez volta a ser opção",
-        "zh": "Corcho Rodríguez 再次成为选项",
-        "hi": "Corcho Rodríguez फिर से विकल्प बनता है"
+        "es": "El Corcho Rodríguez, opción para volver",
+        "en": "Corcho Rodríguez, an option to return",
+        "pt": "Corcho Rodríguez, opção para voltar",
+        "zh": "Corcho Rodríguez可能回归",
+        "hi": "Corcho Rodríguez की वापसी का विकल्प"
       },
       "texto": {
-        "es": "El exdelantero acordó dejar Monterrey antes de tiempo y vuelve al radar del Pincha.",
-        "en": "The former striker agreed to depart Monterrey early and is back on the Pincha’s radar.",
-        "pt": "O ex-atacante concordou em deixar o Monterrey antes do prazo e volta ao radar do Pincha.",
-        "zh": "这位前锋同意提前离开 Monterrey，并重新进入 Pincha 的视野。",
-        "hi": "पूर्व फ़ॉरवर्ड ने समय से पहले Monterrey छोड़ने पर सहमति जताई और Pincha के रडार पर फिर से आया।"
+        "es": "Jorge \"Corcho\" Rodríguez acordó dejar Monterrey antes de tiempo y aparece entre las opciones del Pincha para 2027. No hay acuerdo confirmado.",
+        "en": "Jorge \"Corcho\" Rodríguez agreed to leave Monterrey early and is among the Pincha's options for 2027. No deal has been confirmed.",
+        "pt": "Jorge \"Corcho\" Rodríguez acertou deixar o Monterrey antes do prazo e aparece entre as opções do Pincha para 2027. Não há acordo confirmado.",
+        "zh": "Jorge \"Corcho\" Rodríguez已同意提前离开Monterrey，是Pincha 2027年的引援选项之一。尚无确认的协议。",
+        "hi": "Jorge \"Corcho\" Rodríguez ने Monterrey को समय से पहले छोड़ने पर सहमति दी है और वे 2027 के लिए Pincha के विकल्पों में हैं। कोई समझौता पक्का नहीं।"
+      }
+    },
+    {
+      "tema": "central-pseudo-clasico",
+      "titulo": {
+        "es": "Central, el nuevo \"pseudo clásico\"",
+        "en": "Central, the new \"pseudo derby\"",
+        "pt": "Central, o novo \"pseudoclássico\"",
+        "zh": "Central：新的“准德比”",
+        "hi": "Central, नया \"छद्म क्लासिको\""
+      },
+      "texto": {
+        "es": "Infocielo analiza el contraste entre las finales que viene jugando el Pincha y la espera de Rosario Central, un cruce que ya se vive como una rivalidad de época.",
+        "en": "Infocielo looks at the contrast between the finals the Pincha keep reaching and Rosario Central's wait, a rivalry that already feels like one of the era.",
+        "pt": "O Infocielo analisa o contraste entre as finais que o Pincha vem disputando e a espera do Rosario Central, um duelo que já é visto como rivalidade de época.",
+        "zh": "Infocielo分析了Pincha频繁闯入决赛与Rosario Central长久等待之间的反差，这一对决已被视为新时代的竞争。",
+        "hi": "Infocielo, Pincha के लगातार फ़ाइनल और Rosario Central के लंबे इंतज़ार के फ़र्क़ का विश्लेषण करता है; यह मुक़ाबला अब इस दौर की प्रतिद्वंद्विता माना जा रहा है।"
+      }
+    },
+    {
+      "tema": "tan-bionica-uno",
+      "titulo": {
+        "es": "El UNO, escenario de Tan Biónica",
+        "en": "The UNO hosts Tan Biónica",
+        "pt": "O UNO recebe o Tan Biónica",
+        "zh": "el UNO迎来Tan Biónica",
+        "hi": "el UNO में Tan Biónica"
+      },
+      "texto": {
+        "es": "La casa del Pincha se preparó para recibir el concierto con el que Tan Biónica cierra su año.",
+        "en": "The Pincha's home got ready for the concert with which Tan Biónica close their year.",
+        "pt": "A casa do Pincha se preparou para receber o show com que o Tan Biónica encerra o seu ano.",
+        "zh": "Pincha的主场已做好准备，迎接Tan Biónica的年度收官演唱会。",
+        "hi": "Pincha का घर Tan Biónica के साल के आख़िरी कॉन्सर्ट के लिए तैयार हुआ।"
       }
     }
   ],
   "foto": {
-    "id": "2026-10-21_medina-los-lleva-a-todos_1",
+    "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
     "alt": {
-      "es": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
-      "en": "The Estudiantes coaching staff converse during a training session in City Bell.",
-      "pt": "O corpo técnico do Estudiantes conversa durante um treino em City Bell.",
-      "zh": "Estudiantes 的技术团队在 City Bell 训练期间交谈。",
-      "hi": "Estudiantes की तकनीकी स्टाफ City Bell में एक प्रशिक्षण के दौरान बातचीत कर रहा है।"
+      "es": "Hinchas de Estudiantes alientan desde la tribuna del UNO.",
+      "en": "Estudiantes fans cheer from the stand at the UNO.",
+      "pt": "Torcedores do Estudiantes apoiam da arquibancada do UNO.",
+      "zh": "Estudiantes球迷在el UNO看台上加油助威。",
+      "hi": "el UNO के स्टैंड से Estudiantes के प्रशंसक हौसला बढ़ाते हुए।"
     }
   },
-  "linea": []
+  "linea": [
+    {
+      "hora": "2026-12-13T06:10:00-03:00",
+      "fuente": "Prensa Libre",
+      "url": "https://prensalibreonline.com.ar/notas/estudiantes-de-la-plata-esta-a-un-paso-de-fichar-a-cristian-gallardo",
+      "texto": {
+        "es": "Cristian Gallardo, a un paso de firmar con Estudiantes.",
+        "en": "Cristian Gallardo one step away from signing for Estudiantes.",
+        "pt": "Cristian Gallardo a um passo de assinar com o Estudiantes.",
+        "zh": "Cristian Gallardo即将与Estudiantes签约。",
+        "hi": "Cristian Gallardo, Estudiantes से जुड़ने से एक क़दम दूर।"
+      }
+    },
+    {
+      "hora": "2026-12-13T04:36:00-03:00",
+      "fuente": "El Día",
+      "url": "http://www.eldia.com/deportes/estudiantes-a-un-paso-de-cerrar-el-primer-refuerzo-deportes_1797147397",
+      "texto": {
+        "es": "El Pincha está a un paso de cerrar su primer refuerzo.",
+        "en": "The Pincha are one step away from their first signing.",
+        "pt": "O Pincha está a um passo de fechar o primeiro reforço.",
+        "zh": "Pincha距离敲定首位新援仅一步之遥。",
+        "hi": "Pincha अपना पहला साइनिंग पक्का करने से एक क़दम दूर।"
+      }
+    },
+    {
+      "hora": "2026-12-13T00:00:00-03:00",
+      "fuente": "Diario Hoy",
+      "url": "https://diariohoy.net/el-clasico/estudiantes-avanzo-por-cristian-gallardo-como-primer-refuerzo-2027-291232",
+      "texto": {
+        "es": "Estudiantes avanzó por Cristian Gallardo como primer refuerzo de 2027.",
+        "en": "Estudiantes move for Cristian Gallardo as their first 2027 signing.",
+        "pt": "O Estudiantes avançou por Cristian Gallardo como primeiro reforço de 2027.",
+        "zh": "Estudiantes推进引进Cristian Gallardo，作为2027年首位新援。",
+        "hi": "Estudiantes ने 2027 के पहले साइनिंग के रूप में Cristian Gallardo की ओर क़दम बढ़ाया।"
+      }
+    }
+  ]
 }
