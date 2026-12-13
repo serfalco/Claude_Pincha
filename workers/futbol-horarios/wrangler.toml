@@ -1,0 +1,10 @@
+# Reloj de los proyectos de fútbol. Ver index.js y el documento "Mapa de cuentas, repos y horarios".
+# Deploy: cd workers/futbol-horarios && npx wrangler deploy
+# Secreto: npx wrangler secret put GH_TOKEN
+name = "futbol-horarios"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+# UN solo cron (el plan gratis permite 5 por cuenta). Cubre todos los horarios de la AGENDA, en UTC.
+crons = ["7 10,12,15 * * *"]
