@@ -104,8 +104,11 @@ if (u && /FULL_TIME|FINAL/.test(u.estado ?? '')) {
 const medio = (n) => (n.tipo === 'club' ? 'Club' : n.fuente.replace(/^Diario Hoy.*/i, 'Diario Hoy').replace(/^Diario El D[ií]a.*/i, 'El Día'));
 const viejaPorUrl = new Map((home.hoy.linea ?? []).map((n, i) => [n.url, { n, i }]));
 // Criterio del dueño (CRITERIO.md): fútbol de Estudiantes e info institucional/socios; nada de otros deportes.
-const fueraDeCriterio = (t) => OTRO_DEPORTE.test(t);
-const vigentes = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n.titulo));
+// Las del club se miran también por el comienzo del texto: "Traspié en San Nicolás" era básquet y el título no lo decía.
+const fueraDeCriterio = (n) => OTRO_DEPORTE.test(n.tipo === 'club' ? `${n.titulo} ${(n.texto || n.resumen || '').slice(0, 300)}` : n.titulo);
+// "Capitán de la Selección Sub 20" habla de un jugador, no de inferiores del club.
+const SELECCION_JUVENIL = /selecci[oó]n[^.]{0,40}?sub[- ]?\d+/gi;
+const vigentes = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n));
 // Medios de reserva (criterio del dueño): solo entran si no hay nada más, y al final de la lista.
 const RESERVA = /^Diario Hoy$/i;
 const principales = vigentes.filter((n) => !RESERVA.test(medio(n)));
@@ -142,7 +145,7 @@ const elegirSiete = (cands) => {
     if (c.vence && !Number.isNaN(Date.parse(c.vence))) n.vence = c.vence;
     if (c.novedad?.trim()) n.novedad = c.novedad.trim();
     if (vistos.has(n.tema)) { fuera(n, 'tema repetido'); continue; }
-    if (fueraDeCriterio(`${n.titulo} ${n.texto}`)) { fuera(n, 'fuera del criterio (otro deporte o inferiores)'); continue; }
+    if (OTRO_DEPORTE.test(`${n.titulo} ${n.texto}`.replace(SELECCION_JUVENIL, ''))) { fuera(n, 'fuera del criterio (otro deporte o inferiores)'); continue; }
     if (n.novedad && novedadUsada(n)) delete n.novedad;
     const edad = edadDe(n);
     if (edad > MAX_DIAS_NOTICIA) { fuera(n, `lleva ${edad - 1} días (máx. ${MAX_DIAS_NOTICIA})`); continue; }
@@ -202,6 +205,9 @@ Reglas que no se negocian:
 - No contradigas data/plantel.json (bajas): si alguien figura "afuera" no puede estar "en duda".
 - Nada de otros deportes ni inferiores (básquet, vóley, Reserva…).
 - No agregues lugares, fechas, cifras ni nombres que no estén en las notas.
+- Puestos: el de un jugador de Estudiantes sale SOLO de puestos_del_plantel; el de un jugador de otro club, solo si lo dice la nota. Si no está, no lo nombres por el puesto ("el jugador", no "el delantero"). Ojo: lateral = defensor.
+- Montos: si la nota no dice la moneda ni la cifra, no las pongas ("oferta millonaria", sin "millones de pesos").
+- Las notas de "notipinchas_a_resumir" que no sean sobre el club Estudiantes de La Plata (universidades, alumnos, otro "Estudiantes"), o que sean previas de un partido ya jugado, marcalas con "texto": null.
 - Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
 - No publiques cuotas ni precios de socio.
 Criterio del dueño del sitio (manda sobre todo lo anterior):
@@ -211,6 +217,7 @@ Respondé SOLO un objeto JSON válido.`;
 const contexto = (lim = { notas: 60, txt: 500 }) => ({
   hoy: ahora,
   partidos: { ultimo: home.ultimo, proximos: home.proximos },
+  puestos_del_plantel: (datos.puestos ?? []).map(({ jugador, puesto }) => `${jugador}: ${puesto}`),
   plantel: (plantel.bajas ?? []).map(({ jugador, equipo, estado, motivo, detalle }) => ({ jugador, equipo, estado, motivo, detalle })),
   siete_de_ayer: (home.hoy.siete ?? []).map((n) => ({ tema: n.tema, titulo: n.titulo, texto: n.texto, ...(n.vence ? { vence: n.vence } : {}), dias_seguidos_si_sigue: edadDe(n) })),
   temas_que_no_pueden_volver_hoy: vedados,
@@ -283,8 +290,10 @@ if (salida?.titular?.trim() && salida?.resumen?.trim() && !OTRO_DEPORTE.test(sal
 if (Array.isArray(salida?.linea))
   for (const x of salida.linea) {
     const n = linea[x?.i];
+    if (n && x.texto === null && n._nueva) { n._fuera = true; anotar(`  Notipinchas: la IA descartó "${n._nota.titulo}" (no es del Pincha o es vieja)`); continue; }
     if (n?._nueva && typeof x.texto === 'string' && x.texto.trim()) n.texto = x.texto.trim();
   }
+for (let i = linea.length - 1; i >= 0; i--) if (linea[i]._fuera) linea.splice(i, 1);
 home.hoy.siete = siete;
 home.hoy.linea = linea.map(({ hora, texto, fuente, url }) => ({ hora, texto, fuente, url }));
 
@@ -323,7 +332,7 @@ for (const l of IDIOMAS) {
   let tr;
   if (ia && salida) {
     try {
-      const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma; montos en pesos como ARS. Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
+      const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma; montos en pesos como ARS, pero NUNCA agregues una moneda ni una cifra que no esté en el texto ("oferta millonaria" → "big-money offer", no "million-ARS"). Respetá los puestos tal cual (lateral = full-back, mediocampista = midfielder). Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
       // Primero la opción que ya respondió; si se satura, las demás.
       ({ r: tr } = await pedirConRespaldo([ia, ...opcionesIA.filter((x) => x !== ia)], () => [sis, JSON.stringify(base)], { temperatura: 0.2 }));
       const ok = tr && typeof tr.titular === 'string' && typeof tr.resumen === 'string' && tr.siete?.length === base.siete.length && tr.linea?.length === base.linea.length

@@ -63,7 +63,11 @@ const RESERVA = /^diario hoy/i;
 const SI = /\b(estudiantes de la plata|estudiantes lp|el pincha|los pinchas|pincharratas?|edlp|el le[oó]n)\b/i;
 const ESTUDIANTES = /\bestudiantes\b/i;
 // Otros "Estudiantes" que no son el nuestro.
-const NO = /estudiantes de (r[ií]o cuarto|caseros|buenos aires|m[eé]rida)|estudiantes (universitarios|secundarios)|centro de estudiantes/i;
+const NO = /estudiantes de (r[ií]o cuarto|caseros|buenos aires|m[eé]rida)|estudiantes (universitarios|secundarios|internacionales)|centro de estudiantes/i;
+// Notas de medios locales donde "estudiantes" son alumnos (educación, universidades, memoria). Ver CRITERIO.md.
+const ALUMNOS = /\b(universidad(es)?|universitari[oa]s?|ucalp|unlp|facultad(es)?|escuelas?|colegios?|alumn[oa]s|docentes|promedios?|becas?|egresad[oa]s|secundari[oa]s?|movilidad acad[eé]mica|dictadura|aulas?|\d+ estudiantes)\b/i;
+const PREVIA = /qu[eé] canal|c[oó]mo ver|d[oó]nde ver|a qu[eé] hora|formaciones|datos clave|minuto a minuto|en vivo/i;
+const RESULTADO = /\b(venci[oó]|derrot[oó]|gole[oó]|empat[oó]|cay[oó] (ante|con|frente)|perdi[oó] (ante|con|frente)|se consagr[oó])/i;
 const SOCIOS = /\b(entradas?|ventanas?|ranking|socios?|abono|venta|populares|plateas|cuota|asamblea)\b/i;
 
 // Algunos feeds (El Día) traen el CDATA escapado o como comentario: se normaliza antes de limpiar.
@@ -103,6 +107,8 @@ const desdeWP = (posts) =>
 const esDelPincha = (n, local) => {
   const t = `${n.titulo} ${n.resumen}`;
   if (NO.test(t) && !SI.test(t)) return false;
+  // "Estudiantes de La Plata" también son los alumnos de la ciudad: sin nada de fútbol, afuera.
+  if (ALUMNOS.test(t) && !/pincha|f[uú]tbol|club|hincha|plantel|partido|refuerzo|ver[oó]n|medina|uno\b/i.test(t)) return false;
   if (local && ESTUDIANTES.test(t)) return true;
   return SI.test(t) || (ESTUDIANTES.test(n.titulo) && /la plata|libertadores|palmeiras|uno\b/i.test(t));
 };
@@ -186,9 +192,22 @@ const main = async () => {
       else vistos.set(k, nota);
     }
   }
-  const notas = [...vistos.values()].sort((a, b) => b.fecha.localeCompare(a.fecha));
-
   const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  // Previas ("qué canal", "cómo ver", "datos clave") de partidos que no están en proximos: son viejas o recicladas.
+  const home = await readFile(join(root, 'data/home.json'), 'utf8').then((t) => JSON.parse(t), () => null);
+  const proximos = home && (home.proximos ?? []);
+  const norm = (t = '') => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ');
+  const rivales = (proximos ?? []).map((p) => norm(p.rival).trim()).filter(Boolean);
+  const previaVieja = (n) => proximos && PREVIA.test(n.titulo) && !rivales.some((r) => norm(n.titulo).includes(r));
+  // Crónicas de un resultado que no es el último partido, cuando el último fue hace más de 72 h: notas recicladas.
+  const ultimo = home?.ultimo;
+  const ultimoViejo = ultimo && Date.now() - Date.parse(ultimo.fecha) > 72 * 3600e3;
+  const cronicaVieja = (n) => ultimoViejo && RESULTADO.test(n.titulo) && !norm(n.titulo).includes(norm(ultimo.rival).trim());
+  const viejas = (n) => previaVieja(n) || cronicaVieja(n);
+  const descartadas = [...vistos.values()].filter(viejas);
+  if (descartadas.length) console.log(`Previas o crónicas de partidos que no son el último ni el próximo (descartadas): ${descartadas.map((n) => `“${n.titulo}”`).join(' · ')}`);
+  const notas = [...vistos.values()].filter((n) => !viejas(n)).sort((a, b) => b.fecha.localeCompare(a.fecha));
+
   const out = join(root, 'cobertura', 'ultimas.json');
   await mkdir(dirname(out), { recursive: true });
   const estado = resultados.map(({ f, items, error, aviso, total }) => ({

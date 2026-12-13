@@ -1,0 +1,11 @@
+# Worker aparte del sitio (Pages): solo dispara la actualización diaria en GitHub Actions a horario.
+# Deploy: cd workers/disparador && npx wrangler deploy
+# Secreto: npx wrangler secret put GITHUB_TOKEN  (fine-grained, repo serfalco/Claude_Pincha, Actions: Read and write)
+name = "elpinchahoy-disparador"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+# UTC. 10:07 = 07:07 ART (edición del día). 12:07 y 15:07 = reintentos si la IA no respondió (el workflow decide).
+crons = ["7 10 * * *", "7 12 * * *", "7 15 * * *"]

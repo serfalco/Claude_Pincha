@@ -14,3 +14,10 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 - "El Principito" es José Sosa: se puede usar.
 - AFA y Liga Profesional: se pueden tratar casi como lo mismo.
 - No agregar lugares, fechas, cifras ni nombres que no estén en las notas.
+
+## Correcciones del 13/12/2026
+
+- Puestos: el de un jugador del Pincha sale del plantel de ESPN (`npm run datos` lo deja en `cobertura/datos.json › puestos`); el de un jugador de otro club, solo si lo dice la nota. Mancuso es defensor (lateral), Gallardo (San Lorenzo) es mediocampista. (código: se le pasa a la IA)
+- Montos: "oferta millonaria" se dice así; no agregar moneda ni cifra que la nota no dice (ni en las traducciones).
+- Notipinchas: nada de notas donde "estudiantes" son alumnos (universidades, escuelas, promedios), ni previas o crónicas recicladas de partidos que no son el último ni el próximo. (código: cobertura)
+- Notas del club de otros deportes aunque el título no lo diga ("Traspié en San Nicolás" era básquet). (código)

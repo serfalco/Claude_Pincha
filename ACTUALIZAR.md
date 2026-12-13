@@ -4,6 +4,7 @@ Este archivo lo sigue la tarea programada que mantiene El Pincha Hoy. Corre **un
 **Criterio editorial:** `CRITERIO.md` (fútbol de Estudiantes e institucional; nada de otros deportes ni inferiores). Manda sobre lo de abajo.
 
 **Actualización sin Claude:** `.github/workflows/actualizar.yml` hace lo mismo todos los días a las 07:07 en GitHub Actions (`scripts/auto.mjs`, con IA gratis: Gemini o GitHub Models; sin IA, modo respaldo). Si Claude ya actualizó ese día, no hace nada. Se puede correr a mano desde la pestaña Actions ("Run workflow").
+El Worker `workers/disparador` (Cloudflare) dispara ese workflow a horario, porque los cron de GitHub llegan con muchas horas de atraso. Necesita un lugar libre de cron en la cuenta de Cloudflare y el secreto `GITHUB_TOKEN`.
 
 Objetivo: que `data/home.json` y sus traducciones reflejen **cómo está hoy Estudiantes de La Plata**.
 

@@ -22,6 +22,7 @@ const FUENTES = {
   calendario: `${ESPN}/site/v2/sports/soccer/all/teams/${ESPN_EQUIPO}/schedule`,
   fixture: `${ESPN}/site/v2/sports/soccer/all/teams/${ESPN_EQUIPO}/schedule?fixture=true`,
   tablaEspn: `${ESPN}/v2/sports/soccer/arg.1/standings`,
+  plantel: `${ESPN}/site/v2/sports/soccer/arg.1/teams/${ESPN_EQUIPO}/roster`,
   tablaFA: 'https://www.futbolargentino.com/primera-division/clausura/tabla-de-posiciones',
   partidosFA: 'https://www.futbolargentino.com/clubes/estudiantes-de-la-plata/',
 };
@@ -160,6 +161,11 @@ const igualTabla = (a = [], b = []) =>
 const difTabla = (a = [], b = []) =>
   a.flatMap((f, i) => (b[i] && f.equipo === b[i].equipo && f.pj === b[i].pj && f.pts === b[i].pts && f.dg === b[i].dg ? [] : [`${i + 1}° ${f.equipo} ${f.pts} pts (${f.pj} PJ, DG ${f.dg}) ≠ ${b[i] ? `${b[i].equipo} ${b[i].pts} pts (${b[i].pj} PJ, DG ${b[i].dg})` : '—'}`]));
 
+const PUESTO = { Goalkeeper: 'arquero', Defender: 'defensor', Midfielder: 'mediocampista', Forward: 'delantero' };
+const puestosDe = (r) => (r?.athletes ?? [])
+  .map((a) => ({ jugador: a.displayName, puesto: PUESTO[a.position?.displayName] ?? a.position?.displayName ?? null }))
+  .filter((a) => a.jugador && a.puesto);
+
 const fmt = (p) => `${p.rival} · ${p.fecha.slice(8, 10)}/${p.fecha.slice(5, 7)} ${p.fecha.slice(11, 16)} · ${p.torneo}${p.golesPropios != null ? ` · ${p.golesPropios}-${p.golesRival}` : ''}`;
 const mismo = (a, b) => a && b && a.rival === b.rival && a.fecha === b.fecha;
 
@@ -171,12 +177,13 @@ const main = async () => {
   const errores = [];
   const intentar = (p, que) => p.catch((e) => (errores.push(`${que}: ${e.message}`), undefined));
 
-  const [cal, fix, te, fa, pfa] = await Promise.all([
+  const [cal, fix, te, fa, pfa, ros] = await Promise.all([
     intentar(traer(FUENTES.calendario), 'ESPN calendario'),
     intentar(traer(FUENTES.fixture), 'ESPN fixture'),
     intentar(traer(FUENTES.tablaEspn), 'ESPN tabla'),
     intentar(traer(FUENTES.tablaFA, 'text'), 'futbolargentino tabla'),
     intentar(traer(FUENTES.partidosFA, 'text'), 'futbolargentino partidos'),
+    intentar(traer(FUENTES.plantel), 'ESPN plantel'),
   ]);
 
   const jugados = (cal?.events ?? []).map(partido).filter((p) => /FULL_TIME|FINAL/.test(p.estado ?? '')).sort((a, b) => b.fecha.localeCompare(a.fecha));
@@ -207,6 +214,8 @@ const main = async () => {
     generado: new Date().toISOString(), fuentes: FUENTES, errores,
     ultimo: jugados[0] && { ...jugados[0], goles }, proximos, partidosFutbolargentino: pF.filter((p) => p.fecha >= jugadosFA[0]?.fecha || p.fecha > ahora),
     tabla: { espn: tE, futbolargentino: tF },
+    // Puesto de cada jugador del plantel (ESPN): la IA de scripts/auto.mjs lo usa para no inventar posiciones.
+    puestos: puestosDe(ros),
   };
   await mkdir(join(root, 'cobertura'), { recursive: true });
   await writeFile(join(root, 'cobertura/datos.json'), JSON.stringify(salida, null, 2));
