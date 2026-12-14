@@ -1,6 +1,6 @@
 """El Pincha Hoy -> X.
 
-- Todos los dias a las 6:00 ART: el titular del dia + link, #EDLP #EstudiantesLP,
+- Todos los dias a las 7:00 ART: el titular del dia + link, #EDLP #EstudiantesLP,
   y una linea a otro idioma del sitio (rota en/pt/zh/hi): la semillita global.
 - Dia de partido (proximos[0] es hoy): un segundo post 2 h antes del inicio.
 
@@ -17,7 +17,7 @@ from buffer_x import AR, ahora_ar, ajustar, largo_x, marcar, publicar, ya_hecho
 CANAL = "6af9e06aece6dfde5fd48ed5"  # @ElPinchaHoy en Buffer
 SITIO = "https://elpinchahoy.com.ar"
 HASHTAGS = "#EDLP #EstudiantesLP #LaPlata"
-HORA = time(6, 0)
+HORA = time(7, 0)
 TITULO = "Todos los días a las 7\nLas 7 noticias del Pincha"
 
 OTROS = [  # (idioma, invitacion en ese idioma)
