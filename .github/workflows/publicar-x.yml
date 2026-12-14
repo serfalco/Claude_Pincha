@@ -1,6 +1,6 @@
 name: Publicar en X
 
-# El Pincha Hoy: post diario a las 6:00 ART (#EDLP #EstudiantesLP #LaPlata) y otro 2 h antes de cada partido. Se programa apenas entra la edicion del dia (push de data/home.json); el cron es respaldo.
+# El Pincha Hoy: post diario a las 7:00 ART (#EDLP #EstudiantesLP #LaPlata) y otro 2 h antes de cada partido. Se programa apenas entra la edicion del dia (push de data/home.json); el cron es respaldo.
 # Publica en X a traves de Buffer (plan gratis). Secret BUFFER_API_KEY (vence
 # al año: se regenera en publish.buffer.com/settings/api). Scripts en .github/x/.
 #
