@@ -1,80 +1,83 @@
 {
   "hoy": {
-    "titular": "Gallardo one step away from being the first signing",
-    "resumen": "Estudiantes are closing in on Cristian Gallardo, a 19-year-old San Lorenzo midfielder and Argentina Under-20 captain, though a few details are still to be settled. Meanwhile, the club turned down a European offer for Baltasar Rodríguez and want to keep Eros Mancuso.",
+    "titular": "Gallardo on the brink, Baltasar stays and Estudiantes in the Sudamericana",
+    "resumen": "Pincha moves forward in the market with Gallardo and retains Mancuso; the board confirmed its participation in the 2027 Copa Sudamericana.",
     "siete": [
       {
-        "titulo": "Gallardo one step away from the Pincha",
-        "texto": "The 19-year-old midfielder, Argentina Under-20 captain and a San Lorenzo product, is on course to join: he would be the first signing for 2027. A few details remain, so it is not official yet."
+        "titulo": "Gallardo on the brink",
+        "texto": "The 19‑year‑old midfielder, under‑20 captain and a product of San Lorenzo, is one step away from signing with Estudiantes as the first signing for 2027."
       },
       {
-        "titulo": "Baltasar stays: no to Europe",
-        "texto": "A big-money offer arrived from Europe for Baltasar Rodríguez (Diario Hoy says it was CSKA Moscow) and the board turned it down."
+        "titulo": "Mancuso, priority for 2027",
+        "texto": "The club will make an effort to retain the right‑back, key following the possible departure of Eric Meza and the promotion of Matías Magdaleno."
       },
       {
-        "titulo": "Priority: keeping Mancuso",
-        "texto": "The club will make an effort to keep Eros Mancuso: they see him as key on the right, a flank that could change with Eric Meza's possible exit and Matías Magdaleno's progress."
+        "titulo": "Baltasar stays, rejected the offer",
+        "texto": "A European club tabled a big‑money offer for the defender, but Pincha’s board turned it down."
       },
       {
-        "titulo": "Enquiry made for Tomás Molina",
-        "texto": "Estudiantes asked about the Argentinos Juniors centre-forward to bolster the 2027 attack. For now it is only an enquiry."
+        "titulo": "Terms for Tomás Molina",
+        "texto": "Estudiantes have requested terms from Argentinos Juniors’ centre‑forward Tomás Molina to bolster the attack for the upcoming season."
       },
       {
-        "titulo": "Corcho Rodríguez, an option to return",
-        "texto": "Jorge \"Corcho\" Rodríguez agreed to leave Monterrey early and is among the Pincha's options for 2027. No deal has been confirmed."
+        "titulo": "Corcho Rodríguez back on the radar",
+        "texto": "Jorge Rodríguez, former Monterrey player, agreed to terminate his contract early and is once again an option for Pincha in 2027."
       },
       {
-        "titulo": "Central, the new \"pseudo derby\"",
-        "texto": "Infocielo looks at the contrast between the finals the Pincha keep reaching and Rosario Central's wait, a rivalry that already feels like one of the era."
+        "titulo": "Central, the new pseudo‑classic",
+        "texto": "Infocielo analyses the growing clash between Estudiantes and Rosario Central, now regarded as a classic rivalry of the era."
       },
       {
-        "titulo": "The UNO hosts Tan Biónica",
-        "texto": "The Pincha's home got ready for the concert with which Tan Biónica close their year."
+        "titulo": "Liga de Quito out of the Libertadores",
+        "texto": "The Ecuadorian side failed to qualify for the 2027 Libertadores, opening a spot for Estudiantes in the continental tournament."
       }
     ],
     "linea": [
       {
-        "texto": "Cristian Gallardo one step away from signing for Estudiantes."
+        "texto": "Liga de Quito missed out on the upcoming Libertadores, which benefits Pincha."
       },
       {
-        "texto": "The Pincha are one step away from their first signing."
+        "texto": "The result in Ecuador favoured Estudiantes in the race for the 2029 Club World Cup."
       },
       {
-        "texto": "Estudiantes move for Cristian Gallardo as their first 2027 signing."
+        "texto": "Liga won their match but failed to secure a Libertadores spot nor added points to the ranking."
       },
       {
-        "texto": "Why the club want to keep Eros Mancuso."
+        "texto": "Estudiantes will receive a significant percentage from the sale of Esteban Obregón to Puebla."
       },
       {
-        "texto": "Big-money European offer for Baltasar Rodríguez: the club said no."
+        "texto": "Pincha will contest its tenth Copa Sudamericana, having confirmed its qualification."
       },
       {
-        "texto": "What is left to close the deal for Cristian Gallardo."
+        "texto": "The controversy between River and Estudiantes flared up after Chiqui Tapia’s visit to La Plata."
       },
       {
-        "texto": "Gallardo, the Under-20 captain, is one signature away from being Pincha."
+        "texto": "Former Estudiantes and Gimnasia players are seeking promotion to the Primera with Colón and Deportivo Madryn."
       },
       {
-        "texto": "The contrast in finals with Central fuelling a new \"pseudo derby\"."
+        "texto": "CONMEBOL congratulated Estudiantes and Gimnasia on their qualification for the 2027 Sudamericana."
       },
       {
-        "texto": "According to Diario Hoy, the approach for Baltasar came from CSKA Moscow."
+        "texto": "A young Estudiantes player became a free agent and signed with a top‑flight club as a prospect."
       },
       {
-        "texto": "Estudiantes asked about Tomás Molina, Argentinos' number nine."
+        "texto": "Cristian Gallardo progresses as Estudiantes’ first signing for 2027."
       },
       {
-        "texto": "One by one, the strikers the club are assessing for 2027."
+        "texto": "Estudiantes need certain results in Ecuador so that Liga de Quito does not catch them on the route to the Club World Cup."
       },
       {
-        "texto": "Verón confirmed the club will look to build a new stadium in future."
+        "texto": "The club is one step away from signing Cristian Gallardo."
       },
       {
-        "texto": "The club are weighing a possible sale of Tiago Palacio."
+        "texto": "Palmeiras secured the Libertadores after the final, leaving Pincha with defeat."
+      },
+      {
+        "texto": "The club is analysing a possible sale of Tiago Palacio."
       }
     ],
     "foto": {
-      "alt": "Estudiantes fans cheer from the stand at the UNO."
+      "alt": "Estudiantes supporters cheer from the stand at el UNO."
     }
   },
   "proximos": [],

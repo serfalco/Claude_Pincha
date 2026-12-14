@@ -193,6 +193,18 @@
       }
     },
     {
+      "hora": "2026-12-11T19:43:00-03:00",
+      "fuente": "Clarín",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaV84MDNoMFpCbWJPeWwwZlRuTlNNdndwREtWVmpaVTdtRGJ4bl9ZVVN3T3gxc2NUcnlsbEZid25uNTJaVVFXeWlIX3d2cG44QlhOY25idTdaUzJoZUItb09Uak9ldnM1R0tPSlZ0c2c1bGVmNnk4djZJNEVUcmtNbGFVMmFkVlFCWlJZdUl2TExJQUN1cXc0TjVjM1VCXy05Z05nZXFVR2RLUUVsQmMyU3NfSFBzdlZVaXJaOWk4Y1JwbzdBWFpJRjlWM1bSAdIBQVVfeXFMTW9LbWh1OVYwNDFGVUI5RHZGazlqZzFsSW0yMHM3alg2ek5RcjRvWlhjemR2d0JNNE9PODJYdUU4ZFk2SVcxWnB3cGduQzA5TUFRVlFkdzBBZFdaOGRMbkc4VW54YlY3VGFMZlVwaWdLdkdFeVFnNXFyWDBHNU9ycHZYeF9FY05DbUZnVVlkanhsRXRDOXRKa1h2U1E4dnJ6ZlhEUFBhQVlrVzhZV3dCTE42eHpoUk9UYk9BLUFnUWdFRnl6Q1JjR3hGUlN1Q3pNOUl3?oc=5",
+      "texto": {
+        "es": "Palmeiras se quedó con la Libertadores tras la final, dejando al Pincha con la derrota.",
+        "en": "Palmeiras secured the Libertadores after the final, leaving Pincha with defeat.",
+        "pt": "Palmeiras ficou com a Libertadores após a final, deixando o Pincha com a derrota.",
+        "zh": "Palmeiras 在决赛后夺得 Libertadores，导致 Pincha 失利。",
+        "hi": "Palmeiras ने फ़ाइनल के बाद Libertadores को अपने पास रख लिया, जिससे Pincha को हार मिली।"
+      }
+    },
+    {
       "hora": "2026-12-11T18:05:00-03:00",
       "fuente": "Infocielo",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObUgzSk1iMVVsbTlYT1gyQW1RQ0MtOUloeXc0OF90bjJKLVNNcnJBNnJRTGxsaHpld2VKc1ZSMllkSDNSMllpZW5oSXR6ajdtejRyS25JWVZHeFZxTUtKb2g3T2hnSjI4c2V5VlJ0czlFcDZkeHo4SGpkQk1OM0dEekZsUVoyc1JZRnhxTl9Tb2VCSXFucXJDd0FOSHQzTVN6Y0h4Uy00QXpNamkwSGRQbmVMSVp6emJyNGFucHExcVFXSkZrNUE?oc=5",
@@ -318,10 +330,10 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSThPazYyNmU5V3oxc2hPbnJnemhHWGxTY2l4UFJKajAyWTFyYmd1QS11SnpZZU5VS0dOMmc2ajROZUt2M2hyUFlRRzZpRjNwb19zZDVaalRKaDZKOVNJOWJzckY2YmFlMXBwanVGZ3NBZHdyUS0zeS1UU1FOX1dLZzNsWVdMTTg1SW90UXFkRFBWeFZHc05R?oc=5",
       "texto": {
         "es": "El club analiza una posible venta de Tiago Palacio.",
-        "en": "The club are weighing a possible sale of Tiago Palacio.",
-        "pt": "O clube avalia uma possível venda de Tiago Palacio.",
-        "zh": "俱乐部考虑可能出售Tiago Palacio。",
-        "hi": "क्लब Tiago Palacio की संभावित बिक्री पर विचार कर रहा है।"
+        "en": "The club is analysing a possible sale of Tiago Palacio.",
+        "pt": "O clube analisa uma possível venda de Tiago Palacio.",
+        "zh": "俱乐部正在分析可能出售 Tiago Palacio 的方案。",
+        "hi": "क्लब Tiago Palacio की संभावित बिक्री का विश्लेषण कर रहा है।"
       }
     },
     {

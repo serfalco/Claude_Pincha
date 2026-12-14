@@ -1,122 +1,129 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-13T07:30:00-03:00",
+  "actualizado": "2026-12-14T00:43:00-03:00",
   "hoy": {
-    "titular": "Gallardo, a un paso de ser el primer refuerzo",
+    "titular": "Gallardo a la vuelta, Baltasar se queda y Estudiantes en la Sudamericana",
     "foto": {
       "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
       "alt": "Hinchas de Estudiantes alientan desde la tribuna del UNO."
     },
-    "resumen": "Estudiantes tiene encaminada la llegada de Cristian Gallardo, mediocampista de 19 años de San Lorenzo y capitán de la Sub 20, aunque todavía falta cerrar detalles. Mientras, el club rechazó una oferta de Europa por Baltasar Rodríguez y quiere retener a Eros Mancuso.",
+    "resumen": "El Pincha avanza en el mercado con Gallardo y retiene a Mancuso; la dirigencia confirmó su participación en la Copa Sudamericana 2027.",
     "siete": [
       {
         "tema": "gallardo-san-lorenzo",
-        "titulo": "Gallardo, a un paso del Pincha",
-        "texto": "El mediocampista de 19 años, capitán de la Selección Sub 20 y surgido en San Lorenzo, tiene encaminada su llegada: sería el primer refuerzo para 2027. Falta cerrar algunos detalles, así que todavía no es oficial."
-      },
-      {
-        "tema": "baltasar-sondeo",
-        "titulo": "Baltasar se queda: no a Europa",
-        "texto": "Llegó una oferta millonaria desde Europa por Baltasar Rodríguez (Diario Hoy habla del CSKA de Moscú) y la dirigencia la rechazó."
+        "titulo": "Gallardo a la vuelta de la esquina",
+        "texto": "El mediocampista de 19 años, capitán sub‑20 y surgido en San Lorenzo, está a un paso de firmar con Estudiantes como primer refuerzo de 2027.",
+        "novedad": "Estudiantes está a un paso de fichar a Gallardo"
       },
       {
         "tema": "eros-mancuso-retencion",
-        "titulo": "La prioridad: retener a Mancuso",
-        "texto": "El club hará un esfuerzo para que Eros Mancuso siga: lo considera clave por la derecha, un sector que podría cambiar por la posible salida de Eric Meza y el crecimiento de Matías Magdaleno."
+        "titulo": "Mancuso, prioridad para 2027",
+        "texto": "El club hará un esfuerzo para retener al lateral derecho, clave tras la posible salida de Eric Meza y el ascenso de Matías Magdaleno."
+      },
+      {
+        "tema": "baltasar-sondeo",
+        "titulo": "Baltasar se queda, rechazaron la oferta",
+        "texto": "Un club europeo presentó una oferta millonaria por el defensor, pero la dirigencia del Pincha la descartó."
       },
       {
         "tema": "tomas-molina",
-        "titulo": "Piden condiciones por Tomás Molina",
-        "texto": "Estudiantes preguntó por el centrodelantero de Argentinos Juniors para reforzar el ataque de 2027. Por ahora es una consulta."
+        "titulo": "Condiciones por Tomás Molina",
+        "texto": "Estudiantes solicitó condiciones al centrodelantero de Argentinos Juniors para reforzar el ataque de la próxima temporada."
       },
       {
         "tema": "corcho-rodriguez",
-        "titulo": "El Corcho Rodríguez, opción para volver",
-        "texto": "Jorge \"Corcho\" Rodríguez acordó dejar Monterrey antes de tiempo y aparece entre las opciones del Pincha para 2027. No hay acuerdo confirmado."
+        "titulo": "Corcho Rodríguez vuelve al radar",
+        "texto": "Jorge Rodríguez, ex Monterrey, acordó terminar su contrato antes de tiempo y vuelve a ser una opción para el Pincha en 2027."
       },
       {
         "tema": "central-pseudo-clasico",
-        "titulo": "Central, el nuevo \"pseudo clásico\"",
-        "texto": "Infocielo analiza el contraste entre las finales que viene jugando el Pincha y la espera de Rosario Central, un cruce que ya se vive como una rivalidad de época."
+        "titulo": "Central, el nuevo pseudo‑clásico",
+        "texto": "Infocielo analiza el creciente enfrentamiento entre Estudiantes y Rosario Central, ya considerado una rivalidad de época."
       },
       {
-        "tema": "tan-bionica-uno",
-        "titulo": "El UNO, escenario de Tan Biónica",
-        "texto": "La casa del Pincha se preparó para recibir el concierto con el que Tan Biónica cierra su año."
+        "tema": "liga-de-quito-no-libertadores",
+        "titulo": "Liga de Quito queda fuera de la Libertadores",
+        "texto": "El equipo ecuatoriano no clasificó a la Libertadores 2027, lo que abre una plaza para Estudiantes en el torneo continental."
       }
     ],
     "linea": [
       {
+        "hora": "2026-12-13T21:53:00-03:00",
+        "texto": "Liga de Quito quedó fuera de la próxima Libertadores, lo que beneficia al Pincha.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3JuX2xZT0R4eGFhLV9fS3dKd2VzRGlxQWNCamJCeld5ZnBkdE4wV1pGOFV0Uk5sVDRwZXA3SENpVG01NVNWdW1hZ3R3TE1laXVKTkJhZlJJYlZyVk1QQ2F1MXZyOGJlck81N2hLY2ZtcFduaG80eWZsYW9aZ0d3MFM5cWY0eWNXWDVQQkg4U1Qtbm5lWFhudGxORlN0eVRrOWdPajdLbXNJMHFIbmRHUXhaRHVEQQ?oc=5"
+      },
+      {
+        "hora": "2026-12-13T20:30:00-03:00",
+        "texto": "El resultado en Ecuador favoreció a Estudiantes en la lucha por el Mundial de Clubes 2029.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/la-definicion-del-futbol-ecuatoriano-favorecio-estudiantes-la-carrera-el-mundial-clubes-2029-n138943"
+      },
+      {
+        "hora": "2026-12-13T20:29:00-03:00",
+        "texto": "Liga ganó su partido pero no alcanzó cupos a la Libertadores ni sumó puntos al ranking.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVN6VUJ0OHFUODlGZzdDX0RDMDVhdmVPRlRHYmM5TTAwVnlsR1RhN21VdmxqdTBzeEFWNFlBSlAyUFlZVHVTMmRDa296Nm9RRHFTLTg2WVFJYkp1WWdyZmRiODJzOERSSU9nOFcyWFRJM2ZJVURxOERDUTFHdkFIcGdjbkh4ZlVlVHpnS3JUU1hzOFhrazdIbUgxSDUxU3NBNzE2T3NiRmwzenl4OExjclBFb2RhM1lXMlN5Ul9UNlR2TTcwX1FZ?oc=5"
+      },
+      {
+        "hora": "2026-12-13T19:03:00-03:00",
+        "texto": "Estudiantes recibirá un importante porcentaje por la venta de Esteban Obregón al Puebla.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR1FaOWU0b0EyVzg1aW84ZE9HS0FzZkVzT2JtZzhIYmZEamtobE5VdkFhV0V0N1hRRzd2WVVaS3JXRjZLV25GcXFucHFrU0ZnbURTbUJDcElLRWxuemlqZWRqUDBzNkZJdUdONW1jRk9ZM0N3VmpPU2o2UzFlQWhSRjA5VkxLMXIybGNqOXRvVUU0a0ZlRjN2NkZlaS15SDJ5dHQwZVZtYkpoLTQ0cjVkSmE2Q25oUjQ0QmIzYzhxejEza3RsMVZmOVM5RDI1WFR4QWxZ?oc=5"
+      },
+      {
+        "hora": "2026-12-13T18:56:00-03:00",
+        "texto": "El Pincha jugará su décima Copa Sudamericana, tras confirmar su clasificación.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmVhZDJnVE5pX1F6MzhiOV8wdDNQYWlnTGpsX1R4dHllUDFFS0VvMXlXUm1BdjJuTVg2U0hMQkNuZmJZdm04cDQyYjlXTzN1MVlxdVlnRVNmbTdYaHRWWS1nQlNrUmM2VjNKZGVSd3FGQ2VuXzhYc0J6NmtPSm1hM0dJOEFhLUc0eWs1aDJKcUFRQXFtN1o5Q1JsbzdwdXo3NmZkTVk3ZzhhVkhmVlhWMGhUcF8ydk1MRUNRSE9iZGRhcmJqNzlnWjFzR0p2X0M2MUlEMTNQdjdPYnZ5Q2c?oc=5"
+      },
+      {
+        "hora": "2026-12-13T17:21:00-03:00",
+        "texto": "Se avivó la polémica entre River y Estudiantes tras la visita de Chiqui Tapia a La Plata.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHpOdlZlcm5VQldqcm1UeGFDRlNJd3FGSk1iYUhPOE5uMEt0RE0zWS1LOGpJVU9qNU1KQnFPUy1YczdNLXU1Vmd5REktNlFhbm9od0l6WjdpbkFBSnhWaElHZEIzaTdmZ1pEbHFTc2xsVWRBek9uTU1WMWlGT214cnIwLWpGNmhxVXhoZHdIblFZQ2h4SEtXdDlWYi1oekp6NVlNTGVVS3BUcWZMYV9zcGdmVkdXalhZYXlvVEVNZTNybW0wS0M5ZXRUMHpteFlHcWc?oc=5"
+      },
+      {
+        "hora": "2026-12-13T16:26:00-03:00",
+        "texto": "Exjugadores de Estudiantes y Gimnasia buscan el ascenso a Primera con Colón y Deportivo Madryn.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/los-ex-estudiantes-y-gimnasia-que-buscan-el-ascenso-primera-colon-y-deportivo-madryn-n138935"
+      },
+      {
+        "hora": "2026-12-13T16:01:00-03:00",
+        "texto": "La Conmebol felicitó a Estudiantes y Gimnasia por su clasificación a la Sudamericana 2027.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODRIUFk5X053ZlJ4SXVLenJ2WDk3NXZXOHREay1kb1VQWWtZN0NSQllqcWU2REMzV0dPSXItV1dyVzlwREJiaXRlTkxrV1pGX3FyMXBldjBTX0NPTVE1Zm9aclUtRzZHUDBOcHlWdHNjSzNuTlNuZXlGUWJ5eG9MMHoyTmlGUndsOUIxUDcxTUZDRzBFNUdvdGl5ZXpvY0syMmVlV205REtZQU11cWtNS25RODFORkN5cUU1M2hkNzVsdFdWNy13Z0tQZHd6TUZxaDVFQg?oc=5"
+      },
+      {
+        "hora": "2026-12-13T15:15:00-03:00",
+        "texto": "Un juvenil de Estudiantes quedó libre y firmó con un club de Primera como promesa.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/un-juvenil-estudiantes-quedo-libre-y-llega-como-promesa-otro-equipo-primera-n138929"
+      },
+      {
+        "hora": "2026-12-13T12:07:00-03:00",
+        "texto": "Cristian Gallardo avanza como primer refuerzo de Estudiantes para 2027.",
+        "fuente": "Ecos Diarios Necochea",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTllueV93aVNkSk03eWg2c0ZaVFBmcDVxZllKT0dWeDl2WUdoS244djU3ZWx0Z1JNWXQ0SEg5aC1pS0p5TjE4WV9faGZYODJIdEJkZzNoMThyYVlzTzBvLUJYaHhrUlFOZk42dWtWOUxUOWxGeFlzc1ZOM3hTUjZkdHNZaHZ3S0Y1SGNMRW1vdmFvNExSeGVRZXZxaDgxd3ZkdzFDUjdfRjg?oc=5"
+      },
+      {
+        "hora": "2026-12-13T09:34:00-03:00",
+        "texto": "Estudiantes necesita ciertos resultados en Ecuador para que Liga de Quito no lo alcance en la ruta al Mundial de Clubes.",
+        "fuente": "Punto Capital",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb0JnY3F5U3Z1WXZ4RFdhMnEyWkZEVllZd1FWUEsxN2Y1eFRnTHlUamNhUldJeHROeWZmVloyWHJqRmpnUnJZVENiRzlFS01rT0t1eGZIRENWbWYtcW1saGVES1h0eHFsT2pqX2xJYzZIeWt0ek5EN2trdGJ5a2xzbWhfeTNlQ2RNMFc4WFU4OGdhVy1lbGxqX2tEdHlLeEhWUGh5NmtZMFlQa21HY2J3WEwxQU5rTEdCbkx4enZTaEhUT3ZCSUlnbk95eWFoTnI2dGpTYWpNUlNyTWtLUmR2MFNKbmFBVHpUc3dxZjd0YmM?oc=5"
+      },
+      {
         "hora": "2026-12-13T06:10:00-03:00",
-        "texto": "Cristian Gallardo, a un paso de firmar con Estudiantes.",
-        "fuente": "Prensa Libre",
-        "url": "https://prensalibreonline.com.ar/notas/estudiantes-de-la-plata-esta-a-un-paso-de-fichar-a-cristian-gallardo"
+        "texto": "El club está a un paso de fichar a Cristian Gallardo.",
+        "fuente": "Prensa Libre Online",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2lLLWdtdUxTQ0dldmZiMDBNN19uajdoR3ZDdXQ3YXY2Tmhsdm1tTlVrR3dHRzVMU0dvb1g1NHRUZkpQVzZoVEFBZENJNUh0TGxvNEdYTUM5SG9yaDZLdS1KVm5jVERsRTRhVEZLcFhLeDFHN3QweGFnNzY5aFFWb1dvVjFZM3ptXzdsQ3d6bDYtcXRYUUFEaXYxTkl0UEVLWG1BWS1sOGlNTlU?oc=5"
       },
       {
-        "hora": "2026-12-13T04:36:00-03:00",
-        "texto": "El Pincha está a un paso de cerrar su primer refuerzo.",
-        "fuente": "El Día",
-        "url": "http://www.eldia.com/deportes/estudiantes-a-un-paso-de-cerrar-el-primer-refuerzo-deportes_1797147397"
-      },
-      {
-        "hora": "2026-12-13T00:00:00-03:00",
-        "texto": "Estudiantes avanzó por Cristian Gallardo como primer refuerzo de 2027.",
-        "fuente": "Diario Hoy",
-        "url": "https://diariohoy.net/el-clasico/estudiantes-avanzo-por-cristian-gallardo-como-primer-refuerzo-2027-291232"
-      },
-      {
-        "hora": "2026-12-12T20:09:00-03:00",
-        "texto": "Por qué el club quiere retener a Eros Mancuso.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/los-motivos-por-los-que-estudiantes-prioriza-retener-a-eros-mancuso"
-      },
-      {
-        "hora": "2026-12-12T17:29:00-03:00",
-        "texto": "Oferta millonaria de Europa por Baltasar Rodríguez: el club dijo que no.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYjN1MDcySkFIUDkyc1pGSldpQTlucHA1Q1pCVzFnLTBCQ05fQkR2YWFXMThYTlZjeW51SVVOWVN1M1JvdjY0SFhIV29qSVU1UHdUMFo5TW01RUEzQngteG9tcTAyeERhRlRkVVlTa0Q1bGdoaVQ3d19CdmowQURXX3ZUd3hRQm1lcndfRDhObHg5T3REYXd5RXRFM01VTlQzQjNmX3plWjhENm1zSWMyc1RZR1llTDUtajZLZlVILTRtYTUwUDdYUW96Rnc1R3N4dFU0LVEwZ0NBZUVfRHNSQXdR?oc=5"
-      },
-      {
-        "hora": "2026-12-12T15:20:00-03:00",
-        "texto": "Qué falta para cerrar a Cristian Gallardo, la primera incorporación.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-cerca-su-primera-incorporacion-que-falta-cerrar-cristian-gallardo-n138889"
-      },
-      {
-        "hora": "2026-12-12T13:03:00-03:00",
-        "texto": "Gallardo, el capitán de la Sub 20, quedó a una firma de ser Pincha.",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/estudiantes-avanzo-por-su-primer-refuerzo-y-cristian-gallardo-quedo-a-una-firma-de-ser-pincha"
-      },
-      {
-        "hora": "2026-12-12T12:18:00-03:00",
-        "texto": "El contraste de finales con Central que alimenta un nuevo \"pseudo clásico\".",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/la-voracidad-de-estudiantes-frente-a-la-espera-de-central-un-contraste-de-10-finales-que-alimenta-el-nuevo-pseudo-clasico-argentino"
-      },
-      {
-        "hora": "2026-12-12T00:00:00-03:00",
-        "texto": "Según Diario Hoy, el sondeo por Baltasar fue del CSKA de Moscú.",
-        "fuente": "Diario Hoy",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkdnZC1LTGY0YTdGd0QzVFhWVWlNV3ZyaXhPUHFITlUwQXZRYmdxc21nSlpJVFhRRnpqRi1kZERpV2FOTkRjSXhXQndzZzl2aDBzMUxhaTgxa25NaHRtRFJQMjVxUVFMSVE4dUhPNlBQOTB5VUZKNURBLU5IMmVWTjlqOWt1c3R0ZzNWUjUwc0E0cFNkVEV3WFR4ME5NLVNiRExiRTdVaTRpYjJWbWpJ0gG0AUFVX3lxTFBuaEFHRVJzR19lWDl0ZHo0SXRCd2JadzVac2NGQVc2dmJjRXVyQ2JhNFdzODBPVHQwdEo2dzhiTGxfVFBLWlNrU0x5VGZmZ2NXMzg1UjRiRnNId2p4ZHN5YjZtMFFkU2JDYXAtTmF6QnBBNFpMTnBCaXBqSDM3X1RMR25CQ0JfRGI0NUFteDlSTUNmNmM3S0pzR1BkQk1lazB1YWRoNnBVVkV0RGhkU2tZSFdjdw?oc=5"
-      },
-      {
-        "hora": "2026-12-11T15:37:00-03:00",
-        "texto": "Estudiantes pidió condiciones por Tomás Molina, el nueve de Argentinos.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-pidio-condiciones-tomas-molina-el-delantero-argentinos-juniors-n138856"
-      },
-      {
-        "hora": "2026-12-11T14:44:00-03:00",
-        "texto": "Uno por uno, los delanteros que evalúa el club para 2027.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUZnVWt1SUFhY2pYaGZPSHNEUWpod0xQa1BpR2tydDljTkJ3X0JoX05pQ0lwaTB5M3FhWWQ4UkZZOEF0cUZfV241cHdpR3d3VVpIZkZxV0hNYmV5VV9uVUJVWE5td0xaRmNESmprakRjWWxMd3VzcFVaTXoxYzY1ekZ3YlJidEZXRm5vZzZJTjdOanVmZ2U4ckoyemVnUWVFWWJnRmM3NU4yMk9PcUk1d19mMDFfVTlTdGdNT1cyTXlMV0FuaTVSMmFKNHo?oc=5"
-      },
-      {
-        "hora": "2026-12-11T11:19:00-03:00",
-        "texto": "Verón confirmó que a futuro el club buscará construir un nuevo estadio.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-confirmo-que-buscaran-construir-un-nuevo-estadio-estudiantes-n138834"
+        "hora": "2026-12-11T19:43:00-03:00",
+        "texto": "Palmeiras se quedó con la Libertadores tras la final, dejando al Pincha con la derrota.",
+        "fuente": "Clarín",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaV84MDNoMFpCbWJPeWwwZlRuTlNNdndwREtWVmpaVTdtRGJ4bl9ZVVN3T3gxc2NUcnlsbEZid25uNTJaVVFXeWlIX3d2cG44QlhOY25idTdaUzJoZUItb09Uak9ldnM1R0tPSlZ0c2c1bGVmNnk4djZJNEVUcmtNbGFVMmFkVlFCWlJZdUl2TExJQUN1cXc0TjVjM1VCXy05Z05nZXFVR2RLUUVsQmMyU3NfSFBzdlZVaXJaOWk4Y1JwbzdBWFpJRjlWM1bSAdIBQVVfeXFMTW9LbWh1OVYwNDFGVUI5RHZGazlqZzFsSW0yMHM3alg2ek5RcjRvWlhjemR2d0JNNE9PODJYdUU4ZFk2SVcxWnB3cGduQzA5TUFRVlFkdzBBZFdaOGRMbkc4VW54YlY3VGFMZlVwaWdLdkdFeVFnNXFyWDBHNU9ycHZYeF9FY05DbUZnVVlkanhsRXRDOXRKa1h2U1E4dnJ6ZlhEUFBhQVlrVzhZV3dCTE42eHpoUk9UYk9BLUFnUWdFRnl6Q1JjR3hGUlN1Q3pNOUl3?oc=5"
       },
       {
         "hora": "2026-12-11T08:00:00-03:00",

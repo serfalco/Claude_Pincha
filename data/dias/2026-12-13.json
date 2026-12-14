@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
+    "alt": {
+      "es": "Hinchas de Estudiantes alientan desde la tribuna del UNO.",
+      "en": "Estudiantes fans cheer from the stand at the UNO.",
+      "pt": "Torcedores do Estudiantes apoiam da arquibancada do UNO.",
+      "zh": "Estudiantes球迷在el UNO看台上加油助威。",
+      "hi": "el UNO के स्टैंड से Estudiantes के प्रशंसक हौसला बढ़ाते हुए।"
+    }
+  },
   "siete": [
     {
       "tema": "gallardo-san-lorenzo",
@@ -144,17 +154,139 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
-    "alt": {
-      "es": "Hinchas de Estudiantes alientan desde la tribuna del UNO.",
-      "en": "Estudiantes fans cheer from the stand at the UNO.",
-      "pt": "Torcedores do Estudiantes apoiam da arquibancada do UNO.",
-      "zh": "Estudiantes球迷在el UNO看台上加油助威。",
-      "hi": "el UNO के स्टैंड से Estudiantes के प्रशंसक हौसला बढ़ाते हुए।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-13T21:53:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3JuX2xZT0R4eGFhLV9fS3dKd2VzRGlxQWNCamJCeld5ZnBkdE4wV1pGOFV0Uk5sVDRwZXA3SENpVG01NVNWdW1hZ3R3TE1laXVKTkJhZlJJYlZyVk1QQ2F1MXZyOGJlck81N2hLY2ZtcFduaG80eWZsYW9aZ0d3MFM5cWY0eWNXWDVQQkg4U1Qtbm5lWFhudGxORlN0eVRrOWdPajdLbXNJMHFIbmRHUXhaRHVEQQ?oc=5",
+      "texto": {
+        "es": "Liga de Quito quedó fuera de la próxima Libertadores, lo que beneficia al Pincha.",
+        "en": "Liga de Quito missed out on the upcoming Libertadores, which benefits Pincha.",
+        "pt": "Liga de Quito ficou fora da próxima Libertadores, o que beneficia o Pincha.",
+        "zh": "Liga de Quito 未能进入下届 Libertadores，这对 Pincha 有利。",
+        "hi": "Liga de Quito अगले Libertadores से बाहर रहा, जिससे Pincha को लाभ मिला।"
+      }
+    },
+    {
+      "hora": "2026-12-13T20:30:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-definicion-del-futbol-ecuatoriano-favorecio-estudiantes-la-carrera-el-mundial-clubes-2029-n138943",
+      "texto": {
+        "es": "El resultado en Ecuador favoreció a Estudiantes en la lucha por el Mundial de Clubes 2029.",
+        "en": "The result in Ecuador favoured Estudiantes in the race for the 2029 Club World Cup.",
+        "pt": "O resultado no Equador favoreceu o Estudiantes na luta pelo Mundial de Clubes 2029.",
+        "zh": "在厄瓜多尔的结果使 Estudiantes 在争夺 2029 年俱乐部世界杯的竞争中受益。",
+        "hi": "Ecuador में परिणाम ने Estudiantes को २०२९ के Mundial de Clubes की लड़ाई में मदद की।"
+      }
+    },
+    {
+      "hora": "2026-12-13T20:29:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVN6VUJ0OHFUODlGZzdDX0RDMDVhdmVPRlRHYmM5TTAwVnlsR1RhN21VdmxqdTBzeEFWNFlBSlAyUFlZVHVTMmRDa296Nm9RRHFTLTg2WVFJYkp1WWdyZmRiODJzOERSSU9nOFcyWFRJM2ZJVURxOERDUTFHdkFIcGdjbkh4ZlVlVHpnS3JUU1hzOFhrazdIbUgxSDUxU3NBNzE2T3NiRmwzenl4OExjclBFb2RhM1lXMlN5Ul9UNlR2TTcwX1FZ?oc=5",
+      "texto": {
+        "es": "Liga ganó su partido pero no alcanzó cupos a la Libertadores ni sumó puntos al ranking.",
+        "en": "Liga won their match but failed to secure a Libertadores spot nor added points to the ranking.",
+        "pt": "Liga venceu seu jogo mas não garantiu vagas na Libertadores nem somou pontos no ranking.",
+        "zh": "Liga 赢得了比赛，但未获得 Libertadores 名额，也未在积分榜上加分。",
+        "hi": "Liga ने अपना मैच जीता लेकिन Libertadores के लिए कोटा नहीं हासिल किया और रैंकिंग में अंक नहीं जोड़े।"
+      }
+    },
+    {
+      "hora": "2026-12-13T19:03:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR1FaOWU0b0EyVzg1aW84ZE9HS0FzZkVzT2JtZzhIYmZEamtobE5VdkFhV0V0N1hRRzd2WVVaS3JXRjZLV25GcXFucHFrU0ZnbURTbUJDcElLRWxuemlqZWRqUDBzNkZJdUdONW1jRk9ZM0N3VmpPU2o2UzFlQWhSRjA5VkxLMXIybGNqOXRvVUU0a0ZlRjN2NkZlaS15SDJ5dHQwZVZtYkpoLTQ0cjVkSmE2Q25oUjQ0QmIzYzhxejEza3RsMVZmOVM5RDI1WFR4QWxZ?oc=5",
+      "texto": {
+        "es": "Estudiantes recibirá un importante porcentaje por la venta de Esteban Obregón al Puebla.",
+        "en": "Estudiantes will receive a significant percentage from the sale of Esteban Obregón to Puebla.",
+        "pt": "Estudiantes receberá um importante percentual pela venda de Esteban Obregón ao Puebla.",
+        "zh": "Estudiantes 将因 Esteban Obregón 转会至 Puebla 获得重要比例的收益。",
+        "hi": "Estudiantes को Esteban Obregón की Puebla को बिक्री से एक महत्वपूर्ण प्रतिशत मिलेगा।"
+      }
+    },
+    {
+      "hora": "2026-12-13T18:56:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmVhZDJnVE5pX1F6MzhiOV8wdDNQYWlnTGpsX1R4dHllUDFFS0VvMXlXUm1BdjJuTVg2U0hMQkNuZmJZdm04cDQyYjlXTzN1MVlxdVlnRVNmbTdYaHRWWS1nQlNrUmM2VjNKZGVSd3FGQ2VuXzhYc0J6NmtPSm1hM0dJOEFhLUc0eWs1aDJKcUFRQXFtN1o5Q1JsbzdwdXo3NmZkTVk3ZzhhVkhmVlhWMGhUcF8ydk1MRUNRSE9iZGRhcmJqNzlnWjFzR0p2X0M2MUlEMTNQdjdPYnZ5Q2c?oc=5",
+      "texto": {
+        "es": "El Pincha jugará su décima Copa Sudamericana, tras confirmar su clasificación.",
+        "en": "Pincha will contest its tenth Copa Sudamericana, having confirmed its qualification.",
+        "pt": "O Pincha jogará sua décima Copa Sudamericana, após confirmar sua classificação.",
+        "zh": "Pincha 将在确认晋级后参加第十届 Copa Sudamericana。",
+        "hi": "El Pincha अपनी १०वीं Copa Sudamericana खेलेगा, अपनी क्वालीफ़िकेशन की पुष्टि के बाद।"
+      }
+    },
+    {
+      "hora": "2026-12-13T17:21:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHpOdlZlcm5VQldqcm1UeGFDRlNJd3FGSk1iYUhPOE5uMEt0RE0zWS1LOGpJVU9qNU1KQnFPUy1YczdNLXU1Vmd5REktNlFhbm9od0l6WjdpbkFBSnhWaElHZEIzaTdmZ1pEbHFTc2xsVWRBek9uTU1WMWlGT214cnIwLWpGNmhxVXhoZHdIblFZQ2h4SEtXdDlWYi1oekp6NVlNTGVVS3BUcWZMYV9zcGdmVkdXalhZYXlvVEVNZTNybW0wS0M5ZXRUMHpteFlHcWc?oc=5",
+      "texto": {
+        "es": "Se avivó la polémica entre River y Estudiantes tras la visita de Chiqui Tapia a La Plata.",
+        "en": "The controversy between River and Estudiantes flared up after Chiqui Tapia’s visit to La Plata.",
+        "pt": "A polêmica entre River e Estudiantes se intensificou após a visita de Chiqui Tapia a La Plata.",
+        "zh": "River 与 Estudiantes 之间的争议在 Chiqui Tapia 访问 La Plata 后升温。",
+        "hi": "River और Estudiantes के बीच विवाद तेज़ हो गया Chiqui Tapia की La Plata यात्रा के बाद।"
+      }
+    },
+    {
+      "hora": "2026-12-13T16:26:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/los-ex-estudiantes-y-gimnasia-que-buscan-el-ascenso-primera-colon-y-deportivo-madryn-n138935",
+      "texto": {
+        "es": "Exjugadores de Estudiantes y Gimnasia buscan el ascenso a Primera con Colón y Deportivo Madryn.",
+        "en": "Former Estudiantes and Gimnasia players are seeking promotion to the Primera with Colón and Deportivo Madryn.",
+        "pt": "Ex-jogadores de Estudiantes e Gimnasia buscam o acesso à Primeira com Colón e Deportivo Madryn.",
+        "zh": "前 Estudiantes 与 Gimnasia 球员正与 Colón 和 Deportivo Madryn 争取升入 Primera。",
+        "hi": "Estudiantes और Gimnasia के पूर्व खिलाड़ी Primera में प्रमोशन की तलाश में हैं Colón और Deportivo Madryn के साथ।"
+      }
+    },
+    {
+      "hora": "2026-12-13T16:01:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODRIUFk5X053ZlJ4SXVLenJ2WDk3NXZXOHREay1kb1VQWWtZN0NSQllqcWU2REMzV0dPSXItV1dyVzlwREJiaXRlTkxrV1pGX3FyMXBldjBTX0NPTVE1Zm9aclUtRzZHUDBOcHlWdHNjSzNuTlNuZXlGUWJ5eG9MMHoyTmlGUndsOUIxUDcxTUZDRzBFNUdvdGl5ZXpvY0syMmVlV205REtZQU11cWtNS25RODFORkN5cUU1M2hkNzVsdFdWNy13Z0tQZHd6TUZxaDVFQg?oc=5",
+      "texto": {
+        "es": "La Conmebol felicitó a Estudiantes y Gimnasia por su clasificación a la Sudamericana 2027.",
+        "en": "CONMEBOL congratulated Estudiantes and Gimnasia on their qualification for the 2027 Sudamericana.",
+        "pt": "A Conmebol felicitou o Estudiantes e o Gimnasia por sua classificação para a Sudamericana 2027.",
+        "zh": "Conmebol 向 Estudiantes 与 Gimnasia 表示祝贺，因其晋级 2027 年 Sudamericana。",
+        "hi": "Conmebol ने Estudiantes और Gimnasia को २०२७ की Sudamericana में क्वालीफ़िकेशन पर बधाई दी।"
+      }
+    },
+    {
+      "hora": "2026-12-13T15:15:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/un-juvenil-estudiantes-quedo-libre-y-llega-como-promesa-otro-equipo-primera-n138929",
+      "texto": {
+        "es": "Un juvenil de Estudiantes quedó libre y firmó con un club de Primera como promesa.",
+        "en": "A young Estudiantes player became a free agent and signed with a top‑flight club as a prospect.",
+        "pt": "Um jovem do Estudiantes ficou livre e assinou com um clube da Primeira como promessa.",
+        "zh": "一名 Estudiantes 青年球员获得自由身，并以新星身份签约至一家 Primera 俱乐部。",
+        "hi": "Estudiantes का एक युवा खिलाड़ी मुक्त हो गया और Primera के एक क्लब के साथ प्रॉमिस के रूप में साइन किया।"
+      }
+    },
+    {
+      "hora": "2026-12-13T12:07:00-03:00",
+      "fuente": "Ecos Diarios Necochea",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTllueV93aVNkSk03eWg2c0ZaVFBmcDVxZllKT0dWeDl2WUdoS244djU3ZWx0Z1JNWXQ0SEg5aC1pS0p5TjE4WV9faGZYODJIdEJkZzNoMThyYVlzTzBvLUJYaHhrUlFOZk42dWtWOUxUOWxGeFlzc1ZOM3hTUjZkdHNZaHZ3S0Y1SGNMRW1vdmFvNExSeGVRZXZxaDgxd3ZkdzFDUjdfRjg?oc=5",
+      "texto": {
+        "es": "Cristian Gallardo avanza como primer refuerzo de Estudiantes para 2027.",
+        "en": "Cristian Gallardo progresses as Estudiantes’ first signing for 2027.",
+        "pt": "Cristian Gallardo avança como primeiro reforço do Estudiantes para 2027.",
+        "zh": "Cristian Gallardo 正在推进成为 Estudiantes 2027 年的首位增援。",
+        "hi": "Cristian Gallardo Estudiantes के लिए २०२७ का पहला रिफ़ॉर्मे बनते हुए आगे बढ़ रहा है।"
+      }
+    },
+    {
+      "hora": "2026-12-13T09:34:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb0JnY3F5U3Z1WXZ4RFdhMnEyWkZEVllZd1FWUEsxN2Y1eFRnTHlUamNhUldJeHROeWZmVloyWHJqRmpnUnJZVENiRzlFS01rT0t1eGZIRENWbWYtcW1saGVES1h0eHFsT2pqX2xJYzZIeWt0ek5EN2trdGJ5a2xzbWhfeTNlQ2RNMFc4WFU4OGdhVy1lbGxqX2tEdHlLeEhWUGh5NmtZMFlQa21HY2J3WEwxQU5rTEdCbkx4enZTaEhUT3ZCSUlnbk95eWFoTnI2dGpTYWpNUlNyTWtLUmR2MFNKbmFBVHpUc3dxZjd0YmM?oc=5",
+      "texto": {
+        "es": "Estudiantes necesita ciertos resultados en Ecuador para que Liga de Quito no lo alcance en la ruta al Mundial de Clubes.",
+        "en": "Estudiantes need certain results in Ecuador so that Liga de Quito does not catch them on the route to the Club World Cup.",
+        "pt": "Estudiantes precisa de certos resultados no Equador para que Liga de Quito não o alcance na rota ao Mundial de Clubes.",
+        "zh": "Estudiantes 需要在厄瓜多尔取得特定成绩，以防 Liga de Quito 在通往俱乐部世界杯的道路上追上他们。",
+        "hi": "Estudiantes को Ecuador में कुछ परिणाम चाहिए ताकि Liga de Quito उसे Mundial de Clubes की राह में न पकड़ सके।"
+      }
+    },
     {
       "hora": "2026-12-13T06:10:00-03:00",
       "fuente": "Prensa Libre",
@@ -165,6 +297,18 @@
         "pt": "Cristian Gallardo a um passo de assinar com o Estudiantes.",
         "zh": "Cristian Gallardo即将与Estudiantes签约。",
         "hi": "Cristian Gallardo, Estudiantes से जुड़ने से एक क़दम दूर।"
+      }
+    },
+    {
+      "hora": "2026-12-13T06:10:00-03:00",
+      "fuente": "Prensa Libre Online",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2lLLWdtdUxTQ0dldmZiMDBNN19uajdoR3ZDdXQ3YXY2Tmhsdm1tTlVrR3dHRzVMU0dvb1g1NHRUZkpQVzZoVEFBZENJNUh0TGxvNEdYTUM5SG9yaDZLdS1KVm5jVERsRTRhVEZLcFhLeDFHN3QweGFnNzY5aFFWb1dvVjFZM3ptXzdsQ3d6bDYtcXRYUUFEaXYxTkl0UEVLWG1BWS1sOGlNTlU?oc=5",
+      "texto": {
+        "es": "El club está a un paso de fichar a Cristian Gallardo.",
+        "en": "The club is one step away from signing Cristian Gallardo.",
+        "pt": "O clube está a um passo de contratar Cristian Gallardo.",
+        "zh": "俱乐部距离签约 Cristian Gallardo 仅一步之遥。",
+        "hi": "क्लब Cristian Gallardo को साइन करने से एक कदम दूर है।"
       }
     },
     {

@@ -1,80 +1,83 @@
 {
   "hoy": {
-    "titular": "Gallardo距离成为首位新援仅一步之遥",
-    "resumen": "Estudiantes已基本谈妥Cristian Gallardo的加盟，这位19岁的San Lorenzo中场是阿根廷U20国家队队长，但仍有细节待敲定。与此同时，俱乐部拒绝了欧洲球队对Baltasar Rodríguez的报价，并希望留住Eros Mancuso。",
+    "titular": "Gallardo 回归，Baltasar 留队，Estudiantes 在 Sudamericana",
+    "resumen": "Pincha 在转会市场上推进，签下 Gallardo 并留下 Mancuso；俱乐部确认参加 2027 年 Copa Sudamericana。",
     "siete": [
       {
-        "titulo": "Gallardo距离加盟Pincha仅一步之遥",
-        "texto": "这位19岁的中场是阿根廷U20国家队队长，出自San Lorenzo青训，加盟已基本谈妥，将成为2027年首位新援。仍有部分细节待敲定，尚未官宣。"
+        "titulo": "Gallardo 即将回归",
+        "texto": "这位 19 岁的 midfielder，U20 队长，出自 San Lorenzo，距离与 Estudiantes 签约仅一步之遥，将成为 2027 年的首位增援。"
       },
       {
-        "titulo": "Baltasar留队：拒绝欧洲报价",
-        "texto": "欧洲球队为Baltasar Rodríguez开出高额报价（据Diario Hoy报道为莫斯科中央陆军），俱乐部高层予以拒绝。"
+        "titulo": "Mancuso，2027 年的优先目标",
+        "texto": "俱乐部将努力留下 full-back，这是在 Eric Meza 可能离队和 Matías Magdaleno 晋升后的一大关键。"
       },
       {
-        "titulo": "首要任务：留住Mancuso",
-        "texto": "俱乐部将努力留住Eros Mancuso：认为他是右路关键人物，而Eric Meza可能离队、Matías Magdaleno正在成长，右路或将调整。"
+        "titulo": "Baltasar 留队，拒绝报价",
+        "texto": "一家欧洲俱乐部对这名后卫提出了巨额报价，但 Pincha 的管理层将其拒绝。"
       },
       {
-        "titulo": "询问Tomás Molina的转会条件",
-        "texto": "Estudiantes询问了Argentinos Juniors中锋的转会条件，以加强2027年的锋线。目前仅为询价。"
+        "titulo": "关于 Tomás Molina 的条件",
+        "texto": "Estudiantes 向 Argentinos Juniors 的 center-forward Tomás Molina 提出条件，以加强下赛季的进攻。"
       },
       {
-        "titulo": "Corcho Rodríguez可能回归",
-        "texto": "Jorge \"Corcho\" Rodríguez已同意提前离开Monterrey，是Pincha 2027年的引援选项之一。尚无确认的协议。"
+        "titulo": "Corcho Rodríguez 重返视野",
+        "texto": "Jorge Rodríguez，前 Monterrey 球员，同意提前终止合同，并将在 2027 年重新成为 Pincha 的选项。"
       },
       {
-        "titulo": "Central：新的“准德比”",
-        "texto": "Infocielo分析了Pincha频繁闯入决赛与Rosario Central长久等待之间的反差，这一对决已被视为新时代的竞争。"
+        "titulo": "Central，新的伪经典对决",
+        "texto": "Infocielo 分析了 Estudiantes 与 Rosario Central 之间日益激烈的对决，已被视为时代性的竞争。"
       },
       {
-        "titulo": "el UNO迎来Tan Biónica",
-        "texto": "Pincha的主场已做好准备，迎接Tan Biónica的年度收官演唱会。"
+        "titulo": "Liga de Quito 未能进入 Libertadores",
+        "texto": "这支厄瓜多尔球队未能晋级 2027 年 Libertadores，这为 Estudiantes 在洲际赛中腾出一个名额。"
       }
     ],
     "linea": [
       {
-        "texto": "Cristian Gallardo即将与Estudiantes签约。"
+        "texto": "Liga de Quito 未能进入下届 Libertadores，这对 Pincha 有利。"
       },
       {
-        "texto": "Pincha距离敲定首位新援仅一步之遥。"
+        "texto": "在厄瓜多尔的结果使 Estudiantes 在争夺 2029 年俱乐部世界杯的竞争中受益。"
       },
       {
-        "texto": "Estudiantes推进引进Cristian Gallardo，作为2027年首位新援。"
+        "texto": "Liga 赢得了比赛，但未获得 Libertadores 名额，也未在积分榜上加分。"
       },
       {
-        "texto": "俱乐部为何希望留住Eros Mancuso。"
+        "texto": "Estudiantes 将因 Esteban Obregón 转会至 Puebla 获得重要比例的收益。"
       },
       {
-        "texto": "欧洲高额报价求购Baltasar Rodríguez：俱乐部拒绝。"
+        "texto": "Pincha 将在确认晋级后参加第十届 Copa Sudamericana。"
       },
       {
-        "texto": "签下Cristian Gallardo还差什么。"
+        "texto": "River 与 Estudiantes 之间的争议在 Chiqui Tapia 访问 La Plata 后升温。"
       },
       {
-        "texto": "U20队长Gallardo距离成为Pincha一员只差签字。"
+        "texto": "前 Estudiantes 与 Gimnasia 球员正与 Colón 和 Deportivo Madryn 争取升入 Primera。"
       },
       {
-        "texto": "与Central的决赛反差催生新的“准德比”。"
+        "texto": "Conmebol 向 Estudiantes 与 Gimnasia 表示祝贺，因其晋级 2027 年 Sudamericana。"
       },
       {
-        "texto": "据Diario Hoy报道，询价Baltasar的是莫斯科中央陆军。"
+        "texto": "一名 Estudiantes 青年球员获得自由身，并以新星身份签约至一家 Primera 俱乐部。"
       },
       {
-        "texto": "Estudiantes询问Argentinos九号Tomás Molina的条件。"
+        "texto": "Cristian Gallardo 正在推进成为 Estudiantes 2027 年的首位增援。"
       },
       {
-        "texto": "逐一盘点俱乐部为2027年考察的前锋。"
+        "texto": "Estudiantes 需要在厄瓜多尔取得特定成绩，以防 Liga de Quito 在通往俱乐部世界杯的道路上追上他们。"
       },
       {
-        "texto": "Verón确认俱乐部未来将寻求建设新球场。"
+        "texto": "俱乐部距离签约 Cristian Gallardo 仅一步之遥。"
       },
       {
-        "texto": "俱乐部考虑可能出售Tiago Palacio。"
+        "texto": "Palmeiras 在决赛后夺得 Libertadores，导致 Pincha 失利。"
+      },
+      {
+        "texto": "俱乐部正在分析可能出售 Tiago Palacio 的方案。"
       }
     ],
     "foto": {
-      "alt": "Estudiantes球迷在el UNO看台上加油助威。"
+      "alt": "Estudiantes 球迷在 UNO 看台上助威。"
     }
   },
   "proximos": [],

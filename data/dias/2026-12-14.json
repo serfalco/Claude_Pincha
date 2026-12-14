@@ -1,0 +1,159 @@
+{
+  "fecha": "2026-12-14",
+  "titular": {
+    "es": "Gallardo a la vuelta, Baltasar se queda y Estudiantes en la Sudamericana",
+    "en": "Gallardo on the brink, Baltasar stays and Estudiantes in the Sudamericana",
+    "pt": "Gallardo está de volta, Baltasar fica e Estudiantes na Sudamericana",
+    "zh": "Gallardo 回归，Baltasar 留队，Estudiantes 在 Sudamericana",
+    "hi": "Gallardo वापसी पर, Baltasar रहता है और Estudiantes Sudamericana में"
+  },
+  "resumen": {
+    "es": "El Pincha avanza en el mercado con Gallardo y retiene a Mancuso; la dirigencia confirmó su participación en la Copa Sudamericana 2027.",
+    "en": "Pincha moves forward in the market with Gallardo and retains Mancuso; the board confirmed its participation in the 2027 Copa Sudamericana.",
+    "pt": "O Pincha avança no mercado com Gallardo e retém Mancuso; a diretoria confirmou sua participação na Copa Sudamericana 2027.",
+    "zh": "Pincha 在转会市场上推进，签下 Gallardo 并留下 Mancuso；俱乐部确认参加 2027 年 Copa Sudamericana。",
+    "hi": "El Pincha Gallardo के साथ बाजार में आगे बढ़ रहा है और Mancuso को रखता है; प्रबंधन ने Copa Sudamericana २०२७ में अपनी भागीदारी की पुष्टि की।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "gallardo-san-lorenzo",
+      "novedad": "Estudiantes está a un paso de fichar a Gallardo",
+      "titulo": {
+        "es": "Gallardo a la vuelta de la esquina",
+        "en": "Gallardo on the brink",
+        "pt": "Gallardo está a virar a esquina",
+        "zh": "Gallardo 即将回归",
+        "hi": "Gallardo कोने के पास वापसी पर"
+      },
+      "texto": {
+        "es": "El mediocampista de 19 años, capitán sub‑20 y surgido en San Lorenzo, está a un paso de firmar con Estudiantes como primer refuerzo de 2027.",
+        "en": "The 19‑year‑old midfielder, under‑20 captain and a product of San Lorenzo, is one step away from signing with Estudiantes as the first signing for 2027.",
+        "pt": "O midfielder de 19 anos, capitão sub‑20 e formado no San Lorenzo, está a um passo de assinar com Estudiantes como primeiro reforço de 2027.",
+        "zh": "这位 19 岁的 midfielder，U20 队长，出自 San Lorenzo，距离与 Estudiantes 签约仅一步之遥，将成为 2027 年的首位增援。",
+        "hi": "midfielder १९ साल का, sub‑20 कप्तान और San Lorenzo से उभरा, Estudiantes के साथ २०२७ के पहले रिफ़ॉर्मे के रूप में साइन करने से एक कदम दूर है।"
+      }
+    },
+    {
+      "tema": "eros-mancuso-retencion",
+      "titulo": {
+        "es": "Mancuso, prioridad para 2027",
+        "en": "Mancuso, priority for 2027",
+        "pt": "Mancuso, prioridade para 2027",
+        "zh": "Mancuso，2027 年的优先目标",
+        "hi": "Mancuso, २०२७ के लिए प्राथमिकता"
+      },
+      "texto": {
+        "es": "El club hará un esfuerzo para retener al lateral derecho, clave tras la posible salida de Eric Meza y el ascenso de Matías Magdaleno.",
+        "en": "The club will make an effort to retain the right‑back, key following the possible departure of Eric Meza and the promotion of Matías Magdaleno.",
+        "pt": "O clube fará um esforço para reter o full-back, peça chave após a possível saída de Eric Meza e a ascensão de Matías Magdaleno.",
+        "zh": "俱乐部将努力留下 full-back，这是在 Eric Meza 可能离队和 Matías Magdaleno 晋升后的一大关键。",
+        "hi": "क्लब Eric Meza के संभावित प्रस्थान और Matías Magdaleno के उन्नयन के बाद, right full-back को बनाए रखने के लिए प्रयास करेगा, जो एक महत्वपूर्ण खिलाड़ी है।"
+      }
+    },
+    {
+      "tema": "baltasar-sondeo",
+      "titulo": {
+        "es": "Baltasar se queda, rechazaron la oferta",
+        "en": "Baltasar stays, rejected the offer",
+        "pt": "Baltasar fica, recusaram a oferta",
+        "zh": "Baltasar 留队，拒绝报价",
+        "hi": "Baltasar रहता है, पेशकश को अस्वीकार किया"
+      },
+      "texto": {
+        "es": "Un club europeo presentó una oferta millonaria por el defensor, pero la dirigencia del Pincha la descartó.",
+        "en": "A European club tabled a big‑money offer for the defender, but Pincha’s board turned it down.",
+        "pt": "Um clube europeu apresentou uma big-money offer pelo defensor, mas a diretoria do Pincha a descartou.",
+        "zh": "一家欧洲俱乐部对这名后卫提出了巨额报价，但 Pincha 的管理层将其拒绝。",
+        "hi": "एक यूरोपीय क्लब ने डिफेंडर के लिए बड़ी धनराशि की पेशकश की, लेकिन Pincha की प्रबंधन ने इसे खारिज कर दिया।"
+      }
+    },
+    {
+      "tema": "tomas-molina",
+      "titulo": {
+        "es": "Condiciones por Tomás Molina",
+        "en": "Terms for Tomás Molina",
+        "pt": "Condições por Tomás Molina",
+        "zh": "关于 Tomás Molina 的条件",
+        "hi": "Tomás Molina के लिए शर्तें"
+      },
+      "texto": {
+        "es": "Estudiantes solicitó condiciones al centrodelantero de Argentinos Juniors para reforzar el ataque de la próxima temporada.",
+        "en": "Estudiantes have requested terms from Argentinos Juniors’ centre‑forward Tomás Molina to bolster the attack for the upcoming season.",
+        "pt": "Estudiantes solicitou condições ao centroavante do Argentinos Juniors para reforçar o ataque da próxima temporada.",
+        "zh": "Estudiantes 向 Argentinos Juniors 的 center-forward Tomás Molina 提出条件，以加强下赛季的进攻。",
+        "hi": "Estudiantes ने Argentinos Juniors के center-forward के लिए शर्तें मांगी हैं ताकि अगले सीज़न में आक्रमण को सुदृढ़ किया जा सके।"
+      }
+    },
+    {
+      "tema": "corcho-rodriguez",
+      "titulo": {
+        "es": "Corcho Rodríguez vuelve al radar",
+        "en": "Corcho Rodríguez back on the radar",
+        "pt": "Corcho Rodríguez volta ao radar",
+        "zh": "Corcho Rodríguez 重返视野",
+        "hi": "Corcho Rodríguez रडार पर वापस आता है"
+      },
+      "texto": {
+        "es": "Jorge Rodríguez, ex Monterrey, acordó terminar su contrato antes de tiempo y vuelve a ser una opción para el Pincha en 2027.",
+        "en": "Jorge Rodríguez, former Monterrey player, agreed to terminate his contract early and is once again an option for Pincha in 2027.",
+        "pt": "Jorge Rodríguez, ex-Monterrey, acordou terminar seu contrato antes do prazo e volta a ser uma opção para o Pincha em 2027.",
+        "zh": "Jorge Rodríguez，前 Monterrey 球员，同意提前终止合同，并将在 2027 年重新成为 Pincha 的选项。",
+        "hi": "Jorge Rodríguez, पूर्व Monterrey, ने अपना अनुबंध समय से पहले समाप्त करने पर सहमति जताई और २०२७ में Pincha के लिए फिर से एक विकल्प बन गया।"
+      }
+    },
+    {
+      "tema": "central-pseudo-clasico",
+      "titulo": {
+        "es": "Central, el nuevo pseudo‑clásico",
+        "en": "Central, the new pseudo‑classic",
+        "pt": "Central, o novo pseudo‑clássico",
+        "zh": "Central，新的伪经典对决",
+        "hi": "Central, नया pseudo‑clásico"
+      },
+      "texto": {
+        "es": "Infocielo analiza el creciente enfrentamiento entre Estudiantes y Rosario Central, ya considerado una rivalidad de época.",
+        "en": "Infocielo analyses the growing clash between Estudiantes and Rosario Central, now regarded as a classic rivalry of the era.",
+        "pt": "Infocielo analisa o crescente confronto entre Estudiantes e Rosario Central, já considerado uma rivalidade de época.",
+        "zh": "Infocielo 分析了 Estudiantes 与 Rosario Central 之间日益激烈的对决，已被视为时代性的竞争。",
+        "hi": "Infocielo Estudiantes और Rosario Central के बीच बढ़ते टकराव का विश्लेषण करता है, जिसे पहले ही एक युग की प्रतिद्वंद्विता माना गया है।"
+      }
+    },
+    {
+      "tema": "liga-de-quito-no-libertadores",
+      "titulo": {
+        "es": "Liga de Quito queda fuera de la Libertadores",
+        "en": "Liga de Quito out of the Libertadores",
+        "pt": "Liga de Quito fica fora da Libertadores",
+        "zh": "Liga de Quito 未能进入 Libertadores",
+        "hi": "Liga de Quito Libertadores से बाहर"
+      },
+      "texto": {
+        "es": "El equipo ecuatoriano no clasificó a la Libertadores 2027, lo que abre una plaza para Estudiantes en el torneo continental.",
+        "en": "The Ecuadorian side failed to qualify for the 2027 Libertadores, opening a spot for Estudiantes in the continental tournament.",
+        "pt": "O time equatoriano não se classificou para a Libertadores 2027, o que abre uma vaga para Estudiantes no torneio continental.",
+        "zh": "这支厄瓜多尔球队未能晋级 2027 年 Libertadores，这为 Estudiantes 在洲际赛中腾出一个名额。",
+        "hi": "इक्वाडोर की टीम ने २०२७ की Libertadores में क्वालीफ़ाई नहीं किया, जिससे Estudiantes के लिए महाद्वीपीय टूर्नामेंट में एक जगह खुल गई।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
+    "alt": {
+      "es": "Hinchas de Estudiantes alientan desde la tribuna del UNO.",
+      "en": "Estudiantes supporters cheer from the stand at el UNO.",
+      "pt": "Torcedores de Estudiantes animam da tribuna do UNO.",
+      "zh": "Estudiantes 球迷在 UNO 看台上助威。",
+      "hi": "Hinchas de Estudiantes UNO की tribuna से उत्साह दे रहे हैं।"
+    }
+  },
+  "linea": []
+}
