@@ -1,0 +1,158 @@
+{
+  "fecha": "2026-12-15",
+  "titular": {
+    "es": "Estudiantes entre los mejores, Gaich afuera y Gallardo cerca",
+    "en": "Estudiantes among the best, Gaich out and Gallardo close",
+    "pt": "Estudiantes entre os melhores, Gaich fora e Gallardo perto",
+    "zh": "Estudiantes 位列最佳之列，Gaich 将离队，Gallardo 接近加盟",
+    "hi": "Estudiantes सर्वश्रेष्ठ में, Gaich बाहर और Gallardo पास"
+  },
+  "resumen": {
+    "es": "Conmebol ubicó al Pincha entre los clubes más destacados de Sudamérica y el delantero Adolfo Gaich está cerca de dejar el plantel. Además, el club confirmó la retención de Eros Mancuso y la llegada de Gallardo como primer refuerzo de 2027.",
+    "en": "CONMEBOL placed the Pincha among the continent’s most prominent clubs and forward Adolfo Gaich is close to leaving the squad. In addition, the club confirmed the retention of Eros Mancuso and the arrival of Gallardo as the first signing for 2027.",
+    "pt": "Conmebol posicionou o Pincha entre os clubes mais destacados da América do Sul e o atacante Adolfo Gaich está perto de deixar o elenco. Além disso, o clube confirmou a retenção de Eros Mancuso e a chegada de Gallardo como primeiro reforço de 2027.",
+    "zh": "Conmebol 将 Pincha 排列在南美洲最突出的俱乐部之列，前锋 Adolfo Gaich 接近离队。与此同时，俱乐部确认保留 Eros Mancuso，并迎来 Gallardo 作为 2027 年的首位增援。",
+    "hi": "Conmebol ने Pincha को दक्षिण अमेरिका के सबसे प्रमुख क्लबों में रखा और फ़ॉरवर्ड Adolfo Gaich क्लब छोड़ने के करीब है। इसके अलावा, क्लब ने Eros Mancuso को बनाए रखने और Gallardo को २०२७ के पहले रिफ़ोर्स के रूप में आने की पुष्टि की।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "ranking-conmebol",
+      "titulo": {
+        "es": "Estudiantes entre los mejores de Sudamérica",
+        "en": "Estudiantes among the best in South America",
+        "pt": "Estudiantes entre os melhores da América do Sul",
+        "zh": "Estudiantes 位列南美洲最佳之列",
+        "hi": "Estudiantes दक्षिण अमेरिका के सर्वश्रेष्ठ में"
+      },
+      "texto": {
+        "es": "Conmebol publicó el nuevo ranking y ubicó al Pincha entre los clubes más destacados del continente.",
+        "en": "CONMEBOL published the new ranking and placed the Pincha among the continent’s most prominent clubs.",
+        "pt": "Conmebol publicou o novo ranking e posicionou o Pincha entre os clubes mais destacados do continente.",
+        "zh": "Conmebol 发布了新排名，将 Pincha 排列在大陆最突出的俱乐部之列。",
+        "hi": "Conmebol ने नया रैंकिंग प्रकाशित किया और Pincha को महाद्वीप के सबसे प्रमुख क्लबों में रखा।"
+      }
+    },
+    {
+      "tema": "gaich-interes",
+      "titulo": {
+        "es": "Gaich con un pie afuera",
+        "en": "Gaich with one foot out",
+        "pt": "Gaich com um pé fora",
+        "zh": "Gaich 踏出离队一步",
+        "hi": "Gaich एक पैर बाहर"
+      },
+      "texto": {
+        "es": "El delantero Adolfo Gaich está cerca de dejar Estudiantes; varios equipos extranjeros consultaron por su fichaje.",
+        "en": "Forward Adolfo Gaich is close to leaving Estudiantes; several foreign clubs have inquired about his transfer.",
+        "pt": "O atacante Adolfo Gaich está perto de deixar Estudiantes; vários clubes estrangeiros consultaram sobre sua contratação.",
+        "zh": "前锋 Adolfo Gaich 接近离开 Estudiantes；多支外国球队对其转会表示兴趣。",
+        "hi": "फ़ॉरवर्ड Adolfo Gaich Estudiantes छोड़ने के करीब है; कई विदेशी टीमों ने उसके हस्ताक्षर के बारे में पूछताछ की।"
+      }
+    },
+    {
+      "tema": "fabricio-perez-mls",
+      "titulo": {
+        "es": "Fabricio Pérez rumbo a la MLS",
+        "en": "Fabricio Pérez heading to the MLS",
+        "pt": "Fabricio Pérez rumo à MLS",
+        "zh": "Fabricio Pérez 前往 MLS",
+        "hi": "Fabricio Pérez MLS की ओर"
+      },
+      "texto": {
+        "es": "El delantero Fabricio Pérez está a punto de cerrar su pase al Portland Timbers, convirtiéndose en la primera venta del mercado del Pincha.",
+        "en": "Forward Fabricio Pérez is about to finalise his move to Portland Timbers, becoming the Pincha’s first market sale.",
+        "pt": "O atacante Fabricio Pérez está prestes a concluir sua passagem para o Portland Timbers, tornando-se a primeira venda do mercado do Pincha.",
+        "zh": "前锋 Fabricio Pérez 即将完成转会至 Portland Timbers，成为 Pincha 市场的首笔出售。",
+        "hi": "फ़ॉरवर्ड Fabricio Pérez Portland Timbers को अपना पास बंद करने वाले हैं, जिससे वह Pincha के बाजार की पहली बिक्री बनेंगे।"
+      }
+    },
+    {
+      "tema": "baltasar-rod-decision",
+      "titulo": {
+        "es": "Baltasar Rodríguez se queda",
+        "en": "Baltasar Rodríguez stays",
+        "pt": "Baltasar Rodríguez fica",
+        "zh": "Baltasar Rodríguez 留队",
+        "hi": "Baltasar Rodríguez रहता है"
+      },
+      "texto": {
+        "es": "El club rechazó la oferta millonaria de un equipo europeo y mantuvo al defensor Baltasar Rodríguez en el plantel.",
+        "en": "The club rejected the big‑money offer from a European side and kept defender Baltasar Rodríguez in the squad.",
+        "pt": "O clube rejeitou a oferta milionária de um time europeu e manteve o defensor Baltasar Rodríguez no elenco.",
+        "zh": "俱乐部拒绝了欧洲球队的百万报价，保留了后卫 Baltasar Rodríguez。",
+        "hi": "क्लब ने यूरोपीय टीम की मिलियन-ऑफ़र को अस्वीकार किया और डिफेंडर Baltasar Rodríguez को स्क्वाड में रखा।"
+      }
+    },
+    {
+      "tema": "gallardo-san-lorenzo",
+      "titulo": {
+        "es": "Gallardo a la vuelta de la esquina",
+        "en": "Gallardo just around the corner",
+        "pt": "Gallardo a um passo",
+        "zh": "Gallardo 近在眼前",
+        "hi": "Gallardo कोने के पास"
+      },
+      "texto": {
+        "es": "El mediocampista de 19 años, capitán sub‑20 de San Lorenzo, está a un paso de firmar con Estudiantes como primer refuerzo de 2027.",
+        "en": "The 19‑year‑old midfielder, under‑20 captain of San Lorenzo, is one step away from signing with Estudiantes as the first signing for 2027.",
+        "pt": "O midfielder de 19 anos, capitão sub‑20 de San Lorenzo, está a um passo de assinar com Estudiantes como primeiro reforço de 2027.",
+        "zh": "19 岁的中场 Gallardo，San Lorenzo U‑20 队长，距离与 Estudiantes 签约仅一步之遥，将成为 2027 年的首位增援。",
+        "hi": "midfielder १९ años, San Lorenzo के sub‑20 कप्तान, Estudiantes के साथ साइन करने के एक कदम दूर है, २०२७ के पहला रिफ़ोर्स के रूप में।"
+      }
+    },
+    {
+      "tema": "eros-mancuso-retencion",
+      "titulo": {
+        "es": "Mancuso, prioridad para 2027",
+        "en": "Mancuso, priority for 2027",
+        "pt": "Mancuso, prioridade para 2027",
+        "zh": "Mancuso，2027 年的优先目标",
+        "hi": "Mancuso, २०२७ के लिए प्राथमिकता"
+      },
+      "texto": {
+        "es": "El club hará un esfuerzo para retener al lateral derecho Eros Mancuso, pieza clave tras la posible salida de Eric Meza.",
+        "en": "The club will make an effort to retain right‑back Eros Mancuso, a key piece following the possible departure of Eric Meza.",
+        "pt": "O clube fará um esforço para reter o full‑back direito Eros Mancuso, peça chave após a possível saída de Eric Meza.",
+        "zh": "俱乐部将全力保留右全后卫 Eros Mancuso，他是 Eric Meza 可能离队后的关键球员。",
+        "hi": "क्लब Eros Mancuso, full‑back, को बनाए रखने के लिए प्रयास करेगा, जो Eric Meza की संभावित निकासी के बाद एक मुख्य हिस्सा है।"
+      }
+    },
+    {
+      "tema": "sudamericana-clasificacion",
+      "titulo": {
+        "es": "Pincha a la Sudamericana 2027",
+        "en": "Pincha to the Sudamericana 2027",
+        "pt": "Pincha à Sudamericana 2027",
+        "zh": "Pincha 将参加 2027 年的 Sudamericana",
+        "hi": "Pincha Sudamericana २०२७ में"
+      },
+      "texto": {
+        "es": "Estudiantes y Gimnasia fueron recibidos por la Conmebol tras confirmar su participación en la Copa Sudamericana del próximo año.",
+        "en": "Estudiantes and Gimnasia were received by CONMEBOL after confirming their participation in next year’s Copa Sudamericana.",
+        "pt": "Estudiantes e Gimnasia foram recebidos pela Conmebol após confirmar sua participação na Copa Sudamericana do próximo ano.",
+        "zh": "Estudiantes 与 Gimnasia 在确认参加明年 Copa Sudamericana 后，受到 Conmebol 的接待。",
+        "hi": "Estudiantes और Gimnasia को Conmebol ने स्वागत किया जब उन्होंने अगले साल की Copa Sudamericana में अपनी भागीदारी की पुष्टि की।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-09-17_semifinalista-de-america_3",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
+      "en": "Estudiantes players celebrate on the pitch the progression to the Copa Libertadores semi‑finals.",
+      "pt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores.",
+      "zh": "Estudiantes 球员在球场上庆祝晋级 Copa Libertadores 半决赛。",
+      "hi": "Estudiantes के खिलाड़ी मैदान में Copa Libertadores के सेमीफ़ाइनल पास का जश्न मनाते हैं।"
+    }
+  },
+  "linea": []
+}

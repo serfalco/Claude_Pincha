@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
+    "alt": {
+      "es": "Hinchas de Estudiantes alientan desde la tribuna del UNO.",
+      "en": "Estudiantes supporters cheer from the stand at el UNO.",
+      "pt": "Torcedores de Estudiantes animam da tribuna do UNO.",
+      "zh": "Estudiantes 球迷在 UNO 看台上助威。",
+      "hi": "Hinchas de Estudiantes UNO की tribuna से उत्साह दे रहे हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "gallardo-san-lorenzo",
@@ -145,15 +155,150 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-15_accesos-y-recomendaciones-ante-flamengo_1",
-    "alt": {
-      "es": "Hinchas de Estudiantes alientan desde la tribuna del UNO.",
-      "en": "Estudiantes supporters cheer from the stand at el UNO.",
-      "pt": "Torcedores de Estudiantes animam da tribuna do UNO.",
-      "zh": "Estudiantes 球迷在 UNO 看台上助威。",
-      "hi": "Hinchas de Estudiantes UNO की tribuna से उत्साह दे रहे हैं।"
+  "linea": [
+    {
+      "hora": "2026-12-14T22:50:00-03:00",
+      "fuente": "La Plata 1",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcm1CdVBjUVZQMjdvUzBUQjAtVndjaXp6eFNoOWhtMTY2VE5FLXo4dWc0ZmRrUmF6dkN0NnN2MEFOeTZNYXh2TVNma0FfdHAwTGVPZ0J1Y0xjeklqZ0NaRkd3Z0FKWjdZWnB0X05vWU1wVXNjZ09YTHIxMElzRHlYclBKQ2ZQVkVfekhCWS1fSmVDTUNJdVZNS1VXNTBIVzBwVWRFLTdwaDRiSXptaElPV3FldEhWc1kxc0VLZzFLNFltM25COUxVbkktYjA1eko5ZnRj?oc=5",
+      "texto": {
+        "es": "Murió la mujer que se descompensó durante un recital en el estadio del Pincha.",
+        "en": "The woman who collapsed during a concert at the Pincha’s stadium has died.",
+        "pt": "Morreu a mulher que se descompensou durante um recital no estádio do Pincha.",
+        "zh": "在 Pincha 球场演出期间出现健康问题的女子去世。",
+        "hi": "Pincha के स्टेडियम में एक कॉन्सर्ट के दौरान बिगड़ गई महिला का निधन हो गया।"
+      }
+    },
+    {
+      "hora": "2026-12-14T20:31:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjNqRnF5aU9pNGkzODVGakRVVVQxMnN1S0lFNFdLNkQ5NEdoSXRGOUdZdGx2TTM2alZUbzhaOGNPeWlHRU1YcDYycjZETzlyVDNYNTAwWGpqUE5CVWhidEk1cGpVREFqeHhpX002akxhQ3VzbWFUOTBLRjg5RVMzY2tmZG91cXUtUkgzUTR2RWJ4MzBsajVGVFVnOGhiRHFPNV9aRV90YWU3dzJMSnlNeUFfZEhxVWN4SWNqTmRqaGdVeXhrZzVyUg?oc=5",
+      "texto": {
+        "es": "Conmebol ubicó a Estudiantes entre los mejores clubes del continente en su ranking actualizado.",
+        "en": "CONMEBOL placed Estudiantes among the continent’s top clubs in its updated ranking.",
+        "pt": "Conmebol posicionou o Estudiantes entre os melhores clubes do continente em seu ranking atualizado.",
+        "zh": "Conmebol 在最新排名中将 Estudiantes 排列在大陆最佳俱乐部之列。",
+        "hi": "Conmebol ने Estudiantes को महाद्वीप के सबसे अच्छे क्लबों में अपने अपडेटेड रैंकिंग में रखा।"
+      }
+    },
+    {
+      "hora": "2026-12-14T18:27:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVHdYckRObG5mT19pRjJaTVJJZWR0QWVKRU5xR2xSNkFETkEwZEc0cUZsUHY4WE9BTk9ha0F1cTJGNER3LXhmR0Jtd1ZrQ0JDVTU4X0lzRkRoNF9zU3Q4NWpRWElsSVZoZ21IUDI0NnZZTG81YTdINWo3RVFzS1gwT1BZUkZVdkRuRm40YmhOZ09qMkJUbEhmN3FWQ2FzX29hTWhsWDFFT0ZvXzNudmtwcERfTXNzZHZSOVVRaFI0b3JGRVVCamF1MFVxQjVBYWRxejZUcQ?oc=5",
+      "texto": {
+        "es": "Adolfo Gaich está cerca de salir de Estudiantes; varios equipos extranjeros mostraron interés.",
+        "en": "Adolfo Gaich is close to leaving Estudiantes; several foreign clubs have shown interest.",
+        "pt": "Adolfo Gaich está perto de sair do Estudiantes; vários clubes estrangeiros mostraram interesse.",
+        "zh": "Adolfo Gaich 接近离开 Estudiantes；多支外国球队表现出兴趣。",
+        "hi": "Adolfo Gaich Estudiantes छोड़ने के करीब है; कई विदेशी टीमों ने रुचि दिखाई।"
+      }
+    },
+    {
+      "hora": "2026-12-14T18:10:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGFpdjF4M3Rpa0tSaFNvNS0zbEJuSVR6MXpKLUFfNE9qTmVnbDBwLWRiYWJGODhBUXNGY2s4LXp3R0xoTXVQb0xYVHUzQXNTbi1mNFRMZzc0RUFnM2hRajh1dkgxWXlNWHkzNHRYZFVncTlZcDVlVXhvcTMtbXBDWUtrVGlQdnpFVUZVLThwZENzSnFqcVZ5cW5sR1ExV1IzSXdkYi1lUnIzMDl1bFRRX3hlelhZYWNCNFlGM1R5SlRfcWswRW1Rdno2WQ?oc=5",
+      "texto": {
+        "es": "Marchesin se reencontró con los Mellizos Schelotto y evaluó una posible oportunidad en Estudiantes.",
+        "en": "Marchesin reunited with the Schelotto twins and assessed a possible opportunity at Estudiantes.",
+        "pt": "Marchesin reencontrou os gêmeos Schelotto e avaliou uma possível oportunidade no Estudiantes.",
+        "zh": "Marchesin 与 Mellizos Schelotto 重逢，并评估了在 Estudiantes 的潜在机会。",
+        "hi": "Marchesin ने Mellizos Schelotto से फिर मिलकर Estudiantes में संभावित अवसर का मूल्यांकन किया।"
+      }
+    },
+    {
+      "hora": "2026-12-14T17:34:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGtvUGdNZTJ6XzBTbE5BejdxSmRjTmloRUFVaDFXd0pDbFB6S0tYVHN1Z3BhdzFrN1J2X2VyY2ZPSXBfM3J2NVNVdFNwb29JQy1rRHU2RmFYcmQ1T3ozeUk3X19rUVFYVG9lclpPV3BhLUZnTHpqRXZqYzdlbDRqRmNRR0JHcklXcXkwb2VxZTdaRW1GODdZeWxXajNJQ2ZaRnFJZHhHWWhKUmhFVEkwN2lzc2hDWnFoTFhId2I5YWx4VVhEUmw2MU9Eaw?oc=5",
+      "texto": {
+        "es": "Alexis Martín Arias, campeón en Uruguay, tiene destino a la Copa Libertadores junto a un ex Pincha.",
+        "en": "Alexis Martín Arias, champion in Uruguay, is headed for the Copa Libertadores alongside a former Pincha.",
+        "pt": "Alexis Martín Arias, campeão no Uruguai, tem destino à Copa Libertadores ao lado de um ex Pincha.",
+        "zh": "Alexis Martín Arias，乌拉圭冠军，将与前 Pincha 球员一起冲击 Copa Libertadores。",
+        "hi": "Alexis Martín Arias, उरुग्वे में चैंपियन, एक पूर्व Pincha के साथ Copa Libertadores की दिशा में है।"
+      }
+    },
+    {
+      "hora": "2026-12-14T16:30:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/gimnasia/gimnasia-le-gano-estudiantes-el-clasico-leyendas-que-se-disputo-estancia-chica-n138974",
+      "texto": {
+        "es": "Gimnasia venció al Pincha 4‑1 en el clásico de leyendas disputado en Estancia Chica.",
+        "en": "Gimnasia beat the Pincha 4‑1 in the legends classic played at Estancia Chica.",
+        "pt": "Gimnasia venceu o Pincha por 4‑1 no clássico de lendas disputado na Estancia Chica.",
+        "zh": "Gimnasia 在 Estancia Chica 举行的传奇经典赛中以 4‑1 战胜 Pincha。",
+        "hi": "Gimnasia ने Estancia Chica में हुए लेजेंड्स क्लासिक में Pincha को ४‑१ से हराया।"
+      }
+    },
+    {
+      "hora": "2026-12-14T15:37:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaVR4WEpHNVZMZGplWHRwWHRCY2R2RkQ4S2MzR1FZRDJHQUpLUmRjX3BmQ0dJMmIycWVMTVNFN0RldElvN3UwWE9WMWw1WFBSTFU1TFdCSEVIVUFPN25WeHdPYVZvd3RlTWNmVFhucTMwdmpJVVc2WVNCbnJ1NmcwU0I1VV9SRUo0RU1Bc1NkUmZ6UjJJQUtDTW9uQWozQTB6VlRDam9lekJHeTdHR3Q2YlI4dGZiaVZCU0dLcFBaV0VmcFdKZ0gtREllZ2VZd0dYZUZSSU5pZ2swSng5ZW44aDlvOA?oc=5",
+      "texto": {
+        "es": "Fabricio Pérez está cerca de fichar por el Portland Timbers, tras una oferta que Estudiantes rechazó.",
+        "en": "Fabricio Pérez is close to signing for Portland Timbers, after an offer that Estudiantes rejected.",
+        "pt": "Fabricio Pérez está perto de assinar com o Portland Timbers, após uma oferta que o Estudiantes rejeitou.",
+        "zh": "Fabricio Pérez 在 Estudiantes 拒绝的报价后，接近加盟 Portland Timbers。",
+        "hi": "Fabricio Pérez Portland Timbers के साथ साइन करने के करीब हैं, Estudiantes द्वारा अस्वीकार की गई ऑफ़र के बाद।"
+      }
+    },
+    {
+      "hora": "2026-12-14T12:59:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/estudiantes-y-la-unlp-un-vinculo-que-fortalece-la-formacion-profesional/",
+      "texto": {
+        "es": "Estudiantes y la UNLP entregaron certificados a los practicantes que culminaron su formación profesional.",
+        "en": "Estudiantes and the UNLP handed certificates to the trainees who completed their professional training.",
+        "pt": "Estudiantes e a UNLP entregaram certificados aos praticantes que concluíram sua formação profissional.",
+        "zh": "Estudiantes 与 UNLP 向完成职业培训的实习生颁发证书。",
+        "hi": "Estudiantes और UNLP ने उन इंटर्न्स को प्रमाणपत्र दिए जिन्होंने अपनी प्रोफेशनल ट्रेनिंग पूरी की।"
+      }
+    },
+    {
+      "hora": "2026-12-14T10:08:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXVfbVpSc3I1ZjR4WjFlYTZDYktfSXV0dnpmY2p1ekdSYU9wM0Q3cHFVZi1LWTlHTGhmWkZaZEtnV21HYnBBeXNET3laWE9rZDl6T1M4cHdTdXlHMHJYOU9XSHVxc2RRU1JZRVd4RzNDZkRSVkxhR2FsODFQS1JJR09MNndYSndZYndQYTRuUXZCVUFDM3gxRTdjUkt3XzV3TFh6VUpzbmEtOHNsd1lqeXctR1B6YjQ?oc=5",
+      "texto": {
+        "es": "Estudiantes y Gimnasia jugarán la Copa Sudamericana 2027 y recibieron el saludo oficial de la Conmebol.",
+        "en": "Estudiantes and Gimnasia will play the Copa Sudamericana 2027 and received CONMEBOL’s official greeting.",
+        "pt": "Estudiantes e Gimnasia jogarão a Copa Sudamericana 2027 e receberam o saudação oficial da Conmebol.",
+        "zh": "Estudiantes 与 Gimnasia 将参加 2027 年 Copa Sudamericana，并收到 Conmebol 的官方致意。",
+        "hi": "Estudiantes और Gimnasia Copa Sudamericana २०२७ खेलेंगे और Conmebol से आधिकारिक अभिवादन प्राप्त किया।"
+      }
+    },
+    {
+      "hora": "2026-12-14T09:48:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-hizo-historia-y-termino-tercero-en-el-pre-federal/",
+      "texto": {
+        "es": "El Pincha hizo historia al terminar tercero en el Pre Federal, logrando su primer podio en el torneo.",
+        "en": "The Pincha made history by finishing third in the Pre‑Federal, achieving its first podium finish in the competition.",
+        "pt": "O Pincha fez história ao terminar terceiro no Pre Federal, conquistando seu primeiro pódio no torneio.",
+        "zh": "Pincha 在 Pre Federal 中名列第三，创造了历史，首次登上赛季领奖台。",
+        "hi": "Pincha ने Pre Federal में तीसरा स्थान हासिल करके इतिहास रचा, टुर्नामेंट में अपना पहला पोडियम प्राप्त किया।"
+      }
+    },
+    {
+      "hora": "2026-12-14T07:55:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1A2UlgzVGY0UWpyYkI2MTM5SVo5bVAxem5DVWU2OFd3NG0xaHpBb3FRMVo0VWh3RGZ6d09WRXBhSFMxaktyV0xqMXR3TkVNT1hsUXBmUC1xVTBfQnNZazlkcFktUEZHNkxkWjBRR2Y0ckp5Rk83dkMxcmd5YVRZdmpJQjBsSEw2cDhZdVc5NFNsd2V5NEwzNzlUTnk4Z0RVdXVGaS13TnVkbkc4NVE?oc=5",
+      "texto": {
+        "es": "El club recibió una buena noticia que podría acercarlo al Mundial de Clubes 2029.",
+        "en": "The club received good news that could bring it closer to the Club World Cup 2029.",
+        "pt": "O clube recebeu uma boa notícia que poderia aproximá-lo da Mundial de Clubes 2029.",
+        "zh": "俱乐部收到好消息，可能使其更接近 2029 年的 Mundial de Clubes。",
+        "hi": "क्लब को एक अच्छी खबर मिली जो उसे Mundial de Clubes २०२९ के करीब ला सकती है।"
+      }
+    },
+    {
+      "hora": "2026-12-14T04:39:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdldSUVBFclBfVzRMaFdVOVB4S2VXekVvS2ZQblpJYUhvZldpbHd1eWVDczk2YUR3XzRidk9QbE1aMUtyRmFaUlRMRWZ6QjBiQmdLVUE4VTZMY09EdGlfX2VTWkZGemVkWEJidEthNENtMFNZZG13Z25NQjdhOEtMNkFicFpJZ3NOMGwwT25fVnMwb1FkVUc1d0d5VjdHN29KOGt0LWh4Yl9fTDg3eW1rcnBEcF81cHFuaWJR?oc=5",
+      "texto": {
+        "es": "Liga de Quito no jugará la próxima Libertadores, lo que beneficia al Estudiantes en la clasificación.",
+        "en": "Liga de Quito will not play the next Libertadores, which benefits Estudiantes in the qualification race.",
+        "pt": "Liga de Quito não jogará a próxima Libertadores, o que beneficia o Estudiantes na classificação.",
+        "zh": "Liga de Quito 将不参加下一届 Libertadores，这对 Estudiantes 的积分排名有利。",
+        "hi": "Liga de Quito अगली Libertadores नहीं खेलेगा, जो Estudiantes को वर्गीकरण में लाभ देता है।"
+      }
     }
-  },
-  "linea": []
+  ]
 }
