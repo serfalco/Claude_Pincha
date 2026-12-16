@@ -1,79 +1,52 @@
 {
   "hoy": {
-    "titular": "Estudiantes entre os melhores, Gaich fora e Gallardo perto",
-    "resumen": "Conmebol posicionou o Pincha entre os clubes mais destacados da América do Sul e o atacante Adolfo Gaich está perto de deixar o elenco. Além disso, o clube confirmou a retenção de Eros Mancuso e a chegada de Gallardo como primeiro reforço de 2027.",
+    "titular": "Gallardo chega, Pérez à MLS e Sudamericana confirmada",
+    "resumen": "O meio-campista Cristian Gallardo se incorpora ao elenco e Fabricio Pérez está a um passo da MLS. Além disso, Estudiantes confirmou sua participação na Copa Sudamericana dois mil e vinte e sete.",
     "siete": [
       {
-        "titulo": "Estudiantes entre os melhores da América do Sul",
-        "texto": "Conmebol publicou o novo ranking e posicionou o Pincha entre os clubes mais destacados do continente."
+        "titulo": "Cristian Gallardo se incorpora ao elenco",
+        "texto": "O meio-campista de dezenove anos, capitão sub‑20 de San Lorenzo, assinou seu contrato e chega como primeiro reforço de dois mil e vinte e sete."
       },
       {
-        "titulo": "Gaich com um pé fora",
-        "texto": "O atacante Adolfo Gaich está perto de deixar Estudiantes; vários clubes estrangeiros consultaram sobre sua contratação."
+        "titulo": "Fabricio Pérez a um passo da MLS",
+        "texto": "O atacante está prestes a fechar sua passagem para o Portland Timbers, com a negociação já na fase final."
       },
       {
-        "titulo": "Fabricio Pérez rumo à MLS",
-        "texto": "O atacante Fabricio Pérez está prestes a concluir sua passagem para o Portland Timbers, tornando-se a primeira venda do mercado do Pincha."
+        "titulo": "Estudiantes confirmado para a Sudamericana dois mil e vinte e sete",
+        "texto": "A Conmebol anunciou a participação do Pincha na Copa Sudamericana do próximo ano."
       },
       {
-        "titulo": "Baltasar Rodríguez fica",
-        "texto": "O clube rejeitou a oferta milionária de um time europeu e manteve o defensor Baltasar Rodríguez no elenco."
+        "titulo": "Joaquín Correa com desgarro de grau dois",
+        "texto": "O atacante sofreu uma lesão no bíceps femoral direito contra o Flamengo; está treinando com o grupo e provavelmente começará a final como reserva."
       },
       {
-        "titulo": "Gallardo a um passo",
-        "texto": "O midfielder de 19 anos, capitão sub‑20 de San Lorenzo, está a um passo de assinar com Estudiantes como primeiro reforço de 2027."
+        "titulo": "Esteban Andrada, nova opção sob as traves",
+        "texto": "O clube contatou o goleiro para competir com Fabricio Iacovich pela posição de goleiro titular."
       },
       {
-        "titulo": "Mancuso, prioridade para 2027",
-        "texto": "O clube fará um esforço para reter o full‑back direito Eros Mancuso, peça chave após a possível saída de Eric Meza."
+        "titulo": "Arzamendia avalia retorno ao Paraguai",
+        "texto": "Após aparecer no radar do Libertad, o defensor definiu que seu objetivo para dois mil e vinte e sete é voltar a jogar no Paraguai."
       },
       {
-        "titulo": "Pincha à Sudamericana 2027",
-        "texto": "Estudiantes e Gimnasia foram recebidos pela Conmebol após confirmar sua participação na Copa Sudamericana do próximo ano."
+        "titulo": "Rumor de triangulação para Tomás Palacios",
+        "texto": "Fala-se de uma possível operação para que o jovem permaneça no Estudiantes, segundo fontes do mercado de transferências."
       }
     ],
     "linea": [
       {
-        "texto": "Morreu a mulher que se descompensou durante um recital no estádio do Pincha."
+        "texto": "Suspeita-se de uma possível triangulação para contratar Tomás Palacios."
       },
       {
-        "texto": "Conmebol posicionou o Estudiantes entre os melhores clubes do continente em seu ranking atualizado."
+        "texto": "Arzamendia planeja voltar ao Paraguai com Libertad."
       },
       {
-        "texto": "Adolfo Gaich está perto de sair do Estudiantes; vários clubes estrangeiros mostraram interesse."
+        "texto": "Um ex Pincha anunciou sua aposentadoria do futebol profissional."
       },
       {
-        "texto": "Marchesin reencontrou os gêmeos Schelotto e avaliou uma possível oportunidade no Estudiantes."
-      },
-      {
-        "texto": "Alexis Martín Arias, campeão no Uruguai, tem destino à Copa Libertadores ao lado de um ex Pincha."
-      },
-      {
-        "texto": "Gimnasia venceu o Pincha por 4‑1 no clássico de lendas disputado na Estancia Chica."
-      },
-      {
-        "texto": "Fabricio Pérez está perto de assinar com o Portland Timbers, após uma oferta que o Estudiantes rejeitou."
+        "texto": "River prepara mudanças de Ponzio de cara ao Troféu de Campeões."
       },
       {
         "texto": "Estudiantes e a UNLP entregaram certificados aos praticantes que concluíram sua formação profissional."
-      },
-      {
-        "texto": "Estudiantes e Gimnasia jogarão a Copa Sudamericana 2027 e receberam o saudação oficial da Conmebol."
-      },
-      {
-        "texto": "O Pincha fez história ao terminar terceiro no Pre Federal, conquistando seu primeiro pódio no torneio."
-      },
-      {
-        "texto": "O clube recebeu uma boa notícia que poderia aproximá-lo da Mundial de Clubes 2029."
-      },
-      {
-        "texto": "Liga de Quito não jogará a próxima Libertadores, o que beneficia o Estudiantes na classificação."
-      },
-      {
-        "texto": "O resultado no Equador favoreceu o Estudiantes na luta pela Mundial de Clubes 2029."
-      },
-      {
-        "texto": "Ex‑jogadores de Estudiantes e Gimnasia buscam a ascensão à Primeira com o Colón e o Deportivo Madryn."
       }
     ],
     "foto": {

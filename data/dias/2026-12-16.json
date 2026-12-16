@@ -1,0 +1,161 @@
+{
+  "fecha": "2026-12-16",
+  "titular": {
+    "es": "Gallardo llega, Pérez a la MLS y Sudamericana confirmada",
+    "en": "Gallardo arrives, Pérez to MLS and Sudamericana confirmed",
+    "pt": "Gallardo chega, Pérez à MLS e Sudamericana confirmada",
+    "zh": "Gallardo抵达，Pérez将前往MLS，Copa Sudamericana确认",
+    "hi": "Gallardo आता है, Pérez MLS में और Sudamericana पुष्टि हुई"
+  },
+  "resumen": {
+    "es": "El mediocampista Cristian Gallardo se incorpora al plantel y Fabricio Pérez está a un paso de la MLS. Además, Estudiantes confirmó su participación en la Copa Sudamericana 2027.",
+    "en": "The midfielder Cristian Gallardo joins the squad and Fabricio Pérez is one step away from MLS. In addition, Estudiantes confirmed its participation in the Copa Sudamericana two thousand twenty‑seven.",
+    "pt": "O meio-campista Cristian Gallardo se incorpora ao elenco e Fabricio Pérez está a um passo da MLS. Além disso, Estudiantes confirmou sua participação na Copa Sudamericana dois mil e vinte e sete.",
+    "zh": "中场Cristian Gallardo加入球队，Fabricio Pérez距离MLS仅一步之遥。此外，Estudiantes确认将参加Copa Sudamericana 2027。",
+    "hi": "El mediocampista Cristian Gallardo टीम में शामिल होता है और Fabricio Pérez MLS के एक कदम दूर है। इसके अलावा, Estudiantes ने Copa Sudamericana २०२७ में अपनी भागीदारी की पुष्टि की।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "gallardo-san-lorenzo",
+      "novedad": "Gallardo llega al plantel",
+      "titulo": {
+        "es": "Cristian Gallardo se incorpora al plantel",
+        "en": "Cristian Gallardo joins the squad",
+        "pt": "Cristian Gallardo se incorpora ao elenco",
+        "zh": "Cristian Gallardo加入球队",
+        "hi": "Cristian Gallardo टीम में शामिल होता है"
+      },
+      "texto": {
+        "es": "El mediocampista de 19 años, capitán sub‑20 de San Lorenzo, firmó su contrato y llega como primer refuerzo de 2027.",
+        "en": "The nineteen‑year‑old midfielder, U‑20 captain of San Lorenzo, signed his contract and arrives as the first signing of two thousand twenty‑seven.",
+        "pt": "O meio-campista de dezenove anos, capitão sub‑20 de San Lorenzo, assinou seu contrato e chega como primeiro reforço de dois mil e vinte e sete.",
+        "zh": "这位19岁中场，San Lorenzo的U20队长，已签约并作为2027年的首位增援到来。",
+        "hi": "El mediocampista १९ साल का, San Lorenzo का sub‑20 कप्तान, ने अपना अनुबंध साइन किया और २०२७ का पहला सुदृढ़ीकरण के रूप में आया।"
+      }
+    },
+    {
+      "tema": "fabricio-perez-mls",
+      "novedad": "Pérez está cerca de concretar la venta",
+      "titulo": {
+        "es": "Fabricio Pérez a un paso de la MLS",
+        "en": "Fabricio Pérez one step from MLS",
+        "pt": "Fabricio Pérez a um passo da MLS",
+        "zh": "Fabricio Pérez距离MLS仅一步之遥",
+        "hi": "Fabricio Pérez MLS के एक कदम दूर"
+      },
+      "texto": {
+        "es": "El delantero está a punto de cerrar su pase al Portland Timbers, con la negociación ya en la fase final.",
+        "en": "The forward is about to finalise his move to the Portland Timbers, with the negotiation already in the final phase.",
+        "pt": "O atacante está prestes a fechar sua passagem para o Portland Timbers, com a negociação já na fase final.",
+        "zh": "这位前锋即将完成转会至Portland Timbers，谈判已进入最后阶段。",
+        "hi": "El delantero Portland Timbers को अपना पास बंद करने के कगार पर है, बातचीत पहले ही अंतिम चरण में है।"
+      }
+    },
+    {
+      "tema": "sudamericana-clasificacion",
+      "novedad": "Se confirmó la clasificación",
+      "titulo": {
+        "es": "Estudiantes confirmado para la Sudamericana 2027",
+        "en": "Estudiantes confirmed for the 2027 Sudamericana",
+        "pt": "Estudiantes confirmado para a Sudamericana dois mil e vinte e sete",
+        "zh": "Estudiantes确认参加2027年Copa Sudamericana",
+        "hi": "Estudiantes Sudamericana २०२७ के लिए पुष्टि हुआ"
+      },
+      "texto": {
+        "es": "La Conmebol anunció la participación del Pincha en la Copa Sudamericana del próximo año.",
+        "en": "CONMEBOL announced the Pincha's participation in next year's Copa Sudamericana.",
+        "pt": "A Conmebol anunciou a participação do Pincha na Copa Sudamericana do próximo ano.",
+        "zh": "Conmebol宣布Pincha将参加明年的Copa Sudamericana。",
+        "hi": "La Conmebol ने अगले साल की Copa Sudamericana में Pincha की भागीदारी की घोषणा की।"
+      }
+    },
+    {
+      "tema": "correa-lesion",
+      "titulo": {
+        "es": "Joaquín Correa con desgarro de grado 2",
+        "en": "Joaquín Correa with grade‑two tear",
+        "pt": "Joaquín Correa com desgarro de grau dois",
+        "zh": "Joaquín Correa出现二级撕裂",
+        "hi": "Joaquín Correa ग्रेड २ का फटाव के साथ"
+      },
+      "texto": {
+        "es": "El delantero sufrió una lesión en el bíceps femoral derecho ante Flamengo; está entrenando con el grupo y probablemente empezará la final como suplente.",
+        "en": "The forward suffered a right hamstring injury against Flamengo; he is training with the group and will probably start the final as a substitute.",
+        "pt": "O atacante sofreu uma lesão no bíceps femoral direito contra o Flamengo; está treinando com o grupo e provavelmente começará a final como reserva.",
+        "zh": "这位前锋在对阵Flamengo时右腿股二头肌受伤；他正在与球队训练，可能将在决赛中以替补身份出场。",
+        "hi": "El delantero Flamengo के खिलाफ दाएँ बाइसेप्स फेमोरल में चोट लगी; वह समूह के साथ ट्रेनिंग कर रहा है और संभवतः फ़ाइनल को सब्स्टिट्यूट के रूप में शुरू करेगा।"
+      }
+    },
+    {
+      "tema": "andrada-arquero",
+      "titulo": {
+        "es": "Esteban Andrada, nueva opción bajo palos",
+        "en": "Esteban Andrada, new option between the sticks",
+        "pt": "Esteban Andrada, nova opção sob as traves",
+        "zh": "Esteban Andrada，守门员新选择",
+        "hi": "Esteban Andrada, गोलकीपर के तहत नई विकल्प"
+      },
+      "texto": {
+        "es": "El club contactó al arquero para competir con Fabricio Iacovich por la posición de arquero titular.",
+        "en": "The club contacted the goalkeeper to compete with Fabricio Iacovich for the starting goalkeeper position.",
+        "pt": "O clube contatou o goleiro para competir com Fabricio Iacovich pela posição de goleiro titular.",
+        "zh": "俱乐部联系了这位守门员，以与Fabricio Iacovich竞争首发守门员位置。",
+        "hi": "El club ने गोलकीपर से संपर्क किया ताकि वह Fabricio Iacovich के साथ मुख्य गोलकीपर की पोजीशन के लिए प्रतिस्पर्धा कर सके।"
+      }
+    },
+    {
+      "tema": "arzamendia-paraguay",
+      "titulo": {
+        "es": "Arzamendia evalúa regreso a Paraguay",
+        "en": "Arzamendia evaluates return to Paraguay",
+        "pt": "Arzamendia avalia retorno ao Paraguai",
+        "zh": "Arzamendia评估回到巴拉圭",
+        "hi": "Arzamendia पैराग्वे वापसी का मूल्यांकन करता है"
+      },
+      "texto": {
+        "es": "Tras aparecer en el radar de Libertad, el defensor definió que su objetivo para 2027 es volver a jugar en Paraguay.",
+        "en": "After appearing on Libertad's radar, the defender said his aim for two thousand twenty‑seven is to return to playing in Paraguay.",
+        "pt": "Após aparecer no radar do Libertad, o defensor definiu que seu objetivo para dois mil e vinte e sete é voltar a jogar no Paraguai.",
+        "zh": "在Libertad的关注名单中出现后，这位后卫表示其2027年的目标是回到巴拉圭踢球。",
+        "hi": "Libertad के रडार में आने के बाद, defensor ने तय किया कि उसका लक्ष्य २०२७ में पैराग्वे में फिर से खेलना है।"
+      }
+    },
+    {
+      "tema": "tomas-palacios-triangulacion",
+      "titulo": {
+        "es": "Rumor de triangulación para Tomás Palacios",
+        "en": "Rumour of triangulation for Tomás Palacios",
+        "pt": "Rumor de triangulação para Tomás Palacios",
+        "zh": "关于Tomás Palacios的三角转会传闻",
+        "hi": "Tomás Palacios के लिए त्रिकोणीयता का अफवाह"
+      },
+      "texto": {
+        "es": "Se habla de una posible operación para que el joven quede en Estudiantes, según fuentes del mercado de pases.",
+        "en": "Talk of a possible operation for the youngster to stay at Estudiantes, according to transfer‑market sources.",
+        "pt": "Fala-se de uma possível operação para que o jovem permaneça no Estudiantes, segundo fontes do mercado de transferências.",
+        "zh": "据转会市场消息人士称，有人谈论可能的操作让这位年轻球员留在Estudiantes。",
+        "hi": "स्रोतों के अनुसार, पास मार्केट के फॉर्म्स ने कहा कि युवा को Estudiantes में रखने के लिए एक संभावित ऑपरेशन की बात चल रही है।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-09-17_semifinalista-de-america_3",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
+      "en": "Estudiantes players celebrate on the pitch the passage to the semi‑finals of the Copa Libertadores.",
+      "pt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores.",
+      "zh": "Estudiantes球员在球场上庆祝晋级Copa Libertadores半决赛。",
+      "hi": "Los jugadores de Estudiantes मैदान में Copa Libertadores के सेमीफ़ाइनल पास का जश्न मनाते हैं।"
+    }
+  },
+  "linea": []
+}

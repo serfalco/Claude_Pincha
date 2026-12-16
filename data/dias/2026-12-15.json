@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-17_semifinalista-de-america_3",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
+      "en": "Estudiantes players celebrate on the pitch the progression to the Copa Libertadores semi‑finals.",
+      "pt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores.",
+      "zh": "Estudiantes 球员在球场上庆祝晋级 Copa Libertadores 半决赛。",
+      "hi": "Estudiantes के खिलाड़ी मैदान में Copa Libertadores के सेमीफ़ाइनल पास का जश्न मनाते हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "ranking-conmebol",
@@ -144,15 +154,54 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-17_semifinalista-de-america_3",
-    "alt": {
-      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
-      "en": "Estudiantes players celebrate on the pitch the progression to the Copa Libertadores semi‑finals.",
-      "pt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores.",
-      "zh": "Estudiantes 球员在球场上庆祝晋级 Copa Libertadores 半决赛。",
-      "hi": "Estudiantes के खिलाड़ी मैदान में Copa Libertadores के सेमीफ़ाइनल पास का जश्न मनाते हैं।"
+  "linea": [
+    {
+      "hora": "2026-12-15T17:12:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-verdad-detras-la-posible-triangulacion-estudiantes-comprar-tomas-palacios-n139047",
+      "texto": {
+        "es": "Se sospecha una posible triangulación para fichar a Tomás Palacios.",
+        "en": "A possible triangulation to sign Tomás Palacios is suspected.",
+        "pt": "Suspeita-se de uma possível triangulação para contratar Tomás Palacios.",
+        "zh": "有人怀疑可能的三角转会以签下Tomás Palacios。",
+        "hi": "Tomás Palacios को साइन करने के लिए संभावित त्रिकोणीयता का संदेह है।"
+      }
+    },
+    {
+      "hora": "2026-12-15T16:24:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-plan-santiago-arzamendia-medio-la-posibilidad-volver-paraguay-n139042",
+      "texto": {
+        "es": "Arzamendia plantea volver a Paraguay con Libertad.",
+        "en": "Arzamendia plans to return to Paraguay with Libertad.",
+        "pt": "Arzamendia planeja voltar ao Paraguai com Libertad.",
+        "zh": "Arzamendia计划与Libertad回到巴拉圭。",
+        "hi": "Arzamendia Libertad के साथ पैराग्वे वापस जाने की योजना बनाता है।"
+      }
+    },
+    {
+      "hora": "2026-12-15T15:41:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/un-jugador-que-dejo-su-huella-estudiantes-anuncio-su-retiro-del-futbol-n139032",
+      "texto": {
+        "es": "Un ex Pincha anunció su retiro del fútbol profesional.",
+        "en": "A former Pincha announced his retirement from professional football.",
+        "pt": "Um ex Pincha anunciou sua aposentadoria do futebol profissional.",
+        "zh": "一位前Pincha宣布退出职业足球。",
+        "hi": "एक पूर्व Pincha ने अपने प्रोफेशनल फुटबॉल से रिटायरमेंट की घोषणा की।"
+      }
+    },
+    {
+      "hora": "2026-12-15T11:41:00-03:00",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/deportes/river-ya-piensa-en-el-trofeo-de-campeones-el-unico-cambio-que-planea-ponzio-agsg51v9BZwL",
+      "texto": {
+        "es": "River prepara cambios de Ponzio de cara al Trofeo de Campeones.",
+        "en": "River prepares changes to Ponzio ahead of the Trofeo de Campeones.",
+        "pt": "River prepara mudanças de Ponzio de cara ao Troféu de Campeões.",
+        "zh": "River为Trofeo de Campeones准备对Ponzio的调整。",
+        "hi": "River Trofeo de Campeones के लिए Ponzio में बदलाव की तैयारी कर रहा है।"
+      }
     }
-  },
-  "linea": []
+  ]
 }

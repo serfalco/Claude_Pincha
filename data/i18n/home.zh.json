@@ -1,83 +1,56 @@
 {
   "hoy": {
-    "titular": "Estudiantes 位列最佳之列，Gaich 将离队，Gallardo 接近加盟",
-    "resumen": "Conmebol 将 Pincha 排列在南美洲最突出的俱乐部之列，前锋 Adolfo Gaich 接近离队。与此同时，俱乐部确认保留 Eros Mancuso，并迎来 Gallardo 作为 2027 年的首位增援。",
+    "titular": "Gallardo抵达，Pérez将前往MLS，Copa Sudamericana确认",
+    "resumen": "中场Cristian Gallardo加入球队，Fabricio Pérez距离MLS仅一步之遥。此外，Estudiantes确认将参加Copa Sudamericana 2027。",
     "siete": [
       {
-        "titulo": "Estudiantes 位列南美洲最佳之列",
-        "texto": "Conmebol 发布了新排名，将 Pincha 排列在大陆最突出的俱乐部之列。"
+        "titulo": "Cristian Gallardo加入球队",
+        "texto": "这位19岁中场，San Lorenzo的U20队长，已签约并作为2027年的首位增援到来。"
       },
       {
-        "titulo": "Gaich 踏出离队一步",
-        "texto": "前锋 Adolfo Gaich 接近离开 Estudiantes；多支外国球队对其转会表示兴趣。"
+        "titulo": "Fabricio Pérez距离MLS仅一步之遥",
+        "texto": "这位前锋即将完成转会至Portland Timbers，谈判已进入最后阶段。"
       },
       {
-        "titulo": "Fabricio Pérez 前往 MLS",
-        "texto": "前锋 Fabricio Pérez 即将完成转会至 Portland Timbers，成为 Pincha 市场的首笔出售。"
+        "titulo": "Estudiantes确认参加2027年Copa Sudamericana",
+        "texto": "Conmebol宣布Pincha将参加明年的Copa Sudamericana。"
       },
       {
-        "titulo": "Baltasar Rodríguez 留队",
-        "texto": "俱乐部拒绝了欧洲球队的百万报价，保留了后卫 Baltasar Rodríguez。"
+        "titulo": "Joaquín Correa出现二级撕裂",
+        "texto": "这位前锋在对阵Flamengo时右腿股二头肌受伤；他正在与球队训练，可能将在决赛中以替补身份出场。"
       },
       {
-        "titulo": "Gallardo 近在眼前",
-        "texto": "19 岁的中场 Gallardo，San Lorenzo U‑20 队长，距离与 Estudiantes 签约仅一步之遥，将成为 2027 年的首位增援。"
+        "titulo": "Esteban Andrada，守门员新选择",
+        "texto": "俱乐部联系了这位守门员，以与Fabricio Iacovich竞争首发守门员位置。"
       },
       {
-        "titulo": "Mancuso，2027 年的优先目标",
-        "texto": "俱乐部将全力保留右全后卫 Eros Mancuso，他是 Eric Meza 可能离队后的关键球员。"
+        "titulo": "Arzamendia评估回到巴拉圭",
+        "texto": "在Libertad的关注名单中出现后，这位后卫表示其2027年的目标是回到巴拉圭踢球。"
       },
       {
-        "titulo": "Pincha 将参加 2027 年的 Sudamericana",
-        "texto": "Estudiantes 与 Gimnasia 在确认参加明年 Copa Sudamericana 后，受到 Conmebol 的接待。"
+        "titulo": "关于Tomás Palacios的三角转会传闻",
+        "texto": "据转会市场消息人士称，有人谈论可能的操作让这位年轻球员留在Estudiantes。"
       }
     ],
     "linea": [
       {
-        "texto": "在 Pincha 球场演出期间出现健康问题的女子去世。"
+        "texto": "有人怀疑可能的三角转会以签下Tomás Palacios。"
       },
       {
-        "texto": "Conmebol 在最新排名中将 Estudiantes 排列在大陆最佳俱乐部之列。"
+        "texto": "Arzamendia计划与Libertad回到巴拉圭。"
       },
       {
-        "texto": "Adolfo Gaich 接近离开 Estudiantes；多支外国球队表现出兴趣。"
+        "texto": "一位前Pincha宣布退出职业足球。"
       },
       {
-        "texto": "Marchesin 与 Mellizos Schelotto 重逢，并评估了在 Estudiantes 的潜在机会。"
+        "texto": "River为Trofeo de Campeones准备对Ponzio的调整。"
       },
       {
-        "texto": "Alexis Martín Arias，乌拉圭冠军，将与前 Pincha 球员一起冲击 Copa Libertadores。"
-      },
-      {
-        "texto": "Gimnasia 在 Estancia Chica 举行的传奇经典赛中以 4‑1 战胜 Pincha。"
-      },
-      {
-        "texto": "Fabricio Pérez 在 Estudiantes 拒绝的报价后，接近加盟 Portland Timbers。"
-      },
-      {
-        "texto": "Estudiantes 与 UNLP 向完成职业培训的实习生颁发证书。"
-      },
-      {
-        "texto": "Estudiantes 与 Gimnasia 将参加 2027 年 Copa Sudamericana，并收到 Conmebol 的官方致意。"
-      },
-      {
-        "texto": "Pincha 在 Pre Federal 中名列第三，创造了历史，首次登上赛季领奖台。"
-      },
-      {
-        "texto": "俱乐部收到好消息，可能使其更接近 2029 年的 Mundial de Clubes。"
-      },
-      {
-        "texto": "Liga de Quito 将不参加下一届 Libertadores，这对 Estudiantes 的积分排名有利。"
-      },
-      {
-        "texto": "在厄瓜多尔的比赛结果有利于 Estudiantes 争夺 2029 年的 Mundial de Clubes。"
-      },
-      {
-        "texto": "前 Estudiantes 与 Gimnasia 球员正与 Colón 和 Deportivo Madryn 合作，争取升入 Primera。"
+        "texto": "Estudiantes与UNLP向完成职业培训的实习生颁发证书。"
       }
     ],
     "foto": {
-      "alt": "Estudiantes 球员在球场上庆祝晋级 Copa Libertadores 半决赛。"
+      "alt": "Estudiantes球员在球场上庆祝晋级Copa Libertadores半决赛。"
     }
   },
   "proximos": [],
