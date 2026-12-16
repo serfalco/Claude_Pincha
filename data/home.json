@@ -28,11 +28,6 @@
         "novedad": "Se confirmó la clasificación"
       },
       {
-        "tema": "correa-lesion",
-        "titulo": "Joaquín Correa con desgarro de grado 2",
-        "texto": "El delantero sufrió una lesión en el bíceps femoral derecho ante Flamengo; está entrenando con el grupo y probablemente empezará la final como suplente."
-      },
-      {
         "tema": "andrada-arquero",
         "titulo": "Esteban Andrada, nueva opción bajo palos",
         "texto": "El club contactó al arquero para competir con Fabricio Iacovich por la posición de arquero titular."
@@ -46,6 +41,11 @@
         "tema": "tomas-palacios-triangulacion",
         "titulo": "Rumor de triangulación para Tomás Palacios",
         "texto": "Se habla de una posible operación para que el joven quede en Estudiantes, según fuentes del mercado de pases."
+      },
+      {
+        "tema": "lollo-retiro",
+        "titulo": "Luciano Lollo se retiró del fútbol",
+        "texto": "El defensor, campeón con el Pincha de la Copa Argentina 2023, la Copa de la Liga 2024 y el Trofeo de Campeones 2024, colgó los botines a los 39 años (según 0221)."
       }
     ],
     "linea": [

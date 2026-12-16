@@ -79,23 +79,6 @@
       }
     },
     {
-      "tema": "correa-lesion",
-      "titulo": {
-        "es": "Joaquín Correa con desgarro de grado 2",
-        "en": "Joaquín Correa with grade‑two tear",
-        "pt": "Joaquín Correa com desgarro de grau dois",
-        "zh": "Joaquín Correa出现二级撕裂",
-        "hi": "Joaquín Correa ग्रेड २ का फटाव के साथ"
-      },
-      "texto": {
-        "es": "El delantero sufrió una lesión en el bíceps femoral derecho ante Flamengo; está entrenando con el grupo y probablemente empezará la final como suplente.",
-        "en": "The forward suffered a right hamstring injury against Flamengo; he is training with the group and will probably start the final as a substitute.",
-        "pt": "O atacante sofreu uma lesão no bíceps femoral direito contra o Flamengo; está treinando com o grupo e provavelmente começará a final como reserva.",
-        "zh": "这位前锋在对阵Flamengo时右腿股二头肌受伤；他正在与球队训练，可能将在决赛中以替补身份出场。",
-        "hi": "El delantero Flamengo के खिलाफ दाएँ बाइसेप्स फेमोरल में चोट लगी; वह समूह के साथ ट्रेनिंग कर रहा है और संभवतः फ़ाइनल को सब्स्टिट्यूट के रूप में शुरू करेगा।"
-      }
-    },
-    {
       "tema": "andrada-arquero",
       "titulo": {
         "es": "Esteban Andrada, nueva opción bajo palos",
@@ -144,6 +127,23 @@
         "pt": "Fala-se de uma possível operação para que o jovem permaneça no Estudiantes, segundo fontes do mercado de transferências.",
         "zh": "据转会市场消息人士称，有人谈论可能的操作让这位年轻球员留在Estudiantes。",
         "hi": "स्रोतों के अनुसार, पास मार्केट के फॉर्म्स ने कहा कि युवा को Estudiantes में रखने के लिए एक संभावित ऑपरेशन की बात चल रही है।"
+      }
+    },
+    {
+      "tema": "lollo-retiro",
+      "titulo": {
+        "es": "Luciano Lollo se retiró del fútbol",
+        "en": "Luciano Lollo retires from football",
+        "pt": "Luciano Lollo se aposenta do futebol",
+        "zh": "Luciano Lollo宣布退役",
+        "hi": "Luciano Lollo ने फुटबॉल से संन्यास लिया"
+      },
+      "texto": {
+        "es": "El defensor, campeón con el Pincha de la Copa Argentina 2023, la Copa de la Liga 2024 y el Trofeo de Campeones 2024, colgó los botines a los 39 años (según 0221).",
+        "en": "The defender, who won the 2023 Copa Argentina, the 2024 Copa de la Liga and the 2024 Trofeo de Campeones with the Pincha, has retired at 39 (according to 0221).",
+        "pt": "O zagueiro, campeão com o Pincha da Copa Argentina 2023, da Copa de la Liga 2024 e do Trofeo de Campeones 2024, pendurou as chuteiras aos 39 anos (segundo o 0221).",
+        "zh": "这位后卫曾随Pincha夺得2023年阿根廷杯、2024年联赛杯和2024年冠军奖杯，39岁时宣布挂靴（据0221报道）。",
+        "hi": "यह डिफेंडर, जिसने Pincha के साथ Copa Argentina 2023, Copa de la Liga 2024 और Trofeo de Campeones 2024 जीते, 39 साल की उम्र में रिटायर हो गया (0221 के अनुसार)।"
       }
     }
   ],

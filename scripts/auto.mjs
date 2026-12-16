@@ -218,7 +218,7 @@ const contexto = (lim = { notas: 60, txt: 500 }) => ({
   hoy: ahora,
   partidos: { ultimo: home.ultimo, proximos: home.proximos },
   puestos_del_plantel: (datos.puestos ?? []).map(({ jugador, puesto }) => `${jugador}: ${puesto}`),
-  plantel: (plantel.bajas ?? []).map(({ jugador, equipo, estado, motivo, detalle }) => ({ jugador, equipo, estado, motivo, detalle })),
+  plantel: (plantel.bajas ?? []).filter((b) => b.estado !== 'disponible').map(({ jugador, equipo, estado, motivo, detalle }) => ({ jugador, equipo, estado, motivo, detalle })),
   siete_de_ayer: (home.hoy.siete ?? []).map((n) => ({ tema: n.tema, titulo: n.titulo, texto: n.texto, ...(n.vence ? { vence: n.vence } : {}), dias_seguidos_si_sigue: edadDe(n) })),
   temas_que_no_pueden_volver_hoy: vedados,
   notas: notas.slice(0, lim.notas).map((n, i) => ({ n: i + 1, fecha: horaAR(n.fecha), medio: medio(n), titulo: n.titulo, ...(n.tipo === 'club' ? { texto: (n.texto ?? n.resumen ?? '').slice(0, lim.txt) } : n.via ? {} : { resumen: (n.resumen ?? '').slice(0, 200) }), ...(n.confirman ? { confirman: n.confirman } : {}) })),
@@ -235,11 +235,11 @@ const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
 }
 Sobre "siete":
 - Si una noticia de siete_de_ayer sigue siendo la misma historia, usá EXACTAMENTE el mismo "tema" (aunque cambies el título). Si dias_seguidos_si_sigue es 8 o más, no la incluyas.
-- "novedad" solo si hoy hay un hecho NUEVO confirmado en las notas sobre un tema de ayer (una frase: "Correa recibió el alta"). Si no, no lo pongas.
+- "novedad" solo si hoy hay un hecho NUEVO confirmado en las notas sobre un tema de ayer (una frase: "el jugador recibió el alta"). Si no, no lo pongas.
 - No uses ningún tema de temas_que_no_pueden_volver_hoy.
 - Priorizá: entradas/socios en curso, fútbol profesional de Estudiantes (lesiones, mercado, declaraciones, calendario, rivales) e info institucional del club. Nada de otros deportes ni inferiores.
 - No repitas lo que ya muestra el sitio aparte: fecha/hora del próximo partido y el último resultado.
-- "tema": minúsculas, sin tildes, palabras unidas por guiones (ej. "correa-lesion").`;
+- "tema": minúsculas, sin tildes, palabras unidas por guiones (ej. "jugador-lesion").`;
 
 let salida;
 let modo = 'sin IA';
