@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-17_semifinalista-de-america_3",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
+      "en": "Estudiantes players celebrate on the pitch the passage to the semi‑finals of the Copa Libertadores.",
+      "pt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores.",
+      "zh": "Estudiantes球员在球场上庆祝晋级Copa Libertadores半决赛。",
+      "hi": "Los jugadores de Estudiantes मैदान में Copa Libertadores के सेमीफ़ाइनल पास का जश्न मनाते हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "gallardo-san-lorenzo",
@@ -147,15 +157,78 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-17_semifinalista-de-america_3",
-    "alt": {
-      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
-      "en": "Estudiantes players celebrate on the pitch the passage to the semi‑finals of the Copa Libertadores.",
-      "pt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores.",
-      "zh": "Estudiantes球员在球场上庆祝晋级Copa Libertadores半决赛。",
-      "hi": "Los jugadores de Estudiantes मैदान में Copa Libertadores के सेमीफ़ाइनल पास का जश्न मनाते हैं।"
+  "linea": [
+    {
+      "hora": "2026-12-16T20:48:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFI2c09aY1ZNVVpSb3ltUzJrQmplSWlncExvZG93RFVWTjdVUWpRdENfU1VrcnZ1N09vVEVJWGVtUDNUM1A5N2otSFJNcThYR2x3b3pibkR6aW9NRHBwZWVSUUZjVlZ1cDVVbEtMQXNVQ1E2QTdPcVFndjVWekhYelJPVHYtUU82alE1NHRZaXVvYng2WXZ4YmU0bDlYREIxTmxlZ3dfMkk5SDlyVVJn?oc=5",
+      "texto": {
+        "es": "Se analiza cómo el regreso de Facundo Farías podría impactar al Pincha.",
+        "en": "The potential return of Facundo Farías is being examined for its impact on the Pincha.",
+        "pt": "Analisa-se como o retorno de Facundo Farías poderia impactar o Pincha.",
+        "zh": "正在分析 Facundo Farías 的回归可能对 Pincha 产生的影响。",
+        "hi": "यह विश्लेषण किया जा रहा है कि Facundo Farías की वापसी Pincha को कैसे प्रभावित कर सकती है।"
+      }
+    },
+    {
+      "hora": "2026-12-16T20:47:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/argentinos-juniors-fijo-el-precio-tomas-molina-el-delantero-apuntado-estudiantes-n139112",
+      "texto": {
+        "es": "Argentinos Juniors fijó el precio del delantero Tomás Molina, una de las opciones de Estudiantes.",
+        "en": "Argentinos Juniors set the price for forward Tomás Molina, one of Estudiantes' options.",
+        "pt": "Argentinos Juniors fixou o preço do atacante Tomás Molina, uma das opções do Estudiantes.",
+        "zh": "Argentinos Juniors 确定了 forward Tomás Molina 的转会价，后者是 Estudiantes 的一项选择。",
+        "hi": "Argentinos Juniors ने फ़ॉरवर्ड टॉमास मोलीना की कीमत तय की, जो Estudiantes के विकल्पों में से एक है।"
+      }
+    },
+    {
+      "hora": "2026-12-16T19:46:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/fabricio-perez-cada-vez-mas-cerca-dejar-estudiantes-los-detalles-la-ultima-oferta-portland-timbers-n139103",
+      "texto": {
+        "es": "Portland Timbers envió una oferta superadora y Fabricio Pérez está cada vez más cerca de mudarse a la MLS.",
+        "en": "Portland Timbers sent a superior offer and Fabricio Pérez is ever closer to moving to the MLS.",
+        "pt": "Portland Timbers enviou uma oferta superior e Fabricio Pérez está cada vez mais perto de se mudar para a MLS.",
+        "zh": "Portland Timbers 发送了更高的报价，Fabricio Pérez 正在越来越接近转会 MLS。",
+        "hi": "Portland Timbers ने एक बेहतर ऑफ़र भेजा और Fabricio Pérez MLS में स्थानांतरित होने के और करीब होते जा रहे हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-16T18:24:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-ejecuto-la-clausula-tomas-palacios-y-lo-blindo-el-2030-n139107",
+      "texto": {
+        "es": "Estudiantes ejecutó la cláusula de compra de Tomás Palacios, asegurándolo hasta 2030.",
+        "en": "Estudiantes triggered Tomás Palacios' release clause, securing him until 2030.",
+        "pt": "Estudiantes executou a cláusula de compra de Tomás Palacios, garantindo-o até 2030.",
+        "zh": "Estudiantes 执行了 Tomás Palacios 的购买 clause，确保其至 2030 年。",
+        "hi": "Estudiantes ने टॉमास पलासियोस की खरीद क्लॉज़ को लागू किया, उसे २०३० तक सुरक्षित किया।"
+      }
+    },
+    {
+      "hora": "2026-12-16T17:59:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXBSVjY2Qm4zWmNURm44UnBMeElvSzV5bTcwSVF1dzB0cWdFVy00UmVYQllQTVRMd2V2V3NESmVDeXF2ZWdienRGS0U2NFZ2ZGJkdzNvZlhsRmhjdGU4eDRZY2dsb0dWWE9pazBRdlFmR2FrWUFBYnBZTGw0bXhkWVpGYXB0OFYzbE15cHRGWUhONnJWREUzb3ZPeGdOSVQ5TFhTMg?oc=5",
+      "texto": {
+        "es": "El club tiene cerrada la compra de Tomás Palacios, solo falta la firma.",
+        "en": "The club has completed the purchase of Tomás Palacios, only the signature remains.",
+        "pt": "O clube tem a compra de Tomás Palacios fechada, falta apenas a assinatura.",
+        "zh": "俱乐部已敲定 Tomás Palacios 的收购，只差签字。",
+        "hi": "क्लब ने टॉमास पलासियोस की खरीद को बंद कर दिया है, केवल साइनिंग बाकी है।"
+      }
+    },
+    {
+      "hora": "2026-12-16T16:38:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM2U1WDZ1OVhMSkNodGRwQlhySVlTeERtOVFka0ZTMVZtQ0hvN21GbkU3SDdTenB1THU4Q2hXMTlDVElHckFLTEstbzByMXN5Z05QZy0wUHRQT1JwQmVqOTkwTHk3TjdJdDRYaUR2UDVNVGs1Yi10NTlycGl1LXRyNzR0WWxOX0FMLU84WmlyZkZfTDhtclV5QUg5MFlpMlNRM0lwOW14OVNFWVNKN1dYVGtvTzg0N2QwX1NESl8zb0Q0RTdlenlHeVFLNDN0OE9jcDhoQ1c3ckc?oc=5",
+      "texto": {
+        "es": "Estudiantes envió un emotivo mensaje a José Sosa por su renovación, destacando su pasión de hincha.",
+        "en": "Estudiantes sent an emotional message to José Sosa on his renewal, highlighting his fan passion.",
+        "pt": "Estudiantes enviou uma mensagem emotiva a José Sosa por sua renovação, destacando sua paixão de torcedor.",
+        "zh": "Estudiantes 向 José Sosa 发送了感人的续约信息，强调了他作为球迷的热情。",
+        "hi": "Estudiantes ने जोसे सोसा को उनके नवीनीकरण के लिए एक भावनात्मक संदेश भेजा, उनके प्रशंसक के रूप में जुनून को उजागर करते हुए।"
+      }
     }
-  },
-  "linea": []
+  ]
 }

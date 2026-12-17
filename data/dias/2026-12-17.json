@@ -1,0 +1,184 @@
+{
+  "fecha": "2026-12-17",
+  "titular": {
+    "es": "Palacios confirmado, Sosa renueva y Peñarol en Uruguay",
+    "en": "Palacios confirmed, Sosa renews and Peñarol in Uruguay",
+    "pt": "Palacios confirmado, Sosa renova e Peñarol no Uruguai",
+    "zh": "Palacios 确认，Sosa 续约，Peñarol 将在乌拉圭",
+    "hi": "पलासियोस की पुष्टि, सोसा का नवीनीकरण और पेनेरोल उरुग्वे में"
+  },
+  "resumen": {
+    "es": "El club confirmó que Tomás Palacios seguirá en la plantilla tras el acuerdo con Inter y firmó la renovación de José Sosa por una temporada más. Además, se anunció el amistoso contra Peñarol en Uruguay y la posible vuelta de Facundo Farías al Pincha.",
+    "en": "The club confirmed that Tomás Palacios will remain in the squad after the agreement with Inter and signed the renewal of José Sosa for another season. Additionally, the friendly against Peñarol in Uruguay was announced and the possible return of Facundo Farías to the Pincha.",
+    "pt": "O clube confirmou que Tomás Palacios continuará no elenco após o acordo com o Inter e assinou a renovação de José Sosa por mais uma temporada. Além disso, foi anunciado o amistoso contra Peñarol no Uruguai e a possível volta de Facundo Farías ao Pincha.",
+    "zh": "俱乐部确认 Tomás Palacios 将继续留在阵容中，继与 Inter 达成协议后，并签下 José Sosa 再续约一个赛季。此外，宣布将在乌拉圭进行与 Peñarol 的友谊赛，以及 Facundo Farías 可能重返 Pincha。",
+    "hi": "क्लब ने पुष्टि की कि टॉमास पलासियोस Inter के समझौते के बाद प्लांटिल में रहेगा और जोसे सोसा का एक सीजन के लिए नवीनीकरण साइन किया। इसके अलावा, उरुग्वे में पेनेरोल के खिलाफ मैत्रीपूर्ण मैच की घोषणा की गई और Facundo Farías की Pincha में संभावित वापसी।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "tomas-palacios",
+      "novedad": "el jugador quedó confirmado",
+      "titulo": {
+        "es": "Tomás Palacios sigue en Estudiantes",
+        "en": "Tomás Palacios remains at Estudiantes",
+        "pt": "Tomás Palacios continua no Estudiantes",
+        "zh": "Tomás Palacios 继续在 Estudiantes",
+        "hi": "टॉमास पलासियोस Estudiantes में बने रहते हैं"
+      },
+      "texto": {
+        "es": "El club confirmó que el defensor permanecerá tras acordar con Inter y ejecutó la cláusula que lo blinda hasta 2030.",
+        "en": "The club confirmed that the defender will stay after reaching an agreement with Inter and triggered the release clause that binds him until 2030.",
+        "pt": "O clube confirmou que o defensor permanecerá após acertar com o Inter e executou a cláusula que o protege até 2030.",
+        "zh": "俱乐部确认，这位 full-back 将在与 Inter 达成协议后留下，并执行了将其保护至 2030 年的 clause。",
+        "hi": "क्लब ने पुष्टि की कि डिफेंडर Inter के साथ समझौता करने के बाद रहेगा और २०३० तक उसे सुरक्षित रखने वाली क्लॉज़ को लागू किया।"
+      }
+    },
+    {
+      "tema": "jose-sosa-renovacion",
+      "titulo": {
+        "es": "José Sosa renovó con el Pincha",
+        "en": "José Sosa renewed with the Pincha",
+        "pt": "José Sosa renovou com o Pincha",
+        "zh": "José Sosa 与 Pincha 续约",
+        "hi": "जोसे सोसा ने Pincha के साथ नवीनीकरण किया"
+      },
+      "texto": {
+        "es": "El mediocampista de 41 años firmó un nuevo contrato por una temporada, con revisión a mitad de 2027.",
+        "en": "The 41‑year‑old midfielder signed a new contract for one season, with a review in mid‑2027.",
+        "pt": "O meio-campista de 41 anos assinou um novo contrato por uma temporada, com revisão na metade de 2027.",
+        "zh": "这位 41 岁的 midfielder 签署了一份为期一个赛季的新合同，合同将在 2027 年中期进行审查。",
+        "hi": "४१ साल के मिडफ़ील्डर ने एक सीजन के लिए नया अनुबंध साइन किया, २०२७ के मध्य में समीक्षा के साथ।"
+      }
+    },
+    {
+      "tema": "pretemporada-penarol",
+      "titulo": {
+        "es": "Estudiantes jugará a Peñarol en Uruguay",
+        "en": "Estudiantes will play Peñarol in Uruguay",
+        "pt": "Estudiantes jogará contra Peñarol no Uruguai",
+        "zh": "Estudiantes 将在乌拉圭对阵 Peñarol",
+        "hi": "Estudiantes उरुग्वे में Peñarol के खिलाफ खेलेंगे"
+      },
+      "texto": {
+        "es": "El Pincha se enfrentará al campeón uruguayo en enero como parte de su pretemporada 2027.",
+        "en": "The Pincha will face the Uruguayan champions in January as part of their 2027 pre‑season.",
+        "pt": "O Pincha enfrentará o campeão uruguaio em janeiro como parte da sua pré-temporada 2027.",
+        "zh": "Pincha 将在 1 月作为 2027 年 preseason 的一部分对阵乌拉圭冠军。",
+        "hi": "Pincha जनवरी में उरुग्वे के चैंपियन से मुकाबला करेगा, जो २०२७ की प्री‑सीज़न का हिस्सा है।"
+      }
+    },
+    {
+      "tema": "facundo-farias-conflicto",
+      "titulo": {
+        "es": "Facundo Farías podría volver",
+        "en": "Facundo Farías could return",
+        "pt": "Facundo Farías poderia voltar",
+        "zh": "Facundo Farías 可能回归",
+        "hi": "Facundo Farías वापस आ सकते हैं"
+      },
+      "texto": {
+        "es": "El delantero, tras un conflicto salarial con San Lorenzo, intimó al club y su futuro vuelve a estar ligado a Estudiantes.",
+        "en": "The forward, after a wage dispute with San Lorenzo, gave notice to the club and his future is once again linked to Estudiantes.",
+        "pt": "O atacante, após um conflito salarial com o San Lorenzo, intimou o clube e seu futuro volta a estar ligado ao Estudiantes.",
+        "zh": "这位 forward 在与 San Lorenzo 的薪资纠纷后向俱乐部施压，其未来再次与 Estudiantes 关联。",
+        "hi": "फ़ॉरवर्ड, San Lorenzo के साथ वेतन विवाद के बाद, क्लब को चेतावनी दी और उसका भविष्य Estudiantes से जुड़ा हुआ है।"
+      }
+    },
+    {
+      "tema": "gallardo-san-lorenzo",
+      "titulo": {
+        "es": "Cristian Gallardo se incorpora",
+        "en": "Cristian Gallardo joins",
+        "pt": "Cristian Gallardo se incorpora",
+        "zh": "Cristian Gallardo 加入",
+        "hi": "Cristian Gallardo शामिल होते हैं"
+      },
+      "texto": {
+        "es": "El mediocampista de 19 años, capitán sub‑20 de San Lorenzo, firmó su contrato como primer refuerzo 2027.",
+        "en": "The 19‑year‑old midfielder, U‑20 captain of San Lorenzo, signed his contract as the first 2027 signing.",
+        "pt": "O meio-campista de 19 anos, capitão sub‑20 do San Lorenzo, assinou seu contrato como primeiro reforço 2027.",
+        "zh": "这位 19 岁的 midfielder，San Lorenzo 的 sub‑20 captain，签署了作为 2027 年首位增援的合同。",
+        "hi": "१९ साल के मिडफ़ील्डर, San Lorenzo के उप‑२० कप्तान, ने २०२७ में पहला रिफ़ोर्समेंट के रूप में अपना अनुबंध साइन किया।"
+      }
+    },
+    {
+      "tema": "fabricio-perez-mls",
+      "titulo": {
+        "es": "Fabricio Pérez cerca de la MLS",
+        "en": "Fabricio Pérez close to MLS",
+        "pt": "Fabricio Pérez perto da MLS",
+        "zh": "Fabricio Pérez 接近 MLS",
+        "hi": "Fabricio Pérez MLS के करीब"
+      },
+      "texto": {
+        "es": "Portland Timbers presentó una oferta superadora y la negociación avanza a la fase final.",
+        "en": "Portland Timbers presented a superior offer and the negotiation is moving to the final stage.",
+        "pt": "Portland Timbers apresentou uma oferta superior e a negociação avança para a fase final.",
+        "zh": "Portland Timbers 提出了更高的报价，谈判已进入最终阶段。",
+        "hi": "Portland Timbers ने एक बेहतर ऑफ़र पेश किया और बातचीत अंतिम चरण में आगे बढ़ी।"
+      }
+    },
+    {
+      "tema": "andrada-arquero",
+      "titulo": {
+        "es": "Esteban Andrada, nueva opción bajo palos",
+        "en": "Esteban Andrada, new option between the sticks",
+        "pt": "Esteban Andrada, nova opção sob as traves",
+        "zh": "Esteban Andrada，守门员新选择",
+        "hi": "Esteban Andrada, गोलकीपर के तहत नई विकल्प"
+      },
+      "texto": {
+        "es": "El club contactó al arquero para competir con Fabricio Iacovich por la titularidad.",
+        "en": "The club contacted the goalkeeper to compete with Fabricio Iacovich for the starting spot.",
+        "pt": "O clube contatou o goleiro para competir com Fabricio Iacovich pela titularidade.",
+        "zh": "俱乐部联系了这位 goalkeeper，以与 Fabricio Iacovich 竞争首发位置。",
+        "hi": "क्लब ने गोलकीपर से संपर्क किया ताकि वह Fabricio Iacovich के साथ टाइटल पोज़िशन के लिए प्रतिस्पर्धा कर सके।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina speaking to the Estudiantes players in a training session.",
+      "pt": "Alexander Medina fala com os jogadores de Estudiantes em um treinamento.",
+      "zh": "Alexander Medina 在训练中对 Estudiantes 球员讲话。",
+      "hi": "एलेक्ज़ेंडर मेडिना Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-17T02:04:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTRxZHdNVE9CaDdsenhQOEh6ODBvR0hGbUx5Zzc0TmVFUk9kbUdJLVJZQ0dma2RHaXp2QkpfbFMtckxXUGNZTDRUNlo2cXRYYU9DYy1Fc3Q3RVlHSGw0TXF1NUwzbldBdHhINzRXS2FBTURrZ2xBaFZ5Ylc3cDF2MEN2R2xzeVB3Nm5BNWhjeFg5VUR0NjZQS3JzLWxXM2QyeXN3TmR5dTJNcDZvSW1hSVFFTkoyX3p1aWx6VW5qSUFMNF9YeTZPVg?oc=5",
+      "texto": {
+        "es": "El club aseguró la continuidad de Tomás Palacios tras el acuerdo con Inter.",
+        "en": "The club ensured Tomás Palacios' continuity after the agreement with Inter.",
+        "pt": "O clube garantiu a continuidade de Tomás Palacios após o acordo com o Inter.",
+        "zh": "俱乐部确保 Tomás Palacios 在与 Inter 达成协议后继续效力。",
+        "hi": "क्लब ने Inter के समझौते के बाद टॉमास पलासियोस की निरंतरता सुनिश्चित की।"
+      }
+    },
+    {
+      "hora": "2026-12-17T02:02:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUxPamtxTnNVMUZqSjVqRzR5T3NSa085Wk9YVWREeEl3bW95VWVUS2JULVhGc2ZSeVlwVGo3OVRNUV9oMHo0QW1zWERXMmZFNzZYV3VLUXdXVXVNaDMySDlidWx6WlNiWHJKWUgxYVJzNlVNRDZZNkJIUXgtLXN2RVFfeFdEQWFKOEhVQUJRZW1yVmNYak9ERVFVbk9wNVlNQUktOVRKQ29lN3B4RUotRkw0QTRtMlNJRnQ3Ni02M3Q4Q2w2?oc=5",
+      "texto": {
+        "es": "Estudiantes jugará un amistoso contra Peñarol en enero durante la pretemporada en Uruguay.",
+        "en": "Estudiantes will play a friendly against Peñarol in January during the pre‑season in Uruguay.",
+        "pt": "Estudiantes jogará um amistoso contra Peñarol em janeiro durante a pré-temporada no Uruguai.",
+        "zh": "Estudiantes 将在 1 月于乌拉圭的 preseason 期间进行与 Peñarol 的友谊赛。",
+        "hi": "Estudiantes जनवरी में उरुग्वे में प्री‑सीज़न के दौरान Peñarol के खिलाफ एक मैत्रीपूर्ण मैच खेलेंगे।"
+      }
+    }
+  ]
+}

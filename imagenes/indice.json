@@ -4910,9 +4910,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/IMG_7111-1024x768.jpg",
       "alt": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.5,
         0.68
@@ -6089,7 +6087,9 @@
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/11/IMG_2034-1024x683.jpg",
       "mediaId": 166121,
       "alt": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
-      "usos": [],
+      "usos": [
+        "hoy"
+      ],
       "foco": [
         0.45,
         0.4

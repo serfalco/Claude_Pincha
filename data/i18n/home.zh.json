@@ -1,56 +1,71 @@
 {
   "hoy": {
-    "titular": "Gallardo抵达，Pérez将前往MLS，Copa Sudamericana确认",
-    "resumen": "中场Cristian Gallardo加入球队，Fabricio Pérez距离MLS仅一步之遥。此外，Estudiantes确认将参加Copa Sudamericana 2027。",
+    "titular": "Palacios 确认，Sosa 续约，Peñarol 将在乌拉圭",
+    "resumen": "俱乐部确认 Tomás Palacios 将继续留在阵容中，继与 Inter 达成协议后，并签下 José Sosa 再续约一个赛季。此外，宣布将在乌拉圭进行与 Peñarol 的友谊赛，以及 Facundo Farías 可能重返 Pincha。",
     "siete": [
       {
-        "titulo": "Cristian Gallardo加入球队",
-        "texto": "这位19岁中场，San Lorenzo的U20队长，已签约并作为2027年的首位增援到来。"
+        "titulo": "Tomás Palacios 继续在 Estudiantes",
+        "texto": "俱乐部确认，这位 full-back 将在与 Inter 达成协议后留下，并执行了将其保护至 2030 年的 clause。"
       },
       {
-        "titulo": "Fabricio Pérez距离MLS仅一步之遥",
-        "texto": "这位前锋即将完成转会至Portland Timbers，谈判已进入最后阶段。"
+        "titulo": "José Sosa 与 Pincha 续约",
+        "texto": "这位 41 岁的 midfielder 签署了一份为期一个赛季的新合同，合同将在 2027 年中期进行审查。"
       },
       {
-        "titulo": "Estudiantes确认参加2027年Copa Sudamericana",
-        "texto": "Conmebol宣布Pincha将参加明年的Copa Sudamericana。"
+        "titulo": "Estudiantes 将在乌拉圭对阵 Peñarol",
+        "texto": "Pincha 将在 1 月作为 2027 年 preseason 的一部分对阵乌拉圭冠军。"
+      },
+      {
+        "titulo": "Facundo Farías 可能回归",
+        "texto": "这位 forward 在与 San Lorenzo 的薪资纠纷后向俱乐部施压，其未来再次与 Estudiantes 关联。"
+      },
+      {
+        "titulo": "Cristian Gallardo 加入",
+        "texto": "这位 19 岁的 midfielder，San Lorenzo 的 sub‑20 captain，签署了作为 2027 年首位增援的合同。"
+      },
+      {
+        "titulo": "Fabricio Pérez 接近 MLS",
+        "texto": "Portland Timbers 提出了更高的报价，谈判已进入最终阶段。"
       },
       {
         "titulo": "Esteban Andrada，守门员新选择",
-        "texto": "俱乐部联系了这位守门员，以与Fabricio Iacovich竞争首发守门员位置。"
-      },
-      {
-        "titulo": "Arzamendia评估回到巴拉圭",
-        "texto": "在Libertad的关注名单中出现后，这位后卫表示其2027年的目标是回到巴拉圭踢球。"
-      },
-      {
-        "titulo": "关于Tomás Palacios的三角转会传闻",
-        "texto": "据转会市场消息人士称，有人谈论可能的操作让这位年轻球员留在Estudiantes。"
-      },
-      {
-        "titulo": "Luciano Lollo宣布退役",
-        "texto": "这位后卫曾随Pincha夺得2023年阿根廷杯、2024年联赛杯和2024年冠军奖杯，39岁时宣布挂靴（据0221报道）。"
+        "texto": "俱乐部联系了这位 goalkeeper，以与 Fabricio Iacovich 竞争首发位置。"
       }
     ],
     "linea": [
       {
-        "texto": "有人怀疑可能的三角转会以签下Tomás Palacios。"
+        "texto": "俱乐部确保 Tomás Palacios 在与 Inter 达成协议后继续效力。"
       },
       {
-        "texto": "Arzamendia计划与Libertad回到巴拉圭。"
+        "texto": "Estudiantes 将在 1 月于乌拉圭的 preseason 期间进行与 Peñarol 的友谊赛。"
       },
       {
-        "texto": "一位前Pincha宣布退出职业足球。"
+        "texto": "正在分析 Facundo Farías 的回归可能对 Pincha 产生的影响。"
       },
       {
-        "texto": "River为Trofeo de Campeones准备对Ponzio的调整。"
+        "texto": "Argentinos Juniors 确定了 forward Tomás Molina 的转会价，后者是 Estudiantes 的一项选择。"
       },
       {
-        "texto": "Estudiantes与UNLP向完成职业培训的实习生颁发证书。"
+        "texto": "Portland Timbers 发送了更高的报价，Fabricio Pérez 正在越来越接近转会 MLS。"
+      },
+      {
+        "texto": "Estudiantes 执行了 Tomás Palacios 的购买 clause，确保其至 2030 年。"
+      },
+      {
+        "texto": "俱乐部已敲定 Tomás Palacios 的收购，只差签字。"
+      },
+      {
+        "texto": "Estudiantes 向 José Sosa 发送了感人的续约信息，强调了他作为球迷的热情。"
+      },
+      {
+        "texto": "River 正在为 Trofeo de Campeones 做 Ponzio 的调整。"
+      },
+      {
+        "texto": "Estudiantes 与 UNLP 向完成职业培训的实习生颁发了证书。"
       }
     ],
     "foto": {
-      "alt": "Estudiantes球员在球场上庆祝晋级Copa Libertadores半决赛。"
+      "alt": "Alexander Medina 在训练中对 Estudiantes 球员讲话。"
     }
   },
   "proximos": [],

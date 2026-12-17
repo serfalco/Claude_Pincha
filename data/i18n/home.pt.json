@@ -1,56 +1,71 @@
 {
   "hoy": {
-    "titular": "Gallardo chega, Pérez à MLS e Sudamericana confirmada",
-    "resumen": "O meio-campista Cristian Gallardo se incorpora ao elenco e Fabricio Pérez está a um passo da MLS. Além disso, Estudiantes confirmou sua participação na Copa Sudamericana dois mil e vinte e sete.",
+    "titular": "Palacios confirmado, Sosa renova e Peñarol no Uruguai",
+    "resumen": "O clube confirmou que Tomás Palacios continuará no elenco após o acordo com o Inter e assinou a renovação de José Sosa por mais uma temporada. Além disso, foi anunciado o amistoso contra Peñarol no Uruguai e a possível volta de Facundo Farías ao Pincha.",
     "siete": [
       {
-        "titulo": "Cristian Gallardo se incorpora ao elenco",
-        "texto": "O meio-campista de dezenove anos, capitão sub‑20 de San Lorenzo, assinou seu contrato e chega como primeiro reforço de dois mil e vinte e sete."
+        "titulo": "Tomás Palacios continua no Estudiantes",
+        "texto": "O clube confirmou que o defensor permanecerá após acertar com o Inter e executou a cláusula que o protege até 2030."
       },
       {
-        "titulo": "Fabricio Pérez a um passo da MLS",
-        "texto": "O atacante está prestes a fechar sua passagem para o Portland Timbers, com a negociação já na fase final."
+        "titulo": "José Sosa renovou com o Pincha",
+        "texto": "O meio-campista de 41 anos assinou um novo contrato por uma temporada, com revisão na metade de 2027."
       },
       {
-        "titulo": "Estudiantes confirmado para a Sudamericana dois mil e vinte e sete",
-        "texto": "A Conmebol anunciou a participação do Pincha na Copa Sudamericana do próximo ano."
+        "titulo": "Estudiantes jogará contra Peñarol no Uruguai",
+        "texto": "O Pincha enfrentará o campeão uruguaio em janeiro como parte da sua pré-temporada 2027."
+      },
+      {
+        "titulo": "Facundo Farías poderia voltar",
+        "texto": "O atacante, após um conflito salarial com o San Lorenzo, intimou o clube e seu futuro volta a estar ligado ao Estudiantes."
+      },
+      {
+        "titulo": "Cristian Gallardo se incorpora",
+        "texto": "O meio-campista de 19 anos, capitão sub‑20 do San Lorenzo, assinou seu contrato como primeiro reforço 2027."
+      },
+      {
+        "titulo": "Fabricio Pérez perto da MLS",
+        "texto": "Portland Timbers apresentou uma oferta superior e a negociação avança para a fase final."
       },
       {
         "titulo": "Esteban Andrada, nova opção sob as traves",
-        "texto": "O clube contatou o goleiro para competir com Fabricio Iacovich pela posição de goleiro titular."
-      },
-      {
-        "titulo": "Arzamendia avalia retorno ao Paraguai",
-        "texto": "Após aparecer no radar do Libertad, o defensor definiu que seu objetivo para dois mil e vinte e sete é voltar a jogar no Paraguai."
-      },
-      {
-        "titulo": "Rumor de triangulação para Tomás Palacios",
-        "texto": "Fala-se de uma possível operação para que o jovem permaneça no Estudiantes, segundo fontes do mercado de transferências."
-      },
-      {
-        "titulo": "Luciano Lollo se aposenta do futebol",
-        "texto": "O zagueiro, campeão com o Pincha da Copa Argentina 2023, da Copa de la Liga 2024 e do Trofeo de Campeones 2024, pendurou as chuteiras aos 39 anos (segundo o 0221)."
+        "texto": "O clube contatou o goleiro para competir com Fabricio Iacovich pela titularidade."
       }
     ],
     "linea": [
       {
-        "texto": "Suspeita-se de uma possível triangulação para contratar Tomás Palacios."
+        "texto": "O clube garantiu a continuidade de Tomás Palacios após o acordo com o Inter."
       },
       {
-        "texto": "Arzamendia planeja voltar ao Paraguai com Libertad."
+        "texto": "Estudiantes jogará um amistoso contra Peñarol em janeiro durante a pré-temporada no Uruguai."
       },
       {
-        "texto": "Um ex Pincha anunciou sua aposentadoria do futebol profissional."
+        "texto": "Analisa-se como o retorno de Facundo Farías poderia impactar o Pincha."
       },
       {
-        "texto": "River prepara mudanças de Ponzio de cara ao Troféu de Campeões."
+        "texto": "Argentinos Juniors fixou o preço do atacante Tomás Molina, uma das opções do Estudiantes."
+      },
+      {
+        "texto": "Portland Timbers enviou uma oferta superior e Fabricio Pérez está cada vez mais perto de se mudar para a MLS."
+      },
+      {
+        "texto": "Estudiantes executou a cláusula de compra de Tomás Palacios, garantindo-o até 2030."
+      },
+      {
+        "texto": "O clube tem a compra de Tomás Palacios fechada, falta apenas a assinatura."
+      },
+      {
+        "texto": "Estudiantes enviou uma mensagem emotiva a José Sosa por sua renovação, destacando sua paixão de torcedor."
+      },
+      {
+        "texto": "River prepara mudanças de Ponzio de cara ao Trofeo de Campeones."
       },
       {
         "texto": "Estudiantes e a UNLP entregaram certificados aos praticantes que concluíram sua formação profissional."
       }
     ],
     "foto": {
-      "alt": "Os jogadores de Estudiantes comemoram no campo a passagem às semifinais da Copa Libertadores."
+      "alt": "Alexander Medina fala com os jogadores de Estudiantes em um treinamento."
     }
   },
   "proximos": [],

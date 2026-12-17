@@ -1,71 +1,99 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-16T01:44:00-03:00",
+  "actualizado": "2026-12-17T07:08:00-03:00",
   "hoy": {
-    "titular": "Gallardo llega, Pérez a la MLS y Sudamericana confirmada",
+    "titular": "Palacios confirmado, Sosa renueva y Peñarol en Uruguay",
     "foto": {
-      "id": "2026-09-17_semifinalista-de-america_3",
-      "alt": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores."
+      "id": "2026-11-11_medina-convoco-a-todos_1",
+      "alt": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento."
     },
-    "resumen": "El mediocampista Cristian Gallardo se incorpora al plantel y Fabricio Pérez está a un paso de la MLS. Además, Estudiantes confirmó su participación en la Copa Sudamericana 2027.",
+    "resumen": "El club confirmó que Tomás Palacios seguirá en la plantilla tras el acuerdo con Inter y firmó la renovación de José Sosa por una temporada más. Además, se anunció el amistoso contra Peñarol en Uruguay y la posible vuelta de Facundo Farías al Pincha.",
     "siete": [
       {
+        "tema": "tomas-palacios",
+        "titulo": "Tomás Palacios sigue en Estudiantes",
+        "texto": "El club confirmó que el defensor permanecerá tras acordar con Inter y ejecutó la cláusula que lo blinda hasta 2030.",
+        "novedad": "el jugador quedó confirmado"
+      },
+      {
+        "tema": "jose-sosa-renovacion",
+        "titulo": "José Sosa renovó con el Pincha",
+        "texto": "El mediocampista de 41 años firmó un nuevo contrato por una temporada, con revisión a mitad de 2027."
+      },
+      {
+        "tema": "pretemporada-penarol",
+        "titulo": "Estudiantes jugará a Peñarol en Uruguay",
+        "texto": "El Pincha se enfrentará al campeón uruguayo en enero como parte de su pretemporada 2027."
+      },
+      {
+        "tema": "facundo-farias-conflicto",
+        "titulo": "Facundo Farías podría volver",
+        "texto": "El delantero, tras un conflicto salarial con San Lorenzo, intimó al club y su futuro vuelve a estar ligado a Estudiantes."
+      },
+      {
         "tema": "gallardo-san-lorenzo",
-        "titulo": "Cristian Gallardo se incorpora al plantel",
-        "texto": "El mediocampista de 19 años, capitán sub‑20 de San Lorenzo, firmó su contrato y llega como primer refuerzo de 2027.",
-        "novedad": "Gallardo llega al plantel"
+        "titulo": "Cristian Gallardo se incorpora",
+        "texto": "El mediocampista de 19 años, capitán sub‑20 de San Lorenzo, firmó su contrato como primer refuerzo 2027."
       },
       {
         "tema": "fabricio-perez-mls",
-        "titulo": "Fabricio Pérez a un paso de la MLS",
-        "texto": "El delantero está a punto de cerrar su pase al Portland Timbers, con la negociación ya en la fase final.",
-        "novedad": "Pérez está cerca de concretar la venta"
-      },
-      {
-        "tema": "sudamericana-clasificacion",
-        "titulo": "Estudiantes confirmado para la Sudamericana 2027",
-        "texto": "La Conmebol anunció la participación del Pincha en la Copa Sudamericana del próximo año.",
-        "novedad": "Se confirmó la clasificación"
+        "titulo": "Fabricio Pérez cerca de la MLS",
+        "texto": "Portland Timbers presentó una oferta superadora y la negociación avanza a la fase final."
       },
       {
         "tema": "andrada-arquero",
         "titulo": "Esteban Andrada, nueva opción bajo palos",
-        "texto": "El club contactó al arquero para competir con Fabricio Iacovich por la posición de arquero titular."
-      },
-      {
-        "tema": "arzamendia-paraguay",
-        "titulo": "Arzamendia evalúa regreso a Paraguay",
-        "texto": "Tras aparecer en el radar de Libertad, el defensor definió que su objetivo para 2027 es volver a jugar en Paraguay."
-      },
-      {
-        "tema": "tomas-palacios-triangulacion",
-        "titulo": "Rumor de triangulación para Tomás Palacios",
-        "texto": "Se habla de una posible operación para que el joven quede en Estudiantes, según fuentes del mercado de pases."
-      },
-      {
-        "tema": "lollo-retiro",
-        "titulo": "Luciano Lollo se retiró del fútbol",
-        "texto": "El defensor, campeón con el Pincha de la Copa Argentina 2023, la Copa de la Liga 2024 y el Trofeo de Campeones 2024, colgó los botines a los 39 años (según 0221)."
+        "texto": "El club contactó al arquero para competir con Fabricio Iacovich por la titularidad."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-15T17:12:00-03:00",
-        "texto": "Se sospecha una posible triangulación para fichar a Tomás Palacios.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/la-verdad-detras-la-posible-triangulacion-estudiantes-comprar-tomas-palacios-n139047"
+        "hora": "2026-12-17T02:04:00-03:00",
+        "texto": "El club aseguró la continuidad de Tomás Palacios tras el acuerdo con Inter.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTRxZHdNVE9CaDdsenhQOEh6ODBvR0hGbUx5Zzc0TmVFUk9kbUdJLVJZQ0dma2RHaXp2QkpfbFMtckxXUGNZTDRUNlo2cXRYYU9DYy1Fc3Q3RVlHSGw0TXF1NUwzbldBdHhINzRXS2FBTURrZ2xBaFZ5Ylc3cDF2MEN2R2xzeVB3Nm5BNWhjeFg5VUR0NjZQS3JzLWxXM2QyeXN3TmR5dTJNcDZvSW1hSVFFTkoyX3p1aWx6VW5qSUFMNF9YeTZPVg?oc=5"
       },
       {
-        "hora": "2026-12-15T16:24:00-03:00",
-        "texto": "Arzamendia plantea volver a Paraguay con Libertad.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/el-plan-santiago-arzamendia-medio-la-posibilidad-volver-paraguay-n139042"
+        "hora": "2026-12-17T02:02:00-03:00",
+        "texto": "Estudiantes jugará un amistoso contra Peñarol en enero durante la pretemporada en Uruguay.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUxPamtxTnNVMUZqSjVqRzR5T3NSa085Wk9YVWREeEl3bW95VWVUS2JULVhGc2ZSeVlwVGo3OVRNUV9oMHo0QW1zWERXMmZFNzZYV3VLUXdXVXVNaDMySDlidWx6WlNiWHJKWUgxYVJzNlVNRDZZNkJIUXgtLXN2RVFfeFdEQWFKOEhVQUJRZW1yVmNYak9ERVFVbk9wNVlNQUktOVRKQ29lN3B4RUotRkw0QTRtMlNJRnQ3Ni02M3Q4Q2w2?oc=5"
       },
       {
-        "hora": "2026-12-15T15:41:00-03:00",
-        "texto": "Un ex Pincha anunció su retiro del fútbol profesional.",
+        "hora": "2026-12-16T20:48:00-03:00",
+        "texto": "Se analiza cómo el regreso de Facundo Farías podría impactar al Pincha.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFI2c09aY1ZNVVpSb3ltUzJrQmplSWlncExvZG93RFVWTjdVUWpRdENfU1VrcnZ1N09vVEVJWGVtUDNUM1A5N2otSFJNcThYR2x3b3pibkR6aW9NRHBwZWVSUUZjVlZ1cDVVbEtMQXNVQ1E2QTdPcVFndjVWekhYelJPVHYtUU82alE1NHRZaXVvYng2WXZ4YmU0bDlYREIxTmxlZ3dfMkk5SDlyVVJn?oc=5"
+      },
+      {
+        "hora": "2026-12-16T20:47:00-03:00",
+        "texto": "Argentinos Juniors fijó el precio del delantero Tomás Molina, una de las opciones de Estudiantes.",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/un-jugador-que-dejo-su-huella-estudiantes-anuncio-su-retiro-del-futbol-n139032"
+        "url": "https://www.0221.com.ar/estudiantes/argentinos-juniors-fijo-el-precio-tomas-molina-el-delantero-apuntado-estudiantes-n139112"
+      },
+      {
+        "hora": "2026-12-16T19:46:00-03:00",
+        "texto": "Portland Timbers envió una oferta superadora y Fabricio Pérez está cada vez más cerca de mudarse a la MLS.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/fabricio-perez-cada-vez-mas-cerca-dejar-estudiantes-los-detalles-la-ultima-oferta-portland-timbers-n139103"
+      },
+      {
+        "hora": "2026-12-16T18:24:00-03:00",
+        "texto": "Estudiantes ejecutó la cláusula de compra de Tomás Palacios, asegurándolo hasta 2030.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-ejecuto-la-clausula-tomas-palacios-y-lo-blindo-el-2030-n139107"
+      },
+      {
+        "hora": "2026-12-16T17:59:00-03:00",
+        "texto": "El club tiene cerrada la compra de Tomás Palacios, solo falta la firma.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXBSVjY2Qm4zWmNURm44UnBMeElvSzV5bTcwSVF1dzB0cWdFVy00UmVYQllQTVRMd2V2V3NESmVDeXF2ZWdienRGS0U2NFZ2ZGJkdzNvZlhsRmhjdGU4eDRZY2dsb0dWWE9pazBRdlFmR2FrWUFBYnBZTGw0bXhkWVpGYXB0OFYzbE15cHRGWUhONnJWREUzb3ZPeGdOSVQ5TFhTMg?oc=5"
+      },
+      {
+        "hora": "2026-12-16T16:38:00-03:00",
+        "texto": "Estudiantes envió un emotivo mensaje a José Sosa por su renovación, destacando su pasión de hincha.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM2U1WDZ1OVhMSkNodGRwQlhySVlTeERtOVFka0ZTMVZtQ0hvN21GbkU3SDdTenB1THU4Q2hXMTlDVElHckFLTEstbzByMXN5Z05QZy0wUHRQT1JwQmVqOTkwTHk3TjdJdDRYaUR2UDVNVGs1Yi10NTlycGl1LXRyNzR0WWxOX0FMLU84WmlyZkZfTDhtclV5QUg5MFlpMlNRM0lwOW14OVNFWVNKN1dYVGtvTzg0N2QwX1NESl8zb0Q0RTdlenlHeVFLNDN0OE9jcDhoQ1c3ckc?oc=5"
       },
       {
         "hora": "2026-12-15T11:41:00-03:00",
