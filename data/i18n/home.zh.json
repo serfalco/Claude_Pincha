@@ -1,67 +1,79 @@
 {
   "hoy": {
-    "titular": "Palacios 确认，Sosa 续约，Peñarol 将在乌拉圭",
-    "resumen": "俱乐部确认 Tomás Palacios 将继续留在阵容中，继与 Inter 达成协议后，并签下 José Sosa 再续约一个赛季。此外，宣布将在乌拉圭进行与 Peñarol 的友谊赛，以及 Facundo Farías 可能重返 Pincha。",
+    "titular": "Palacios 确认，Sosa 续约，Castro 续约进展",
+    "resumen": "Pincha 为 Tomás Palacios 续约至 2030 并续约了 José Sosa。此外，Alexis Castro 的续约加速，市场出现新动态。",
     "siete": [
       {
-        "titulo": "Tomás Palacios 继续在 Estudiantes",
-        "texto": "俱乐部确认，这位 full-back 将在与 Inter 达成协议后留下，并执行了将其保护至 2030 年的 clause。"
+        "titulo": "Estudiantes 在 Alexis Castro 续约方面取得进展",
+        "texto": "俱乐部正在为这名中场球员谈判数年续约，他正逐渐成为无可争议的首发。"
       },
       {
-        "titulo": "José Sosa 与 Pincha 续约",
-        "texto": "这位 41 岁的 midfielder 签署了一份为期一个赛季的新合同，合同将在 2027 年中期进行审查。"
+        "titulo": "Tomás Palacios 确认至 2030",
+        "texto": "俱乐部执行了与 Inter 的买断条款，并将这名后卫的合同延至 2030。"
       },
       {
-        "titulo": "Estudiantes 将在乌拉圭对阵 Peñarol",
-        "texto": "Pincha 将在 1 月作为 2027 年 preseason 的一部分对阵乌拉圭冠军。"
+        "titulo": "José Sosa 续约一年",
+        "texto": "这位 41 岁的中场球员签署了新合同，合同将在 2027 年中期进行审查。"
       },
       {
-        "titulo": "Facundo Farías 可能回归",
-        "texto": "这位 forward 在与 San Lorenzo 的薪资纠纷后向俱乐部施压，其未来再次与 Estudiantes 关联。"
+        "titulo": "Farías 与 San Lorenzo 的冲突加剧",
+        "texto": "这名前锋因未付款项加大了压力，他回到 Estudiantes 的可能性再次成为选项。"
       },
       {
-        "titulo": "Cristian Gallardo 加入",
-        "texto": "这位 19 岁的 midfielder，San Lorenzo 的 sub‑20 captain，签署了作为 2027 年首位增援的合同。"
+        "titulo": "Portland Timbers 向 Fabricio Pérez 提出更高报价",
+        "texto": "这名中场球员在美国俱乐部的提议下，接近完成转会至 MLS。"
       },
       {
-        "titulo": "Fabricio Pérez 接近 MLS",
-        "texto": "Portland Timbers 提出了更高的报价，谈判已进入最终阶段。"
+        "titulo": "Esteban Andrada 将在 2027 年成为首发",
+        "texto": "这位阿根廷门将被联赛认可，作为守门员选项来到球队，争夺首发位置。"
       },
       {
-        "titulo": "Esteban Andrada，守门员新选择",
-        "texto": "俱乐部联系了这位 goalkeeper，以与 Fabricio Iacovich 竞争首发位置。"
+        "titulo": "Estudiantes 在 Boca 的兴趣下评估 Tiago Palacios",
+        "texto": "俱乐部为这名中场设定了价格，同时收到 Boca Juniors 和 Panathinaikos 的报价。"
       }
     ],
     "linea": [
       {
-        "texto": "俱乐部确保 Tomás Palacios 在与 Inter 达成协议后继续效力。"
+        "texto": "Estudiantes 获得双重胜利，并以最终收官登上领奖台。"
       },
       {
-        "texto": "Estudiantes 将在 1 月于乌拉圭的 preseason 期间进行与 Peñarol 的友谊赛。"
+        "texto": "Verón 表示 Estudiantes 是他的生命，并分析了俱乐部的挑战。"
       },
       {
-        "texto": "正在分析 Facundo Farías 的回归可能对 Pincha 产生的影响。"
+        "texto": "前球员 Juan Manuel Azconzábal 在新俱乐部执教了他的首次训练。"
       },
       {
-        "texto": "Argentinos Juniors 确定了 forward Tomás Molina 的转会价，后者是 Estudiantes 的一项选择。"
+        "texto": "Conmebol 调整了 Libertadores 和 Sudamericana 的规则，因 Estudiantes 案件。"
       },
       {
-        "texto": "Portland Timbers 发送了更高的报价，Fabricio Pérez 正在越来越接近转会 MLS。"
+        "texto": "Pincha 获得了有利位置，将成为 Sudamericana 的种子队。"
       },
       {
-        "texto": "Estudiantes 执行了 Tomás Palacios 的购买 clause，确保其至 2030 年。"
+        "texto": "俱乐部盯上了 Boca 的一名前锋，以加强进攻。"
       },
       {
-        "texto": "俱乐部已敲定 Tomás Palacios 的收购，只差签字。"
+        "texto": "Estudiantes 推动 Alexis Castro 继续担任首发。"
       },
       {
-        "texto": "Estudiantes 向 José Sosa 发送了感人的续约信息，强调了他作为球迷的热情。"
+        "texto": "El Polaco 再次在机构活动中穿上 Pincha 球衣。"
       },
       {
-        "texto": "River 正在为 Trofeo de Campeones 做 Ponzio 的调整。"
+        "texto": "Alexis Castro 的续约谈判取得进展；合同年限将确定。"
       },
       {
-        "texto": "Estudiantes 与 UNLP 向完成职业培训的实习生颁发了证书。"
+        "texto": "Conmebol 宣布了 Libertadores 的新规则，因 Marcos Rojo 案件。"
+      },
+      {
+        "texto": "已知 2027 年 Copa Argentina 的 64 支晋级队伍以及 Pincha 可能的对手。"
+      },
+      {
+        "texto": "Verón 批评 AFA 对公众缺乏关注。"
+      },
+      {
+        "texto": "Estudiantes 在 San Martín de los Andes 设立了分部。"
+      },
+      {
+        "texto": "Ley Rojo 法案因 Estudiantes 案件在 Libertadores 引入了变更。"
       }
     ],
     "foto": {

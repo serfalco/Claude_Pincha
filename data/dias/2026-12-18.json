@@ -1,0 +1,174 @@
+{
+  "fecha": "2026-12-18",
+  "titular": {
+    "es": "Palacios confirmado, Sosa renovó y se avanza en Castro",
+    "en": "Palacios confirmed, Sosa renewed and progress on Castro",
+    "pt": "Palacios confirmado, Sosa renovou e avança em Castro",
+    "zh": "Palacios 确认，Sosa 续约，Castro 续约进展",
+    "hi": "Palacios की पुष्टि, Sosa ने नवीनीकरण किया और Castro में आगे बढ़ा"
+  },
+  "resumen": {
+    "es": "El Pincha blindó a Tomás Palacios hasta 2030 y renovó a José Sosa. Además, se acelera la renovación de Alexis Castro y llegan novedades de mercado.",
+    "en": "El Pincha secured Tomás Palacios until 2030 and renewed José Sosa. Moreover, Alexis Castro's renewal is being fast‑tracked and market news arrive.",
+    "pt": "El Pincha blindou Tomás Palacios até 2030 e renovou José Sosa. Além disso, a renovação de Alexis Castro acelera e chegam novidades de mercado.",
+    "zh": "Pincha 为 Tomás Palacios 续约至 2030 并续约了 José Sosa。此外，Alexis Castro 的续约加速，市场出现新动态。",
+    "hi": "Pincha ने Tomás Palacios को २०३० तक सुरक्षित किया और José Sosa को नवीनीकरण किया। इसके अलावा, Alexis Castro का नवीनीकरण तेज़ किया गया और बाजार में नई खबरें आईं।"
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "alexis-castro-renovacion",
+      "titulo": {
+        "es": "Estudiantes avanza en la renovación de Alexis Castro",
+        "en": "Estudiantes make progress on Alexis Castro's renewal",
+        "pt": "Estudiantes avança na renovação de Alexis Castro",
+        "zh": "Estudiantes 在 Alexis Castro 续约方面取得进展",
+        "hi": "Estudiantes अलेक्सिस कास्त्रो के नवीनीकरण में आगे बढ़ रहा है"
+      },
+      "texto": {
+        "es": "El club negocia una extensión de varios años para el volante, que se perfila como titular indiscutible.",
+        "en": "The club is negotiating a multi‑year extension for the midfielder, who is shaping up as an undisputed starter.",
+        "pt": "O clube negocia uma extensão de vários anos para o meio-campista, que se perfila como titular indiscutível.",
+        "zh": "俱乐部正在为这名中场球员谈判数年续约，他正逐渐成为无可争议的首发。",
+        "hi": "क्लब कई सालों की विस्तार के लिए वार्ता कर रहा है, जो एक अनिवार्य midfielder के रूप में उभर रहा है।"
+      }
+    },
+    {
+      "tema": "tomas-palacios",
+      "titulo": {
+        "es": "Tomás Palacios confirmado hasta 2030",
+        "en": "Tomás Palacios confirmed until 2030",
+        "pt": "Tomás Palacios confirmado até 2030",
+        "zh": "Tomás Palacios 确认至 2030",
+        "hi": "Tomás Palacios २०३० तक पुष्टि हुआ"
+      },
+      "texto": {
+        "es": "El club ejecutó la cláusula de compra con Inter y blindó al defensor hasta 2030.",
+        "en": "The club triggered the purchase clause with Inter and secured the defender until 2030.",
+        "pt": "O clube executou a cláusula de compra com Inter e blindou o defensor até 2030.",
+        "zh": "俱乐部执行了与 Inter 的买断条款，并将这名后卫的合同延至 2030。",
+        "hi": "क्लब ने Inter के साथ खरीद क्लॉज़ लागू किया और डिफेंडर को २०३० तक सुरक्षित किया।"
+      }
+    },
+    {
+      "tema": "jose-sosa-renovacion",
+      "titulo": {
+        "es": "José Sosa renovó por una temporada",
+        "en": "José Sosa renewed for one season",
+        "pt": "José Sosa renovou por uma temporada",
+        "zh": "José Sosa 续约一年",
+        "hi": "José Sosa ने एक सीज़न के लिए नवीनीकरण किया"
+      },
+      "texto": {
+        "es": "El mediocampista de 41 años firmó un nuevo contrato con revisión a mitad de 2027.",
+        "en": "The 41‑year‑old midfielder signed a new contract with a review clause in mid‑2027.",
+        "pt": "O meio-campista de 41 anos assinou um novo contrato com revisão em meados de 2027.",
+        "zh": "这位 41 岁的中场球员签署了新合同，合同将在 2027 年中期进行审查。",
+        "hi": "४१ साल के midfielder ने २०२७ के मध्य में समीक्षा के साथ नया अनुबंध पर हस्ताक्षर किए।"
+      }
+    },
+    {
+      "tema": "facundo-farias-conflicto",
+      "novedad": "Intensificó la presión por falta de pagos",
+      "titulo": {
+        "es": "Se agrava el conflicto de Farías con San Lorenzo",
+        "en": "Farías' dispute with San Lorenzo escalates",
+        "pt": "O conflito de Farías com San Lorenzo se agrava",
+        "zh": "Farías 与 San Lorenzo 的冲突加剧",
+        "hi": "Farías और San Lorenzo के बीच संघर्ष बिगड़ गया"
+      },
+      "texto": {
+        "es": "El delantero intensificó la presión por falta de pagos y su regreso a Estudiantes vuelve a ser una opción.",
+        "en": "The forward has intensified pressure over unpaid wages and his return to Estudiantes is once again an option.",
+        "pt": "O atacante intensificou a pressão por falta de pagamentos e seu retorno ao Estudiantes volta a ser uma opção.",
+        "zh": "这名前锋因未付款项加大了压力，他回到 Estudiantes 的可能性再次成为选项。",
+        "hi": "फॉरवर्ड ने भुगतान की कमी के कारण दबाव बढ़ा दिया और Estudiantes में उनका वापसी फिर से एक विकल्प बन गया।"
+      }
+    },
+    {
+      "tema": "fabricio-perez-mls",
+      "novedad": "Oferta superadora de Portland Timbers",
+      "titulo": {
+        "es": "Portland Timbers lanza oferta superadora a Fabricio Pérez",
+        "en": "Portland Timbers table a superior offer for Fabricio Pérez",
+        "pt": "Portland Timbers lança oferta superior a Fabricio Pérez",
+        "zh": "Portland Timbers 向 Fabricio Pérez 提出更高报价",
+        "hi": "Portland Timbers ने Fabricio Pérez को बेहतर ऑफर दिया"
+      },
+      "texto": {
+        "es": "El mediocampista está cerca de cerrar su pase a la MLS tras la propuesta del club estadounidense.",
+        "en": "The midfielder is close to sealing his move to the MLS following the US club's proposal.",
+        "pt": "O meio-campista está perto de fechar sua passagem para a MLS após a proposta do clube estadunidense.",
+        "zh": "这名中场球员在美国俱乐部的提议下，接近完成转会至 MLS。",
+        "hi": "midfielder MLS में अपना ट्रांसफर बंद करने के करीब है अमेरिकी क्लब के प्रस्ताव के बाद।"
+      }
+    },
+    {
+      "tema": "andrada-arquero",
+      "novedad": "Reconocido por la Liga como titular 2027",
+      "titulo": {
+        "es": "Esteban Andrada será titular en 2027",
+        "en": "Esteban Andrada will be a starter in 2027",
+        "pt": "Esteban Andrada será titular em 2027",
+        "zh": "Esteban Andrada 将在 2027 年成为首发",
+        "hi": "Esteban Andrada २०२७ में स्टार्टर होंगे"
+      },
+      "texto": {
+        "es": "El arquero argentino fue reconocido por la Liga y llega como opción bajo palos para competir por la titularidad.",
+        "en": "The Argentine goalkeeper was recognised by the League and arrives as a first‑choice option between the posts to compete for the starting spot.",
+        "pt": "O goleiro argentino foi reconhecido pela Liga e chega como opção sob as traves para competir pela titularidade.",
+        "zh": "这位阿根廷门将被联赛认可，作为守门员选项来到球队，争夺首发位置。",
+        "hi": "अर्जेंटीना के गोलकीपर को Liga ने मान्यता दी और वह गोलपोस्ट के नीचे विकल्प के रूप में आया है ताकि स्टार्टर पद के लिए प्रतिस्पर्धा कर सके।"
+      }
+    },
+    {
+      "tema": "tiago-palacios-precio",
+      "titulo": {
+        "es": "Estudiantes valora a Tiago Palacios ante el interés de Boca",
+        "en": "Estudiantes value Tiago Palacios amid Boca interest",
+        "pt": "Estudiantes valoriza Tiago Palacios diante do interesse de Boca",
+        "zh": "Estudiantes 在 Boca 的兴趣下评估 Tiago Palacios",
+        "hi": "Estudiantes Boca की रुचि के सामने Tiago Palacios को मूल्यांकित करता है"
+      },
+      "texto": {
+        "es": "El club puso precio al volante mientras recibe ofertas de Boca Juniors y Panathinaikos.",
+        "en": "The club has set a price for the midfielder while receiving bids from Boca Juniors and Panathinaikos.",
+        "pt": "O clube colocou preço no meio-campista enquanto recebe ofertas de Boca Juniors e Panathinaikos.",
+        "zh": "俱乐部为这名中场设定了价格，同时收到 Boca Juniors 和 Panathinaikos 的报价。",
+        "hi": "क्लब ने midfielder पर कीमत लगाई जबकि Boca Juniors और Panathinaikos से ऑफर मिल रहे हैं।"
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina speaks to Estudiantes players in training.",
+      "pt": "Alexander Medina fala aos jogadores do Estudiantes em um treinamento.",
+      "zh": "Alexander Medina 在训练中对 Estudiantes 球员讲话。",
+      "hi": "Alexander Medina Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-18T04:05:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUJDOVlicFpkeFRVdmpUaG5BSzlGdmVYOFVsaXZkNmh1X2xYNHBNbm5tZ05MTDlUcWlGRE51WElNTTNQMHluNE1WMzY1ZjdFZEdOc1NRQ3lrNXNfQ0UzWWlnRGhNT09FLVNpWjc2OTJqTDJQMjUtYXpnNmtvQXA0R0M2SkJFWmk2d0JSMy03dlRyS09oV3Vpdk5HWWk4QUtQSm5pTU80NE9tZ0F2SVVFSlFlU2g1eG1CcFE?oc=5",
+      "texto": {
+        "es": "Estudiantes celebró doble triunfo y subió al podio como broche final.",
+        "en": "Estudiantes celebrated a double victory and climbed onto the podium as a final flourish.",
+        "pt": "Estudiantes celebrou dupla vitória e subiu ao pódio como broche final.",
+        "zh": "Estudiantes 获得双重胜利，并以最终收官登上领奖台。",
+        "hi": "Estudiantes ने दोहरी जीत का जश्न मनाया और फ़ाइनल के रूप में पोडियम पर चढ़ गया।"
+      }
+    }
+  ]
+}

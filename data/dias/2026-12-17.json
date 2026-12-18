@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina speaking to the Estudiantes players in a training session.",
+      "pt": "Alexander Medina fala com os jogadores de Estudiantes em um treinamento.",
+      "zh": "Alexander Medina 在训练中对 Estudiantes 球员讲话。",
+      "hi": "एलेक्ज़ेंडर मेडिना Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "tomas-palacios",
@@ -145,17 +155,163 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-11-11_medina-convoco-a-todos_1",
-    "alt": {
-      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
-      "en": "Alexander Medina speaking to the Estudiantes players in a training session.",
-      "pt": "Alexander Medina fala com os jogadores de Estudiantes em um treinamento.",
-      "zh": "Alexander Medina 在训练中对 Estudiantes 球员讲话。",
-      "hi": "एलेक्ज़ेंडर मेडिना Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-17T22:49:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/estudiantes-es-mi-vida-3/",
+      "texto": {
+        "es": "Verón declaró que Estudiantes es su vida y analizó los desafíos del club.",
+        "en": "Verón declared that Estudiantes is his life and analysed the club's challenges.",
+        "pt": "Verón declarou que Estudiantes é sua vida e analisou os desafios do clube.",
+        "zh": "Verón 表示 Estudiantes 是他的生命，并分析了俱乐部的挑战。",
+        "hi": "Verón ने कहा कि Estudiantes उनका जीवन है और क्लब की चुनौतियों का विश्लेषण किया।"
+      }
+    },
+    {
+      "hora": "2026-12-17T21:56:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0NxZ1ZSd2RlWVVmMUhaVEJvdllGRUc5YWt2R19VRVJFNWNpTjJvSXNfVHFBMklvZGtYczAzWUtPTWczMlhDdWJXdDNjamx5aEIyTTM1RHQzY2djZVFFVFJTUlJlWjUxQy1qalF4Z3M1RjRRLXdyR3NiWm1wM3RQV2Q1cklveEhyV1RyM0F2NGxkSDNpRkZuLVZkWHV4TnhWSzBaMmg3S1Z5SmpUSlMzb2VvdG9DTVRkZXdnQTIzc1AyVnBJWGZybjM0dTZLaHhSNnc?oc=5",
+      "texto": {
+        "es": "Ex jugador Juan Manuel Azconzábal dirigió su primera práctica en su nuevo club.",
+        "en": "Former player Juan Manuel Azconzábal led his first training session at his new club.",
+        "pt": "Ex-jogador Juan Manuel Azconzábal dirigiu sua primeira prática em seu novo clube.",
+        "zh": "前球员 Juan Manuel Azconzábal 在新俱乐部执教了他的首次训练。",
+        "hi": "पूर्व खिलाड़ी Juan Manuel Azconzábal ने अपने नए क्लब में अपनी पहली प्रैक्टिस का नेतृत्व किया।"
+      }
+    },
+    {
+      "hora": "2026-12-17T21:20:00-03:00",
+      "fuente": "Alerta Digital",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRnRTVWtpY0ZncVU1VlF5Q2k5WkhBeTRNMVQ4eXNQczV1eWVEV2dhdVVmNDhPQXU5eV9KMTVDQ3hHOHlSYjFVU2dxY3FXcWNURGFlSTBVX19SSkxHVjlteURWekRfelRDNWVETU5zWjNua0NMTnQzZUFHVXJtSG4zV0t3cTRYcElsQzRXbTM4OG5CX05vV0JGQTlzWEdET0l6bmo5TGJCRE96RUFhVlZscEwwNXBnYTlrLWVlMnRmMG16dV9tWEVEbGdleEM0TWE2UjZpTHNoNWFzQjRkSVVlZ05vdFN0UkE3VEJwQ3d30gHzAUFVX3lxTFBQNHNvU2thZEo4UklQWkh4NWNCakJGRktvcER5dU5wZGdGWlZmMkN2TE80T041cFV1WVNtSGs4dFJnWDJkUVZNcG1xSDZpeTFHMGc1UVNQNXpta0dhV0xYWmNRamNMUm9pc2FUQTVoSklqOVhaTXlWZ1BTSHZaMklOSTJhWFFvcU1nVXVVZXZqYl9MQUxGYnV5YlZhV25XZ3hacjN0ZVRzaUN5bHlrQU5BYkgwOWZHQkRDVVNITTVNZW96bHJJS2UyVGxNSFUydVRxYjlqUU53WmZzMmdtQXVsUGVBTlNiZDJOVzE3dnJRQmZ2VQ?oc=5",
+      "texto": {
+        "es": "La Conmebol ajustó el reglamento de la Libertadores y Sudamericana tras el caso Estudiantes.",
+        "en": "CONMEBOL adjusted the regulations of the Libertadores and Sudamericana following the Estudiantes case.",
+        "pt": "A Conmebol ajustou o regulamento da Libertadores e da Sudamericana após o caso Estudiantes.",
+        "zh": "Conmebol 调整了 Libertadores 和 Sudamericana 的规则，因 Estudiantes 案件。",
+        "hi": "Conmebol ने Estudiantes मामले के बाद Libertadores और Sudamericana के नियमों को समायोजित किया।"
+      }
+    },
+    {
+      "hora": "2026-12-17T20:25:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNk41bnRwTTFJcEtjNGs2cUhCRXdnYktfaW5rbWdhTzhRbkFtUGJVU0JiY1Z0MGNia0JFT21hb1FIOHgtUDlJSXNyTWZmZTljUGRPTlVKb2QyWG1aMkJjbDdNejJ4OVdvSXh0WDZIa21faldRdXBCck1zYWM0LXp3ZzI2b2g1QUtOQ0xPZ010NkVHb2Z2eF9CZjdBMFNubThJYkthT0NqTmx6eDNMMGI5WHc5elRNNUVfNnhydGpTU1JZb05yOUdreWVlaUR1cnM4T1hrdndhUnhEdW9kQzRvNGNUOUtvNXc?oc=5",
+      "texto": {
+        "es": "El Pincha obtuvo una posición privilegiada y será cabeza de serie en la Sudamericana.",
+        "en": "El Pincha secured a privileged spot and will be a seeded team in the Sudamericana.",
+        "pt": "El Pincha obteve uma posição privilegiada e será cabeça de série na Sudamericana.",
+        "zh": "Pincha 获得了有利位置，将成为 Sudamericana 的种子队。",
+        "hi": "Pincha ने एक विशेष स्थिति हासिल की और Sudamericana में सीड नंबर एक होगा।"
+      }
+    },
+    {
+      "hora": "2026-12-17T19:57:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-jugador-boca-que-estudiantes-tiene-carpeta-n139165",
+      "texto": {
+        "es": "El club tiene en la mira a un delantero de Boca para reforzar el ataque.",
+        "en": "The club has its sights on a Boca forward to bolster the attack.",
+        "pt": "O clube tem de olho em um atacante do Boca para reforçar o ataque.",
+        "zh": "俱乐部盯上了 Boca 的一名前锋，以加强进攻。",
+        "hi": "क्लब के पास Boca के एक फॉरवर्ड को आक्रमण को मजबूत करने के लिए नजर में है।"
+      }
+    },
+    {
+      "hora": "2026-12-17T19:55:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmladldVVVowQTRveG54RWZveTlLTU9wSjVDTGZ1QU1vYS10WC1HRVVXaWk2TmdXdV9ianN4TDNTOVhEbURTY2UxNzdoT05YY2xDaDB4UjV6WU4yRHAxc2szZWhiaGJvOElhSDJZRXZtdHZBZmFMakpra3N0Yk9JbWJ5Yk5XTk9TeVBQcG12R1p5OUlZTzFVRG53MENTM1ZrUFlKUWZQeUVqUQ?oc=5",
+      "texto": {
+        "es": "Estudiantes impulsó la continuidad de Alexis Castro como titular.",
+        "en": "Estudiantes pushed for Alexis Castro's continuation as a starter.",
+        "pt": "Estudiantes impulsionou a continuidade de Alexis Castro como titular.",
+        "zh": "Estudiantes 推动 Alexis Castro 继续担任首发。",
+        "hi": "Estudiantes ने Alexis Castro की स्टार्टर के रूप में निरंतरता को बढ़ावा दिया।"
+      }
+    },
+    {
+      "hora": "2026-12-17T19:36:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFRJV2FTamtCbGpENXJDMWxVVjFnX25LQzJ6WmI1OGpPb1VjMmllbE16SFdZb3gzY3IxeE1iTlkwdUh4Q1R1NU5Yd2F5SS16OU1mb2phcFFEeEM2WWVQSlJfd0ZtRmVfaG9mMFpMUktyMHIyeWUzWnl0OTUwUGNiempISjJRZlVoaThldE5NVU94bDdON0t0M3Yzb1NUS1cwY3RqRTM2VDc1TVdhLVQ0VXJRRE5FNW4tOTNzSHZ5M2F0VHFGN08yUnR2VQ?oc=5",
+      "texto": {
+        "es": "El Polaco volvió a lucir la camiseta del Pincha en un evento institucional.",
+        "en": "El Polaco once again wore the Pincha shirt at an institutional event.",
+        "pt": "O Polaco voltou a exibir a camisa do Pincha em um evento institucional.",
+        "zh": "El Polaco 再次在机构活动中穿上 Pincha 球衣。",
+        "hi": "Polaco ने संस्थागत इवेंट में Pincha की जर्सी फिर से पहनी।"
+      }
+    },
+    {
+      "hora": "2026-12-17T18:31:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-alexis-castro-por-cuantos-anos-firmara-n139168",
+      "texto": {
+        "es": "Avanzó la negociación para renovar a Alexis Castro; se definirán los años del contrato.",
+        "en": "Negotiations progressed to renew Alexis Castro; the contract length will be decided.",
+        "pt": "Avançou a negociação para renovar Alexis Castro; os anos do contrato serão definidos.",
+        "zh": "Alexis Castro 的续约谈判取得进展；合同年限将确定。",
+        "hi": "Alexis Castro के नवीनीकरण के लिए बातचीत आगे बढ़ी; अनुबंध के साल तय किए जाएंगे।"
+      }
+    },
+    {
+      "hora": "2026-12-17T18:29:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-copa-libertadores-tendra-nuevas-reglas-y-la-conmebol-tomo-una-decision-el-caso-marcos-rojo-n139163",
+      "texto": {
+        "es": "La Conmebol anunció nuevas reglas para la Libertadores tras el caso Marcos Rojo.",
+        "en": "CONMEBOL announced new rules for the Libertadores following the Marcos Rojo case.",
+        "pt": "A Conmebol anunciou novas regras para a Libertadores após o caso Marcos Rojo.",
+        "zh": "Conmebol 宣布了 Libertadores 的新规则，因 Marcos Rojo 案件。",
+        "hi": "Conmebol ने Marcos Rojo मामले के बाद Libertadores के लिए नई नियमों की घोषणा की।"
+      }
+    },
+    {
+      "hora": "2026-12-17T18:28:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTEpmNHB5MWkwakZVb1hSSW9aUmZhNmRiRlRpS1RyU0xwbXp5aGdKNU1DZzVpSG83THlMNGQtaWY4Qk83TVEzRmpLZkdHd3VQMGMxdGJEV0xKTGo5OXBiN0pfMTVZdHlEVnFoRHVwT1pOR2E4MHhLczNiVWljTkRFR3ByLUJZM3JnbUg3ZUNjSDJIWU8wdzItNXByLVNqNlVKT0N5b0M5Qk9JOUJjX3htNFVIQnlzRjZkS04zclVXeHFwVDRCemt5RnlFcEllVFU5bUlJNTk2UTBJVC1PcThGbVl5UENQdw?oc=5",
+      "texto": {
+        "es": "Se conocen los 64 clasificados a la Copa Argentina 2027 y los posibles rivales del Pincha.",
+        "en": "The 64 qualifiers for the 2027 Copa Argentina are known and the potential opponents for El Pincha.",
+        "pt": "São conhecidos os 64 classificados para a Copa Argentina 2027 e os possíveis rivais do Pincha.",
+        "zh": "已知 2027 年 Copa Argentina 的 64 支晋级队伍以及 Pincha 可能的对手。",
+        "hi": "२०२७ की Copa Argentina के ६४ क्वालिफ़ायर्ड और Pincha के संभावित प्रतिद्वंद्वी ज्ञात हैं।"
+      }
+    },
+    {
+      "hora": "2026-12-17T17:49:00-03:00",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/deportes/juan-sebastian-veron-a-la-afa-no-le-importa-la-gente-a2wAc2R61iNg",
+      "texto": {
+        "es": "Verón criticó a la AFA por su falta de atención a la gente.",
+        "en": "Verón criticised the AFA for its lack of attention to the public.",
+        "pt": "Verón criticou a AFA por sua falta de atenção ao público.",
+        "zh": "Verón 批评 AFA 对公众缺乏关注。",
+        "hi": "Verón ने AFA की जनता पर ध्यान न देने की आलोचना की।"
+      }
+    },
+    {
+      "hora": "2026-12-17T16:33:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/conociendo-filiales-san-martin-de-los-andes/",
+      "texto": {
+        "es": "Se presentó la filial de Estudiantes en San Martín de los Andes.",
+        "en": "Estudiantes' affiliate in San Martín de los Andes was presented.",
+        "pt": "Foi apresentada a filial do Estudiantes em San Martín de los Andes.",
+        "zh": "Estudiantes 在 San Martín de los Andes 设立了分部。",
+        "hi": "San Martín de los Andes में Estudiantes की शाखा प्रस्तुत की गई।"
+      }
+    },
+    {
+      "hora": "2026-12-17T16:17:00-03:00",
+      "fuente": "TyC Sports",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFpXUTI3TU80V2U1WVA1OUpKTVY2VVZUamJqNVNfTHgzbVRQcF9URlFxbWVUeG1CN0FwZzhUODAyRmo4dEFKNGxTaGxpLXpmU3VZaVlmcUZrOFpLSXRIRzVDMWg4b3pkcWs3ZFJzcUh0RkgwOVZvWjNlYzhtVF9lMDNJb2JBb0ZPT3Z4LTEyV090XzFLdzJNQ3FYOG44NnV6V2lCVE82Sl9wNm5nM1VjX2JKSnhULVh5eGxjTjFJTDZQTVhxcUUwYkVQeHJ2dkZ5UjFjaF82d1A?oc=5",
+      "texto": {
+        "es": "La Ley Rojo introduce cambios en la Libertadores a raíz del caso Estudiantes.",
+        "en": "The Rojo Law introduces changes to the Libertadores as a result of the Estudiantes case.",
+        "pt": "A Lei Rojo introduz mudanças na Libertadores em razão do caso Estudiantes.",
+        "zh": "Ley Rojo 法案因 Estudiantes 案件在 Libertadores 引入了变更。",
+        "hi": "Ley Rojo ने Estudiantes मामले के कारण Libertadores में बदलाव लाए।"
+      }
+    },
     {
       "hora": "2026-12-17T02:04:00-03:00",
       "fuente": "El Día",

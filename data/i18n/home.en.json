@@ -1,71 +1,83 @@
 {
   "hoy": {
-    "titular": "Palacios confirmed, Sosa renews and Peñarol in Uruguay",
-    "resumen": "The club confirmed that Tomás Palacios will remain in the squad after the agreement with Inter and signed the renewal of José Sosa for another season. Additionally, the friendly against Peñarol in Uruguay was announced and the possible return of Facundo Farías to the Pincha.",
+    "titular": "Palacios confirmed, Sosa renewed and progress on Castro",
+    "resumen": "El Pincha secured Tomás Palacios until 2030 and renewed José Sosa. Moreover, Alexis Castro's renewal is being fast‑tracked and market news arrive.",
     "siete": [
       {
-        "titulo": "Tomás Palacios remains at Estudiantes",
-        "texto": "The club confirmed that the defender will stay after reaching an agreement with Inter and triggered the release clause that binds him until 2030."
+        "titulo": "Estudiantes make progress on Alexis Castro's renewal",
+        "texto": "The club is negotiating a multi‑year extension for the midfielder, who is shaping up as an undisputed starter."
       },
       {
-        "titulo": "José Sosa renewed with the Pincha",
-        "texto": "The 41‑year‑old midfielder signed a new contract for one season, with a review in mid‑2027."
+        "titulo": "Tomás Palacios confirmed until 2030",
+        "texto": "The club triggered the purchase clause with Inter and secured the defender until 2030."
       },
       {
-        "titulo": "Estudiantes will play Peñarol in Uruguay",
-        "texto": "The Pincha will face the Uruguayan champions in January as part of their 2027 pre‑season."
+        "titulo": "José Sosa renewed for one season",
+        "texto": "The 41‑year‑old midfielder signed a new contract with a review clause in mid‑2027."
       },
       {
-        "titulo": "Facundo Farías could return",
-        "texto": "The forward, after a wage dispute with San Lorenzo, gave notice to the club and his future is once again linked to Estudiantes."
+        "titulo": "Farías' dispute with San Lorenzo escalates",
+        "texto": "The forward has intensified pressure over unpaid wages and his return to Estudiantes is once again an option."
       },
       {
-        "titulo": "Cristian Gallardo joins",
-        "texto": "The 19‑year‑old midfielder, U‑20 captain of San Lorenzo, signed his contract as the first 2027 signing."
+        "titulo": "Portland Timbers table a superior offer for Fabricio Pérez",
+        "texto": "The midfielder is close to sealing his move to the MLS following the US club's proposal."
       },
       {
-        "titulo": "Fabricio Pérez close to MLS",
-        "texto": "Portland Timbers presented a superior offer and the negotiation is moving to the final stage."
+        "titulo": "Esteban Andrada will be a starter in 2027",
+        "texto": "The Argentine goalkeeper was recognised by the League and arrives as a first‑choice option between the posts to compete for the starting spot."
       },
       {
-        "titulo": "Esteban Andrada, new option between the sticks",
-        "texto": "The club contacted the goalkeeper to compete with Fabricio Iacovich for the starting spot."
+        "titulo": "Estudiantes value Tiago Palacios amid Boca interest",
+        "texto": "The club has set a price for the midfielder while receiving bids from Boca Juniors and Panathinaikos."
       }
     ],
     "linea": [
       {
-        "texto": "The club ensured Tomás Palacios' continuity after the agreement with Inter."
+        "texto": "Estudiantes celebrated a double victory and climbed onto the podium as a final flourish."
       },
       {
-        "texto": "Estudiantes will play a friendly against Peñarol in January during the pre‑season in Uruguay."
+        "texto": "Verón declared that Estudiantes is his life and analysed the club's challenges."
       },
       {
-        "texto": "The potential return of Facundo Farías is being examined for its impact on the Pincha."
+        "texto": "Former player Juan Manuel Azconzábal led his first training session at his new club."
       },
       {
-        "texto": "Argentinos Juniors set the price for forward Tomás Molina, one of Estudiantes' options."
+        "texto": "CONMEBOL adjusted the regulations of the Libertadores and Sudamericana following the Estudiantes case."
       },
       {
-        "texto": "Portland Timbers sent a superior offer and Fabricio Pérez is ever closer to moving to the MLS."
+        "texto": "El Pincha secured a privileged spot and will be a seeded team in the Sudamericana."
       },
       {
-        "texto": "Estudiantes triggered Tomás Palacios' release clause, securing him until 2030."
+        "texto": "The club has its sights on a Boca forward to bolster the attack."
       },
       {
-        "texto": "The club has completed the purchase of Tomás Palacios, only the signature remains."
+        "texto": "Estudiantes pushed for Alexis Castro's continuation as a starter."
       },
       {
-        "texto": "Estudiantes sent an emotional message to José Sosa on his renewal, highlighting his fan passion."
+        "texto": "El Polaco once again wore the Pincha shirt at an institutional event."
       },
       {
-        "texto": "River prepares changes to Ponzio ahead of the Trofeo de Campeones."
+        "texto": "Negotiations progressed to renew Alexis Castro; the contract length will be decided."
       },
       {
-        "texto": "Estudiantes and UNLP handed certificates to the trainees who completed their professional training."
+        "texto": "CONMEBOL announced new rules for the Libertadores following the Marcos Rojo case."
+      },
+      {
+        "texto": "The 64 qualifiers for the 2027 Copa Argentina are known and the potential opponents for El Pincha."
+      },
+      {
+        "texto": "Verón criticised the AFA for its lack of attention to the public."
+      },
+      {
+        "texto": "Estudiantes' affiliate in San Martín de los Andes was presented."
+      },
+      {
+        "texto": "The Rojo Law introduces changes to the Libertadores as a result of the Estudiantes case."
       }
     ],
     "foto": {
-      "alt": "Alexander Medina speaking to the Estudiantes players in a training session."
+      "alt": "Alexander Medina speaks to Estudiantes players in training."
     }
   },
   "proximos": [],
