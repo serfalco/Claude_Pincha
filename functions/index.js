@@ -1,10 +1,10 @@
 // Idioma automático en la portada: Cloudflare Pages Function en "/" (solo la raíz; el resto del sitio es estático).
-// Quien llega de afuera con el navegador en inglés, portugués, chino o hindi va a su versión (/en/, /pt/, /zh/, /hi/).
+// Quien llega de afuera con el navegador en inglés o portugués va a su versión (/en/, /pt/).
 // Se decide por el idioma del navegador, no por el país: un pincha en Madrid quiere español.
 // Si la persona vuelve a "/" tocando "ES" dentro del sitio, se respeta y se recuerda con una cookie.
 // Buscadores y robots no mandan Accept-Language, así que siguen viendo el español en "/".
 // Los idiomas tienen que coincidir con site.config.mjs (el primero es el de "/").
-const OTROS = ['en', 'pt', 'zh', 'hi'];
+const OTROS = ['en', 'pt'];
 const BASE = 'es';
 const COOKIE = 'idioma';
 

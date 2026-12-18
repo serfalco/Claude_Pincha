@@ -6,7 +6,7 @@
 // 2. Notipinchas (hoy.linea): las notas de las últimas 72 h de la cobertura, máx. 3 por medio, máx. 14.
 // 3. Las 7 del Pincha, titular, resumen y foto: con un modelo de IA gratis (scripts/lib/ia.mjs), que solo puede
 //    usar las notas de la cobertura. Las reglas de rotación, plazos y bajas las aplica este script, no la IA.
-// 4. Traducciones (en, pt, zh, hi) con la misma IA. Si una falla, ese idioma muestra el español (nunca texto viejo).
+// 4. Traducciones (en, pt) con la misma IA. Si una falla, ese idioma muestra el español (nunca texto viejo).
 // Sin IA (sin clave o si falla): partidos + Notipinchas con los títulos de los medios, y las Siete se arman con lo
 // que sigue vigente de ayer más titulares atribuidos al medio. Es un respaldo: el sitio no queda congelado.
 //

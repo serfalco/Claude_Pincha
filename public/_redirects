@@ -1,0 +1,3 @@
+# Chino e hindi dados de baja (18/12/2026): cada URL va a su par en español.
+/zh/* /:splat 301
+/hi/* /:splat 301

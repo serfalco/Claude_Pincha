@@ -1,7 +1,7 @@
 """El Pincha Hoy -> X.
 
 - Todos los dias a las 7:00 ART: el titular del dia + link, #EDLP #EstudiantesLP,
-  y una linea a otro idioma del sitio (rota en/pt/zh/hi): la semillita global.
+  y una linea a otro idioma del sitio (rota en/pt): la semillita global.
 - Dia de partido (proximos[0] es hoy): un segundo post 2 h antes del inicio.
 
 Lee data/home.json y data/i18n/home.<idioma>.json. Uso:
@@ -23,8 +23,6 @@ TITULO = "Todos los días a las 7\nLas 7 noticias del Pincha"
 OTROS = [  # (idioma, invitacion en ese idioma)
     ("en", "🌍 In English"),
     ("pt", "🌍 Em português"),
-    ("zh", "🌍 中文"),
-    ("hi", "🌍 हिंदी में"),
 ]
 
 
