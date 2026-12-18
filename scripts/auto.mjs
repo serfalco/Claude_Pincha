@@ -105,7 +105,13 @@ const medio = (n) => (n.tipo === 'club' ? 'Club' : n.fuente.replace(/^Diario Hoy
 const viejaPorUrl = new Map((home.hoy.linea ?? []).map((n, i) => [n.url, { n, i }]));
 // Criterio del dueño (CRITERIO.md): fútbol de Estudiantes e info institucional/socios; nada de otros deportes.
 // Las del club se miran también por el comienzo del texto: "Traspié en San Nicolás" era básquet y el título no lo decía.
-const fueraDeCriterio = (n) => OTRO_DEPORTE.test(n.tipo === 'club' ? `${n.titulo} ${(n.texto || n.resumen || '').slice(0, 300)}` : n.titulo);
+// Las de los medios también por el resumen: "Estudiantes celebró doble triunfo y subió al podio" (El Día, 18/12) era básquet.
+// Pistas de otro deporte que no nombran el deporte: en el fútbol no hay podios ni medallas.
+const PISTA_OTRO_DEPORTE = /\bp[oó]dio|medall|liga federal|liga nacional de b|cuadrangular/i;
+const fueraDeCriterio = (n) => {
+  const t = `${n.titulo} ${(n.tipo === 'club' ? n.texto || n.resumen || '' : n.resumen || '').slice(0, 300)}`;
+  return OTRO_DEPORTE.test(t) || PISTA_OTRO_DEPORTE.test(t);
+};
 // "Capitán de la Selección Sub 20" habla de un jugador, no de inferiores del club.
 const SELECCION_JUVENIL = /selecci[oó]n[^.]{0,40}?sub[- ]?\d+/gi;
 const vigentes = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n));
@@ -207,7 +213,7 @@ Reglas que no se negocian:
 - No agregues lugares, fechas, cifras ni nombres que no estén en las notas.
 - Puestos: el de un jugador de Estudiantes sale SOLO de puestos_del_plantel; el de un jugador de otro club, solo si lo dice la nota. Si no está, no lo nombres por el puesto ("el jugador", no "el delantero"). Ojo: lateral = defensor.
 - Montos: si la nota no dice la moneda ni la cifra, no las pongas ("oferta millonaria", sin "millones de pesos").
-- Las notas de "notipinchas_a_resumir" que no sean sobre el club Estudiantes de La Plata (universidades, alumnos, otro "Estudiantes"), o que sean previas de un partido ya jugado, marcalas con "texto": null.
+- Las notas de "notipinchas_a_resumir" que no sean sobre el club Estudiantes de La Plata (universidades, alumnos, otro "Estudiantes"), que sean de otro deporte o de inferiores aunque no lo nombren (un "doble triunfo" o un "podio" sin partido de fútbol es otro deporte), o que sean previas de un partido ya jugado, marcalas con "texto": null.
 - Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
 - No publiques cuotas ni precios de socio.
 Criterio del dueño del sitio (manda sobre todo lo anterior):
@@ -222,7 +228,7 @@ const contexto = (lim = { notas: 60, txt: 500 }) => ({
   siete_de_ayer: (home.hoy.siete ?? []).map((n) => ({ tema: n.tema, titulo: n.titulo, texto: n.texto, ...(n.vence ? { vence: n.vence } : {}), dias_seguidos_si_sigue: edadDe(n) })),
   temas_que_no_pueden_volver_hoy: vedados,
   notas: notas.slice(0, lim.notas).map((n, i) => ({ n: i + 1, fecha: horaAR(n.fecha), medio: medio(n), titulo: n.titulo, ...(n.tipo === 'club' ? { texto: (n.texto ?? n.resumen ?? '').slice(0, lim.txt) } : n.via ? {} : { resumen: (n.resumen ?? '').slice(0, 200) }), ...(n.confirman ? { confirman: n.confirman } : {}) })),
-  notipinchas_a_resumir: linea.map((n, i) => ({ i, medio: n.fuente, titulo: n._nota.titulo })),
+  notipinchas_a_resumir: linea.map((n, i) => ({ i, medio: n.fuente, titulo: n._nota.titulo, ...(n._nota.resumen ? { resumen: n._nota.resumen.slice(0, 200) } : {}) })),
   ...(cambiarFoto || !actual ? { fotos_posibles: fotosPosibles.slice(0, 40).map((f) => ({ id: f.id, alt: f.alt, nota: f.nota })) } : {}),
 });
 const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
@@ -290,6 +296,8 @@ if (salida?.titular?.trim() && salida?.resumen?.trim() && !OTRO_DEPORTE.test(sal
 if (Array.isArray(salida?.linea))
   for (const x of salida.linea) {
     const n = linea[x?.i];
+    // Si la IA la resume como otro deporte, afuera aunque el titular del medio no lo dijera.
+    if (n?._nueva && typeof x.texto === 'string' && (OTRO_DEPORTE.test(x.texto) || PISTA_OTRO_DEPORTE.test(x.texto))) { n._fuera = true; anotar(`  Notipinchas: fuera "${n._nota.titulo}" (otro deporte)`); continue; }
     if (n && x.texto === null && n._nueva) { n._fuera = true; anotar(`  Notipinchas: la IA descartó "${n._nota.titulo}" (no es del Pincha o es vieja)`); continue; }
     if (n?._nueva && typeof x.texto === 'string' && x.texto.trim()) n.texto = x.texto.trim();
   }

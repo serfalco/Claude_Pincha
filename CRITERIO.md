@@ -21,3 +21,7 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 - Montos: "oferta millonaria" se dice así; no agregar moneda ni cifra que la nota no dice (ni en las traducciones).
 - Notipinchas: nada de notas donde "estudiantes" son alumnos (universidades, escuelas, promedios), ni previas o crónicas recicladas de partidos que no son el último ni el próximo. (código: cobertura)
 - Notas del club de otros deportes aunque el título no lo diga ("Traspié en San Nicolás" era básquet). (código)
+
+## Corrección del 18/12/2026
+
+- Notipinchas: "Estudiantes celebró doble triunfo y subió al podio" (El Día) era básquet y el título no lo decía. Solo fútbol o institucional; un "doble triunfo", un "podio" o una "medalla" sin partido de fútbol es otro deporte y no va. (código)
