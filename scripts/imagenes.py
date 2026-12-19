@@ -57,9 +57,9 @@ PLACA_VERSION = 'p1'
 
 
 def chips(d, x, y, tam=30, fondo=(255,255,255), texto=(17,17,19), primero=(215,24,42), alto=None, gap=12):
-    """ES · EN · PT · 中文 · हिन्दी como fichas. Devuelve el ancho total."""
+    """ES · EN · PT como fichas. Devuelve el ancho total."""
     alto = alto or int(tam*1.75); x0=x
-    for i,(t,f) in enumerate([('ES',FUENTES[0]),('EN',FUENTES[0]),('PT',FUENTES[0]),('中文',CJK),('हिन्दी',FUENTES[0])]):
+    for i,(t,f) in enumerate([('ES',FUENTES[0]),('EN',FUENTES[0]),('PT',FUENTES[0])]):
         font = ImageFont.truetype(f, int(tam*0.95), index=2) if f == CJK and Path(CJK).exists() else fuente(tam)
         w = d.textlength(t, font=font); pw = w + tam*1.1
         d.rounded_rectangle([x, y, x+pw, y+alto], radius=alto//2, fill=primero if i==0 else fondo)
@@ -97,7 +97,7 @@ def imagen_og(img, fecha, destino):
     w = d.textlength(txt, font=f)
     d.rounded_rectangle([W - 56 - w - 36, base - 52, W - 56, base], radius=26, fill=(215, 24, 42))
     d.text((W - 56 - w - 18, base - 47), txt, font=f, fill=(255, 255, 255))
-    # Los 5 idiomas, arriba a la izquierda (fichas).
+    # Los 3 idiomas, arriba a la izquierda (fichas).
     chips(d, 40, 34, tam=22, fondo=(255, 255, 255), gap=8)
     foto.save(destino, quality=82, optimize=True, progressive=True)
 

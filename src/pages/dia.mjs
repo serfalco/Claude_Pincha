@@ -6,6 +6,7 @@ import { pegado } from '../components/club.mjs';
 import { sinHora, siete } from '../components/hoy.mjs';
 import { foto } from '../components/foto.mjs';
 import { listaSiete } from './home.mjs';
+import { idOrg, idEquipo } from '../lib/ld.mjs';
 import { slugPartido } from '../lib/partido.mjs';
 
 // Página de un día del historial: /dia/AAAA-MM-DD/ (y /en/dia/..., /pt/dia/...).
@@ -46,9 +47,9 @@ export default (ctx, dia, nav) => {
         dateModified: dia.linea[0]?.hora ?? `${dia.fecha}T08:00:00-03:00`,
         image: [new URL(ctx.og ?? '/og.jpg', site.url).href],
         mainEntityOfPage: new URL(ctx.ruta(`dia/${dia.fecha}`), site.url).href,
-        about: { '@type': 'SportsTeam', name: site.equipo },
-        author: { '@type': 'Organization', name: site.nombre, url: site.url },
-        publisher: { '@type': 'Organization', name: site.nombre, url: site.url, logo: { '@type': 'ImageObject', url: new URL('/apple-touch-icon.png', site.url).href } },
+        about: { '@type': 'SportsTeam', '@id': idEquipo(site), name: site.equipo },
+        author: { '@type': 'NewsMediaOrganization', '@id': idOrg(site), name: site.nombre, url: site.url },
+        publisher: { '@type': 'NewsMediaOrganization', '@id': idOrg(site), name: site.nombre, url: site.url, logo: { '@type': 'ImageObject', url: new URL('/apple-touch-icon.png', site.url).href } },
         isPartOf: { '@type': 'WebSite', name: site.nombre, url: site.url },
       },
       ...(dia.siete?.length ? [listaSiete(dia.siete.map((n) => ({ titulo: tx(n.titulo), texto: tx(n.texto) })), t, new URL(ctx.ruta(`dia/${dia.fecha}`), site.url).href)] : []),

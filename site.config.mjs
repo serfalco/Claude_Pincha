@@ -4,6 +4,13 @@ export default {
   url: 'https://elpinchahoy.com.ar',
   zonaHoraria: 'America/Argentina/Buenos_Aires',
   equipo: 'Estudiantes de La Plata',
+  // Identidad para buscadores e IA (schema.org sameAs): quién es el sitio y de qué club habla.
+  redes: ['https://x.com/ElPinchaHoy'],
+  equipoRefs: [
+    'https://estudiantesdelaplata.com',
+    'https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata',
+    'https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata',
+  ],
   // IndexNow (Bing, Yandex, Seznam…): la clave está publicada en public/<clave>.txt
   indexnow: '9b86f75d1953307d0b93c0793a35b0a0',
   colorTema: '#17171a',

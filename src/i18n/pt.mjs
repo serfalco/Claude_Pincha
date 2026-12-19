@@ -6,7 +6,7 @@ export default {
   nombreIdioma: 'Português',
   title: 'El Pincha Hoy · As 7 notícias do Estudiantes de La Plata, hoje',
   descripcion:
-    'As 7 notícias do Pincha, todos os dias e para o mundo todo, sem procurar em mil jornais: como está hoje o Estudiantes de La Plata, em um minuto e em 5 idiomas.',
+    'As 7 notícias do Pincha, todos os dias e para o mundo todo, sem procurar em mil jornais: como está hoje o Estudiantes de La Plata, em um minuto e em 3 idiomas.',
   saltar: 'Pular para o conteúdo',
   inicio: 'início',
   secciones: 'Seções',
@@ -94,6 +94,26 @@ export default {
     escribir: 'Escrever',
     contacto: 'Contato',
     todas: 'Ver todas no site do clube',
+  },
+  nosotros: {
+    menu: 'Quem somos',
+    title: 'Quem somos · El Pincha Hoy',
+    descripcion: 'O que é o El Pincha Hoy, como cada edição é feita e de onde vêm as notícias do Estudiantes de La Plata.',
+    h1: 'Quem somos',
+    lede: 'O El Pincha Hoy é um site de torcedores do Estudiantes de La Plata para torcedores do mundo todo. Responde uma só pergunta: como está o Pincha hoje?',
+    bloques: [
+      { titulo: 'O que publicamos', parrafos: [
+        'Todos os dias às 7h (horário da Argentina): as 7 notícias mais importantes do Pincha, o último resultado, o próximo jogo e a tabela, em espanhol, inglês e português.',
+        'Só entra futebol do Estudiantes (elenco profissional, jogos, mercado, lesões) e informação institucional e de sócios.',
+      ] },
+      { titulo: 'Como cada edição é feita', parrafos: [
+        'Cada edição é montada automaticamente a partir do que publicam o clube e a imprensa esportiva. Em Notipinchas cada nota leva o link da fonte original.',
+        'Os títulos trazem o fato (quem, o quê, qual foi o resultado), sem suspense. Não acrescentamos nomes, números nem datas que não estejam nas fontes. Cada dia fica guardado no arquivo, com sua data.',
+      ] },
+      { titulo: 'Correções', parrafos: ['Se você encontrar um erro, avise no X em @ElPinchaHoy e corrigimos.'] },
+      { titulo: 'Independência', parrafos: ['Somos um site de torcedores, sem vínculo oficial com o Club Estudiantes de La Plata.'] },
+    ],
+    volver: 'Voltar para a capa',
   },
   footer: {
     hinchas: 'Site de torcedores, sem vínculo oficial com o Club Estudiantes de La Plata.',
