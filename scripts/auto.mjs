@@ -130,6 +130,10 @@ for (const n of notas) {
 }
 anotar(`Notipinchas: ${linea.length} notas (${Object.entries(porMedio).map(([f, c]) => `${f} ${c}`).join(' · ')})`);
 
+// Titulares con intriga (criterio del dueño, 19/12/2026): el dato va en el título, nunca "un jugador del Pincha",
+// "el motivo", "¿qué pasó?". "River avanza en su objetivo de fichar a un jugador del Pincha" no decía quién era.
+const INTRIGA = /\b(un|una|otro|otra) (jugador|futbolista|figura|refuerzo|pieza|referente|crack|titular|juvenil|defensor|zaguero|lateral|delantero|atacante|volante|mediocampista|arquero|goleador|dirigente|histórico|ídolo)( clave)? (del|de) (pincha|estudiantes|club|plantel|edlp)\b|^(el|la) (motivo|razón|elegido|elegida|nombre|sorpresa|verdad|bomba)\b|\b(el|la) (motivo|razón|verdad) (de|del|por)\b|\bsorpresa\b|\bbomba\b|inesperad|¿|\bqu[ée] (pas[óo]|dijo|se sabe|hay)\b|\blo que (dijo|se viene|hay que saber|nadie)\b|\brevel(a|ó|aron)\b|\bmisterio|\bpor qu[ée]\b|\b(este|esta|estos|estas) (jugador|futbolista|figura|refuerzo|club)/i;
+
 // ---------- 3. Las Siete: candidatas, reglas y orden ----------
 const { edadDe, temaEn, diaAntes } = rotacion(hoyF, previos);
 const novedadUsada = (n) => previos.some((d) => (d.siete ?? []).some((x) => x.tema === n.tema && x.novedad === n.novedad));
@@ -151,6 +155,7 @@ const elegirSiete = (cands) => {
     if (c.vence && !Number.isNaN(Date.parse(c.vence))) n.vence = c.vence;
     if (c.novedad?.trim()) n.novedad = c.novedad.trim();
     if (vistos.has(n.tema)) { fuera(n, 'tema repetido'); continue; }
+    if (INTRIGA.test(n.titulo)) { fuera(n, 'titular con intriga: el dato tiene que estar en el título'); continue; }
     if (OTRO_DEPORTE.test(`${n.titulo} ${n.texto}`.replace(SELECCION_JUVENIL, ''))) { fuera(n, 'fuera del criterio (otro deporte o inferiores)'); continue; }
     if (n.novedad && novedadUsada(n)) delete n.novedad;
     const edad = edadDe(n);
@@ -216,6 +221,7 @@ Reglas que no se negocian:
 - Las notas de "notipinchas_a_resumir" que no sean sobre el club Estudiantes de La Plata (universidades, alumnos, otro "Estudiantes"), que sean de otro deporte o de inferiores aunque no lo nombren (un "doble triunfo" o un "podio" sin partido de fútbol es otro deporte), o que sean previas de un partido ya jugado, marcalas con "texto": null.
 - Estadios: "el UNO" es la cancha de Estudiantes; el Estadio Único Diego Armando Maradona es otro.
 - No publiques cuotas ni precios de socio.
+- TITULARES INFORMATIVOS, NUNCA MISTERIOSOS: el título dice el dato concreto (quién, qué, resultado, cifra), se entiende sin leer el texto y no deja nada para después. Si la nota sabe el nombre, el nombre va en el título. Prohibido: "un jugador del Pincha", "una figura", "el elegido", "el motivo", "¿qué pasó?", "sorpresa", "bomba", "lo que dijo", "revelan", títulos genéricos ("busca refuerzos y confirma renovaciones") o vagos ("se resolvió el conflicto" → decí cómo se resolvió). Si las notas no dicen el dato (por ej. no nombran al jugador), no inventes ni hagas intriga: elegí otra noticia.
 Criterio del dueño del sitio (manda sobre todo lo anterior):
 ${CRITERIO}
 Respondé SOLO un objeto JSON válido.`;
@@ -233,9 +239,9 @@ const contexto = (lim = { notas: 60, txt: 500 }) => ({
 });
 const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
 {
- "titular": "titular del día, corto (máx. 60 caracteres)",
+ "titular": "titular del día, corto (máx. 60 caracteres), con el hecho más importante y el nombre propio (ej. 'José Sosa renovó un año y el Pincha va por Borbas'), nunca genérico ni con intriga",
  "resumen": "2 frases con lo más importante del día",
- "siete": [ 10 noticias candidatas, ordenadas de más a menos importante para el hincha: { "tema": "slug-estable", "titulo": "corto y concreto, se entiende solo", "texto": "1-2 frases con la info completa", "vence": "ISO opcional", "novedad": "opcional" } ],
+ "siete": [ 10 noticias candidatas, ordenadas de más a menos importante para el hincha: { "tema": "slug-estable", "titulo": "corto e informativo: quién + qué pasó (con nombres y resultado), se entiende solo, sin intriga", "texto": "1-2 frases con la info completa", "vence": "ISO opcional", "novedad": "opcional" } ],
  "linea": [ { "i": número de notipinchas_a_resumir, "texto": una frase propia que resuma esa nota } … uno por cada ítem ],
  "foto": "id de fotos_posibles que acompañe el tema del día (solo si viene fotos_posibles), o null"
 }
@@ -286,7 +292,8 @@ if (!eleccion.siete) {
 const siete = eleccion.siete;
 
 // Titular, resumen, Notipinchas
-if (salida?.titular?.trim() && salida?.resumen?.trim() && !OTRO_DEPORTE.test(salida.titular)) {
+if (salida?.titular?.trim() && INTRIGA.test(salida.titular)) anotar(`⚠ Titular con intriga descartado: "${salida.titular}"`);
+if (salida?.titular?.trim() && salida?.resumen?.trim() && !OTRO_DEPORTE.test(salida.titular) && !INTRIGA.test(salida.titular)) {
   home.hoy.titular = recortar(salida.titular.trim(), 80);
   home.hoy.resumen = salida.resumen.trim();
 } else {
@@ -340,7 +347,7 @@ for (const l of IDIOMAS) {
   let tr;
   if (ia && salida) {
     try {
-      const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma; montos en pesos como ARS, pero NUNCA agregues una moneda ni una cifra que no esté en el texto ("oferta millonaria" → "big-money offer", no "million-ARS"). Respetá los puestos tal cual (lateral = full-back, mediocampista = midfielder). Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
+      const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma, pero los años van sin separador (2030, nunca "2,030"); los títulos siguen siendo informativos, con el nombre y el dato, sin intriga; montos en pesos como ARS, pero NUNCA agregues una moneda ni una cifra que no esté en el texto ("oferta millonaria" → "big-money offer", no "million-ARS"). Respetá los puestos tal cual (lateral = full-back, mediocampista = midfielder). Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
       // Primero la opción que ya respondió; si se satura, las demás.
       ({ r: tr } = await pedirConRespaldo([ia, ...opcionesIA.filter((x) => x !== ia)], () => [sis, JSON.stringify(base)], { temperatura: 0.2 }));
       const ok = tr && typeof tr.titular === 'string' && typeof tr.resumen === 'string' && tr.siete?.length === base.siete.length && tr.linea?.length === base.linea.length
@@ -352,6 +359,9 @@ for (const l of IDIOMAS) {
     }
   }
   if (tr) {
+    // Años: la IA a veces los formatea como número ("2,030"). 19/12/2026.
+    const anio = (x) => (typeof x === 'string' ? x.replace(/\b2[,.\u00a0\u202f]0([0-4]\d)\b/g, '20$1') : x);
+    tr = JSON.parse(JSON.stringify(tr), (_, v) => anio(v));
     t.hoy = { titular: tr.titular, resumen: tr.resumen, siete: tr.siete.map(({ titulo, texto }) => ({ titulo, texto })), linea: tr.linea.map((texto) => ({ texto })), ...(home.hoy.foto ? { foto: { alt: tr.foto_alt || home.hoy.foto.alt } } : {}) };
   } else {
     // Sin traducción: nunca dejar textos viejos en otro idioma (se combinan por posición). Lo que ya estaba

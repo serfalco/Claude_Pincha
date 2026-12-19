@@ -2,7 +2,7 @@
   "simulado": false,
   "actualizado": "2026-12-19T07:08:00-03:00",
   "hoy": {
-    "titular": "Estudiantes busca refuerzos y confirma renovaciones",
+    "titular": "José Sosa renovó un año y el Pincha va por Thiago Borbas",
     "foto": {
       "id": "2026-10-16_se-define-en-el-maracana_3",
       "alt": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores."
@@ -21,8 +21,8 @@
       },
       {
         "tema": "river-interes",
-        "titulo": "River avanza en su objetivo de fichar a un jugador del Pincha",
-        "texto": "El club confirmó que recibió el OK de Estudiantes para incorporar al refuerzo que busca para la Libertadores."
+        "titulo": "River quiere a Tomás Palacios y Estudiantes dio el OK, según El Intransigente",
+        "texto": "El defensor, que el Pincha le compró al Inter, sería refuerzo de River para la Libertadores. Por ahora es información de ese medio."
       },
       {
         "tema": "alexis-castro-renovacion",
@@ -32,7 +32,7 @@
       {
         "tema": "tomas-palacios",
         "titulo": "Tomás Palacios queda blindado hasta 2030",
-        "texto": "El club ejecutó la cláusula de compra con el Inter y aseguró al defensor por la próxima década."
+        "texto": "El club ejecutó la cláusula de compra con el Inter y tiene al defensor con contrato hasta 2030."
       },
       {
         "tema": "jose-sosa-renovacion",
@@ -41,8 +41,8 @@
       },
       {
         "tema": "facundo-farias-conflicto",
-        "titulo": "Se resolvió el conflicto de Facundo Farías con San Lorenzo",
-        "texto": "El Ciclón pagó la deuda y el delantero no regresará a Estudiantes."
+        "titulo": "San Lorenzo pagó la deuda por Facundo Farías y el delantero no vuelve al Pincha",
+        "texto": "Con el pago del Ciclón se cerró el conflicto entre los clubes por el pase de Farías."
       }
     ],
     "linea": [

@@ -25,3 +25,8 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 ## Corrección del 18/12/2026
 
 - Notipinchas: "Estudiantes celebró doble triunfo y subió al podio" (El Día) era básquet y el título no lo decía. Solo fútbol o institucional; un "doble triunfo", un "podio" o una "medalla" sin partido de fútbol es otro deporte y no va. (código)
+
+## Corrección del 19/12/2026
+
+- Titulares informativos, nunca misteriosos: el dato va en el título (quién, qué, resultado). "River avanza en su objetivo de fichar a un jugador del Pincha" estaba mal: el jugador era Tomás Palacios y tenía que decirlo. Tampoco títulos genéricos ("Estudiantes busca refuerzos y confirma renovaciones") ni vagos ("Se resolvió el conflicto de Farías" → "San Lorenzo pagó y Farías no vuelve"). Vale para el titular del día, las Siete, las traducciones y el posteo de X. (código: se descartan títulos con "un jugador del Pincha", "el motivo", "¿…?", "sorpresa", etc.)
+- Traducciones: los años van sin separador (2030, no "2,030"). (código)

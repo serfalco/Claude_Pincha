@@ -1,13 +1,13 @@
 {
   "fecha": "2026-12-19",
   "titular": {
-    "es": "Estudiantes busca refuerzos y confirma renovaciones",
-    "en": "Estudiantes seek reinforcements and confirm renewals",
-    "pt": "Estudiantes busca reforços e confirma renovações"
+    "es": "José Sosa renovó un año y el Pincha va por Thiago Borbas",
+    "en": "José Sosa renews for a year and Pincha go for Thiago Borbas",
+    "pt": "José Sosa renova por um ano e o Pincha vai atrás de Thiago Borbas"
   },
   "resumen": {
     "es": "El Pincha sigue sin recibir ofertas por Tiago Palacios pese al interés de Boca y Panathinaikos. Además, el club avanza en la renovación de Alexis Castro y confirma a Tomás Palacios hasta 2030.",
-    "en": "Pincha still hasn't received offers for Tiago Palacios despite interest from Boca and Panathinaikos. Moreover, the club is progressing with Alexis Castro's renewal and has confirmed Tomás Palacios until 2,030.",
+    "en": "Pincha still hasn't received offers for Tiago Palacios despite interest from Boca and Panathinaikos. Moreover, the club is progressing with Alexis Castro's renewal and has confirmed Tomás Palacios until 2030.",
     "pt": "O Pincha continua sem receber ofertas por Tiago Palacios apesar do interesse de Boca e Panathinaikos. Além disso, o clube avança na renovação de Alexis Castro e confirma Tomás Palacios até 2030."
   },
   "ultimo": {
@@ -49,14 +49,14 @@
     {
       "tema": "river-interes",
       "titulo": {
-        "es": "River avanza en su objetivo de fichar a un jugador del Pincha",
-        "en": "River progress in their aim to sign a Pincha player",
-        "pt": "River avança em seu objetivo de contratar um jogador do Pincha"
+        "es": "River quiere a Tomás Palacios y Estudiantes dio el OK, según El Intransigente",
+        "en": "River want Tomás Palacios and Estudiantes gave the OK, according to El Intransigente",
+        "pt": "River quer Tomás Palacios e o Estudiantes deu o OK, segundo El Intransigente"
       },
       "texto": {
-        "es": "El club confirmó que recibió el OK de Estudiantes para incorporar al refuerzo que busca para la Libertadores.",
-        "en": "The club confirmed they received Estudiantes' go‑ahead to bring in the reinforcement they are seeking for the Libertadores.",
-        "pt": "O clube confirmou que recebeu o OK do Estudiantes para incorporar o reforço que busca para a Libertadores."
+        "es": "El defensor, que el Pincha le compró al Inter, sería refuerzo de River para la Libertadores. Por ahora es información de ese medio.",
+        "en": "The defender, whom Pincha bought from Inter, would join River for the Libertadores. For now it is that outlet's report.",
+        "pt": "O zagueiro, que o Pincha comprou da Inter, seria reforço do River para a Libertadores. Por enquanto é informação desse veículo."
       }
     },
     {
@@ -76,13 +76,13 @@
       "tema": "tomas-palacios",
       "titulo": {
         "es": "Tomás Palacios queda blindado hasta 2030",
-        "en": "Tomás Palacios secured until 2,030",
+        "en": "Tomás Palacios secured until 2030",
         "pt": "Tomás Palacios fica blindado até 2030"
       },
       "texto": {
-        "es": "El club ejecutó la cláusula de compra con el Inter y aseguró al defensor por la próxima década.",
-        "en": "The club triggered the purchase clause with Inter and locked in the defender for the coming decade.",
-        "pt": "O clube executou a cláusula de compra com o Inter e garantiu o defensor pela próxima década."
+        "es": "El club ejecutó la cláusula de compra con el Inter y tiene al defensor con contrato hasta 2030.",
+        "en": "The club triggered the purchase clause with Inter and has the defender under contract until 2030.",
+        "pt": "O clube executou a cláusula de compra com a Inter e tem o zagueiro com contrato até 2030."
       }
     },
     {
@@ -94,21 +94,21 @@
       },
       "texto": {
         "es": "El mediocampista de 41 años seguirá en el Pincha, con revisión prevista a mitad de 2027.",
-        "en": "The 41‑year‑old midfielder will remain at Pincha, with a review slated for mid‑2,027.",
+        "en": "The 41‑year‑old midfielder will remain at Pincha, with a review slated for mid‑2027.",
         "pt": "O midfielder de 41 anos seguirá no Pincha, com revisão prevista para a metade de 2027."
       }
     },
     {
       "tema": "facundo-farias-conflicto",
       "titulo": {
-        "es": "Se resolvió el conflicto de Facundo Farías con San Lorenzo",
-        "en": "The dispute involving Facundo Farías with San Lorenzo has been resolved",
-        "pt": "O conflito de Facundo Farías com o San Lorenzo foi resolvido"
+        "es": "San Lorenzo pagó la deuda por Facundo Farías y el delantero no vuelve al Pincha",
+        "en": "San Lorenzo paid the debt for Facundo Farías and the striker won't return to Pincha",
+        "pt": "San Lorenzo pagou a dívida por Facundo Farías e o atacante não volta ao Pincha"
       },
       "texto": {
-        "es": "El Ciclón pagó la deuda y el delantero no regresará a Estudiantes.",
-        "en": "The Ciclón settled the debt and the striker will not return to Estudiantes.",
-        "pt": "O Ciclón pagou a dívida e o atacante não retornará ao Estudiantes."
+        "es": "Con el pago del Ciclón se cerró el conflicto entre los clubes por el pase de Farías.",
+        "en": "With the Ciclón's payment, the dispute between the clubs over Farías's transfer is settled.",
+        "pt": "Com o pagamento do Ciclón, encerrou-se o conflito entre os clubes pela transferência de Farías."
       }
     }
   ],
