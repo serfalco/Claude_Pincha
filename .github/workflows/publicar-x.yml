@@ -38,7 +38,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,6 +51,19 @@ jobs:
           path: .x-estado
           key: x-estado-${{ github.run_id }}
           restore-keys: x-estado-
+      # El post enlaza a /dia/<hoy>/: se espera (hasta 5 min) a que Cloudflare Pages la publique,
+      # para que X arme la tarjeta con la pagina real. Si no aparece, el post sale igual.
+      - name: Esperar la pagina del dia
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.prueba) && !inputs.fecha }}
+        run: |
+          HOY=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          python3 -c "import json,sys; sys.exit(0 if json.load(open('data/home.json'))['actualizado'].startswith('$HOY') else 1)" || { echo "Todavía no está la edición de hoy"; exit 0; }
+          URL="https://elpinchahoy.com.ar/dia/$HOY/"
+          for i in $(seq 1 20); do
+            [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && { echo "$URL ya está publicada"; exit 0; }
+            sleep 15
+          done
+          echo "::warning::$URL todavía no responde 200; el post sale igual"
       - name: Publicar
         working-directory: .github/x
         env:

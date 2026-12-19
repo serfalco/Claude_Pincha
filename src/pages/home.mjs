@@ -1,5 +1,5 @@
 import { html } from '../lib/html.mjs';
-import { fechas } from '../lib/fechas.mjs';
+import { fechas, sinHora } from '../lib/fechas.mjs';
 import { header } from '../components/header.mjs';
 import { hoy, notipinchasPortada } from '../components/hoy.mjs';
 import { video } from '../components/video.mjs';
@@ -52,8 +52,8 @@ export const eventoLd = (p, site) => {
     '@type': 'SportsEvent',
     name: `${p.torneo}${p.instancia ? ` (${p.instancia})` : ''}: ${nombre}`,
     description: `${nombre} por ${p.torneo}${p.instancia ? `, ${p.instancia.toLowerCase()}` : ''}${p.estadio ? ` en ${p.estadio}` : ''}.`,
-    startDate: p.fecha,
-    endDate: finEstimado(p.fecha),
+    // Sin horario confirmado (00:00) va solo el día: no se le dice a Google una hora inventada.
+    ...(sinHora(p.fecha) ? { startDate: p.fecha.slice(0, 10) } : { startDate: p.fecha, endDate: finEstimado(p.fecha) }),
     sport: 'Football',
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',

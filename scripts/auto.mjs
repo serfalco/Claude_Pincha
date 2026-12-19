@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
 import { proveedores, pedirConRespaldo, tokens } from './lib/ia.mjs';
+import { sinHora } from '../src/lib/fechas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const existe = (p) => access(join(root, p)).then(() => true, () => false);
@@ -85,7 +86,8 @@ if (u && /FULL_TIME|FINAL/.test(u.estado ?? '')) {
 }
 {
   const antes = JSON.stringify(home.proximos);
-  let lista = home.proximos.filter((p) => p.fecha > ahora);
+  // Un partido con hora a confirmar (00:00) sigue en la lista todo su día.
+  let lista = home.proximos.filter((p) => p.fecha > ahora || (sinHora(p.fecha) && p.fecha.slice(0, 10) >= hoyF));
   for (const p of datos.proximos ?? []) {
     if (!fa.some((x) => x.rival === p.rival && x.fecha === p.fecha)) { anotar(`Próximo: ${p.rival} ${p.fecha.slice(0, 16)} solo en ESPN (o con otra hora): no se toca`); continue; }
     const i = lista.findIndex((x) => mismoDia(x, p));

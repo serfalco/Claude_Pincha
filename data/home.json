@@ -115,7 +115,15 @@
     "youtube": "e7vsoAj6gzQ",
     "instagram": "DezXyprRVX5"
   },
-  "proximos": [],
+  "proximos": [
+    {
+      "rival": "Peñarol",
+      "fecha": "2027-01-15T00:00:00-03:00",
+      "torneo": "Serie Río de la Plata",
+      "instancia": "Amistoso",
+      "condicion": "visitante"
+    }
+  ],
   "ultimo": {
     "rival": "Palmeiras",
     "golesPropios": 0,

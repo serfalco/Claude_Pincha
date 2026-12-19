@@ -1,5 +1,5 @@
 import { html } from '../lib/html.mjs';
-import { fechas } from '../lib/fechas.mjs';
+import { fechas, sinHora } from '../lib/fechas.mjs';
 import { header } from '../components/header.mjs';
 import { footer } from '../components/footer.mjs';
 import { siete } from '../components/hoy.mjs';
@@ -35,7 +35,7 @@ ${header(ctxF)}
     <div class="wrap">
       <p class="kicker"><span class="dot" aria-hidden="true"></span>${torneo}</p>
       <h1 id="partido-titulo" class="hoy__titular">${jugado ? marcadorPartido(p) : nombre}</h1>
-      <p class="hoy__resumen"><time datetime="${p.fecha}">${f.larga(p.fecha)} · ${f.hora(p.fecha)}</time> (${tp.horaArg})${p.estadio ? ` · ${p.estadio}` : ''}</p>
+      <p class="hoy__resumen"><time datetime="${p.fecha}">${f.larga(p.fecha)} · ${f.hora(p.fecha)}</time>${sinHora(p.fecha) ? '' : ` (${tp.horaArg})`}${p.estadio ? ` · ${p.estadio}` : ''}</p>
       ${jugado
         ? html`<p class="dia__resultado">${tp.final}: ${t.estados[estado]}</p>
       ${p.goles?.length ? html`<p class="hoy__resumen">⚽ ${tp.goles}: ${golesTexto(p.goles, t)}</p>` : ''}`

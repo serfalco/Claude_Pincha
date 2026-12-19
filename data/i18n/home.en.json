@@ -68,7 +68,12 @@
       "alt": "An Estudiantes player handles the ball against Flamengo in the Copa Libertadores semi‑final."
     }
   },
-  "proximos": [],
+  "proximos": [
+    {
+      "torneo": "Serie Río de la Plata",
+      "instancia": "Friendly"
+    }
+  ],
   "ultimo": {
     "torneo": "Copa Libertadores · Final"
   },
