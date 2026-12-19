@@ -1,80 +1,71 @@
 {
   "hoy": {
-    "titular": "Palacios confirmado, Sosa renovou e avança em Castro",
-    "resumen": "El Pincha blindou Tomás Palacios até 2030 e renovou José Sosa. Além disso, a renovação de Alexis Castro acelera e chegam novidades de mercado.",
+    "titular": "Estudiantes busca reforços e confirma renovações",
+    "resumen": "O Pincha continua sem receber ofertas por Tiago Palacios apesar do interesse de Boca e Panathinaikos. Além disso, o clube avança na renovação de Alexis Castro e confirma Tomás Palacios até 2030.",
     "siete": [
       {
-        "titulo": "Estudiantes avança na renovação de Alexis Castro",
-        "texto": "O clube negocia uma extensão de vários anos para o meio-campista, que se perfila como titular indiscutível."
+        "titulo": "Estudiantes mira o atacante uruguaio Thiago Borbas",
+        "texto": "O Pincha busca reforçar o ataque com o artilheiro do Atlético Mineiro, dirigido por Eduardo Domínguez."
       },
       {
-        "titulo": "Tomás Palacios confirmado até 2030",
-        "texto": "O clube executou a cláusula de compra com Inter e blindou o defensor até 2030."
+        "titulo": "Sem ofertas por Tiago Palacios apesar do interesse de Boca",
+        "texto": "A diretoria definiu uma pretensão econômica, mas até agora nenhum clube apresentou uma proposta."
       },
       {
-        "titulo": "José Sosa renovou por uma temporada",
-        "texto": "O meio-campista de 41 anos assinou um novo contrato com revisão em meados de 2027."
+        "titulo": "River avança em seu objetivo de contratar um jogador do Pincha",
+        "texto": "O clube confirmou que recebeu o OK do Estudiantes para incorporar o reforço que busca para a Libertadores."
       },
       {
-        "titulo": "O conflito de Farías com San Lorenzo se agrava",
-        "texto": "O atacante intensificou a pressão por falta de pagamentos e seu retorno ao Estudiantes volta a ser uma opção."
+        "titulo": "Avançam as negociações para renovar Alexis Castro",
+        "texto": "O volante, titular indiscutível, está perto de assinar uma extensão de vários anos."
       },
       {
-        "titulo": "Portland Timbers lança oferta superior a Fabricio Pérez",
-        "texto": "O meio-campista está perto de fechar sua passagem para a MLS após a proposta do clube estadunidense."
+        "titulo": "Tomás Palacios fica blindado até 2030",
+        "texto": "O clube executou a cláusula de compra com o Inter e garantiu o defensor pela próxima década."
       },
       {
-        "titulo": "Esteban Andrada será titular em 2027",
-        "texto": "O goleiro argentino foi reconhecido pela Liga e chega como opção sob as traves para competir pela titularidade."
+        "titulo": "José Sosa renovou seu contrato por uma temporada",
+        "texto": "O midfielder de 41 anos seguirá no Pincha, com revisão prevista para a metade de 2027."
       },
       {
-        "titulo": "Estudiantes valoriza Tiago Palacios diante do interesse de Boca",
-        "texto": "O clube colocou preço no meio-campista enquanto recebe ofertas de Boca Juniors e Panathinaikos."
+        "titulo": "O conflito de Facundo Farías com o San Lorenzo foi resolvido",
+        "texto": "O Ciclón pagou a dívida e o atacante não retornará ao Estudiantes."
       }
     ],
     "linea": [
       {
+        "texto": "Fernando Zuqui pode ser uma opção a menos para o Pincha após aparecer no radar de um clube argentino."
+      },
+      {
+        "texto": "River recebeu o visto bom do Estudiantes para somar um reforço de alto nível para a Libertadores."
+      },
+      {
+        "texto": "O Pincha continua buscando um atacante de hierarquia para reforçar o ataque de Alexander Medina."
+      },
+      {
+        "texto": "Ainda não chegaram ofertas por Tiago Palacios, apesar do interesse de Boca e do exterior."
+      },
+      {
+        "texto": "Estudiantes obteve sua primeira venda internacional com a transferência de Facundo Rodríguez ao CSKA Sofía."
+      },
+      {
+        "texto": "O clube tem os olhos postos em Thiago Borbas, atacante uruguaio do Atlético Mineiro."
+      },
+      {
+        "texto": "River mira contratar um multicampeão que também interessa ao Boca e ao Pincha."
+      },
+      {
+        "texto": "Foi publicada a lista de jogadores do Estudiantes para a Copa Libertadores 2026."
+      },
+      {
         "texto": "Verón declarou que Estudiantes é sua vida e analisou os desafios do clube."
       },
       {
-        "texto": "Ex-jogador Juan Manuel Azconzábal dirigiu sua primeira prática em seu novo clube."
-      },
-      {
-        "texto": "A Conmebol ajustou o regulamento da Libertadores e da Sudamericana após o caso Estudiantes."
-      },
-      {
-        "texto": "El Pincha obteve uma posição privilegiada e será cabeça de série na Sudamericana."
-      },
-      {
-        "texto": "O clube tem de olho em um atacante do Boca para reforçar o ataque."
-      },
-      {
-        "texto": "Estudiantes impulsionou a continuidade de Alexis Castro como titular."
-      },
-      {
-        "texto": "O Polaco voltou a exibir a camisa do Pincha em um evento institucional."
-      },
-      {
-        "texto": "Avançou a negociação para renovar Alexis Castro; os anos do contrato serão definidos."
-      },
-      {
-        "texto": "A Conmebol anunciou novas regras para a Libertadores após o caso Marcos Rojo."
-      },
-      {
-        "texto": "São conhecidos os 64 classificados para a Copa Argentina 2027 e os possíveis rivais do Pincha."
-      },
-      {
-        "texto": "Verón criticou a AFA por sua falta de atenção ao público."
-      },
-      {
-        "texto": "Foi apresentada a filial do Estudiantes em San Martín de los Andes."
-      },
-      {
-        "texto": "A Lei Rojo introduz mudanças na Libertadores em razão do caso Estudiantes."
+        "texto": "A Conmebol ajustou o regulamento da Libertadores e da Sul‑Americana após o caso Estudiantes."
       }
     ],
     "foto": {
-      "alt": "Alexander Medina fala aos jogadores do Estudiantes em um treinamento."
+      "alt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
     }
   },
   "proximos": [],

@@ -1,0 +1,124 @@
+{
+  "fecha": "2026-12-19",
+  "titular": {
+    "es": "Estudiantes busca refuerzos y confirma renovaciones",
+    "en": "Estudiantes seek reinforcements and confirm renewals",
+    "pt": "Estudiantes busca reforços e confirma renovações"
+  },
+  "resumen": {
+    "es": "El Pincha sigue sin recibir ofertas por Tiago Palacios pese al interés de Boca y Panathinaikos. Además, el club avanza en la renovación de Alexis Castro y confirma a Tomás Palacios hasta 2030.",
+    "en": "Pincha still hasn't received offers for Tiago Palacios despite interest from Boca and Panathinaikos. Moreover, the club is progressing with Alexis Castro's renewal and has confirmed Tomás Palacios until 2,030.",
+    "pt": "O Pincha continua sem receber ofertas por Tiago Palacios apesar do interesse de Boca e Panathinaikos. Além disso, o clube avança na renovação de Alexis Castro e confirma Tomás Palacios até 2030."
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "thiago-borbas-interes",
+      "titulo": {
+        "es": "Estudiantes apunta al delantero uruguayo Thiago Borbas",
+        "en": "Estudiantes target Uruguayan striker Thiago Borbas",
+        "pt": "Estudiantes mira o atacante uruguaio Thiago Borbas"
+      },
+      "texto": {
+        "es": "El Pincha busca reforzar el ataque con el goleador de Atlético Mineiro, dirigido por Eduardo Domínguez.",
+        "en": "Pincha are looking to bolster the attack with the goal‑scorer from Atlético Mineiro, coached by Eduardo Domínguez.",
+        "pt": "O Pincha busca reforçar o ataque com o artilheiro do Atlético Mineiro, dirigido por Eduardo Domínguez."
+      }
+    },
+    {
+      "tema": "tiago-palacios-precio",
+      "titulo": {
+        "es": "Sin ofertas por Tiago Palacios pese al interés de Boca",
+        "en": "No offers for Tiago Palacios despite Boca's interest",
+        "pt": "Sem ofertas por Tiago Palacios apesar do interesse de Boca"
+      },
+      "texto": {
+        "es": "La dirigencia fijó una pretensión económica, pero hasta ahora ningún club ha presentado una propuesta.",
+        "en": "The board set a price tag, but so far no club has lodged a bid.",
+        "pt": "A diretoria definiu uma pretensão econômica, mas até agora nenhum clube apresentou uma proposta."
+      }
+    },
+    {
+      "tema": "river-interes",
+      "titulo": {
+        "es": "River avanza en su objetivo de fichar a un jugador del Pincha",
+        "en": "River progress in their aim to sign a Pincha player",
+        "pt": "River avança em seu objetivo de contratar um jogador do Pincha"
+      },
+      "texto": {
+        "es": "El club confirmó que recibió el OK de Estudiantes para incorporar al refuerzo que busca para la Libertadores.",
+        "en": "The club confirmed they received Estudiantes' go‑ahead to bring in the reinforcement they are seeking for the Libertadores.",
+        "pt": "O clube confirmou que recebeu o OK do Estudiantes para incorporar o reforço que busca para a Libertadores."
+      }
+    },
+    {
+      "tema": "alexis-castro-renovacion",
+      "titulo": {
+        "es": "Avanzan las negociaciones para renovar a Alexis Castro",
+        "en": "Negotiations progress to renew Alexis Castro",
+        "pt": "Avançam as negociações para renovar Alexis Castro"
+      },
+      "texto": {
+        "es": "El volante, titular indiscutible, está cerca de firmar una extensión de varios años.",
+        "en": "The midfielder, an undisputed starter, is close to signing a multi‑year extension.",
+        "pt": "O volante, titular indiscutível, está perto de assinar uma extensão de vários anos."
+      }
+    },
+    {
+      "tema": "tomas-palacios",
+      "titulo": {
+        "es": "Tomás Palacios queda blindado hasta 2030",
+        "en": "Tomás Palacios secured until 2,030",
+        "pt": "Tomás Palacios fica blindado até 2030"
+      },
+      "texto": {
+        "es": "El club ejecutó la cláusula de compra con el Inter y aseguró al defensor por la próxima década.",
+        "en": "The club triggered the purchase clause with Inter and locked in the defender for the coming decade.",
+        "pt": "O clube executou a cláusula de compra com o Inter e garantiu o defensor pela próxima década."
+      }
+    },
+    {
+      "tema": "jose-sosa-renovacion",
+      "titulo": {
+        "es": "José Sosa renovó su contrato por una temporada",
+        "en": "José Sosa renewed his contract for one season",
+        "pt": "José Sosa renovou seu contrato por uma temporada"
+      },
+      "texto": {
+        "es": "El mediocampista de 41 años seguirá en el Pincha, con revisión prevista a mitad de 2027.",
+        "en": "The 41‑year‑old midfielder will remain at Pincha, with a review slated for mid‑2,027.",
+        "pt": "O midfielder de 41 anos seguirá no Pincha, com revisão prevista para a metade de 2027."
+      }
+    },
+    {
+      "tema": "facundo-farias-conflicto",
+      "titulo": {
+        "es": "Se resolvió el conflicto de Facundo Farías con San Lorenzo",
+        "en": "The dispute involving Facundo Farías with San Lorenzo has been resolved",
+        "pt": "O conflito de Facundo Farías com o San Lorenzo foi resolvido"
+      },
+      "texto": {
+        "es": "El Ciclón pagó la deuda y el delantero no regresará a Estudiantes.",
+        "en": "The Ciclón settled the debt and the striker will not return to Estudiantes.",
+        "pt": "O Ciclón pagou a dívida e o atacante não retornará ao Estudiantes."
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-16_se-define-en-el-maracana_3",
+    "alt": {
+      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
+      "en": "An Estudiantes player handles the ball against Flamengo in the Copa Libertadores semi‑final.",
+      "pt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
+    }
+  },
+  "linea": []
+}

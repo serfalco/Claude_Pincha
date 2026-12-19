@@ -1,80 +1,71 @@
 {
   "hoy": {
-    "titular": "Palacios confirmed, Sosa renewed and progress on Castro",
-    "resumen": "El Pincha secured Tomás Palacios until 2030 and renewed José Sosa. Moreover, Alexis Castro's renewal is being fast‑tracked and market news arrive.",
+    "titular": "Estudiantes seek reinforcements and confirm renewals",
+    "resumen": "Pincha still hasn't received offers for Tiago Palacios despite interest from Boca and Panathinaikos. Moreover, the club is progressing with Alexis Castro's renewal and has confirmed Tomás Palacios until 2,030.",
     "siete": [
       {
-        "titulo": "Estudiantes make progress on Alexis Castro's renewal",
-        "texto": "The club is negotiating a multi‑year extension for the midfielder, who is shaping up as an undisputed starter."
+        "titulo": "Estudiantes target Uruguayan striker Thiago Borbas",
+        "texto": "Pincha are looking to bolster the attack with the goal‑scorer from Atlético Mineiro, coached by Eduardo Domínguez."
       },
       {
-        "titulo": "Tomás Palacios confirmed until 2030",
-        "texto": "The club triggered the purchase clause with Inter and secured the defender until 2030."
+        "titulo": "No offers for Tiago Palacios despite Boca's interest",
+        "texto": "The board set a price tag, but so far no club has lodged a bid."
       },
       {
-        "titulo": "José Sosa renewed for one season",
-        "texto": "The 41‑year‑old midfielder signed a new contract with a review clause in mid‑2027."
+        "titulo": "River progress in their aim to sign a Pincha player",
+        "texto": "The club confirmed they received Estudiantes' go‑ahead to bring in the reinforcement they are seeking for the Libertadores."
       },
       {
-        "titulo": "Farías' dispute with San Lorenzo escalates",
-        "texto": "The forward has intensified pressure over unpaid wages and his return to Estudiantes is once again an option."
+        "titulo": "Negotiations progress to renew Alexis Castro",
+        "texto": "The midfielder, an undisputed starter, is close to signing a multi‑year extension."
       },
       {
-        "titulo": "Portland Timbers table a superior offer for Fabricio Pérez",
-        "texto": "The midfielder is close to sealing his move to the MLS following the US club's proposal."
+        "titulo": "Tomás Palacios secured until 2,030",
+        "texto": "The club triggered the purchase clause with Inter and locked in the defender for the coming decade."
       },
       {
-        "titulo": "Esteban Andrada will be a starter in 2027",
-        "texto": "The Argentine goalkeeper was recognised by the League and arrives as a first‑choice option between the posts to compete for the starting spot."
+        "titulo": "José Sosa renewed his contract for one season",
+        "texto": "The 41‑year‑old midfielder will remain at Pincha, with a review slated for mid‑2,027."
       },
       {
-        "titulo": "Estudiantes value Tiago Palacios amid Boca interest",
-        "texto": "The club has set a price for the midfielder while receiving bids from Boca Juniors and Panathinaikos."
+        "titulo": "The dispute involving Facundo Farías with San Lorenzo has been resolved",
+        "texto": "The Ciclón settled the debt and the striker will not return to Estudiantes."
       }
     ],
     "linea": [
       {
+        "texto": "Fernando Zuqui could become a less likely option for Pincha after appearing on an Argentine club's radar."
+      },
+      {
+        "texto": "River received Estudiantes' go‑ahead to add a high‑level signing for the Libertadores."
+      },
+      {
+        "texto": "Pincha continue searching for a top‑flight striker to bolster Alexander Medina's attack."
+      },
+      {
+        "texto": "No offers have arrived for Tiago Palacios yet, despite interest from Boca and abroad."
+      },
+      {
+        "texto": "Estudiantes recorded their first overseas sale with the transfer of Facundo Rodríguez to CSKA Sofia."
+      },
+      {
+        "texto": "The club have their eyes on Thiago Borbas, Uruguayan striker from Atlético Mineiro."
+      },
+      {
+        "texto": "River aim to sign a multiple‑champion who also interests Boca and Pincha."
+      },
+      {
+        "texto": "Estudiantes' squad for the 2,026 Libertadores has been released."
+      },
+      {
         "texto": "Verón declared that Estudiantes is his life and analysed the club's challenges."
       },
       {
-        "texto": "Former player Juan Manuel Azconzábal led his first training session at his new club."
-      },
-      {
-        "texto": "CONMEBOL adjusted the regulations of the Libertadores and Sudamericana following the Estudiantes case."
-      },
-      {
-        "texto": "El Pincha secured a privileged spot and will be a seeded team in the Sudamericana."
-      },
-      {
-        "texto": "The club has its sights on a Boca forward to bolster the attack."
-      },
-      {
-        "texto": "Estudiantes pushed for Alexis Castro's continuation as a starter."
-      },
-      {
-        "texto": "El Polaco once again wore the Pincha shirt at an institutional event."
-      },
-      {
-        "texto": "Negotiations progressed to renew Alexis Castro; the contract length will be decided."
-      },
-      {
-        "texto": "CONMEBOL announced new rules for the Libertadores following the Marcos Rojo case."
-      },
-      {
-        "texto": "The 64 qualifiers for the 2027 Copa Argentina are known and the potential opponents for El Pincha."
-      },
-      {
-        "texto": "Verón criticised the AFA for its lack of attention to the public."
-      },
-      {
-        "texto": "Estudiantes' affiliate in San Martín de los Andes was presented."
-      },
-      {
-        "texto": "The Rojo Law introduces changes to the Libertadores as a result of the Estudiantes case."
+        "texto": "CONMEBOL tweaked the Libertadores and Sudamericana regulations following the Estudiantes case."
       }
     ],
     "foto": {
-      "alt": "Alexander Medina speaks to Estudiantes players in training."
+      "alt": "An Estudiantes player handles the ball against Flamengo in the Copa Libertadores semi‑final."
     }
   },
   "proximos": [],

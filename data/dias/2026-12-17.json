@@ -157,15 +157,23 @@
   ],
   "linea": [
     {
+      "hora": "2026-12-17T23:24:00-03:00",
+      "fuente": "ESPN Ecuador",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMG1fNDM1VXlLYWJmMDgzOWVlVnhsSHlOZ25DMGpYc0w3YkF0ZFdyYjZjZ3J5QV9IOEMwVVh5LVJaNmtOb3AyVU5oakg1TFdEZXMzM0ZzcWZwcnZyYl82ZXZIWGRQQnBxYV83RmxrNlNkMnFrSTc1ZzYtdy1TOGs3QTdiTGFCM3VNS2x2ZWNXQWF0T0JFYk40?oc=5",
+      "texto": {
+        "es": "Se publicó la plantilla de Estudiantes para la Copa Libertadores 2026.",
+        "en": "Estudiantes' squad for the 2,026 Libertadores has been released.",
+        "pt": "Foi publicada a lista de jogadores do Estudiantes para a Copa Libertadores 2026."
+      }
+    },
+    {
       "hora": "2026-12-17T22:49:00-03:00",
       "fuente": "Club",
       "url": "https://estudiantesdelaplata.com/estudiantes-es-mi-vida-3/",
       "texto": {
         "es": "Verón declaró que Estudiantes es su vida y analizó los desafíos del club.",
         "en": "Verón declared that Estudiantes is his life and analysed the club's challenges.",
-        "pt": "Verón declarou que Estudiantes é sua vida e analisou os desafios do clube.",
-        "zh": "Verón 表示 Estudiantes 是他的生命，并分析了俱乐部的挑战。",
-        "hi": "Verón ने कहा कि Estudiantes उनका जीवन है और क्लब की चुनौतियों का विश्लेषण किया।"
+        "pt": "Verón declarou que Estudiantes é sua vida e analisou os desafios do clube."
       }
     },
     {
@@ -186,10 +194,8 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRnRTVWtpY0ZncVU1VlF5Q2k5WkhBeTRNMVQ4eXNQczV1eWVEV2dhdVVmNDhPQXU5eV9KMTVDQ3hHOHlSYjFVU2dxY3FXcWNURGFlSTBVX19SSkxHVjlteURWekRfelRDNWVETU5zWjNua0NMTnQzZUFHVXJtSG4zV0t3cTRYcElsQzRXbTM4OG5CX05vV0JGQTlzWEdET0l6bmo5TGJCRE96RUFhVlZscEwwNXBnYTlrLWVlMnRmMG16dV9tWEVEbGdleEM0TWE2UjZpTHNoNWFzQjRkSVVlZ05vdFN0UkE3VEJwQ3d30gHzAUFVX3lxTFBQNHNvU2thZEo4UklQWkh4NWNCakJGRktvcER5dU5wZGdGWlZmMkN2TE80T041cFV1WVNtSGs4dFJnWDJkUVZNcG1xSDZpeTFHMGc1UVNQNXpta0dhV0xYWmNRamNMUm9pc2FUQTVoSklqOVhaTXlWZ1BTSHZaMklOSTJhWFFvcU1nVXVVZXZqYl9MQUxGYnV5YlZhV25XZ3hacjN0ZVRzaUN5bHlrQU5BYkgwOWZHQkRDVVNITTVNZW96bHJJS2UyVGxNSFUydVRxYjlqUU53WmZzMmdtQXVsUGVBTlNiZDJOVzE3dnJRQmZ2VQ?oc=5",
       "texto": {
         "es": "La Conmebol ajustó el reglamento de la Libertadores y Sudamericana tras el caso Estudiantes.",
-        "en": "CONMEBOL adjusted the regulations of the Libertadores and Sudamericana following the Estudiantes case.",
-        "pt": "A Conmebol ajustou o regulamento da Libertadores e da Sudamericana após o caso Estudiantes.",
-        "zh": "Conmebol 调整了 Libertadores 和 Sudamericana 的规则，因 Estudiantes 案件。",
-        "hi": "Conmebol ने Estudiantes मामले के बाद Libertadores और Sudamericana के नियमों को समायोजित किया।"
+        "en": "CONMEBOL tweaked the Libertadores and Sudamericana regulations following the Estudiantes case.",
+        "pt": "A Conmebol ajustou o regulamento da Libertadores e da Sul‑Americana após o caso Estudiantes."
       }
     },
     {

@@ -1,54 +1,99 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-18T07:08:00-03:00",
+  "actualizado": "2026-12-19T07:08:00-03:00",
   "hoy": {
-    "titular": "Palacios confirmado, Sosa renovó y se avanza en Castro",
+    "titular": "Estudiantes busca refuerzos y confirma renovaciones",
     "foto": {
-      "id": "2026-11-11_medina-convoco-a-todos_1",
-      "alt": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento."
+      "id": "2026-10-16_se-define-en-el-maracana_3",
+      "alt": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores."
     },
-    "resumen": "El Pincha blindó a Tomás Palacios hasta 2030 y renovó a José Sosa. Además, se acelera la renovación de Alexis Castro y llegan novedades de mercado.",
+    "resumen": "El Pincha sigue sin recibir ofertas por Tiago Palacios pese al interés de Boca y Panathinaikos. Además, el club avanza en la renovación de Alexis Castro y confirma a Tomás Palacios hasta 2030.",
     "siete": [
       {
-        "tema": "alexis-castro-renovacion",
-        "titulo": "Estudiantes avanza en la renovación de Alexis Castro",
-        "texto": "El club negocia una extensión de varios años para el volante, que se perfila como titular indiscutible."
-      },
-      {
-        "tema": "tomas-palacios",
-        "titulo": "Tomás Palacios confirmado hasta 2030",
-        "texto": "El club ejecutó la cláusula de compra con Inter y blindó al defensor hasta 2030."
-      },
-      {
-        "tema": "jose-sosa-renovacion",
-        "titulo": "José Sosa renovó por una temporada",
-        "texto": "El mediocampista de 41 años firmó un nuevo contrato con revisión a mitad de 2027."
-      },
-      {
-        "tema": "facundo-farias-conflicto",
-        "titulo": "Se agrava el conflicto de Farías con San Lorenzo",
-        "texto": "El delantero intensificó la presión por falta de pagos y su regreso a Estudiantes vuelve a ser una opción.",
-        "novedad": "Intensificó la presión por falta de pagos"
-      },
-      {
-        "tema": "fabricio-perez-mls",
-        "titulo": "Portland Timbers lanza oferta superadora a Fabricio Pérez",
-        "texto": "El mediocampista está cerca de cerrar su pase a la MLS tras la propuesta del club estadounidense.",
-        "novedad": "Oferta superadora de Portland Timbers"
-      },
-      {
-        "tema": "andrada-arquero",
-        "titulo": "Esteban Andrada será titular en 2027",
-        "texto": "El arquero argentino fue reconocido por la Liga y llega como opción bajo palos para competir por la titularidad.",
-        "novedad": "Reconocido por la Liga como titular 2027"
+        "tema": "thiago-borbas-interes",
+        "titulo": "Estudiantes apunta al delantero uruguayo Thiago Borbas",
+        "texto": "El Pincha busca reforzar el ataque con el goleador de Atlético Mineiro, dirigido por Eduardo Domínguez."
       },
       {
         "tema": "tiago-palacios-precio",
-        "titulo": "Estudiantes valora a Tiago Palacios ante el interés de Boca",
-        "texto": "El club puso precio al volante mientras recibe ofertas de Boca Juniors y Panathinaikos."
+        "titulo": "Sin ofertas por Tiago Palacios pese al interés de Boca",
+        "texto": "La dirigencia fijó una pretensión económica, pero hasta ahora ningún club ha presentado una propuesta."
+      },
+      {
+        "tema": "river-interes",
+        "titulo": "River avanza en su objetivo de fichar a un jugador del Pincha",
+        "texto": "El club confirmó que recibió el OK de Estudiantes para incorporar al refuerzo que busca para la Libertadores."
+      },
+      {
+        "tema": "alexis-castro-renovacion",
+        "titulo": "Avanzan las negociaciones para renovar a Alexis Castro",
+        "texto": "El volante, titular indiscutible, está cerca de firmar una extensión de varios años."
+      },
+      {
+        "tema": "tomas-palacios",
+        "titulo": "Tomás Palacios queda blindado hasta 2030",
+        "texto": "El club ejecutó la cláusula de compra con el Inter y aseguró al defensor por la próxima década."
+      },
+      {
+        "tema": "jose-sosa-renovacion",
+        "titulo": "José Sosa renovó su contrato por una temporada",
+        "texto": "El mediocampista de 41 años seguirá en el Pincha, con revisión prevista a mitad de 2027."
+      },
+      {
+        "tema": "facundo-farias-conflicto",
+        "titulo": "Se resolvió el conflicto de Facundo Farías con San Lorenzo",
+        "texto": "El Ciclón pagó la deuda y el delantero no regresará a Estudiantes."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-18T21:24:00-03:00",
+        "texto": "Fernando Zuqui podría ser una opción menos para el Pincha tras aparecer en el radar de un club argentino.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQnMxSTRqaUVqbE00TFF4ek4wTGh4ZWxCR0tFVGxuWjBwbm1KRGhiZVNnYnNtQXFCTWxzLV9PbmpRT1U4bENzSjJMMWg4aHhfMjN6UVZzUnJZaVkzdXNmR0JHOHBMNFFRZWo4NGtZMTBSTldhNnExNmpNYzRSUVBxV1NvQTdUY2ladElsNHVrMFFpUVJyS3JVZTZPdDJCWDlVYktFSm5PQ3R1bEN2dnpZcTAwRkVSSlRIakRCVWhzODUyTHVwazc5Yld6am4?oc=5"
+      },
+      {
+        "hora": "2026-12-18T16:30:00-03:00",
+        "texto": "River recibió el visto bueno de Estudiantes para sumar a un refuerzo de alto nivel para la Libertadores.",
+        "fuente": "El Intransigente",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3FWSzVTdEJ1UWxFMDg0V3dQbDkzcm5WWFBHbUJCeElHclU3S2xkQlpyQzRNdTltMWZIdUxudFJoNllhNTltTlAyN3NHeVZHZmpBcmFGbE85ME1hTkZjcGNsOFQ3Zy0ySk1sTFd3dEdrelBfY0JJdmFKa0dwamw5bl9tZF8wbjRRNkxwOEVBSFNFVDhjbFFUVE1CNklWODg3MHZERTBuNXloaEtHdC05VkN1ZjhQcjdTSW13MFltM0g0UQ?oc=5"
+      },
+      {
+        "hora": "2026-12-18T16:15:00-03:00",
+        "texto": "El Pincha sigue buscando un delantero de jerarquía para reforzar el ataque de Alexander Medina.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/cuales-son-los-delanteros-los-que-estudiantes-suena-el-mercado-pases-n139208"
+      },
+      {
+        "hora": "2026-12-18T14:25:00-03:00",
+        "texto": "Aún no llegaron ofertas por Tiago Palacios, pese al interés de Boca y del exterior.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/pese-al-interes-boca-estudiantes-aun-no-recibio-ofertas-tiago-palacios-n139205"
+      },
+      {
+        "hora": "2026-12-18T14:14:00-03:00",
+        "texto": "Estudiantes obtuvo su primera venta internacional con la transferencia de Facundo Rodríguez al CSKA Sofía.",
+        "fuente": "Infocielo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOV9BS2JUTjRqT2tuYllNblRIaXhtR1dwQ0J5RGFLOC16V29NWldFQjdPMThiMG5GZVg0UWxLN3RibUFHVnRJVzU5Wkc4d2lqNGxrWWE2WFhQWDdMaVphRlU1cjdTVEhOSXBCZXc5dklmRENJeHVBWWJsYUV5VEhrWW9QMXdZNFVwOS15STJndkJuQmNTSFlVS3ZFWTJ4QlZlNkY4Y29YOThHa1JOeldqckVoRGdrU1ZqT2Q4dnFEUG1qZ2FjSDdlVl8tOA?oc=5"
+      },
+      {
+        "hora": "2026-12-18T12:33:00-03:00",
+        "texto": "El club tiene los ojos puestos en Thiago Borbas, delantero uruguayo de Atlético Mineiro.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes-va-un-delantero-uruguayo-que-es-dirigido-eduardo-dominguez-n139197"
+      },
+      {
+        "hora": "2026-12-18T12:14:00-03:00",
+        "texto": "River apunta a fichar a un multicampeón que también interesa a Boca y al Pincha.",
+        "fuente": "El Día",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWFaaWJOdjFLWmYyeHV0cUZXZ004cl82Z01TendRM1E5Zi1xODZBS3VCWjViM1BPLVJUSEN2NFlKYTJ1Q3I2SXd1MGFxdUhVaTNqUXpINlJQMkV5ZWlBWEVtX2pNcVNsVERldTA4eGtLNGVUalR6czlRRzM1cWZVODhpdFhGQXZFTTB4QV9OTlhoTW00LWZMZ2Fxc0NYMUhsUXBGOS1rUXMyX0MyRTVB?oc=5"
+      },
+      {
+        "hora": "2026-12-17T23:24:00-03:00",
+        "texto": "Se publicó la plantilla de Estudiantes para la Copa Libertadores 2026.",
+        "fuente": "ESPN Ecuador",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMG1fNDM1VXlLYWJmMDgzOWVlVnhsSHlOZ25DMGpYc0w3YkF0ZFdyYjZjZ3J5QV9IOEMwVVh5LVJaNmtOb3AyVU5oakg1TFdEZXMzM0ZzcWZwcnZyYl82ZXZIWGRQQnBxYV83RmxrNlNkMnFrSTc1ZzYtdy1TOGs3QTdiTGFCM3VNS2x2ZWNXQWF0T0JFYk40?oc=5"
+      },
       {
         "hora": "2026-12-17T22:49:00-03:00",
         "texto": "Verón declaró que Estudiantes es su vida y analizó los desafíos del club.",
@@ -56,76 +101,10 @@
         "url": "https://estudiantesdelaplata.com/estudiantes-es-mi-vida-3/"
       },
       {
-        "hora": "2026-12-17T21:56:00-03:00",
-        "texto": "Ex jugador Juan Manuel Azconzábal dirigió su primera práctica en su nuevo club.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0NxZ1ZSd2RlWVVmMUhaVEJvdllGRUc5YWt2R19VRVJFNWNpTjJvSXNfVHFBMklvZGtYczAzWUtPTWczMlhDdWJXdDNjamx5aEIyTTM1RHQzY2djZVFFVFJTUlJlWjUxQy1qalF4Z3M1RjRRLXdyR3NiWm1wM3RQV2Q1cklveEhyV1RyM0F2NGxkSDNpRkZuLVZkWHV4TnhWSzBaMmg3S1Z5SmpUSlMzb2VvdG9DTVRkZXdnQTIzc1AyVnBJWGZybjM0dTZLaHhSNnc?oc=5"
-      },
-      {
         "hora": "2026-12-17T21:20:00-03:00",
         "texto": "La Conmebol ajustó el reglamento de la Libertadores y Sudamericana tras el caso Estudiantes.",
         "fuente": "Alerta Digital",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRnRTVWtpY0ZncVU1VlF5Q2k5WkhBeTRNMVQ4eXNQczV1eWVEV2dhdVVmNDhPQXU5eV9KMTVDQ3hHOHlSYjFVU2dxY3FXcWNURGFlSTBVX19SSkxHVjlteURWekRfelRDNWVETU5zWjNua0NMTnQzZUFHVXJtSG4zV0t3cTRYcElsQzRXbTM4OG5CX05vV0JGQTlzWEdET0l6bmo5TGJCRE96RUFhVlZscEwwNXBnYTlrLWVlMnRmMG16dV9tWEVEbGdleEM0TWE2UjZpTHNoNWFzQjRkSVVlZ05vdFN0UkE3VEJwQ3d30gHzAUFVX3lxTFBQNHNvU2thZEo4UklQWkh4NWNCakJGRktvcER5dU5wZGdGWlZmMkN2TE80T041cFV1WVNtSGs4dFJnWDJkUVZNcG1xSDZpeTFHMGc1UVNQNXpta0dhV0xYWmNRamNMUm9pc2FUQTVoSklqOVhaTXlWZ1BTSHZaMklOSTJhWFFvcU1nVXVVZXZqYl9MQUxGYnV5YlZhV25XZ3hacjN0ZVRzaUN5bHlrQU5BYkgwOWZHQkRDVVNITTVNZW96bHJJS2UyVGxNSFUydVRxYjlqUU53WmZzMmdtQXVsUGVBTlNiZDJOVzE3dnJRQmZ2VQ?oc=5"
-      },
-      {
-        "hora": "2026-12-17T20:25:00-03:00",
-        "texto": "El Pincha obtuvo una posición privilegiada y será cabeza de serie en la Sudamericana.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNk41bnRwTTFJcEtjNGs2cUhCRXdnYktfaW5rbWdhTzhRbkFtUGJVU0JiY1Z0MGNia0JFT21hb1FIOHgtUDlJSXNyTWZmZTljUGRPTlVKb2QyWG1aMkJjbDdNejJ4OVdvSXh0WDZIa21faldRdXBCck1zYWM0LXp3ZzI2b2g1QUtOQ0xPZ010NkVHb2Z2eF9CZjdBMFNubThJYkthT0NqTmx6eDNMMGI5WHc5elRNNUVfNnhydGpTU1JZb05yOUdreWVlaUR1cnM4T1hrdndhUnhEdW9kQzRvNGNUOUtvNXc?oc=5"
-      },
-      {
-        "hora": "2026-12-17T19:57:00-03:00",
-        "texto": "El club tiene en la mira a un delantero de Boca para reforzar el ataque.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/el-jugador-boca-que-estudiantes-tiene-carpeta-n139165"
-      },
-      {
-        "hora": "2026-12-17T19:55:00-03:00",
-        "texto": "Estudiantes impulsó la continuidad de Alexis Castro como titular.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmladldVVVowQTRveG54RWZveTlLTU9wSjVDTGZ1QU1vYS10WC1HRVVXaWk2TmdXdV9ianN4TDNTOVhEbURTY2UxNzdoT05YY2xDaDB4UjV6WU4yRHAxc2szZWhiaGJvOElhSDJZRXZtdHZBZmFMakpra3N0Yk9JbWJ5Yk5XTk9TeVBQcG12R1p5OUlZTzFVRG53MENTM1ZrUFlKUWZQeUVqUQ?oc=5"
-      },
-      {
-        "hora": "2026-12-17T19:36:00-03:00",
-        "texto": "El Polaco volvió a lucir la camiseta del Pincha en un evento institucional.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFRJV2FTamtCbGpENXJDMWxVVjFnX25LQzJ6WmI1OGpPb1VjMmllbE16SFdZb3gzY3IxeE1iTlkwdUh4Q1R1NU5Yd2F5SS16OU1mb2phcFFEeEM2WWVQSlJfd0ZtRmVfaG9mMFpMUktyMHIyeWUzWnl0OTUwUGNiempISjJRZlVoaThldE5NVU94bDdON0t0M3Yzb1NUS1cwY3RqRTM2VDc1TVdhLVQ0VXJRRE5FNW4tOTNzSHZ5M2F0VHFGN08yUnR2VQ?oc=5"
-      },
-      {
-        "hora": "2026-12-17T18:31:00-03:00",
-        "texto": "Avanzó la negociación para renovar a Alexis Castro; se definirán los años del contrato.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-alexis-castro-por-cuantos-anos-firmara-n139168"
-      },
-      {
-        "hora": "2026-12-17T18:29:00-03:00",
-        "texto": "La Conmebol anunció nuevas reglas para la Libertadores tras el caso Marcos Rojo.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/la-copa-libertadores-tendra-nuevas-reglas-y-la-conmebol-tomo-una-decision-el-caso-marcos-rojo-n139163"
-      },
-      {
-        "hora": "2026-12-17T18:28:00-03:00",
-        "texto": "Se conocen los 64 clasificados a la Copa Argentina 2027 y los posibles rivales del Pincha.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTEpmNHB5MWkwakZVb1hSSW9aUmZhNmRiRlRpS1RyU0xwbXp5aGdKNU1DZzVpSG83THlMNGQtaWY4Qk83TVEzRmpLZkdHd3VQMGMxdGJEV0xKTGo5OXBiN0pfMTVZdHlEVnFoRHVwT1pOR2E4MHhLczNiVWljTkRFR3ByLUJZM3JnbUg3ZUNjSDJIWU8wdzItNXByLVNqNlVKT0N5b0M5Qk9JOUJjX3htNFVIQnlzRjZkS04zclVXeHFwVDRCemt5RnlFcEllVFU5bUlJNTk2UTBJVC1PcThGbVl5UENQdw?oc=5"
-      },
-      {
-        "hora": "2026-12-17T17:49:00-03:00",
-        "texto": "Verón criticó a la AFA por su falta de atención a la gente.",
-        "fuente": "Perfil",
-        "url": "https://www.perfil.com/deportes/juan-sebastian-veron-a-la-afa-no-le-importa-la-gente-a2wAc2R61iNg"
-      },
-      {
-        "hora": "2026-12-17T16:33:00-03:00",
-        "texto": "Se presentó la filial de Estudiantes en San Martín de los Andes.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/conociendo-filiales-san-martin-de-los-andes/"
-      },
-      {
-        "hora": "2026-12-17T16:17:00-03:00",
-        "texto": "La Ley Rojo introduce cambios en la Libertadores a raíz del caso Estudiantes.",
-        "fuente": "TyC Sports",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFpXUTI3TU80V2U1WVA1OUpKTVY2VVZUamJqNVNfTHgzbVRQcF9URlFxbWVUeG1CN0FwZzhUODAyRmo4dEFKNGxTaGxpLXpmU3VZaVlmcUZrOFpLSXRIRzVDMWg4b3pkcWs3ZFJzcUh0RkgwOVZvWjNlYzhtVF9lMDNJb2JBb0ZPT3Z4LTEyV090XzFLdzJNQ3FYOG44NnV6V2lCVE82Sl9wNm5nM1VjX2JKSnhULVh5eGxjTjFJTDZQTVhxcUUwYkVQeHJ2dkZ5UjFjaF82d1A?oc=5"
       }
     ]
   },

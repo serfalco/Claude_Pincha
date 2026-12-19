@@ -23,6 +23,16 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-11-11_medina-convoco-a-todos_1",
+    "alt": {
+      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
+      "en": "Alexander Medina speaks to Estudiantes players in training.",
+      "pt": "Alexander Medina fala aos jogadores do Estudiantes em um treinamento.",
+      "zh": "Alexander Medina 在训练中对 Estudiantes 球员讲话。",
+      "hi": "Alexander Medina Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
+    }
+  },
   "siete": [
     {
       "tema": "alexis-castro-renovacion",
@@ -147,15 +157,76 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-11-11_medina-convoco-a-todos_1",
-    "alt": {
-      "es": "Alexander Medina les habla a los jugadores de Estudiantes en un entrenamiento.",
-      "en": "Alexander Medina speaks to Estudiantes players in training.",
-      "pt": "Alexander Medina fala aos jogadores do Estudiantes em um treinamento.",
-      "zh": "Alexander Medina 在训练中对 Estudiantes 球员讲话。",
-      "hi": "Alexander Medina Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
+  "linea": [
+    {
+      "hora": "2026-12-18T21:24:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQnMxSTRqaUVqbE00TFF4ek4wTGh4ZWxCR0tFVGxuWjBwbm1KRGhiZVNnYnNtQXFCTWxzLV9PbmpRT1U4bENzSjJMMWg4aHhfMjN6UVZzUnJZaVkzdXNmR0JHOHBMNFFRZWo4NGtZMTBSTldhNnExNmpNYzRSUVBxV1NvQTdUY2ladElsNHVrMFFpUVJyS3JVZTZPdDJCWDlVYktFSm5PQ3R1bEN2dnpZcTAwRkVSSlRIakRCVWhzODUyTHVwazc5Yld6am4?oc=5",
+      "texto": {
+        "es": "Fernando Zuqui podría ser una opción menos para el Pincha tras aparecer en el radar de un club argentino.",
+        "en": "Fernando Zuqui could become a less likely option for Pincha after appearing on an Argentine club's radar.",
+        "pt": "Fernando Zuqui pode ser uma opção a menos para o Pincha após aparecer no radar de um clube argentino."
+      }
+    },
+    {
+      "hora": "2026-12-18T16:30:00-03:00",
+      "fuente": "El Intransigente",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3FWSzVTdEJ1UWxFMDg0V3dQbDkzcm5WWFBHbUJCeElHclU3S2xkQlpyQzRNdTltMWZIdUxudFJoNllhNTltTlAyN3NHeVZHZmpBcmFGbE85ME1hTkZjcGNsOFQ3Zy0ySk1sTFd3dEdrelBfY0JJdmFKa0dwamw5bl9tZF8wbjRRNkxwOEVBSFNFVDhjbFFUVE1CNklWODg3MHZERTBuNXloaEtHdC05VkN1ZjhQcjdTSW13MFltM0g0UQ?oc=5",
+      "texto": {
+        "es": "River recibió el visto bueno de Estudiantes para sumar a un refuerzo de alto nivel para la Libertadores.",
+        "en": "River received Estudiantes' go‑ahead to add a high‑level signing for the Libertadores.",
+        "pt": "River recebeu o visto bom do Estudiantes para somar um reforço de alto nível para a Libertadores."
+      }
+    },
+    {
+      "hora": "2026-12-18T16:15:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/cuales-son-los-delanteros-los-que-estudiantes-suena-el-mercado-pases-n139208",
+      "texto": {
+        "es": "El Pincha sigue buscando un delantero de jerarquía para reforzar el ataque de Alexander Medina.",
+        "en": "Pincha continue searching for a top‑flight striker to bolster Alexander Medina's attack.",
+        "pt": "O Pincha continua buscando um atacante de hierarquia para reforçar o ataque de Alexander Medina."
+      }
+    },
+    {
+      "hora": "2026-12-18T14:25:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/pese-al-interes-boca-estudiantes-aun-no-recibio-ofertas-tiago-palacios-n139205",
+      "texto": {
+        "es": "Aún no llegaron ofertas por Tiago Palacios, pese al interés de Boca y del exterior.",
+        "en": "No offers have arrived for Tiago Palacios yet, despite interest from Boca and abroad.",
+        "pt": "Ainda não chegaram ofertas por Tiago Palacios, apesar do interesse de Boca e do exterior."
+      }
+    },
+    {
+      "hora": "2026-12-18T14:14:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOV9BS2JUTjRqT2tuYllNblRIaXhtR1dwQ0J5RGFLOC16V29NWldFQjdPMThiMG5GZVg0UWxLN3RibUFHVnRJVzU5Wkc4d2lqNGxrWWE2WFhQWDdMaVphRlU1cjdTVEhOSXBCZXc5dklmRENJeHVBWWJsYUV5VEhrWW9QMXdZNFVwOS15STJndkJuQmNTSFlVS3ZFWTJ4QlZlNkY4Y29YOThHa1JOeldqckVoRGdrU1ZqT2Q4dnFEUG1qZ2FjSDdlVl8tOA?oc=5",
+      "texto": {
+        "es": "Estudiantes obtuvo su primera venta internacional con la transferencia de Facundo Rodríguez al CSKA Sofía.",
+        "en": "Estudiantes recorded their first overseas sale with the transfer of Facundo Rodríguez to CSKA Sofia.",
+        "pt": "Estudiantes obteve sua primeira venda internacional com a transferência de Facundo Rodríguez ao CSKA Sofía."
+      }
+    },
+    {
+      "hora": "2026-12-18T12:33:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes-va-un-delantero-uruguayo-que-es-dirigido-eduardo-dominguez-n139197",
+      "texto": {
+        "es": "El club tiene los ojos puestos en Thiago Borbas, delantero uruguayo de Atlético Mineiro.",
+        "en": "The club have their eyes on Thiago Borbas, Uruguayan striker from Atlético Mineiro.",
+        "pt": "O clube tem os olhos postos em Thiago Borbas, atacante uruguaio do Atlético Mineiro."
+      }
+    },
+    {
+      "hora": "2026-12-18T12:14:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWFaaWJOdjFLWmYyeHV0cUZXZ004cl82Z01TendRM1E5Zi1xODZBS3VCWjViM1BPLVJUSEN2NFlKYTJ1Q3I2SXd1MGFxdUhVaTNqUXpINlJQMkV5ZWlBWEVtX2pNcVNsVERldTA4eGtLNGVUalR6czlRRzM1cWZVODhpdFhGQXZFTTB4QV9OTlhoTW00LWZMZ2Fxc0NYMUhsUXBGOS1rUXMyX0MyRTVB?oc=5",
+      "texto": {
+        "es": "River apunta a fichar a un multicampeón que también interesa a Boca y al Pincha.",
+        "en": "River aim to sign a multiple‑champion who also interests Boca and Pincha.",
+        "pt": "River mira contratar um multicampeão que também interessa ao Boca e ao Pincha."
+      }
     }
-  },
-  "linea": []
+  ]
 }
