@@ -110,7 +110,10 @@ const build = async () => {
   const dirDias = join(root, 'data/dias');
   const archivos = (await existe(dirDias)) ? (await readdir(dirDias)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse() : [];
   const listaDias = await Promise.all(archivos.map((f) => leerJSON(`data/dias/${f}`)));
-  const hayHistorial = listaDias.some((d) => d.linea.length);
+  // Un día tiene contenido si trae las 7 noticias o notas de los medios: se indexa y entra al sitemap.
+  // (Antes solo contaba "linea": los días con 7 noticias y sin notas salían con noindex.)
+  const conContenido = (d) => d.linea.length > 0 || (d.siete?.length ?? 0) > 0;
+  const hayHistorial = listaDias.some(conContenido);
   validarHistorial(base, listaDias);
 
   await pagina('', base.actualizado.slice(0, 10), (ctx, lang) => ({
@@ -126,7 +129,7 @@ const build = async () => {
         siguiente: listaDias[i - 1] && ctx.ruta(`dia/${listaDias[i - 1].fecha}`),
         todos: ctx.ruta('dias'),
       }),
-      { indexar: d.linea.length > 0 }
+      { indexar: conContenido(d) }
     );
   }
   // Partidos: los próximos, el último y los que quedaron en el historial. Una URL fija por partido.
@@ -134,7 +137,7 @@ const build = async () => {
   for (const d of [...listaDias].reverse()) if (d.ultimo) conocidos.set(slugPartido(d.ultimo), { base: d.ultimo, dia: d.fecha });
   if (base.ultimo) conocidos.set(slugPartido(base.ultimo), { ...conocidos.get(slugPartido(base.ultimo)), base: base.ultimo, clave: 'ultimo' });
   base.proximos.forEach((p, i) => conocidos.set(slugPartido(p), { base: p, clave: 'proximos', i }));
-  const conFecha = new Set(listaDias.filter((d) => d.linea.length).map((d) => d.fecha));
+  const conFecha = new Set(listaDias.filter(conContenido).map((d) => d.fecha));
   for (const [slug, m] of conocidos) {
     const fechaPartido = m.base.fecha.slice(0, 10);
     await pagina(slug, m.clave === 'proximos' ? base.actualizado.slice(0, 10) : fechaPartido, (ctx, lang) => {
@@ -177,7 +180,7 @@ ${sitemap
 `
   );
   // llms.txt: resumen del sitio en Markdown para asistentes de IA (llmstxt.org). Se rehace con cada edición.
-  await writeFile(join(dist, 'llms.txt'), llmsTxt({ site, t: textos[idiomaBase], base, dias: listaDias.filter((d) => d.linea.length), abs, ruta }));
+  await writeFile(join(dist, 'llms.txt'), llmsTxt({ site, t: textos[idiomaBase], base, dias: listaDias.filter(conContenido), abs, ruta }));
   await writeFile(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`);
 
   avisos.forEach((a) => console.warn(`⚠ ${a}`));
