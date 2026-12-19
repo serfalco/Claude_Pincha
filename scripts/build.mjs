@@ -15,6 +15,8 @@ import dias from '../src/pages/dias.mjs';
 import mundo from '../src/pages/mundo.mjs';
 import notipinchas from '../src/pages/notipinchas.mjs';
 import partido from '../src/pages/partido.mjs';
+import nosotros from '../src/pages/nosotros.mjs';
+import { llmsTxt } from '../src/pages/llms.mjs';
 import { slugPartido } from '../src/lib/partido.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -152,6 +154,9 @@ const build = async () => {
   // Sección global
   await pagina('mundo', mundoPorIdioma[idiomaBase].actualizado.slice(0, 10), (ctx, lang) => mundo(ctx, mundoPorIdioma[lang]));
 
+  // Quiénes somos: criterio editorial y contacto (confianza para lectores, buscadores e IA)
+  await pagina('quienes-somos', base.actualizado.slice(0, 10), (ctx) => nosotros(ctx, { actualizado: base.actualizado }));
+
   if (listaDias.length) {
     await pagina('dias', listaDias[0].fecha, (ctx) => dias(ctx, listaDias.map((d) => ({ dia: d, href: ctx.ruta(`dia/${d.fecha}`) }))));
   }
@@ -171,6 +176,8 @@ ${sitemap
 </urlset>
 `
   );
+  // llms.txt: resumen del sitio en Markdown para asistentes de IA (llmstxt.org). Se rehace con cada edición.
+  await writeFile(join(dist, 'llms.txt'), llmsTxt({ site, t: textos[idiomaBase], base, dias: listaDias.filter((d) => d.linea.length), abs, ruta }));
   await writeFile(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`);
 
   avisos.forEach((a) => console.warn(`⚠ ${a}`));

@@ -8,6 +8,7 @@ import { vivo } from '../components/vivo.mjs';
 import { partidos } from '../components/partidos.mjs';
 import { tabla } from '../components/tabla.mjs';
 import { club, socio } from '../components/club.mjs';
+import { organizacionLd, equipoLd, idOrg, idEquipo } from '../lib/ld.mjs';
 import { footer } from '../components/footer.mjs';
 
 // Organizador de cada competencia (schema.org SportsEvent.organizer).
@@ -83,7 +84,11 @@ export default (ctx, data) => {
         url: site.url,
         inLanguage: t.locale,
         description: t.descripcion,
+        publisher: { '@id': idOrg(site) },
+        about: { '@id': idEquipo(site) },
       },
+      organizacionLd(site, t, ctx.ruta),
+      equipoLd(site),
       ...(data.hoy.siete?.length ? [listaSiete(data.hoy.siete, t, new URL(ctx.ruta(''), site.url).href)] : []),
       ...data.proximos.filter((p) => p.estadio).map((p) => eventoLd(p, site)),
     ],

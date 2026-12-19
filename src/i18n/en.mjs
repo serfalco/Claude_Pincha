@@ -6,7 +6,7 @@ export default {
   nombreIdioma: 'English',
   title: 'El Pincha Hoy · Today’s 7 Estudiantes de La Plata stories',
   descripcion:
-    'The 7 Pincha stories, every day and for the whole world, without trawling through a thousand papers: how Estudiantes de La Plata are doing today, in one minute and in 5 languages.',
+    'The 7 Pincha stories, every day and for the whole world, without trawling through a thousand papers: how Estudiantes de La Plata are doing today, in one minute and in 3 languages.',
   saltar: 'Skip to content',
   inicio: 'home',
   secciones: 'Sections',
@@ -94,6 +94,26 @@ export default {
     escribir: 'Email',
     contacto: 'Contact',
     todas: "See them all on the club's website",
+  },
+  nosotros: {
+    menu: 'About us',
+    title: 'About us · El Pincha Hoy',
+    descripcion: 'What El Pincha Hoy is, how each edition is put together and where the Estudiantes de La Plata news comes from.',
+    h1: 'About us',
+    lede: 'El Pincha Hoy is a site by Estudiantes de La Plata fans for fans all over the world. It answers one question: how are Pincha doing today?',
+    bloques: [
+      { titulo: 'What we publish', parrafos: [
+        'Every day at 7 a.m. (Argentina time): the 7 most important Pincha stories, the latest result, the next match and the table, in Spanish, English and Portuguese.',
+        'Only Estudiantes football (first team, matches, transfers, injuries) plus club and membership news.',
+      ] },
+      { titulo: 'How each edition is made', parrafos: [
+        'Each edition is put together automatically from what the club and the sports media publish. In Notipinchas every story links to its original source.',
+        'Headlines state the fact (who, what, the result), with no clickbait. We never add names, figures or dates that are not in the sources. Every day is kept in the archive, with its date.',
+      ] },
+      { titulo: 'Corrections', parrafos: ['If you spot a mistake, tell us on X at @ElPinchaHoy and we will fix it.'] },
+      { titulo: 'Independence', parrafos: ['We are a fan site, not officially affiliated with Club Estudiantes de La Plata.'] },
+    ],
+    volver: 'Back to the home page',
   },
   footer: {
     hinchas: 'A fan site, not officially affiliated with Club Estudiantes de La Plata.',

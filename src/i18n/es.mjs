@@ -7,7 +7,7 @@ export default {
   nombreIdioma: 'Español',
   title: 'Pincha hoy: cómo está Estudiantes y las últimas 7 noticias',
   descripcion:
-    'Las 7 noticias del Pincha, todos los días y para todo el mundo, sin buscar en mil diarios: cómo está hoy Estudiantes de La Plata, en un minuto y en 5 idiomas.',
+    'Las 7 noticias del Pincha, todos los días y para todo el mundo, sin buscar en mil diarios: cómo está hoy Estudiantes de La Plata, en un minuto y en 3 idiomas.',
   // Descripción de la portada con el dato del día (se rehace en cada build).
   // Descripción de la portada con el dato del día (se rehace en cada build). Corta: Google muestra ~155 caracteres.
   descripcionHoy: ({ proximo, ultimo }, f) => {
@@ -108,6 +108,26 @@ export default {
     escribir: 'Escribir',
     contacto: 'Contacto',
     todas: 'Ver todas en la web del club',
+  },
+  nosotros: {
+    menu: 'Quiénes somos',
+    title: 'Quiénes somos · El Pincha Hoy',
+    descripcion: 'Qué es El Pincha Hoy, cómo se arma cada edición y de dónde sale la información sobre Estudiantes de La Plata.',
+    h1: 'Quiénes somos',
+    lede: 'El Pincha Hoy es un sitio de hinchas de Estudiantes de La Plata para hinchas de todo el mundo. Responde una sola pregunta: ¿cómo está hoy el Pincha?',
+    bloques: [
+      { titulo: 'Qué publicamos', parrafos: [
+        'Todos los días a las 7 (hora argentina): las 7 noticias más importantes del Pincha, el último resultado, el próximo partido y la tabla, en español, inglés y portugués.',
+        'Solo entra fútbol de Estudiantes (plantel profesional, partidos, mercado de pases, lesiones) e información institucional y de socios.',
+      ] },
+      { titulo: 'Cómo se arma cada edición', parrafos: [
+        'Cada edición se arma automáticamente a partir de lo que publican el club y los medios deportivos. En Notipinchas cada nota lleva el link a su fuente original.',
+        'Los títulos dicen el dato (quién, qué, cuál fue el resultado), sin intriga. No agregamos nombres, cifras ni fechas que no estén en las fuentes. Cada día queda guardado en el archivo, con su fecha.',
+      ] },
+      { titulo: 'Correcciones', parrafos: ['Si encontrás un error, avisanos por X en @ElPinchaHoy y lo corregimos.'] },
+      { titulo: 'Independencia', parrafos: ['Somos un sitio de hinchas, sin relación oficial con el Club Estudiantes de La Plata.'] },
+    ],
+    volver: 'Volver a la portada',
   },
   footer: {
     hinchas: 'Sitio de hinchas, sin relación oficial con el Club Estudiantes de La Plata.',
