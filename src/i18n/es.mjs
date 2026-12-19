@@ -5,7 +5,8 @@ export default {
   ogLocale: 'es_AR',
   etiqueta: 'ES',
   nombreIdioma: 'Español',
-  title: 'Pincha hoy: cómo está Estudiantes y las últimas 7 noticias',
+  // La marca primero: "el pincha hoy" es la búsqueda que más trae y el sitio no salía 1.º.
+  title: 'El Pincha Hoy: cómo está hoy Estudiantes y sus 7 noticias',
   descripcion:
     'Las 7 noticias del Pincha, todos los días y para todo el mundo, sin buscar en mil diarios: cómo está hoy Estudiantes de La Plata, en un minuto y en 3 idiomas.',
   // Descripción de la portada con el dato del día (se rehace en cada build).
