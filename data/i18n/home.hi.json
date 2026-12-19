@@ -77,7 +77,12 @@
       "alt": "Alexander Medina Estudiantes के खिलाड़ियों से एक प्रशिक्षण में बात कर रहे हैं।"
     }
   },
-  "proximos": [],
+  "proximos": [
+    {
+      "torneo": "Serie Río de la Plata",
+      "instancia": "मैत्री मैच"
+    }
+  ],
   "ultimo": {
     "torneo": "Copa Libertadores · फ़ाइनल"
   },

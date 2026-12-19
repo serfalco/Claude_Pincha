@@ -1,7 +1,8 @@
 """El Pincha Hoy -> X.
 
-- Todos los dias a las 7:00 ART: el titular del dia + link, #EDLP #EstudiantesLP,
-  y una linea a otro idioma del sitio (rota en/pt): la semillita global.
+- Todos los dias a las 7:00 ART: el titular del dia + link a la pagina del dia (/dia/AAAA-MM-DD/,
+  una URL nueva por dia que suma visitas y se indexa), #EDLP #EstudiantesLP,
+  y una linea a la misma pagina en otro idioma (rota en/pt): la semillita global.
 - Dia de partido (proximos[0] es hoy): un segundo post 2 h antes del inicio.
 
 Lee data/home.json y data/i18n/home.<idioma>.json. Uso:
@@ -37,14 +38,18 @@ def utm(url, campana):
     return f"{url}?utm_source=x&utm_medium=social&utm_campaign={campana}"
 
 
+def pagina_dia(hoy, idioma=""):
+    return f"{SITIO}/{idioma + '/' if idioma else ''}dia/{hoy.isoformat()}/"
+
+
 def post_diario(home, hoy):
     titular = ((home.get("hoy") or {}).get("titular") or "").strip()
     saludo = f"☀️ Buen día, pincha. {titular}" if titular else "☀️ Buen día, pincha."
     cabeza = f"{TITULO}\n\n{saludo}"
     idioma, invitacion = OTROS[hoy.toordinal() % len(OTROS)]
     pie = "\n".join([
-        f"Lo importante del Pincha en un minuto 👉 {utm(SITIO + '/', 'dia-' + hoy.isoformat())}",
-        f"{invitacion}: {utm(f'{SITIO}/{idioma}/', 'dia-' + hoy.isoformat())}",
+        f"Lo importante del Pincha en un minuto 👉 {utm(pagina_dia(hoy), 'dia-' + hoy.isoformat())}",
+        f"{invitacion}: {utm(pagina_dia(hoy, idioma), 'dia-' + hoy.isoformat())}",
         HASHTAGS,
     ])
     texto = ajustar(cabeza, [], pie)

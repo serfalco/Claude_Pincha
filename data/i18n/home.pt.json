@@ -68,7 +68,12 @@
       "alt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
     }
   },
-  "proximos": [],
+  "proximos": [
+    {
+      "torneo": "Serie Río de la Plata",
+      "instancia": "Amistoso"
+    }
+  ],
   "ultimo": {
     "torneo": "Copa Libertadores · Final"
   },

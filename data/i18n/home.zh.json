@@ -77,7 +77,12 @@
       "alt": "Alexander Medina 在训练中对 Estudiantes 球员讲话。"
     }
   },
-  "proximos": [],
+  "proximos": [
+    {
+      "torneo": "Serie Río de la Plata",
+      "instancia": "友谊赛"
+    }
+  ],
   "ultimo": {
     "torneo": "Copa Libertadores · 决赛"
   },

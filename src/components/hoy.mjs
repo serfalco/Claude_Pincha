@@ -5,7 +5,8 @@ import { foto } from './foto.mjs';
 // "Notipinchas en los medios": las últimas novedades, de lo más nuevo a lo más viejo. En la portada no se dice
 // ni la hora ni el día (no se rotula nada como "ayer"); la fecha queda en el <li> para máquinas y en la página del día.
 // Hora 00:00 = el medio no publicó la hora real (lo usa la página del día).
-export const sinHora = (iso) => /T00:00(:00)?(-03:00)?$/.test(iso);
+import { sinHora } from '../lib/fechas.mjs';
+export { sinHora };
 // "Las 7 del Pincha" (todos los días a las 7): EL bloque de la portada (va primero; todo lo demás es yapa). Lo más importante
 // del día, numerado, con la info ahí mismo (sin fuente ni links: se lee sin hacer clic). Las notas con fuente y link van
 // debajo, en "Notipinchas en los medios".
