@@ -39,6 +39,7 @@ Correr `npm run cobertura`. Junta en `cobertura/ultimas.json` todo lo publicado 
 - `[SOCIOS]` = entradas, ventanas, ranking, cuota: revisar primero.
 - `confirman` = otros medios que contaron lo mismo (sirve como segunda fuente).
 - Las notas del club traen `texto` (el cuerpo completo, desde la API de la web del club): leerlo ahí, no hace falta abrirlas.
+- **Fecha comprobada (regla del 20/12/2026):** `npm run cobertura` abre cada nota de Google Noticias en el medio y usa la fecha que pone el medio; si tiene más de 72 h o no se puede leer, la descarta y la lista en "Notas de Google Noticias descartadas por fecha". Nada sin `fechaVerificada` se publica.
 - Las de Google Noticias traen `sitio` (el dominio del medio). Su link de Google no se puede abrir ni decodificar desde acá (Google lo bloquea): para leer la nota y conseguir el link original, buscar el título con WebSearch limitado a ese dominio (`allowed_domains`). Si no aparece, se puede usar el link de Google, pero solo si otro medio confirma el dato.
 - Abrir las notas relevantes (WebFetch) antes de usarlas: el título solo no alcanza.
 - **Salud de las fuentes**: la cobertura avisa si un feed da error, responde vacío, si la API del club cayó al RSS o si un feed propio (club, 0221, El Día) lleva más de 36 h sin notas. Si aparece algún aviso, seguir con el resto, buscar en la web lo que falte y mencionarlo en el resumen final.
