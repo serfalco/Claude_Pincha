@@ -21,11 +21,6 @@
         "texto": "El club dio a conocer la incorporación de los nuevos socios vitalicios, que podrán ejercer su voto y disfrutar de beneficios permanentes."
       },
       {
-        "tema": "acuerdo-foster-gillett",
-        "titulo": "Avanza el acuerdo con Foster Gillett pese a denuncias",
-        "texto": "Según Infocielo, el convenio entre Estudiantes y la empresa sigue sin estancarse, a la espera de la resolución de las denuncias."
-      },
-      {
         "tema": "thiago-borbas-interes",
         "titulo": "Estudiantes sigue tras el delantero Thiago Borbas",
         "texto": "El Pincha mantiene el interés en el goleador uruguayo de Atlético Mineiro, dirigido por Eduardo Domínguez."
@@ -44,6 +39,11 @@
         "tema": "alexis-castro-renovacion",
         "titulo": "Negociaciones avanzan para renovar a Alexis Castro",
         "texto": "El volante está cerca de firmar una extensión de varios años."
+      },
+      {
+        "tema": "jose-sosa-renovacion",
+        "titulo": "José Sosa renovó su contrato por una temporada",
+        "texto": "El mediocampista de 41 años seguirá en el Pincha, con revisión prevista a mitad de 2027."
       }
     ],
     "linea": [
@@ -52,12 +52,6 @@
         "texto": "Estudiantes confirmó la compra del pase de Tomás Palacios al Inter.",
         "fuente": "El Día",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDFiS2U3RXFEaWNILWhpTEJWZDZDeFlMUGhQYXYyUW1BZkRSenZRZDhfLUFOa2FIOHJBYThrN3dVdUNCMkZodmJFSVFFeFk2ZjNEOW84NmtOODE0QjBxRy1rMEFkc05mMW1WTEgybUFnVzJkZGJuSU5WYWxFM0FKUlFjc1VLUFZWeUlIeQ?oc=5"
-      },
-      {
-        "hora": "2026-12-19T19:36:00-03:00",
-        "texto": "El acuerdo con Foster Gillett avanza sin estar estancado pese a denuncias.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ueVdnZ0ZMalFkWWNwZWJPSGRKbGFqWWFqZFRPb2UzYncybU1NZ3lEQ2ZKLVhMV3g1bGFXSFpWdUctbHBMeC1zZzZvN2xXWWc4aUprVEJR?oc=5"
       },
       {
         "hora": "2026-12-19T19:05:00-03:00",

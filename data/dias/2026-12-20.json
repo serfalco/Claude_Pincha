@@ -48,19 +48,6 @@
       }
     },
     {
-      "tema": "acuerdo-foster-gillett",
-      "titulo": {
-        "es": "Avanza el acuerdo con Foster Gillett pese a denuncias",
-        "en": "Agreement with Foster Gillett progresses despite complaints",
-        "pt": "Avança o acordo com Foster Gillett apesar das denúncias"
-      },
-      "texto": {
-        "es": "Según Infocielo, el convenio entre Estudiantes y la empresa sigue sin estancarse, a la espera de la resolución de las denuncias.",
-        "en": "According to Infocielo, the agreement between Estudiantes and the company continues to move forward, awaiting the resolution of the complaints.",
-        "pt": "Segundo Infocielo, o convênio entre Estudiantes e a empresa continua sem estagnar, aguardando a resolução das denúncias."
-      }
-    },
-    {
       "tema": "thiago-borbas-interes",
       "titulo": {
         "es": "Estudiantes sigue tras el delantero Thiago Borbas",
@@ -110,6 +97,19 @@
         "es": "El volante está cerca de firmar una extensión de varios años.",
         "en": "The midfielder is close to signing a multi‑year extension.",
         "pt": "O volante está próximo de assinar uma extensão de vários anos."
+      }
+    },
+    {
+      "tema": "jose-sosa-renovacion",
+      "titulo": {
+        "es": "José Sosa renovó su contrato por una temporada",
+        "en": "José Sosa renewed his contract for one season",
+        "pt": "José Sosa renovou seu contrato por uma temporada"
+      },
+      "texto": {
+        "es": "El mediocampista de 41 años seguirá en el Pincha, con revisión prevista a mitad de 2027.",
+        "en": "The 41‑year‑old midfielder will remain at Pincha, with a review slated for mid‑2027.",
+        "pt": "O midfielder de 41 anos seguirá no Pincha, com revisão prevista para a metade de 2027."
       }
     }
   ],
