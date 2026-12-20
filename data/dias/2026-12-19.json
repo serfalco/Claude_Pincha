@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-16_se-define-en-el-maracana_3",
+    "alt": {
+      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
+      "en": "An Estudiantes player handles the ball against Flamengo in the Copa Libertadores semi‑final.",
+      "pt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
+    }
+  },
   "siete": [
     {
       "tema": "thiago-borbas-interes",
@@ -112,13 +120,136 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-16_se-define-en-el-maracana_3",
-    "alt": {
-      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
-      "en": "An Estudiantes player handles the ball against Flamengo in the Copa Libertadores semi‑final.",
-      "pt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
+  "linea": [
+    {
+      "hora": "2026-12-19T19:36:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ueVdnZ0ZMalFkWWNwZWJPSGRKbGFqWWFqZFRPb2UzYncybU1NZ3lEQ2ZKLVhMV3g1bGFXSFpWdUctbHBMeC1zZzZvN2xXWWc4aUprVEJR?oc=5",
+      "texto": {
+        "es": "El acuerdo con Foster Gillett avanza sin estar estancado pese a denuncias.",
+        "en": "The agreement with Foster Gillett progresses without stalling despite complaints.",
+        "pt": "O acordo com Foster Gillett avança sem estar estagnado apesar das denúncias."
+      }
+    },
+    {
+      "hora": "2026-12-19T19:05:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRDQ4Tzd0UGswUjYtT2JLV1VrcTJ1bVp5UU1zc2t2NkdnNHE0VlhHNEdWRjlWelo1V1BjSXZaWDBDbGlfTkhjNlF6SmZKbHlwdm0wUDUtblFFeU1mQnBtR0xsUHNwQ2diRXVzY0s4b2VZSGxEcGU1TjhLZFdsT0VWNTZsWWRLMkxKQ2dndks1dGVQQ2d5QWN3Y3ZQN1RpUGt5c3RpVGxuRWZ0T3hZM3NFLVVQWVF2Q2ZEYmpVUWt0UlJJYVE?oc=5",
+      "texto": {
+        "es": "El ex‑jugador clave de Zielinski ahora jugará en otro club de Primera División.",
+        "en": "The key former player of Zielinski will now play for another Primera División club.",
+        "pt": "O ex‑jogador chave de Zielinski agora jogará em outro clube da Primera División."
+      }
+    },
+    {
+      "hora": "2026-12-19T18:15:00-03:00",
+      "fuente": "Infocielo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDA0RGNvUjdSYjZxa0xsRHk3dTVmVm9rZDNsQml6a2Y2cjFGOUF3V2dwRlVZU3ZGdHRweDhZSHJSWVNJYzhuNVg1cXJjQjItcVB1MWhvc0YxeUg1YmpaX00wT3p5TGVmOXFESHVwUnRGeUNYRmUtVW1jbFNybkFNUDFsWjUyWE1OOEM3a2JyamRvMDZnU2EzREJ3ZWRvWFh4d05sdl91d0pEdUZIanVr?oc=5",
+      "texto": {
+        "es": "Joaquín Correa disfrutó de un viaje particular durante sus vacaciones en el club.",
+        "en": "Joaquín Correa enjoyed a personal trip during his holidays at the club.",
+        "pt": "Joaquín Correa desfrutou de uma viagem particular durante suas férias no clube."
+      }
+    },
+    {
+      "hora": "2026-12-19T18:07:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWpXOFhEOWxPTlQ4NmROX0ZZcnBpUDVUdHpHMnkxYW4yajFZX2g4YkZ3QU1feHQ2VmZRY3d5cFBITXhsNHM5LXJRVm1EekM4VG9HRGZnYzE5WVlicThyb3Rfa3M1UE9oV1c2bG5HNGZPa2FhdFFOLVh2TGpWd2ZLdGpEMjg5RVJWSnA5SWZmWGtkSWhVWmVMTGs1NlRSS0RG?oc=5",
+      "texto": {
+        "es": "Se anunciaron los nuevos socios vitalicios que ahora forman parte del Pincha.",
+        "en": "The new lifetime members were announced, now part of the Pincha.",
+        "pt": "Foram anunciados os novos sócios vitalícios que agora fazem parte do Pincha."
+      }
+    },
+    {
+      "hora": "2026-12-19T17:41:00-03:00",
+      "fuente": "NOVA Bonaerense",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWWZ1VTZpczVkcjJUTmdRMGVDdHVoV3ZCQ1NmS3pnWWVxUTJRQXJIM0d5SmVJbFU5SERwT0k3bXZzUjlrenlNX2s2OFVoWXBWQmkxSHc1ZHptRUw1NEpJdjZHZm1DVjFzT0lVUTZYSDdCUURxcXFfQ09ZS2RnYlQzQ0Zn?oc=5",
+      "texto": {
+        "es": "Nelson Oltolina recordó su trayectoria junto a Bilardo, 40 años después de su presidencia.",
+        "en": "Nelson Oltolina recalled his career alongside Bilardo, 40 years after his presidency.",
+        "pt": "Nelson Oltolina lembrou sua trajetória ao lado de Bilardo, 40 anos depois de sua presidência."
+      }
+    },
+    {
+      "hora": "2026-12-19T17:35:00-03:00",
+      "fuente": "DSports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlcwam1hQU1KaEN6MVR1YlotUGpDXzJiRlN6TzNybHVYazVmUjVYaXZ2OTBEcC1FclZOYjA0dEFQOXh5NTI4YUo0OXluUXY4U0UteUpyV3pwWXF2eEZMTGFuLUMwdDM1NDRRejlJT2FGWDkxN09CWmVIbk8wdFQ4WXA0UFRlRHNFdW9obkx6cnFDTDVrNVJRenJUZHBGZ2liOENCNTY5NVFuQmhkLTVNUENXR3YyUEE1eFlHUzNXMDVjWGpiM3A2Rnhic2dlX1ZrU0FHSXpkNlFGU2M3WVFQR1drVmhXV3Zm0gHuAUFVX3lxTE90c1hveHZwVC1LUF9LUmNNX1pELWt2RTFCdFdJTmtYb213aUU2LUlBM1EybWdEaUdzU01Hby1HWXA3OHQtbk9vQ25XVkI4Q0sxLXlfS2otdXQ2WmkzanBmSGZFOU5va2tRSzZHLWZyNlgxTzJZa3A0Nk5MRXFqSDFYNFp6ZktYVGNfblNKa1loSzM4czJpVHdlbE9RY2c1MGdRVTU3RDd1U1MyYTNJRGdPSkRGVktQTHd1d1NSanMyeUlNOThCcmdNbW5Rb3dJeXJ5b1RYUFZ4MlQwdThfR2FJTjctS2RjUFVEcHluLXc?oc=5",
+      "texto": {
+        "es": "Estudiantes compró el pase de Tomás Palacios y lo blindó hasta 2030.",
+        "en": "Estudiantes bought Tomás Palacios's rights and secured him until 2030.",
+        "pt": "Estudiantes comprou a passagem de Tomás Palacios e a blindou até 2030."
+      }
+    },
+    {
+      "hora": "2026-12-19T16:26:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-compra-tomas-palacios-hasta-cuando-firma-n139248",
+      "texto": {
+        "es": "El club anunció la compra de Palacios, sin fecha exacta de firma todavía.",
+        "en": "The club announced the purchase of Palacios, without an exact signing date yet.",
+        "pt": "O clube anunciou a compra de Palacios, sem data exata de assinatura ainda."
+      }
+    },
+    {
+      "hora": "2026-12-19T15:54:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/tomas-palacios-es-de-estudiantes/",
+      "texto": {
+        "es": "Tomás Palacios firmó su nuevo contrato y es oficialmente jugador de Estudiantes.",
+        "en": "Tomás Palacios signed his new contract and is officially an Estudiantes player.",
+        "pt": "Tomás Palacios assinou seu novo contrato e é oficialmente jogador do Estudiantes."
+      }
+    },
+    {
+      "hora": "2026-12-19T15:54:00-03:00",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSjd5dzRiUlEyRHVDR04tc0o4U1BsSk5vUWFFeUVDX2pKdmtTWWlMaFlZZXlBaWFUaVhnSXJ6NnlhLVVXazFKQ1NidVhzUlhuMjZEbW9RR2hmQ3d1Q2J6Q3FDalpzR25aaHcxbW5Wd2ktRTE0U014dDFjS0c5bTYwcDkxWDVVYm9IRFNtVkpzRWt1bzBXWTN5b0pJczRQdkFHWmdtZDNLeHdEcUJlMzZESzdCMDJ3LVNrYThYeENoWU8wcDN0M3RORXRjejJDR3VmdHZibTZITmhSLXZVMVEtTzhR?oc=5",
+      "texto": {
+        "es": "El Día informó que Palacios se queda en casa, oficializando su llegada.",
+        "en": "El Día reported that Palacios stays home, officialising his arrival.",
+        "pt": "O Día informou que Palacios fica em casa, oficializando sua chegada."
+      }
+    },
+    {
+      "hora": "2026-12-19T13:25:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/video-estudiantes-arranco-una-nueva-navidad-pincha-juan-sebastian-veron-la-cabeza-n139242",
+      "texto": {
+        "es": "Verón encabezó la nueva campaña de Navidad del Pincha.",
+        "en": "Verón headed the Pincha's new Christmas campaign.",
+        "pt": "Verón liderou a nova campanha de Natal do Pincha."
+      }
+    },
+    {
+      "hora": "2026-12-19T12:22:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-recibe-plata-fresca-la-venta-facundo-rodriguez-n139239",
+      "texto": {
+        "es": "Estudiantes recibió la venta de Facundo Rodríguez, recuperando la inversión.",
+        "en": "Estudiantes received the sale of Facundo Rodríguez, recouping the investment.",
+        "pt": "Estudiantes recebeu a venda de Facundo Rodríguez, recuperando o investimento."
+      }
+    },
+    {
+      "hora": "2026-12-19T10:32:00-03:00",
+      "fuente": "Bolavip Argentina",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0YyTmJLTVUzWHAwOTU4NVQzVHAwREY5bWRUOFpWLXhUTjBwWURMZjQ5R2ZGRTRGczlZR05xSlJXOHVXbEduSFQ2T1FyZDNIb0V6eDVRNVRoSGwtU1l6VWl6MkdhaUh5WlVJMlZGbDBJT2Z0WHBTb1BmUHA2Mk81VlNNajllV2VkYlZMNnJkNHlQR1V4ak1VdlFtaVhmTC1SaTdVNlB0YlAzRDg1NGh6Y1F5Zzg0TkHSAbwBQVVfeXFMTkF2WnBBWFVXWjVXRU5VZlhLWnJEUUxDVXJIUWJiWC0zNnNqeGEyOGlfY055Tmw2YWtOaDBTSVpod3lVSE5UbmUzdmFYZVdDS29CcE0tZTR6ZEhGYXFuX0ZmaWRYWHpkQmttbUNBYjhsLS1TQUFzMXpkNnM1WDFxTENMQ1NONGtMdzFwWW9XMXlCbGtyZ3k1Rkoyamc1MWdDdi15TkhlSHVPcExQWmk2cVZ4ZUZVbUc5d0x3Z1Q?oc=5",
+      "texto": {
+        "es": "Clarín mostró fotos de la final de la Libertadores donde Palmeiras se impuso.",
+        "en": "Clarín showed photos of the Libertadores final where Palmeiras prevailed.",
+        "pt": "Clarín mostrou fotos da final da Libertadores onde o Palmeiras se impôs."
+      }
+    },
+    {
+      "hora": "2026-12-19T05:12:00-03:00",
+      "fuente": "Clarín",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaV84MDNoMFpCbWJPeWwwZlRuTlNNdndwREtWVmpaVTdtRGJ4bl9ZVVN3T3gxc2NUcnlsbEZid25uNTJaVVFXeWlIX3d2cG44QlhOY25idTdaUzJoZUItb09Uak9ldnM1R0tPSlZ0c2c1bGVmNnk4djZJNEVUcmtNbGFVMmFkVlFCWlJZdUl2TExJQUN1cXc0TjVjM1VCXy05Z05nZXFVR2RLUUVsQmMyU3NfSFBzdlZVaXJaOWk4Y1JwbzdBWFpJRjlWM1bSAdIBQVVfeXFMTW9LbWh1OVYwNDFGVUI5RHZGazlqZzFsSW0yMHM3alg2ek5RcjRvWlhjemR2d0JNNE9PODJYdUU4ZFk2SVcxWnB3cGduQzA5TUFRVlFkdzBBZFdaOGRMbkc4VW54YlY3VGFMZlVwaWdLdkdFeVFnNXFyWDBHNU9ycHZYeF9FY05DbUZnVVlkanhsRXRDOXRKa1h2U1E4dnJ6ZlhEUFBhQVlrVzhZV3dCTE42eHpoUk9UYk9BLUFnUWdFRnl6Q1JjR3hGUlN1Q3pNOUl3?oc=5",
+      "texto": {
+        "es": "Estudiantes luchó hasta el final, pero Palmeiras se quedó con la Libertadores: las fotos de una final inolvidable",
+        "en": "Estudiantes fought to the end, but Palmeiras claimed the Libertadores: photos of an unforgettable final.",
+        "pt": "Estudiantes lutou até o final, mas o Palmeiras ficou com a Libertadores: as fotos de uma final inesquecível."
+      }
     }
-  },
-  "linea": []
+  ]
 }

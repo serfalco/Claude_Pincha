@@ -1,67 +1,79 @@
 {
   "hoy": {
-    "titular": "José Sosa renova por um ano e o Pincha vai atrás de Thiago Borbas",
-    "resumen": "O Pincha continua sem receber ofertas por Tiago Palacios apesar do interesse de Boca e Panathinaikos. Além disso, o clube avança na renovação de Alexis Castro e confirma Tomás Palacios até 2030.",
+    "titular": "Tomás Palacios oficial, contrato 2030 e reforço na zaga",
+    "resumen": "Estudiantes confirmou a compra da passagem de Tomás Palacios ao Inter e a blindou até dezembro de 2030. O defensor de 23 anos já assinou seu novo vínculo e se incorpora como peça chave da defesa.",
     "siete": [
       {
-        "titulo": "Estudiantes mira o atacante uruguaio Thiago Borbas",
-        "texto": "O Pincha busca reforçar o ataque com o artilheiro do Atlético Mineiro, dirigido por Eduardo Domínguez."
+        "titulo": "Tomás Palacios oficial, contrato 2030",
+        "texto": "Estudiantes confirmou a compra da passagem ao Inter e a blindou até dezembro de 2030. O defensor já assinou seu novo vínculo."
       },
       {
-        "titulo": "Sem ofertas por Tiago Palacios apesar do interesse de Boca",
-        "texto": "A diretoria definiu uma pretensão econômica, mas até agora nenhum clube apresentou uma proposta."
+        "titulo": "São abertos os sócios vitalícios, todos os novos ingressam",
+        "texto": "O clube deu a conhecer a incorporação dos novos sócios vitalícios, que poderão exercer seu voto e desfrutar de benefícios permanentes."
       },
       {
-        "titulo": "River quer Tomás Palacios e o Estudiantes deu o OK, segundo El Intransigente",
-        "texto": "O zagueiro, que o Pincha comprou da Inter, seria reforço do River para a Libertadores. Por enquanto é informação desse veículo."
+        "titulo": "Avança o acordo com Foster Gillett apesar das denúncias",
+        "texto": "Segundo Infocielo, o convênio entre Estudiantes e a empresa continua sem estagnar, aguardando a resolução das denúncias."
       },
       {
-        "titulo": "Avançam as negociações para renovar Alexis Castro",
-        "texto": "O volante, titular indiscutível, está perto de assinar uma extensão de vários anos."
+        "titulo": "Estudiantes segue atrás do atacante Thiago Borbas",
+        "texto": "O Pincha mantém o interesse no goleador uruguaio do Atlético Mineiro, dirigido por Eduardo Domínguez."
       },
       {
-        "titulo": "Tomás Palacios fica blindado até 2030",
-        "texto": "O clube executou a cláusula de compra com a Inter e tem o zagueiro com contrato até 2030."
+        "titulo": "Sem ofertas por Tiago Palacios apesar do interesse do Boca",
+        "texto": "O clube fixou uma pretensão econômica, mas ainda não recebeu propostas."
       },
       {
-        "titulo": "José Sosa renovou seu contrato por uma temporada",
-        "texto": "O midfielder de 41 anos seguirá no Pincha, com revisão prevista para a metade de 2027."
+        "titulo": "River continua interessado em Tomás Palacios",
+        "texto": "O defensor seria reforço para a Libertadores, segundo o El Intransigente."
       },
       {
-        "titulo": "San Lorenzo pagou a dívida por Facundo Farías e o atacante não volta ao Pincha",
-        "texto": "Com o pagamento do Ciclón, encerrou-se o conflito entre os clubes pela transferência de Farías."
+        "titulo": "Negociações avançam para renovar Alexis Castro",
+        "texto": "O volante está próximo de assinar uma extensão de vários anos."
       }
     ],
     "linea": [
       {
-        "texto": "Fernando Zuqui pode ser uma opção a menos para o Pincha após aparecer no radar de um clube argentino."
+        "texto": "Estudiantes confirmou a compra da passagem de Tomás Palacios ao Inter."
       },
       {
-        "texto": "River recebeu o visto bom do Estudiantes para somar um reforço de alto nível para a Libertadores."
+        "texto": "O acordo com Foster Gillett avança sem estar estagnado apesar das denúncias."
       },
       {
-        "texto": "O Pincha continua buscando um atacante de hierarquia para reforçar o ataque de Alexander Medina."
+        "texto": "O ex‑jogador chave de Zielinski agora jogará em outro clube da Primera División."
       },
       {
-        "texto": "Ainda não chegaram ofertas por Tiago Palacios, apesar do interesse de Boca e do exterior."
+        "texto": "Joaquín Correa desfrutou de uma viagem particular durante suas férias no clube."
       },
       {
-        "texto": "Estudiantes obteve sua primeira venda internacional com a transferência de Facundo Rodríguez ao CSKA Sofía."
+        "texto": "Foram anunciados os novos sócios vitalícios que agora fazem parte do Pincha."
       },
       {
-        "texto": "O clube tem os olhos postos em Thiago Borbas, atacante uruguaio do Atlético Mineiro."
+        "texto": "Nelson Oltolina lembrou sua trajetória ao lado de Bilardo, 40 anos depois de sua presidência."
       },
       {
-        "texto": "River mira contratar um multicampeão que também interessa ao Boca e ao Pincha."
+        "texto": "Estudiantes comprou a passagem de Tomás Palacios e a blindou até 2030."
       },
       {
-        "texto": "Foi publicada a lista de jogadores do Estudiantes para a Copa Libertadores 2026."
+        "texto": "O clube anunciou a compra de Palacios, sem data exata de assinatura ainda."
       },
       {
-        "texto": "Verón declarou que Estudiantes é sua vida e analisou os desafios do clube."
+        "texto": "Tomás Palacios assinou seu novo contrato e é oficialmente jogador do Estudiantes."
       },
       {
-        "texto": "A Conmebol ajustou o regulamento da Libertadores e da Sul‑Americana após o caso Estudiantes."
+        "texto": "O Día informou que Palacios fica em casa, oficializando sua chegada."
+      },
+      {
+        "texto": "Verón liderou a nova campanha de Natal do Pincha."
+      },
+      {
+        "texto": "Estudiantes recebeu a venda de Facundo Rodríguez, recuperando o investimento."
+      },
+      {
+        "texto": "Clarín mostrou fotos da final da Libertadores onde o Palmeiras se impôs."
+      },
+      {
+        "texto": "Estudiantes lutou até o final, mas o Palmeiras ficou com a Libertadores: as fotos de uma final inesquecível."
       }
     ],
     "foto": {
