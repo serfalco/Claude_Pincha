@@ -116,7 +116,9 @@ const fueraDeCriterio = (n) => {
 };
 // "Capitán de la Selección Sub 20" habla de un jugador, no de inferiores del club.
 const SELECCION_JUVENIL = /selecci[oó]n[^.]{0,40}?sub[- ]?\d+/gi;
-const vigentes = (cob.notas ?? []).filter((n) => Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n));
+// Solo notas con la fecha del medio comprobada (cobertura.mjs abre las de Google Noticias): una nota vieja
+// reindexada por Google no se publica nunca (Foster Gillett, 20/12/2026).
+const vigentes = (cob.notas ?? []).filter((n) => n.fechaVerificada && Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n));
 // Medios de reserva (criterio del dueño): solo entran si no hay nada más, y al final de la lista.
 const RESERVA = /^Diario Hoy$/i;
 const principales = vigentes.filter((n) => !RESERVA.test(medio(n)));

@@ -115,8 +115,9 @@ const esDelPincha = (n, local) => {
 
 const clave = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, '').split(' ').filter((w) => w.length > 3).slice(0, 8).join(' ');
 
+const UA = 'Mozilla/5.0 (compatible; ElPinchaHoy/1.0; +https://elpinchahoy.com.ar)';
 const bajar = async (url) => {
-  const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; ElPinchaHoy/1.0; +https://elpinchahoy.com.ar)' }, signal: AbortSignal.timeout(15000) });
+  const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.text();
 };
@@ -133,10 +134,74 @@ export const linksSeccion = (html, base, max = 15) => [
 export const notaHTML = (html, url) => ({
   titulo: limpiar(meta(html, 'og:title') ?? campo(html, 'title')).replace(/\s+[|–-]\s+(Infocielo|Cielosports?)$/i, ''),
   url,
-  fecha: new Date(meta(html, 'article:published_time') ?? html.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1] ??
-    meta(html, 'article:modified_time') ?? ''),
+  // Solo la fecha de publicación: la de modificación no prueba que la nota sea nueva.
+  fecha: fechaPublicacion(html, url) ?? new Date(NaN),
   resumen: limpiar(meta(html, 'og:description') ?? meta(html, 'description')).slice(0, 280),
 });
+
+// Fecha de publicación que declara la propia nota (metadatos, JSON-LD, <time>, o /2026/12/19/ en la URL).
+export const fechaPublicacion = (html, url = '') => {
+  const crudo = meta(html, 'article:published_time') ?? meta(html, 'datePublished') ?? meta(html, 'pubdate') ??
+    meta(html, 'publish-date') ?? html.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1] ??
+    html.match(/<time[^>]+itemprop=["']datePublished["'][^>]*datetime=["']([^"']+)["']/i)?.[1] ??
+    html.match(/<time[^>]+datetime=["']([^"']+)["'][^>]*itemprop=["']datePublished["']/i)?.[1];
+  const d = crudo ? new Date(crudo) : undefined;
+  if (d && !Number.isNaN(d.getTime())) return d;
+  const m = url.match(/\/(20\d\d)[/-](\d\d)[/-](\d\d)\//);
+  return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T12:00:00-03:00`) : undefined;
+};
+
+// Google Noticias pone su propia fecha (la de cuando indexó la nota), que puede ser de hoy aunque la nota sea
+// de hace meses: el 20/12/2026 entró a las Siete "Avanza el acuerdo con Foster Gillett" (Infocielo), una nota vieja.
+// Por eso cada nota de Google se abre en el medio y vale la fecha que pone el medio. Si no se puede comprobar, no se publica.
+// El link de Google se decodifica con el mismo pedido que hace news.google.com al abrirlo (batchexecute "garturlreq").
+export const linkOriginal = async (url) => {
+  const id = url.match(/news\.google\.com\/(?:rss\/)?articles\/([^?/]+)/)?.[1];
+  if (!id) return url;
+  const html = await bajar(`https://news.google.com/rss/articles/${id}`);
+  const sg = html.match(/data-n-a-sg=["']([^"']+)["']/)?.[1];
+  const ts = html.match(/data-n-a-ts=["']([^"']+)["']/)?.[1];
+  if (!sg || !ts) throw new Error('Google no dio la firma del link');
+  const req = [[['Fbv4je', JSON.stringify(['garturlreq', [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, Number(ts), sg]), null, 'generic']]];
+  const r = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute', {
+    method: 'POST',
+    headers: { 'content-type': 'application/x-www-form-urlencoded;charset=UTF-8', 'user-agent': UA },
+    body: `f.req=${encodeURIComponent(JSON.stringify(req))}`,
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!r.ok) throw new Error(`batchexecute HTTP ${r.status}`);
+  const partes = (await r.text()).split('\n\n');
+  const original = JSON.parse(JSON.parse(partes[1] ?? partes[0].replace(/^\)\]\}'\n?/, ''))[0][2])[1];
+  if (!/^https?:\/\//.test(original ?? '')) throw new Error('Google no devolvió el link original');
+  return original;
+};
+
+// Marca cada nota con fechaVerificada. Las de feeds propios del medio o del club ya traen la fecha del medio.
+// Las de Google Noticias se abren: si la fecha del medio tiene más de `horas`, o no se puede leer, quedan afuera.
+export const verificarFechas = async (notas, horas = 72, { lotes = 6 } = {}) => {
+  const desde = Date.now() - horas * 3600e3;
+  const pendientes = notas.filter((n) => n.agregador);
+  for (const n of notas) if (!n.agregador) n.fechaVerificada = true;
+  for (let i = 0; i < pendientes.length; i += lotes) {
+    await Promise.all(pendientes.slice(i, i + lotes).map(async (n) => {
+      try {
+        const original = await linkOriginal(n.url);
+        const f = fechaPublicacion(await bajar(original), original);
+        if (!f) throw new Error('la nota no dice su fecha');
+        n.url = original;
+        n.fechaGoogle = n.fecha;
+        n.fecha = f.toISOString();
+        n.fechaVerificada = f.getTime() >= desde;
+        if (!n.fechaVerificada) n.motivo = `el medio la publicó el ${n.fecha.slice(0, 10)}`;
+      } catch (e) {
+        n.fechaVerificada = false;
+        n.motivo = `fecha sin comprobar (${e.message})`;
+      }
+    }));
+  }
+  return notas;
+};
+
 const desdeHTML = async (f) => {
   const links = linksSeccion(await bajar(f.url), f.html);
   if (!links.length) throw new Error('la sección no trajo links a notas (¿cambió la página?)');
@@ -182,7 +247,7 @@ const main = async () => {
     for (const n of items) {
       if (n.fecha.getTime() < desde) continue;
       const k = clave(n.titulo);
-      const nota = { ...n, fecha: n.fecha.toISOString(), fuente: n.medio ?? f.nombre, via: n.medio ? f.nombre : undefined, tipo: f.tipo, socios: n.socios ?? SOCIOS.test(`${n.titulo} ${n.resumen}`) };
+      const nota = { ...n, fecha: n.fecha.toISOString(), fuente: n.medio ?? f.nombre, via: n.medio ? f.nombre : undefined, agregador: f.agregador || undefined, tipo: f.tipo, socios: n.socios ?? SOCIOS.test(`${n.titulo} ${n.resumen}`) };
       const prev = vistos.get(k);
       // Si dos fuentes cuentan lo mismo, queda la oficial (o la primera) y se anota la confirmación.
       // Un medio de reserva (Diario Hoy) nunca le gana a otro: si lo cuenta otro, queda el otro.
@@ -206,7 +271,12 @@ const main = async () => {
   const viejas = (n) => previaVieja(n) || cronicaVieja(n);
   const descartadas = [...vistos.values()].filter(viejas);
   if (descartadas.length) console.log(`Previas o crónicas de partidos que no son el último ni el próximo (descartadas): ${descartadas.map((n) => `“${n.titulo}”`).join(' · ')}`);
-  const notas = [...vistos.values()].filter((n) => !viejas(n)).sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const juntas = [...vistos.values()].filter((n) => !viejas(n));
+  // Regla del dueño (20/12/2026): si no está comprobado que la nota tiene menos de 72 h, no se publica.
+  await verificarFechas(juntas, horas);
+  const sinComprobar = juntas.filter((n) => !n.fechaVerificada);
+  if (sinComprobar.length) console.log(`Notas de Google Noticias descartadas por fecha (${sinComprobar.length}):\n${sinComprobar.map((n) => `  · “${n.titulo}” — ${n.fuente}: ${n.motivo}`).join('\n')}\n`);
+  const notas = juntas.filter((n) => n.fechaVerificada).sort((a, b) => b.fecha.localeCompare(a.fecha));
 
   const out = join(root, 'cobertura', 'ultimas.json');
   await mkdir(dirname(out), { recursive: true });
