@@ -1,93 +1,111 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-20T07:08:00-03:00",
+  "actualizado": "2026-12-21T07:08:00-03:00",
   "hoy": {
-    "titular": "Tomás Palacios oficial, contrato 2030 y refuerzo zaga",
+    "titular": "Tomás Palacios compra definitiva, contrato hasta 2030",
     "foto": {
-      "id": "2026-10-16_se-define-en-el-maracana_3",
-      "alt": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores."
+      "id": "2026-08-17_los-que-viajaron-a-chile_1",
+      "alt": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes."
     },
-    "resumen": "Estudiantes confirmó la compra del pase de Tomás Palacios al Inter y lo blindó hasta diciembre de 2030. El defensor de 23 años ya firmó su nuevo vínculo y se incorpora como pieza clave de la defensa.",
+    "resumen": "El club confirmó la compra del pase de Tomás Palacios y lo firmó hasta diciembre de 2030. Además, el defensa se someterá a una intervención de meniscos antes de iniciar la pretemporada.",
     "siete": [
       {
         "tema": "tomas-palacios",
-        "titulo": "Tomás Palacios oficial, contrato 2030",
-        "texto": "Estudiantes confirmó la compra del pase al Inter y lo blindó hasta diciembre de 2030. El defensor ya firmó su nuevo vínculo.",
-        "novedad": "el club confirmó la compra del pase"
+        "titulo": "Tomás Palacios compra definitiva, contrato hasta 2030",
+        "texto": "Estudiantes ejecutó la opción de compra del Inter y firmó al defensor hasta diciembre de 2030, convirtiéndolo en el refuerzo más caro del club.",
+        "novedad": "intervención de meniscos"
       },
       {
         "tema": "socios-vitalicios",
-        "titulo": "Se abren los socios vitalicios, todos los nuevos ingresan",
+        "titulo": "Se confirman los nuevos socios vitalicios",
         "texto": "El club dio a conocer la incorporación de los nuevos socios vitalicios, que podrán ejercer su voto y disfrutar de beneficios permanentes."
       },
       {
-        "tema": "thiago-borbas-interes",
-        "titulo": "Estudiantes sigue tras el delantero Thiago Borbas",
-        "texto": "El Pincha mantiene el interés en el goleador uruguayo de Atlético Mineiro, dirigido por Eduardo Domínguez."
-      },
-      {
-        "tema": "tiago-palacios-precio",
-        "titulo": "Sin ofertas por Tiago Palacios pese al interés de Boca",
-        "texto": "El club fijó una pretensión económica, pero aún no recibió propuestas."
-      },
-      {
-        "tema": "river-interes",
-        "titulo": "River sigue interesado en Tomás Palacios",
-        "texto": "El defensor sería refuerzo para la Libertadores, según El Intransigente."
+        "tema": "eros-mancuso",
+        "titulo": "Estudiantes abre negociaciones para comprar a Eros Mancuso",
+        "texto": "A pocos días del inicio de la pretemporada, el club trabaja para adquirir al defensor del Inter de Milán."
       },
       {
         "tema": "alexis-castro-renovacion",
-        "titulo": "Negociaciones avanzan para renovar a Alexis Castro",
-        "texto": "El volante está cerca de firmar una extensión de varios años."
+        "titulo": "Avanzan negociaciones para renovar a Alexis Castro",
+        "texto": "El volante está cerca de firmar una extensión de varios años con el Pincha."
       },
       {
         "tema": "jose-sosa-renovacion",
-        "titulo": "José Sosa renovó su contrato por una temporada",
-        "texto": "El mediocampista de 41 años seguirá en el Pincha, con revisión prevista a mitad de 2027."
+        "titulo": "José Sosa firma un año más con el Pincha",
+        "texto": "El mediocampista de 41 años renovó su contrato por una temporada, con revisión a mitad de 2027."
+      },
+      {
+        "tema": "verano-country",
+        "titulo": "Country Club abre puertas en verano, ingreso gratis socios",
+        "texto": "El Country Club Mariano Mangano recibe a la familia albirroja de 9 a 22 hs con acceso gratuito para socios y aranceles diferenciados para visitantes."
+      },
+      {
+        "tema": "navidad-solidaria",
+        "titulo": "Verón y Estudiantes llevan la Navidad solidaria a barrios",
+        "texto": "El presidente encabezó caravanas que entregaron juguetes y pelotas a distintas zonas de la ciudad."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-20T03:51:00-03:00",
-        "texto": "Estudiantes confirmó la compra del pase de Tomás Palacios al Inter.",
+        "hora": "2026-12-21T02:26:00-03:00",
+        "texto": "El club reorganizó su planificación antes de iniciar la pretemporada.",
         "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDFiS2U3RXFEaWNILWhpTEJWZDZDeFlMUGhQYXYyUW1BZkRSenZRZDhfLUFOa2FIOHJBYThrN3dVdUNCMkZodmJFSVFFeFk2ZjNEOW84NmtOODE0QjBxRy1rMEFkc05mMW1WTEgybUFnVzJkZGJuSU5WYWxFM0FKUlFjc1VLUFZWeUlIeQ?oc=5"
+        "url": "https://www.eldia.com/deportes/estudiantes-mueve-el-tablero-antes-de-volver-a-los-entrenamientos-deportes_1797830772"
       },
       {
-        "hora": "2026-12-19T19:05:00-03:00",
-        "texto": "El ex‑jugador clave de Zielinski ahora jugará en otro club de Primera División.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRDQ4Tzd0UGswUjYtT2JLV1VrcTJ1bVp5UU1zc2t2NkdnNHE0VlhHNEdWRjlWelo1V1BjSXZaWDBDbGlfTkhjNlF6SmZKbHlwdm0wUDUtblFFeU1mQnBtR0xsUHNwQ2diRXVzY0s4b2VZSGxEcGU1TjhLZFdsT0VWNTZsWWRLMkxKQ2dndks1dGVQQ2d5QWN3Y3ZQN1RpUGt5c3RpVGxuRWZ0T3hZM3NFLVVQWVF2Q2ZEYmpVUWt0UlJJYVE?oc=5"
-      },
-      {
-        "hora": "2026-12-19T18:15:00-03:00",
-        "texto": "Joaquín Correa disfrutó de un viaje particular durante sus vacaciones en el club.",
-        "fuente": "Infocielo",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDA0RGNvUjdSYjZxa0xsRHk3dTVmVm9rZDNsQml6a2Y2cjFGOUF3V2dwRlVZU3ZGdHRweDhZSHJSWVNJYzhuNVg1cXJjQjItcVB1MWhvc0YxeUg1YmpaX00wT3p5TGVmOXFESHVwUnRGeUNYRmUtVW1jbFNybkFNUDFsWjUyWE1OOEM3a2JyamRvMDZnU2EzREJ3ZWRvWFh4d05sdl91d0pEdUZIanVr?oc=5"
-      },
-      {
-        "hora": "2026-12-19T18:07:00-03:00",
-        "texto": "Se anunciaron los nuevos socios vitalicios que ahora forman parte del Pincha.",
+        "hora": "2026-12-20T18:55:00-03:00",
+        "texto": "Se listaron jugadores con pasado en Gimnasia y Estudiantes que ascendieron con Deportivo Madryn.",
         "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWpXOFhEOWxPTlQ4NmROX0ZZcnBpUDVUdHpHMnkxYW4yajFZX2g4YkZ3QU1feHQ2VmZRY3d5cFBITXhsNHM5LXJRVm1EekM4VG9HRGZnYzE5WVlicThyb3Rfa3M1UE9oV1c2bG5HNGZPa2FhdFFOLVh2TGpWd2ZLdGpEMjg5RVJWSnA5SWZmWGtkSWhVWmVMTGs1NlRSS0RG?oc=5"
+        "url": "https://www.eldia.com/deportes/los-jugadores-con-pasado-en-gimnasia-y-estudiantes-que-ascendieron-con-deportivo-madryn-deportes_1797803719"
       },
       {
-        "hora": "2026-12-19T17:41:00-03:00",
-        "texto": "Nelson Oltolina recordó su trayectoria junto a Bilardo, 40 años después de su presidencia.",
-        "fuente": "NOVA Bonaerense",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWWZ1VTZpczVkcjJUTmdRMGVDdHVoV3ZCQ1NmS3pnWWVxUTJRQXJIM0d5SmVJbFU5SERwT0k3bXZzUjlrenlNX2s2OFVoWXBWQmkxSHc1ZHptRUw1NEpJdjZHZm1DVjFzT0lVUTZYSDdCUURxcXFfQ09ZS2RnYlQzQ0Zn?oc=5"
+        "hora": "2026-12-20T17:54:00-03:00",
+        "texto": "Medina tiene garantizada la continuidad y se negocian renovaciones de dos piezas clave.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/estudiantes-tiene-asegurada-la-continuidad-de-medina-y-negocia-la-renovacion-de-dos-jugadores-claves-deportes_1797800087"
       },
       {
-        "hora": "2026-12-19T17:35:00-03:00",
-        "texto": "Estudiantes compró el pase de Tomás Palacios y lo blindó hasta 2030.",
-        "fuente": "DSports",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlcwam1hQU1KaEN6MVR1YlotUGpDXzJiRlN6TzNybHVYazVmUjVYaXZ2OTBEcC1FclZOYjA0dEFQOXh5NTI4YUo0OXluUXY4U0UteUpyV3pwWXF2eEZMTGFuLUMwdDM1NDRRejlJT2FGWDkxN09CWmVIbk8wdFQ4WXA0UFRlRHNFdW9obkx6cnFDTDVrNVJRenJUZHBGZ2liOENCNTY5NVFuQmhkLTVNUENXR3YyUEE1eFlHUzNXMDVjWGpiM3A2Rnhic2dlX1ZrU0FHSXpkNlFGU2M3WVFQR1drVmhXV3Zm0gHuAUFVX3lxTE90c1hveHZwVC1LUF9LUmNNX1pELWt2RTFCdFdJTmtYb213aUU2LUlBM1EybWdEaUdzU01Hby1HWXA3OHQtbk9vQ25XVkI4Q0sxLXlfS2otdXQ2WmkzanBmSGZFOU5va2tRSzZHLWZyNlgxTzJZa3A0Nk5MRXFqSDFYNFp6ZktYVGNfblNKa1loSzM4czJpVHdlbE9RY2c1MGdRVTU3RDd1U1MyYTNJRGdPSkRGVktQTHd1d1NSanMyeUlNOThCcmdNbW5Rb3dJeXJ5b1RYUFZ4MlQwdThfR2FJTjctS2RjUFVEcHluLXc?oc=5"
-      },
-      {
-        "hora": "2026-12-19T16:26:00-03:00",
-        "texto": "El club anunció la compra de Palacios, sin fecha exacta de firma todavía.",
+        "hora": "2026-12-20T16:24:00-03:00",
+        "texto": "Una noche de fútbol reunió a figuras de Gimnasia y Estudiantes en un amistoso especial.",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-compra-tomas-palacios-hasta-cuando-firma-n139248"
+        "url": "https://www.0221.com.ar/estudiantes/una-noche-futbol-reunio-figuras-gimnasia-y-estudiantes-un-amistoso-especial-n139271"
+      },
+      {
+        "hora": "2026-12-20T15:43:00-03:00",
+        "texto": "Estudiantes definió el futuro de Franco Domínguez Ávila tras la polémica foto con Rosario Central.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-definio-el-futuro-franco-dominguez-avila-la-polemica-foto-el-piluso-rosario-central-n139275"
+      },
+      {
+        "hora": "2026-12-20T14:19:00-03:00",
+        "texto": "El Country Club Mariano Mangano abre sus puertas en verano con ingreso gratuito para socios.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/verano-en-el-country-horarios-y-precios/"
+      },
+      {
+        "hora": "2026-12-20T13:32:00-03:00",
+        "texto": "Verón encabezó la Navidad solidaria del Pincha, entregando juguetes y pelotas en varios barrios.",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/veron-y-estudiantes-llevaron-la-navidad-solidaria-a-distintos-barrios-de-la-ciudad/"
+      },
+      {
+        "hora": "2026-12-20T13:30:00-03:00",
+        "texto": "Se realizó una nueva edición de la Navidad Pincha en los barrios, con presencia de Verón.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/una-nueva-navidad-pincha-en-los-barrios-de-la-ciudad/"
+      },
+      {
+        "hora": "2026-12-20T13:21:00-03:00",
+        "texto": "El Pincha compró el pase de Tomás Palacios, asegurando al refuerzo más caro de su historia.",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/estudiantes-compro-el-pase-de-tomas-palacios-y-aseguro-al-refuerzo-mas-caro-de-su-historia/"
+      },
+      {
+        "hora": "2026-12-20T13:21:00-03:00",
+        "texto": "Estudiantes inició negociaciones para adquirir a Eros Mancuso.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-abrio-negociaciones-comprar-eros-mancuso-n139270"
       },
       {
         "hora": "2026-12-19T15:54:00-03:00",
@@ -96,34 +114,10 @@
         "url": "https://estudiantesdelaplata.com/tomas-palacios-es-de-estudiantes/"
       },
       {
-        "hora": "2026-12-19T15:54:00-03:00",
-        "texto": "El Día informó que Palacios se queda en casa, oficializando su llegada.",
-        "fuente": "El Día",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSjd5dzRiUlEyRHVDR04tc0o4U1BsSk5vUWFFeUVDX2pKdmtTWWlMaFlZZXlBaWFUaVhnSXJ6NnlhLVVXazFKQ1NidVhzUlhuMjZEbW9RR2hmQ3d1Q2J6Q3FDalpzR25aaHcxbW5Wd2ktRTE0U014dDFjS0c5bTYwcDkxWDVVYm9IRFNtVkpzRWt1bzBXWTN5b0pJczRQdkFHWmdtZDNLeHdEcUJlMzZESzdCMDJ3LVNrYThYeENoWU8wcDN0M3RORXRjejJDR3VmdHZibTZITmhSLXZVMVEtTzhR?oc=5"
-      },
-      {
-        "hora": "2026-12-19T13:25:00-03:00",
-        "texto": "Verón encabezó la nueva campaña de Navidad del Pincha.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/video-estudiantes-arranco-una-nueva-navidad-pincha-juan-sebastian-veron-la-cabeza-n139242"
-      },
-      {
-        "hora": "2026-12-19T12:22:00-03:00",
-        "texto": "Estudiantes recibió la venta de Facundo Rodríguez, recuperando la inversión.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-recibe-plata-fresca-la-venta-facundo-rodriguez-n139239"
-      },
-      {
-        "hora": "2026-12-19T10:32:00-03:00",
-        "texto": "Clarín mostró fotos de la final de la Libertadores donde Palmeiras se impuso.",
-        "fuente": "Bolavip Argentina",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0YyTmJLTVUzWHAwOTU4NVQzVHAwREY5bWRUOFpWLXhUTjBwWURMZjQ5R2ZGRTRGczlZR05xSlJXOHVXbEduSFQ2T1FyZDNIb0V6eDVRNVRoSGwtU1l6VWl6MkdhaUh5WlVJMlZGbDBJT2Z0WHBTb1BmUHA2Mk81VlNNajllV2VkYlZMNnJkNHlQR1V4ak1VdlFtaVhmTC1SaTdVNlB0YlAzRDg1NGh6Y1F5Zzg0TkHSAbwBQVVfeXFMTkF2WnBBWFVXWjVXRU5VZlhLWnJEUUxDVXJIUWJiWC0zNnNqeGEyOGlfY055Tmw2YWtOaDBTSVpod3lVSE5UbmUzdmFYZVdDS29CcE0tZTR6ZEhGYXFuX0ZmaWRYWHpkQmttbUNBYjhsLS1TQUFzMXpkNnM1WDFxTENMQ1NONGtMdzFwWW9XMXlCbGtyZ3k1Rkoyamc1MWdDdi15TkhlSHVPcExQWmk2cVZ4ZUZVbUc5d0x3Z1Q?oc=5"
-      },
-      {
-        "hora": "2026-12-19T05:12:00-03:00",
-        "texto": "Estudiantes luchó hasta el final, pero Palmeiras se quedó con la Libertadores: las fotos de una final inolvidable",
-        "fuente": "Clarín",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaV84MDNoMFpCbWJPeWwwZlRuTlNNdndwREtWVmpaVTdtRGJ4bl9ZVVN3T3gxc2NUcnlsbEZid25uNTJaVVFXeWlIX3d2cG44QlhOY25idTdaUzJoZUItb09Uak9ldnM1R0tPSlZ0c2c1bGVmNnk4djZJNEVUcmtNbGFVMmFkVlFCWlJZdUl2TExJQUN1cXc0TjVjM1VCXy05Z05nZXFVR2RLUUVsQmMyU3NfSFBzdlZVaXJaOWk4Y1JwbzdBWFpJRjlWM1bSAdIBQVVfeXFMTW9LbWh1OVYwNDFGVUI5RHZGazlqZzFsSW0yMHM3alg2ek5RcjRvWlhjemR2d0JNNE9PODJYdUU4ZFk2SVcxWnB3cGduQzA5TUFRVlFkdzBBZFdaOGRMbkc4VW54YlY3VGFMZlVwaWdLdkdFeVFnNXFyWDBHNU9ycHZYeF9FY05DbUZnVVlkanhsRXRDOXRKa1h2U1E4dnJ6ZlhEUFBhQVlrVzhZV3dCTE42eHpoUk9UYk9BLUFnUWdFRnl6Q1JjR3hGUlN1Q3pNOUl3?oc=5"
+        "hora": "2026-12-19T09:10:00-03:00",
+        "texto": "Reemplazó a Sabella en Estudiantes y vuelve al fútbol argentino para dirigir al club de sus amores",
+        "fuente": "Infocielo",
+        "url": "https://www.infocielo.com/deportes/reemplazo-a-sabella-en-estudiantes-y-vuelve-al-futbol-argentino-para-dirigir-al-club-de-sus-amores"
       }
     ]
   },

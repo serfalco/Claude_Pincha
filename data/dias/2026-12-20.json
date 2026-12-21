@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-16_se-define-en-el-maracana_3",
+    "alt": {
+      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
+      "en": "An Estudiantes player controls the ball against Flamengo in the Libertadores semi‑final.",
+      "pt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
+    }
+  },
   "siete": [
     {
       "tema": "tomas-palacios",
@@ -113,15 +121,97 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-16_se-define-en-el-maracana_3",
-    "alt": {
-      "es": "Un jugador de Estudiantes maneja la pelota ante Flamengo en la semifinal de la Copa Libertadores.",
-      "en": "An Estudiantes player controls the ball against Flamengo in the Libertadores semi‑final.",
-      "pt": "Um jogador do Estudiantes controla a bola contra o Flamengo na semifinal da Copa Libertadores."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-20T18:55:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/los-jugadores-con-pasado-en-gimnasia-y-estudiantes-que-ascendieron-con-deportivo-madryn-deportes_1797803719",
+      "texto": {
+        "es": "Se listaron jugadores con pasado en Gimnasia y Estudiantes que ascendieron con Deportivo Madryn.",
+        "en": "Players with a history at Gimnasia and Estudiantes who were promoted with Deportivo Madryn were listed.",
+        "pt": "Foram listados jogadores com passado no Gimnasia e Estudiantes que ascenderam com o Deportivo Madryn."
+      }
+    },
+    {
+      "hora": "2026-12-20T17:54:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/estudiantes-tiene-asegurada-la-continuidad-de-medina-y-negocia-la-renovacion-de-dos-jugadores-claves-deportes_1797800087",
+      "texto": {
+        "es": "Medina tiene garantizada la continuidad y se negocian renovaciones de dos piezas clave.",
+        "en": "Medina has his continuity guaranteed and renewals for two key pieces are being negotiated.",
+        "pt": "Medina tem garantida a continuidade e estão sendo negociadas renovações de duas peças-chave."
+      }
+    },
+    {
+      "hora": "2026-12-20T16:24:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/una-noche-futbol-reunio-figuras-gimnasia-y-estudiantes-un-amistoso-especial-n139271",
+      "texto": {
+        "es": "Una noche de fútbol reunió a figuras de Gimnasia y Estudiantes en un amistoso especial.",
+        "en": "A football night brought together figures from Gimnasia and Estudiantes in a special friendly.",
+        "pt": "Uma noite de futebol reuniu figuras do Gimnasia e Estudiantes em um amistoso especial."
+      }
+    },
+    {
+      "hora": "2026-12-20T15:43:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-definio-el-futuro-franco-dominguez-avila-la-polemica-foto-el-piluso-rosario-central-n139275",
+      "texto": {
+        "es": "Estudiantes definió el futuro de Franco Domínguez Ávila tras la polémica foto con Rosario Central.",
+        "en": "Estudiantes defined the future of Franco Domínguez Ávila after the controversial photo with Rosario Central.",
+        "pt": "Estudiantes definiu o futuro de Franco Domínguez Ávila após a foto polêmica com o Rosario Central."
+      }
+    },
+    {
+      "hora": "2026-12-20T14:19:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/verano-en-el-country-horarios-y-precios/",
+      "texto": {
+        "es": "El Country Club Mariano Mangano abre sus puertas en verano con ingreso gratuito para socios.",
+        "en": "The Country Club Mariano Mangano opens its doors in summer with free entry for members.",
+        "pt": "O Country Club Mariano Mangano abre suas portas no verão com entrada gratuita para sócios."
+      }
+    },
+    {
+      "hora": "2026-12-20T13:32:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/veron-y-estudiantes-llevaron-la-navidad-solidaria-a-distintos-barrios-de-la-ciudad/",
+      "texto": {
+        "es": "Verón encabezó la Navidad solidaria del Pincha, entregando juguetes y pelotas en varios barrios.",
+        "en": "Verón headed the Pincha's charitable Christmas, handing out toys and balls in several neighbourhoods.",
+        "pt": "Verón liderou o Natal solidário do Pincha, entregando brinquedos e bolas em vários bairros."
+      }
+    },
+    {
+      "hora": "2026-12-20T13:30:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/una-nueva-navidad-pincha-en-los-barrios-de-la-ciudad/",
+      "texto": {
+        "es": "Se realizó una nueva edición de la Navidad Pincha en los barrios, con presencia de Verón.",
+        "en": "A new edition of the Pincha Christmas was held in the neighbourhoods, with Verón present.",
+        "pt": "Foi realizada uma nova edição do Natal Pincha nos bairros, com a presença de Verón."
+      }
+    },
+    {
+      "hora": "2026-12-20T13:21:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-compro-el-pase-de-tomas-palacios-y-aseguro-al-refuerzo-mas-caro-de-su-historia/",
+      "texto": {
+        "es": "El Pincha compró el pase de Tomás Palacios, asegurando al refuerzo más caro de su historia.",
+        "en": "The Pincha bought Tomás Palacios' registration, securing the most expensive signing in its history.",
+        "pt": "O Pincha comprou a passagem de Tomás Palacios, garantindo o reforço mais caro de sua história."
+      }
+    },
+    {
+      "hora": "2026-12-20T13:21:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-abrio-negociaciones-comprar-eros-mancuso-n139270",
+      "texto": {
+        "es": "Estudiantes inició negociaciones para adquirir a Eros Mancuso.",
+        "en": "Estudiantes started negotiations to acquire Eros Mancuso.",
+        "pt": "Estudiantes iniciou negociações para adquirir Eros Mancuso."
+      }
+    },
     {
       "hora": "2026-12-20T03:51:00-03:00",
       "fuente": "El Día",

@@ -1,0 +1,136 @@
+{
+  "fecha": "2026-12-21",
+  "titular": {
+    "es": "Tomás Palacios compra definitiva, contrato hasta 2030",
+    "en": "Tomás Palacios permanent signing, contract until 2030",
+    "pt": "Tomás Palacios compra definitiva, contrato até 2030"
+  },
+  "resumen": {
+    "es": "El club confirmó la compra del pase de Tomás Palacios y lo firmó hasta diciembre de 2030. Además, el defensa se someterá a una intervención de meniscos antes de iniciar la pretemporada.",
+    "en": "The club confirmed the purchase of Tomás Palacios' registration and signed him until December 2030. In addition, the defender will undergo a meniscus operation before the pre‑season starts.",
+    "pt": "O clube confirmou a compra da passagem de Tomás Palacios e o assinou até dezembro de 2030. Além disso, o defensor será submetido a uma intervenção de meniscos antes de iniciar a pré-temporada."
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "tomas-palacios",
+      "novedad": "intervención de meniscos",
+      "titulo": {
+        "es": "Tomás Palacios compra definitiva, contrato hasta 2030",
+        "en": "Tomás Palacios permanent signing, contract until 2030",
+        "pt": "Tomás Palacios compra definitiva, contrato até 2030"
+      },
+      "texto": {
+        "es": "Estudiantes ejecutó la opción de compra del Inter y firmó al defensor hasta diciembre de 2030, convirtiéndolo en el refuerzo más caro del club.",
+        "en": "Estudiantes exercised the purchase option for the Inter player and signed the defender until December 2030, making him the club's most expensive signing.",
+        "pt": "Estudiantes executou a opção de compra do Inter e assinou o defensor até dezembro de 2030, tornando-o o reforço mais caro do clube."
+      }
+    },
+    {
+      "tema": "socios-vitalicios",
+      "titulo": {
+        "es": "Se confirman los nuevos socios vitalicios",
+        "en": "New lifelong members confirmed",
+        "pt": "São confirmados os novos sócios vitalícios"
+      },
+      "texto": {
+        "es": "El club dio a conocer la incorporación de los nuevos socios vitalicios, que podrán ejercer su voto y disfrutar de beneficios permanentes.",
+        "en": "The club announced the induction of new lifelong members, who will be able to vote and enjoy permanent benefits.",
+        "pt": "O clube deu a conhecer a incorporação dos novos sócios vitalícios, que poderão exercer seu voto e desfrutar de benefícios permanentes."
+      }
+    },
+    {
+      "tema": "eros-mancuso",
+      "titulo": {
+        "es": "Estudiantes abre negociaciones para comprar a Eros Mancuso",
+        "en": "Estudiantes opens negotiations to sign Eros Mancuso",
+        "pt": "Estudiantes abre negociações para comprar Eros Mancuso"
+      },
+      "texto": {
+        "es": "A pocos días del inicio de la pretemporada, el club trabaja para adquirir al defensor del Inter de Milán.",
+        "en": "A few days before the start of pre‑season, the club is working to acquire the defender from Inter de Milán.",
+        "pt": "A poucos dias do início da pré-temporada, o clube trabalha para adquirir o defensor do Inter de Milán."
+      }
+    },
+    {
+      "tema": "alexis-castro-renovacion",
+      "titulo": {
+        "es": "Avanzan negociaciones para renovar a Alexis Castro",
+        "en": "Negotiations progress to renew Alexis Castro",
+        "pt": "Avançam negociações para renovar Alexis Castro"
+      },
+      "texto": {
+        "es": "El volante está cerca de firmar una extensión de varios años con el Pincha.",
+        "en": "The midfielder is close to signing a multi‑year extension with the Pincha.",
+        "pt": "O midfielder está perto de assinar uma extensão de vários anos com o Pincha."
+      }
+    },
+    {
+      "tema": "jose-sosa-renovacion",
+      "titulo": {
+        "es": "José Sosa firma un año más con el Pincha",
+        "en": "José Sosa signs one more year with the Pincha",
+        "pt": "José Sosa assina mais um ano com o Pincha"
+      },
+      "texto": {
+        "es": "El mediocampista de 41 años renovó su contrato por una temporada, con revisión a mitad de 2027.",
+        "en": "The forty‑one‑year‑old midfielder renewed his contract for a season, with a review in mid‑2027.",
+        "pt": "O midfielder de 41 anos renovou seu contrato por uma temporada, com revisão na metade de 2027."
+      }
+    },
+    {
+      "tema": "verano-country",
+      "titulo": {
+        "es": "Country Club abre puertas en verano, ingreso gratis socios",
+        "en": "Country Club opens doors in summer, free entry for members",
+        "pt": "Country Club abre portas no verão, entrada grátis para sócios"
+      },
+      "texto": {
+        "es": "El Country Club Mariano Mangano recibe a la familia albirroja de 9 a 22 hs con acceso gratuito para socios y aranceles diferenciados para visitantes.",
+        "en": "The Country Club Mariano Mangano welcomes the white‑and‑blue family from 9 am to 10 pm with free access for members and differentiated fees for visitors.",
+        "pt": "O Country Club Mariano Mangano recebe a família albirroja das 9 às 22h com acesso gratuito para sócios e tarifas diferenciadas para visitantes."
+      }
+    },
+    {
+      "tema": "navidad-solidaria",
+      "titulo": {
+        "es": "Verón y Estudiantes llevan la Navidad solidaria a barrios",
+        "en": "Verón and Estudiantes bring charitable Christmas to neighbourhoods",
+        "pt": "Verón e Estudiantes levam a Natal solidária aos bairros"
+      },
+      "texto": {
+        "es": "El presidente encabezó caravanas que entregaron juguetes y pelotas a distintas zonas de la ciudad.",
+        "en": "The president led caravans that delivered toys and balls to various parts of the city.",
+        "pt": "O presidente liderou caravanas que entregaram brinquedos e bolas a distintas zonas da cidade."
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-08-17_los-que-viajaron-a-chile_1",
+    "alt": {
+      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina, smiling, during an Estudiantes training.",
+      "pt": "Alexander Medina, sorridente, durante um treino do Estudiantes."
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-21T02:26:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/estudiantes-mueve-el-tablero-antes-de-volver-a-los-entrenamientos-deportes_1797830772",
+      "texto": {
+        "es": "El club reorganizó su planificación antes de iniciar la pretemporada.",
+        "en": "The club reorganised its planning before starting the pre‑season.",
+        "pt": "O clube reorganizou seu planejamento antes de iniciar a pré-temporada."
+      }
+    }
+  ]
+}
