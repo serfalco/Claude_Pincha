@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-08-17_los-que-viajaron-a-chile_1",
+    "alt": {
+      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina, smiling, during an Estudiantes training.",
+      "pt": "Alexander Medina, sorridente, durante um treino do Estudiantes."
+    }
+  },
   "siete": [
     {
       "tema": "tomas-palacios",
@@ -113,22 +121,64 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-08-17_los-que-viajaron-a-chile_1",
-    "alt": {
-      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina, smiling, during an Estudiantes training.",
-      "pt": "Alexander Medina, sorridente, durante um treino do Estudiantes."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-21T19:18:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-video-cristian-medina-que-ilusiono-los-hinchas-estudiantes-su-regreso-n139341",
+      "texto": {
+        "es": "El video de Cristian Medina animó a la hinchada con su regreso.",
+        "en": "Cristian Medina's video lifted the supporters with his return.",
+        "pt": "O vídeo de Cristian Medina animou a torcida com seu retorno."
+      }
+    },
+    {
+      "hora": "2026-12-21T17:32:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-ya-tiene-fecha-viajar-uruguay-y-prepara-su-pretemporada-montevideo-n139333",
+      "texto": {
+        "es": "Estudiantes viajará a Uruguay para la Serie Río de la Plata tras entrenar en La Plata.",
+        "en": "Estudiantes will travel to Uruguay for the Serie Río de la Plata after training in La Plata.",
+        "pt": "Estudiantes viajará ao Uruguai para a Série Río de la Plata após treinar em La Plata."
+      }
+    },
+    {
+      "hora": "2026-12-21T13:10:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/el-coro-de-estudiantes-cierra-su-primer-ano-en-uno/",
+      "texto": {
+        "es": "El coro de Estudiantes cerró su primer año en el UNO con un concierto.",
+        "en": "The Estudiantes choir closed its first year at the UNO with a concert.",
+        "pt": "O coro do Estudiantes concluiu seu primeiro ano no UNO com um concerto."
+      }
+    },
+    {
+      "hora": "2026-12-21T10:00:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015",
+      "texto": {
+        "es": "Se publicó la lista de los 64 equipos y el bombo de Estudiantes y Gimnasia en la Copa Argentina 2027.",
+        "en": "The list of the 64 teams was published and the buzz around Estudiantes and Gimnasia in the Copa Argentina 2027.",
+        "pt": "Foi publicada a lista dos 64 clubes e o destaque de Estudiantes e Gimnasia na Copa Argentina 2027."
+      }
+    },
+    {
+      "hora": "2026-12-21T07:55:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-abrio-la-temporada-de-verano-en-city-bell-horarios-y-precios-para-disfrutar-de-la-pileta/",
+      "texto": {
+        "es": "El club homenajeó a los nuevos socios vitalicios en una ceremonia en el UNO.",
+        "en": "The club honoured the new lifelong members in a ceremony at the UNO.",
+        "pt": "O clube homenageou os novos sócios vitalícios em cerimônia no UNO."
+      }
+    },
     {
       "hora": "2026-12-21T02:26:00-03:00",
       "fuente": "El Día",
       "url": "https://www.eldia.com/deportes/estudiantes-mueve-el-tablero-antes-de-volver-a-los-entrenamientos-deportes_1797830772",
       "texto": {
         "es": "El club reorganizó su planificación antes de iniciar la pretemporada.",
-        "en": "The club reorganised its planning before starting the pre‑season.",
+        "en": "The club re‑organised its planning before starting the pre‑season.",
         "pt": "O clube reorganizou seu planejamento antes de iniciar a pré-temporada."
       }
     }

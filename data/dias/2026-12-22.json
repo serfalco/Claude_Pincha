@@ -1,0 +1,156 @@
+{
+  "fecha": "2026-12-22",
+  "titular": {
+    "es": "Estudiantes y Gimnasia son cabezas de serie en el sorteo de la Copa Argentina…",
+    "en": "Estudiantes and Gimnasia are seeded in the Copa Argentina draw…",
+    "pt": "Estudiantes e Gimnasia são cabeças de chave no sorteio da Copa Argentina…"
+  },
+  "resumen": {
+    "es": "El sorteo de la Copa Argentina 2027 dejó a Estudiantes y a Gimnasia como cabezas de serie. También se confirmó la operación de meniscos de Tomás Palacios y se reabrieron negociaciones por Eros Mancuso.",
+    "en": "The draw for the Copa Argentina 2027 left Estudiantes and Gimnasia as seeded teams. Tomás Palacios' meniscus operation was also confirmed and negotiations for Eros Mancuso were re‑opened.",
+    "pt": "O sorteio da Copa Argentina 2027 deixou Estudiantes e Gimnasia como cabeças de chave. Também foi confirmada a cirurgia no menisco de Tomás Palacios e reabertas as negociações por Eros Mancuso."
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "copa-argentina-draw",
+      "titulo": {
+        "es": "Estudiantes y Gimnasia son cabezas de serie en el sorteo de la Copa Argentina 2027",
+        "en": "Estudiantes and Gimnasia are seeded in the Copa Argentina 2027 draw",
+        "pt": "Estudiantes e Gimnasia são cabeças de chave no sorteio da Copa Argentina 2027"
+      },
+      "texto": {
+        "es": "El sorteo de la Copa Argentina 2027 se realizó hoy y el Pincha quedó cabeza de serie junto a Gimnasia, definiendo sus posibles rivales.",
+        "en": "The Copa Argentina 2027 draw took place today and the Pincha was seeded alongside Gimnasia, outlining their possible opponents.",
+        "pt": "O sorteio da Copa Argentina 2027 foi realizado hoje e o Pincha ficou como cabeça de chave ao lado do Gimnasia, definindo seus possíveis adversários."
+      }
+    },
+    {
+      "tema": "cristian-medina-regreso",
+      "titulo": {
+        "es": "Cristian Medina ilusionó a la hinchada con su nuevo video",
+        "en": "Cristian Medina thrilled the supporters with his new video",
+        "pt": "Cristian Medina animou a torcida com seu novo vídeo"
+      },
+      "texto": {
+        "es": "El video mostró a Cristian Medina entrenando de nuevo, generando expectativa en la pretemporada.",
+        "en": "The video showed Cristian Medina training again, building anticipation in the pre‑season.",
+        "pt": "O vídeo mostrou Cristian Medina treinando novamente, gerando expectativa na pré-temporada."
+      }
+    },
+    {
+      "tema": "pretemporada-uruguay",
+      "titulo": {
+        "es": "Estudiantes viajará a Uruguay para la Serie Río de la Plata",
+        "en": "Estudiantes will travel to Uruguay for the Serie Río de la Plata",
+        "pt": "Estudiantes viajará ao Uruguai para a Série Río de la Plata"
+      },
+      "texto": {
+        "es": "El club entrenará en La Plata hasta el 28 de diciembre y luego se trasladará a Montevideo para disputar la Serie Río de la Plata contra Peñarol.",
+        "en": "The club will train in La Plata until 28 December and then move to Montevideo to contest the Serie Río de la Plata against Peñarol.",
+        "pt": "O clube treinará em La Plata até 28 de dezembro e depois se deslocará a Montevidéu para disputar a Série Río de la Plata contra o Peñarol."
+      }
+    },
+    {
+      "tema": "arquero-competencia",
+      "titulo": {
+        "es": "Estudiantes tiene a un nuevo arquero en la mira tras la salida de Muslera",
+        "en": "Estudiantes have a new goalkeeper in sight following Muslera's departure",
+        "pt": "Estudiantes tem novo goleiro na mira após a saída de Muslera"
+      },
+      "texto": {
+        "es": "El club tiene a un nuevo arquero que competiría con Fabricio Iacovich por la titularidad tras la salida de Muslera.",
+        "en": "The club have a new goalkeeper who would compete with Fabricio Iacovich for the starting spot after Muslera's departure.",
+        "pt": "O clube tem um novo goleiro que disputará a vaga com Fabricio Iacovich após a saída de Muslera."
+      }
+    },
+    {
+      "tema": "franco-dominguez",
+      "titulo": {
+        "es": "Franco Domínguez Ávila vuelve a los planes del Pincha tras la polémica foto",
+        "en": "Franco Domínguez Ávila returns to the Pincha's plans after the controversial photo",
+        "pt": "Franco Domínguez Ávila volta aos planos do Pincha após a polêmica foto"
+      },
+      "texto": {
+        "es": "El delantero, que había sido relegado tras la polémica foto con Rosario Central, vuelve a estar entre las opciones del Pincha para la próxima temporada.",
+        "en": "The forward, who had been dropped after the controversial photo with Rosario Central, is back among the Pincha's options for the upcoming season.",
+        "pt": "O atacante, que havia sido afastado após a polêmica foto com o Rosario Central, volta a integrar as opções do Pincha para a próxima temporada."
+      }
+    },
+    {
+      "tema": "tomas-palacios",
+      "novedad": "se operará de meniscos",
+      "titulo": {
+        "es": "Tomás Palacios se operará de meniscos antes de la pretemporada",
+        "en": "Tomás Palacios will undergo meniscus surgery before the pre‑season",
+        "pt": "Tomás Palacios será operado no menisco antes da pré-temporada"
+      },
+      "texto": {
+        "es": "El defensor tendrá una intervención quirúrgica en los meniscos, con fecha programada para los próximos días, lo que retrasará su puesta a punto.",
+        "en": "The defender will have a meniscus operation scheduled for the coming days, which will delay his readiness.",
+        "pt": "O zagueiro passará por cirurgia no menisco nos próximos dias, o que atrasará sua preparação."
+      }
+    },
+    {
+      "tema": "eros-mancuso",
+      "titulo": {
+        "es": "Estudiantes reabre negociaciones para comprar a Eros Mancuso",
+        "en": "Estudiantes re‑opens negotiations to sign Eros Mancuso",
+        "pt": "Estudiantes reabre negociações para contratar Eros Mancuso"
+      },
+      "texto": {
+        "es": "El club volvió a trabajar en la compra del defensor, buscando cerrar el fichaje antes del inicio de la pretemporada.",
+        "en": "The club resumed work on signing the defender, aiming to complete the transfer before the start of the pre‑season.",
+        "pt": "O clube retomou as tratativas para a compra do zagueiro, buscando concluir a contratação antes do início da pré-temporada."
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-08-17_los-que-viajaron-a-chile_1",
+    "alt": {
+      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina, smiling, during an Estudiantes training session.",
+      "pt": "Alexander Medina, sorridente, durante um treinamento do Estudiantes."
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-22T08:03:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-cierra-el-ano-en-1-y-57-con-un-concierto-de-su-coro/",
+      "texto": {
+        "es": "El coro cerró el año con un concierto en la sede 1 y 57.",
+        "en": "The choir closed the year with a concert at venue 1 and 57.",
+        "pt": "O coro encerrou o ano com um concerto nas sedes 1 e 57."
+      }
+    },
+    {
+      "hora": "2026-12-22T07:16:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/deportes/se-sortea-la-copa-argentina-2027-estudiantes-y-gimnasia-como-cabezas-serie-sus-posibles-rivales-n139317",
+      "texto": {
+        "es": "Se definieron los posibles rivales de Estudiantes y Gimnasia en la Copa Argentina 2027.",
+        "en": "The possible opponents for Estudiantes and Gimnasia in the Copa Argentina 2027 were defined.",
+        "pt": "Foram definidos os possíveis adversários de Estudiantes e Gimnasia na Copa Argentina 2027."
+      }
+    },
+    {
+      "hora": "2026-12-22T03:49:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/estudiantes-y-gimnasia-atentos-se-sortea-el-torneo-y-la-copa-argentina-deportes_1797922161",
+      "texto": {
+        "es": "El sorteo de la Copa Argentina dejó a Estudiantes y a Gimnasia como cabezas de serie.",
+        "en": "The Copa Argentina draw left Estudiantes and Gimnasia as seeded teams.",
+        "pt": "O sorteio da Copa Argentina deixou Estudiantes e Gimnasia como cabeças de chave."
+      }
+    }
+  ]
+}

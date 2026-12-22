@@ -1,52 +1,100 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-21T07:08:00-03:00",
+  "actualizado": "2026-12-22T09:09:00-03:00",
   "hoy": {
-    "titular": "Tomás Palacios compra definitiva, contrato hasta 2030",
+    "titular": "Estudiantes y Gimnasia son cabezas de serie en el sorteo de la Copa Argentina…",
     "foto": {
       "id": "2026-08-17_los-que-viajaron-a-chile_1",
       "alt": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes."
     },
-    "resumen": "El club confirmó la compra del pase de Tomás Palacios y lo firmó hasta diciembre de 2030. Además, el defensa se someterá a una intervención de meniscos antes de iniciar la pretemporada.",
+    "resumen": "El sorteo de la Copa Argentina 2027 dejó a Estudiantes y a Gimnasia como cabezas de serie. También se confirmó la operación de meniscos de Tomás Palacios y se reabrieron negociaciones por Eros Mancuso.",
     "siete": [
       {
-        "tema": "tomas-palacios",
-        "titulo": "Tomás Palacios compra definitiva, contrato hasta 2030",
-        "texto": "Estudiantes ejecutó la opción de compra del Inter y firmó al defensor hasta diciembre de 2030, convirtiéndolo en el refuerzo más caro del club.",
-        "novedad": "intervención de meniscos"
+        "tema": "copa-argentina-draw",
+        "titulo": "Estudiantes y Gimnasia son cabezas de serie en el sorteo de la Copa Argentina 2027",
+        "texto": "El sorteo de la Copa Argentina 2027 se realizó hoy y el Pincha quedó cabeza de serie junto a Gimnasia, definiendo sus posibles rivales."
       },
       {
-        "tema": "socios-vitalicios",
-        "titulo": "Se confirman los nuevos socios vitalicios",
-        "texto": "El club dio a conocer la incorporación de los nuevos socios vitalicios, que podrán ejercer su voto y disfrutar de beneficios permanentes."
+        "tema": "cristian-medina-regreso",
+        "titulo": "Cristian Medina ilusionó a la hinchada con su nuevo video",
+        "texto": "El video mostró a Cristian Medina entrenando de nuevo, generando expectativa en la pretemporada."
+      },
+      {
+        "tema": "pretemporada-uruguay",
+        "titulo": "Estudiantes viajará a Uruguay para la Serie Río de la Plata",
+        "texto": "El club entrenará en La Plata hasta el 28 de diciembre y luego se trasladará a Montevideo para disputar la Serie Río de la Plata contra Peñarol."
+      },
+      {
+        "tema": "arquero-competencia",
+        "titulo": "Estudiantes tiene a un nuevo arquero en la mira tras la salida de Muslera",
+        "texto": "El club tiene a un nuevo arquero que competiría con Fabricio Iacovich por la titularidad tras la salida de Muslera."
+      },
+      {
+        "tema": "franco-dominguez",
+        "titulo": "Franco Domínguez Ávila vuelve a los planes del Pincha tras la polémica foto",
+        "texto": "El delantero, que había sido relegado tras la polémica foto con Rosario Central, vuelve a estar entre las opciones del Pincha para la próxima temporada."
+      },
+      {
+        "tema": "tomas-palacios",
+        "titulo": "Tomás Palacios se operará de meniscos antes de la pretemporada",
+        "texto": "El defensor tendrá una intervención quirúrgica en los meniscos, con fecha programada para los próximos días, lo que retrasará su puesta a punto.",
+        "novedad": "se operará de meniscos"
       },
       {
         "tema": "eros-mancuso",
-        "titulo": "Estudiantes abre negociaciones para comprar a Eros Mancuso",
-        "texto": "A pocos días del inicio de la pretemporada, el club trabaja para adquirir al defensor."
-      },
-      {
-        "tema": "alexis-castro-renovacion",
-        "titulo": "Avanzan negociaciones para renovar a Alexis Castro",
-        "texto": "El volante está cerca de firmar una extensión de varios años con el Pincha."
-      },
-      {
-        "tema": "jose-sosa-renovacion",
-        "titulo": "José Sosa firma un año más con el Pincha",
-        "texto": "El mediocampista de 41 años renovó su contrato por una temporada, con revisión a mitad de 2027."
-      },
-      {
-        "tema": "verano-country",
-        "titulo": "Country Club abre puertas en verano, ingreso gratis socios",
-        "texto": "El Country Club Mariano Mangano recibe a la familia albirroja de 9 a 22 hs con acceso gratuito para socios y aranceles diferenciados para visitantes."
-      },
-      {
-        "tema": "navidad-solidaria",
-        "titulo": "Verón y Estudiantes llevan la Navidad solidaria a barrios",
-        "texto": "El presidente encabezó caravanas que entregaron juguetes y pelotas a distintas zonas de la ciudad."
+        "titulo": "Estudiantes reabre negociaciones para comprar a Eros Mancuso",
+        "texto": "El club volvió a trabajar en la compra del defensor, buscando cerrar el fichaje antes del inicio de la pretemporada."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-22T08:03:00-03:00",
+        "texto": "El coro cerró el año con un concierto en la sede 1 y 57.",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/estudiantes-cierra-el-ano-en-1-y-57-con-un-concierto-de-su-coro/"
+      },
+      {
+        "hora": "2026-12-22T07:16:00-03:00",
+        "texto": "Se definieron los posibles rivales de Estudiantes y Gimnasia en la Copa Argentina 2027.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/deportes/se-sortea-la-copa-argentina-2027-estudiantes-y-gimnasia-como-cabezas-serie-sus-posibles-rivales-n139317"
+      },
+      {
+        "hora": "2026-12-22T03:49:00-03:00",
+        "texto": "El sorteo de la Copa Argentina dejó a Estudiantes y a Gimnasia como cabezas de serie.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/estudiantes-y-gimnasia-atentos-se-sortea-el-torneo-y-la-copa-argentina-deportes_1797922161"
+      },
+      {
+        "hora": "2026-12-21T19:18:00-03:00",
+        "texto": "El video de Cristian Medina animó a la hinchada con su regreso.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/el-video-cristian-medina-que-ilusiono-los-hinchas-estudiantes-su-regreso-n139341"
+      },
+      {
+        "hora": "2026-12-21T17:32:00-03:00",
+        "texto": "Estudiantes viajará a Uruguay para la Serie Río de la Plata tras entrenar en La Plata.",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-ya-tiene-fecha-viajar-uruguay-y-prepara-su-pretemporada-montevideo-n139333"
+      },
+      {
+        "hora": "2026-12-21T13:10:00-03:00",
+        "texto": "El coro de Estudiantes cerró su primer año en el UNO con un concierto.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/el-coro-de-estudiantes-cierra-su-primer-ano-en-uno/"
+      },
+      {
+        "hora": "2026-12-21T10:00:00-03:00",
+        "texto": "Se publicó la lista de los 64 equipos y el bombo de Estudiantes y Gimnasia en la Copa Argentina 2027.",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015"
+      },
+      {
+        "hora": "2026-12-21T07:55:00-03:00",
+        "texto": "El club homenajeó a los nuevos socios vitalicios en una ceremonia en el UNO.",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/estudiantes-abrio-la-temporada-de-verano-en-city-bell-horarios-y-precios-para-disfrutar-de-la-pileta/"
+      },
       {
         "hora": "2026-12-21T02:26:00-03:00",
         "texto": "El club reorganizó su planificación antes de iniciar la pretemporada.",
@@ -54,28 +102,10 @@
         "url": "https://www.eldia.com/deportes/estudiantes-mueve-el-tablero-antes-de-volver-a-los-entrenamientos-deportes_1797830772"
       },
       {
-        "hora": "2026-12-20T18:55:00-03:00",
-        "texto": "Se listaron jugadores con pasado en Gimnasia y Estudiantes que ascendieron con Deportivo Madryn.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/los-jugadores-con-pasado-en-gimnasia-y-estudiantes-que-ascendieron-con-deportivo-madryn-deportes_1797803719"
-      },
-      {
-        "hora": "2026-12-20T17:54:00-03:00",
-        "texto": "Medina tiene garantizada la continuidad y se negocian renovaciones de dos piezas clave.",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/estudiantes-tiene-asegurada-la-continuidad-de-medina-y-negocia-la-renovacion-de-dos-jugadores-claves-deportes_1797800087"
-      },
-      {
-        "hora": "2026-12-20T16:24:00-03:00",
-        "texto": "Una noche de fútbol reunió a figuras de Gimnasia y Estudiantes en un amistoso especial.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/una-noche-futbol-reunio-figuras-gimnasia-y-estudiantes-un-amistoso-especial-n139271"
-      },
-      {
-        "hora": "2026-12-20T15:43:00-03:00",
-        "texto": "Estudiantes definió el futuro de Franco Domínguez Ávila tras la polémica foto con Rosario Central.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-definio-el-futuro-franco-dominguez-avila-la-polemica-foto-el-piluso-rosario-central-n139275"
+        "hora": "2026-12-20T15:45:00-03:00",
+        "texto": "Verón encabezó la Navidad solidaria del Pincha en varios barrios de la ciudad.",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/estudiantes-homenajeo-a-sus-nuevos-vitalicios-y-vitalicias/"
       },
       {
         "hora": "2026-12-20T14:19:00-03:00",
@@ -90,34 +120,16 @@
         "url": "https://www.puntocapitalnoticias.com/veron-y-estudiantes-llevaron-la-navidad-solidaria-a-distintos-barrios-de-la-ciudad/"
       },
       {
-        "hora": "2026-12-20T13:30:00-03:00",
-        "texto": "Se realizó una nueva edición de la Navidad Pincha en los barrios, con presencia de Verón.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/una-nueva-navidad-pincha-en-los-barrios-de-la-ciudad/"
+        "hora": "2026-12-19T14:45:00-03:00",
+        "texto": "Estudiantes LP anunció la compra de Tomás Palacios: cuánto recibirá Talleres diciembre 2026",
+        "fuente": "Canal Showsport",
+        "url": "https://canalshowsport.com.ar/estudiantes-anuncio-la-compra-de-tomas-palacios-cuanto-recibira-talleres/"
       },
       {
-        "hora": "2026-12-20T13:21:00-03:00",
-        "texto": "El Pincha compró el pase de Tomás Palacios, asegurando al refuerzo más caro de su historia.",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-compro-el-pase-de-tomas-palacios-y-aseguro-al-refuerzo-mas-caro-de-su-historia/"
-      },
-      {
-        "hora": "2026-12-20T13:21:00-03:00",
-        "texto": "Estudiantes inició negociaciones para adquirir a Eros Mancuso.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-abrio-negociaciones-comprar-eros-mancuso-n139270"
-      },
-      {
-        "hora": "2026-12-19T15:54:00-03:00",
-        "texto": "Tomás Palacios firmó su nuevo contrato y es oficialmente jugador de Estudiantes.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/tomas-palacios-es-de-estudiantes/"
-      },
-      {
-        "hora": "2026-12-19T09:10:00-03:00",
-        "texto": "Reemplazó a Sabella en Estudiantes y vuelve al fútbol argentino para dirigir al club de sus amores",
-        "fuente": "Infocielo",
-        "url": "https://www.infocielo.com/deportes/reemplazo-a-sabella-en-estudiantes-y-vuelve-al-futbol-argentino-para-dirigir-al-club-de-sus-amores"
+        "hora": "2026-12-19T10:32:00-03:00",
+        "texto": "La verdad detrás de las fotos de Tomás Aranda con la camiseta de Estudiantes de La Plata",
+        "fuente": "Bolavip Argentina",
+        "url": "https://bolavip.com/ar/boca/la-verdad-detras-de-las-fotos-de-tomas-aranda-con-la-camiseta-de-estudiantes-de-la-plata"
       }
     ]
   },

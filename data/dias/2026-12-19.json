@@ -202,6 +202,16 @@
       }
     },
     {
+      "hora": "2026-12-19T14:45:00-03:00",
+      "fuente": "Canal Showsport",
+      "url": "https://canalshowsport.com.ar/estudiantes-anuncio-la-compra-de-tomas-palacios-cuanto-recibira-talleres/",
+      "texto": {
+        "es": "Estudiantes LP anunció la compra de Tomás Palacios: cuánto recibirá Talleres diciembre 2026",
+        "en": "Estudiantes LP announced the signing of Tomás Palacios: how much Talleres will receive December 2026.",
+        "pt": "Estudiantes LP anunciou a compra de Tomás Palacios: quanto receberá o Talleres em dezembro de 2026."
+      }
+    },
+    {
       "hora": "2026-12-19T13:25:00-03:00",
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/video-estudiantes-arranco-una-nueva-navidad-pincha-juan-sebastian-veron-la-cabeza-n139242",
@@ -229,6 +239,16 @@
         "es": "Clarín mostró fotos de la final de la Libertadores donde Palmeiras se impuso.",
         "en": "Clarín showed photos of the Libertadores final where Palmeiras prevailed.",
         "pt": "Clarín mostrou fotos da final da Libertadores onde o Palmeiras se impôs."
+      }
+    },
+    {
+      "hora": "2026-12-19T10:32:00-03:00",
+      "fuente": "Bolavip Argentina",
+      "url": "https://bolavip.com/ar/boca/la-verdad-detras-de-las-fotos-de-tomas-aranda-con-la-camiseta-de-estudiantes-de-la-plata",
+      "texto": {
+        "es": "La verdad detrás de las fotos de Tomás Aranda con la camiseta de Estudiantes de La Plata",
+        "en": "The truth behind the photos of Tomás Aranda wearing the Estudiantes de La Plata shirt.",
+        "pt": "A verdade por trás das fotos de Tomás Aranda com a camisa do Estudiantes de La Plata."
       }
     },
     {
