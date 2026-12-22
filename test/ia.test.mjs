@@ -12,6 +12,12 @@ test('una opción sin cupo no se vuelve a probar en la misma corrida', async (t)
   for (let i = 0; i < 2; i++) assert.equal((await pedirConRespaldo(lista, armar, { intentos: 2, espera: 0 })).p.nombre, 'B');
   assert.deepEqual(pedidos, ['lleno', 'lleno', 'libre', 'libre']);
 });
+test('sin cupo del día no se reintenta', async (t) => {
+  const f = t.mock.method(globalThis, 'fetch', async (url) => (url === 'cupo' ? new Response('you have used up your daily free allocation', { status: 429 }) : ok()));
+  const lista = [{ nombre: 'E', url: 'cupo' }, { nombre: 'F', url: 'libre' }];
+  await pedirConRespaldo(lista, armar); await pedirConRespaldo(lista, armar);
+  assert.equal(f.mock.calls.filter((c) => c.arguments[0] === 'cupo').length, 1);
+});
 test('pasado el tope de tiempo no se pide nada', async (t) => {
   const f = t.mock.method(globalThis, 'fetch', async () => ok());
   await assert.rejects(pedirConRespaldo([{ nombre: 'C', url: 'x' }], armar, { hasta: Date.now() - 1 }), /se acabó el tiempo/);

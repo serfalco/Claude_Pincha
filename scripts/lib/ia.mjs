@@ -41,7 +41,7 @@ export const pedirConRespaldo = async (lista, armar, opciones) => {
   for (const p of vivas) {
     if (opciones?.hasta && Date.now() >= opciones.hasta) { errores.push('se acabó el tiempo para la IA'); break; }
     try { const [sis, usu] = armar(p); const r = await pedirJSON(p, sis, usu, opciones); if (errores.length) console.log(`⚠ IA de respaldo: ${errores.join(' | ')}`); return { r, p, errores }; }
-    catch (e) { if ((opciones?.intentos ?? 3) > 1 && (e.reintentar || e.name === 'TimeoutError')) caidas.add(p); errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
+    catch (e) { if (e.sinCupo || (opciones?.intentos ?? 3) > 1 && (e.reintentar || e.name === 'TimeoutError')) caidas.add(p); errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
   }
   throw new Error(errores.join(' | ') || 'sin IA');
 };
@@ -62,7 +62,12 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
         }),
         signal: AbortSignal.timeout(Math.max(1000, Math.min(180000, hasta - Date.now()))),
       });
-      if (r.status === 429 || r.status >= 500) throw Object.assign(new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`), { reintentar: true });
+      if (r.status === 429 || r.status >= 500) {
+        const t = await r.text();
+        // Sin cupo del día (Cloudflare: 10.000 neuronas): esperar no sirve, se pasa a la siguiente opción.
+        const sinCupo = /daily free allocation/i.test(t);
+        throw Object.assign(new Error(`HTTP ${r.status}: ${t.slice(0, 200)}`), { reintentar: !sinCupo, sinCupo });
+      }
       if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`);
       const j = await r.json();
       const txt = j.choices?.[0]?.message?.content ?? '';
