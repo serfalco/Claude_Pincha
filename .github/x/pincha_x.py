@@ -1,4 +1,4 @@
-"""El Pincha Hoy -> X.
+"""El Pincha Hoy -> X. EN DESUSO desde el 22/12/2026: la cuenta de X pasó a ser de GOL GOL GOL (ver gol_x.py).
 
 - Todos los dias a las 7:00 ART: el titular del dia + link a la pagina del dia (/dia/AAAA-MM-DD/,
   una URL nueva por dia que suma visitas y se indexa), #EDLP #EstudiantesLP,
