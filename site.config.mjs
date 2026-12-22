@@ -5,7 +5,8 @@ export default {
   zonaHoraria: 'America/Argentina/Buenos_Aires',
   equipo: 'Estudiantes de La Plata',
   // Identidad para buscadores e IA (schema.org sameAs): quién es el sitio y de qué club habla.
-  redes: ['https://x.com/ElPinchaHoy'],
+  // La cuenta de X @ElPinchaHoy pasó a ser de GOL GOL GOL (22/12/2026): el sitio ya no tiene red propia.
+  redes: [],
   equipoRefs: [
     'https://estudiantesdelaplata.com',
     'https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata',
