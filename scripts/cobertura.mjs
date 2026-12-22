@@ -151,6 +151,29 @@ export const fechaPublicacion = (html, url = '') => {
   return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T12:00:00-03:00`) : undefined;
 };
 
+// Texto completo de la nota. La IA escribía a partir del título y 200 caracteres de resumen, y completaba lo que
+// faltaba (22/12/2026: dio por hecho un sorteo que era a la tarde). Sin texto, la nota no alcanza para una de las Siete.
+export const cuerpoNota = (html) => {
+  const deLD = html.match(/"articleBody"\s*:\s*"((?:[^"\\]|\\.)*)"/)?.[1];
+  let texto = '';
+  if (deLD) { try { texto = limpiar(JSON.parse(`"${deLD.replace(/[\n\r\t]/g, ' ')}"`)); } catch { /* se usa el HTML */ } }
+  if (texto.length < 300) {
+    const sin = html.replace(/<(script|style|nav|footer|aside|header|form)\b[\s\S]*?<\/\1>/gi, ' ');
+    const zona = sin.match(/<article\b[\s\S]*<\/article>/i)?.[0] ?? sin;
+    const p = [...zona.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => limpiar(m[1])).filter((x) => x.length > 40).join(' ');
+    if (p.length > texto.length) texto = p;
+  }
+  return texto.length >= 200 ? texto.slice(0, 4000) : undefined;
+};
+const traerCuerpos = async (notas) => {
+  const faltan = notas.filter((n) => !n.cuerpo && !(n.tipo === 'club' && n.texto)).slice(0, 40);
+  for (let i = 0; i < faltan.length; i += 4) {
+    if (i) await dormir(500);
+    await Promise.all(faltan.slice(i, i + 4).map(async (n) => { try { n.cuerpo = cuerpoNota(await bajar(n.url)); } catch { /* queda sin cuerpo */ } }));
+  }
+  for (const n of notas) if (n.tipo === 'club' && n.texto) n.cuerpo ??= n.texto;
+};
+
 // Google Noticias pone su propia fecha (la de cuando indexó la nota), que puede ser de hoy aunque la nota sea
 // de hace meses: el 20/12/2026 entró a las Siete "Avanza el acuerdo con Foster Gillett" (Infocielo), una nota vieja.
 // Por eso cada nota de Google se abre en el medio y vale la fecha que pone el medio. Si no se puede comprobar, no se publica.
@@ -202,9 +225,11 @@ export const verificarFechas = async (notas, horas = 72, { lotes = 2, pausa = 15
       try {
         if (bloqueos[n.fuente] >= 2) throw new Error('el medio no deja abrir sus notas');
         const original = await conReintento(() => linkOriginal(n.url), espera);
-        const f = fechaPublicacion(await bajar(original), original);
+        const pagina = await bajar(original);
+        const f = fechaPublicacion(pagina, original);
         if (!f) throw new Error('la nota no dice su fecha');
         n.url = original;
+        n.cuerpo = cuerpoNota(pagina);
         n.fechaGoogle = n.fecha;
         n.fecha = f.toISOString();
         n.fechaVerificada = f.getTime() >= desde;
@@ -301,6 +326,9 @@ const main = async () => {
   const sinComprobar = juntas.filter((n) => !n.fechaVerificada);
   if (sinComprobar.length) console.log(`Notas de Google Noticias descartadas por fecha (${sinComprobar.length}):\n${sinComprobar.map((n) => `  · “${n.titulo}” — ${n.fuente}: ${n.motivo}`).join('\n')}\n`);
   const notas = juntas.filter((n) => n.fechaVerificada).sort((a, b) => b.fecha.localeCompare(a.fecha));
+
+  await traerCuerpos(notas);
+  console.log(`Notas con el texto completo: ${notas.filter((n) => n.cuerpo).length} de ${notas.length}`);
 
   const out = join(root, 'cobertura', 'ultimas.json');
   await mkdir(dirname(out), { recursive: true });

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, pasadosNuevos, aplicarGlosario } from '../scripts/lib/edicion.mjs';
-import { verificarFechas } from '../scripts/cobertura.mjs';
+import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, problemas, citaReal, VENCE_SOLA, aplicarGlosario } from '../scripts/lib/edicion.mjs';
+import { verificarFechas, cuerpoNota } from '../scripts/cobertura.mjs';
 
 const nueva = (n) => ({ n, desde: 0 });
 const vieja = (n, edad = 2) => ({ n, desde: edad - 1, repetida: true });
@@ -30,9 +30,34 @@ test('detecta nombres y cifras que no están en la nota', () => {
   const r = sinRespaldo('El club negocia por Mancuso, defensor del Inter de Milán, por 5 millones.', 'Estudiantes abrió negociaciones para comprar a Eros Mancuso');
   assert.deepEqual(r, { nombres: ['Inter', 'Milán'], cifras: ['5'] });
 });
-test('no deja dar por hecho lo que no pasó', () => {
-  assert.deepEqual(pasadosNuevos('Estudiantes y Gimnasia sortearon la Copa', 'Atentos: se sortea la Copa Argentina'), ['sortearon']);
-  assert.deepEqual(pasadosNuevos('Estudiantes compró a Palacios', 'compra definitiva. Estudiantes compró el pase'), []);
+// Los errores publicados el 22/12/2026, contra lo que decían las notas.
+const SORTEO = 'Estudiantes y Gimnasia, atentos: Se sortea el Torneo y la Copa Argentina. El sorteo del Torneo será desde las 11 y el de la Copa Argentina 2027, desde las 14, en Ezeiza. Boca y River serán cabezas de serie. Estudiantes conocerá a su rival.';
+test('un sorteo pendiente no puede salir como hecho', () => {
+  assert.match(problemas('El sorteo de la Copa Argentina 2027 se realizó hoy y el Pincha quedó cabeza de serie junto a Gimnasia.', SORTEO).join(), /realizó, quedó/);
+  assert.match(problemas('El sorteo de la Copa Argentina dejó a Estudiantes y a Gimnasia como cabezas de serie.', SORTEO).join(), /dejó/);
+  assert.deepEqual(problemas('Hoy se sortea la Copa Argentina, desde las 14, en Ezeiza.', SORTEO), []);
+});
+test('lo que la nota cuenta en pasado sí puede salir', () => {
+  assert.deepEqual(problemas('Estudiantes compró a Tomás Palacios.', 'Tomás Palacios fue comprado por Estudiantes'), []);
+});
+test('el resumen de una nota no puede ir en otra', () => {
+  const vitalicios = 'Estudiantes homenajeó a sus nuevos vitalicios. El presidente Verón entregó los diplomas a los socios en UNO.';
+  assert.match(problemas('Verón encabezó la Navidad solidaria del Pincha en varios barrios.', vitalicios).join(), /otra cosa/);
+});
+test('la cita del verificador tiene que existir en la nota', () => {
+  assert.ok(citaReal('el de la Copa Argentina 2027, desde las 14', SORTEO));
+  assert.ok(!citaReal('el sorteo se realizó esta mañana en Ezeiza', SORTEO));
+  assert.ok(!citaReal('', SORTEO));
+});
+test('lo de ayer que dice "hoy" no se repite', () => {
+  assert.ok(VENCE_SOLA.test('Hoy se sortean el Torneo y la Copa')); assert.ok(VENCE_SOLA.test('se juega mañana.'));
+  assert.ok(!VENCE_SOLA.test('Tomás Palacios se opera el 26 de diciembre'));
+});
+test('texto completo de la nota', () => {
+  const p = 'El sorteo será a las 14 en el predio de la AFA. '.repeat(6);
+  assert.match(cuerpoNota(`<nav><p>${'menú '.repeat(30)}</p></nav><article><p>${p}</p></article>`), /^El sorteo/);
+  assert.match(cuerpoNota(`<script type="application/ld+json">{"articleBody":"${p}"}</script>`), /^El sorteo/);
+  assert.equal(cuerpoNota('<p>corto</p>'), undefined);
 });
 test('glosario', () => {
   assert.equal(aplicarGlosario('en', 'the white\u2011and\u2011blue family', 'la familia albirroja'), 'the red-and-white family');
