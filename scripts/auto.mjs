@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
 import { proveedores, pedirConRespaldo, tokens } from './lib/ia.mjs';
-import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, aplicarGlosario } from './lib/edicion.mjs';
+import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, pasadosNuevos, aplicarGlosario } from './lib/edicion.mjs';
 import { sinHora } from '../src/lib/fechas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -138,7 +138,7 @@ anotar(`Notipinchas: ${linea.length} notas (${Object.entries(porMedio).map(([f, 
 
 // Titulares con intriga (criterio del dueño, 19/12/2026): el dato va en el título, nunca "un jugador del Pincha",
 // "el motivo", "¿qué pasó?". "River avanza en su objetivo de fichar a un jugador del Pincha" no decía quién era.
-const INTRIGA = /\b(un|una|otro|otra) (jugador|futbolista|figura|refuerzo|pieza|referente|crack|titular|juvenil|defensor|zaguero|lateral|delantero|atacante|volante|mediocampista|arquero|goleador|dirigente|histórico|ídolo)( clave)? (del|de) (pincha|estudiantes|club|plantel|edlp)\b|^(el|la) (motivo|razón|elegido|elegida|nombre|sorpresa|verdad|bomba)\b|\b(el|la) (motivo|razón|verdad) (de|del|por)\b|\bsorpresa\b|\bbomba\b|inesperad|¿|\bqu[ée] (pas[óo]|dijo|se sabe|hay)\b|\blo que (dijo|se viene|hay que saber|nadie)\b|\brevel(a|ó|aron)\b|\bmisterio|\bpor qu[ée]\b|\b(este|esta|estos|estas) (jugador|futbolista|figura|refuerzo|club)/i;
+const INTRIGA = /\b(un|una|otro|otra) (jugador|futbolista|figura|refuerzo|pieza|referente|crack|titular|juvenil|defensor|zaguero|lateral|delantero|atacante|volante|mediocampista|arquero|goleador|dirigente|histórico|ídolo)( clave)? (del|de|de la) (pincha|estudiantes|club|plantel|edlp|selecci[oó]n)\b|\b(dos|tres|varios) (jugadores|futbolistas|piezas|referentes) (clave|importantes)|^(el|la) (motivo|razón|elegido|elegida|nombre|sorpresa|verdad|bomba)\b|\b(el|la) (motivo|razón|verdad) (de|del|por)\b|\bsorpresa\b|\bbomba\b|inesperad|¿|\bqu[ée] (pas[óo]|dijo|se sabe|hay)\b|\blo que (dijo|se viene|hay que saber|nadie)\b|\brevel(a|ó|aron)\b|\bmisterio|\bpor qu[ée]\b|\b(este|esta|estos|estas) (jugador|futbolista|figura|refuerzo|club)/i;
 
 // ---------- 3. Las Siete: candidatas, reglas y orden ----------
 const { edadDe, temaEn, diaAntes } = rotacion(hoyF, previos);
@@ -215,6 +215,8 @@ let ia = null; // la opción que respondió
 const CRITERIO = (await existe('CRITERIO.md')) ? await readFile(join(root, 'CRITERIO.md'), 'utf8') : '';
 const ESTILO = `- Cada título es una oración completa y natural, con sujeto y verbo conjugado, como la diría un hincha. Mal: "Tomás Palacios compra definitiva, contrato hasta 2030". Bien: "Estudiantes compró a Tomás Palacios y firmó hasta 2030". Mal: "Country Club abre puertas en verano, ingreso gratis socios". Bien: "El Country abre en verano, gratis para los socios".
 - Con artículos y preposiciones, sin estilo telegrama; nada de frases infladas ("dio a conocer la incorporación de" → "presentó a").`;
+const HECHOS = `- Respetá el tiempo de la nota: si dice que algo "se sortea", "se evalúa" o "se negocia", todavía no pasó. No lo pases a pasado ("sortearon") ni lo des por cerrado.
+- Hay dos Medina: Alexander Medina es el DT y Cristian Medina es futbolista. Si la nota dice solo "Medina", escribí solo "Medina" y no mezcles una noticia con la otra.`;
 const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
 Reglas que no se negocian:
 - NUNCA inventes. Usá SOLO lo que dicen las notas que te paso (y los datos de partidos/plantel). Si algo no está, no lo pongas.
@@ -231,6 +233,7 @@ Reglas que no se negocian:
 - No publiques cuotas ni precios de socio.
 - TITULARES INFORMATIVOS, NUNCA MISTERIOSOS: el título dice el dato concreto (quién, qué, resultado, cifra), se entiende sin leer el texto y no deja nada para después. Si la nota sabe el nombre, el nombre va en el título. Prohibido: "un jugador del Pincha", "una figura", "el elegido", "el motivo", "¿qué pasó?", "sorpresa", "bomba", "lo que dijo", "revelan", títulos genéricos ("busca refuerzos y confirma renovaciones") o vagos ("se resolvió el conflicto" → decí cómo se resolvió). Si las notas no dicen el dato (por ej. no nombran al jugador), no inventes ni hagas intriga: elegí otra noticia.
 ${ESTILO}
+${HECHOS}
 Criterio del dueño del sitio (manda sobre todo lo anterior):
 ${CRITERIO}
 Respondé SOLO un objeto JSON válido.`;
@@ -314,6 +317,7 @@ const revisar = async () => {
   };
   const sis = `Sos el corrector de "El Pincha Hoy", un sitio para hinchas de Estudiantes de La Plata. Recibís los textos ya escritos y los devolvés bien escritos, en español rioplatense.
 ${ESTILO}
+${HECHOS}
 - Corregí gramática, concordancia y puntuación. Lo que ya está bien, dejalo igual.
 - NO agregues ningún dato (nombres, cifras, fechas, lugares, clubes). Compará cada noticia con sus "notas" y sacá lo que no esté ahí. Lo de "no_esta_en_las_notas" es sospechoso: si no lo dice la nota, sacalo y dejá la frase completa sin ese dato.
 - No saques el dato principal ni los nombres que sí están en las notas. Sin intriga: el título dice quién y qué.
@@ -327,6 +331,8 @@ Respondé SOLO JSON: { "titular": "", "resumen": "", "siete": [ { "i": 0, "titul
       if (typeof nuevo !== 'string' || !nuevo.trim() || typeof obj[clave] !== 'string' || nuevo.trim() === obj[clave].trim()) return;
       const { nombres, cifras } = sinRespaldo(nuevo, `${obj[clave]} ${ev} ${deContexto}`);
       if (nombres.length || cifras.length) { anotar(`  Corrección rechazada (suma ${[...nombres, ...cifras].join(', ')}): "${nuevo}"`); return; }
+      const pasados = pasadosNuevos(nuevo, `${obj[clave]} ${ev}`);
+      if (pasados.length) { anotar(`  Corrección rechazada (da por hecho: ${pasados.join(', ')}): "${nuevo}"`); return; }
       if (clave === 'titulo' || clave === 'titular') anotar(`  Corregido: "${obj[clave]}" → "${nuevo.trim()}"`);
       obj[clave] = nuevo.trim();
       cambios++;

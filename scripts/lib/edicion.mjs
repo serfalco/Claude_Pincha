@@ -52,6 +52,16 @@ export const sinRespaldo = (texto, evidencia) => {
   return { nombres: [...new Set(nombres)], cifras: [...new Set(cifras)] };
 };
 
+// Verbos que un corrector pasó a pasado cuando la nota no lo da por hecho ("se sortea" → "sortearon", 22/12/2026).
+export const pasadosNuevos = (nuevo, evidencia) => {
+  const pal = (s) => s.toLowerCase().match(/\p{L}+/gu) ?? [];
+  const ev = [...new Set(pal(evidencia))];
+  return pal(nuevo).filter((w) => {
+    const raiz = w.match(/^(\p{L}{4,}?)(?:ó|aron|ieron)$/u)?.[1];
+    return raiz && !ev.includes(w) && ev.some((e) => e.startsWith(raiz) && !/(ó|aron|ieron)$/.test(e));
+  });
+};
+
 // ---------- Traducciones ----------
 // Errores que la IA ya cometió: se corrigen siempre, sin depender de que ella los vea.
 const GLOSARIO = {

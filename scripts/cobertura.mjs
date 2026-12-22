@@ -63,7 +63,7 @@ const RESERVA = /^diario hoy/i;
 const SI = /\b(estudiantes de la plata|estudiantes lp|el pincha|los pinchas|pincharratas?|edlp|el le[oó]n)\b/i;
 const ESTUDIANTES = /\bestudiantes\b/i;
 // Otros "Estudiantes" que no son el nuestro.
-const NO = /estudiantes de (r[ií]o cuarto|caseros|buenos aires|m[eé]rida)|estudiantes (universitarios|secundarios|internacionales)|centro de estudiantes/i;
+const NO = /estudiantes de (r[ií]o cuarto|caseros|buenos aires|m[eé]rida)|estudiantes (universitarios|secundarios|internacionales)|estudiantes de (doctorado|posgrado|grado|medicina|derecho|ingenier[ií]a)|centro de estudiantes/i;
 // Notas de medios locales donde "estudiantes" son alumnos (educación, universidades, memoria). Ver CRITERIO.md.
 const ALUMNOS = /\b(universidad(es)?|universitari[oa]s?|ucalp|unlp|facultad(es)?|escuelas?|colegios?|alumn[oa]s|docentes|promedios?|becas?|egresad[oa]s|secundari[oa]s?|movilidad acad[eé]mica|dictadura|aulas?|\d+ estudiantes)\b/i;
 const PREVIA = /qu[eé] canal|c[oó]mo ver|d[oó]nde ver|a qu[eé] hora|formaciones|datos clave|minuto a minuto|en vivo/i;
@@ -108,9 +108,9 @@ const esDelPincha = (n, local) => {
   const t = `${n.titulo} ${n.resumen}`;
   if (NO.test(t) && !SI.test(t)) return false;
   // "Estudiantes de La Plata" también son los alumnos de la ciudad: sin nada de fútbol, afuera.
-  if (ALUMNOS.test(t) && !/pincha|f[uú]tbol|club|hincha|plantel|partido|refuerzo|ver[oó]n|medina|uno\b/i.test(t)) return false;
+  if (ALUMNOS.test(t) && !/pincha|f[uú]tbol|club|hincha|plantel|partido|refuerzo|ver[oó]n|medina/i.test(t) && !/\bUNO\b/.test(t)) return false;
   if (local && ESTUDIANTES.test(t)) return true;
-  return SI.test(t) || (ESTUDIANTES.test(n.titulo) && /la plata|libertadores|palmeiras|uno\b/i.test(t));
+  return SI.test(t) || (ESTUDIANTES.test(n.titulo) && (/la plata|libertadores|palmeiras/i.test(t) || /\bUNO\b/.test(t)));
 };
 
 const clave = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, '').split(' ').filter((w) => w.length > 3).slice(0, 8).join(' ');

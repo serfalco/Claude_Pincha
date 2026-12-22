@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, aplicarGlosario } from '../scripts/lib/edicion.mjs';
+import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, pasadosNuevos, aplicarGlosario } from '../scripts/lib/edicion.mjs';
 import { verificarFechas } from '../scripts/cobertura.mjs';
 
 const nueva = (n) => ({ n, desde: 0 });
@@ -29,6 +29,10 @@ test('la novedad tiene que estar en el título', () => {
 test('detecta nombres y cifras que no están en la nota', () => {
   const r = sinRespaldo('El club negocia por Mancuso, defensor del Inter de Milán, por 5 millones.', 'Estudiantes abrió negociaciones para comprar a Eros Mancuso');
   assert.deepEqual(r, { nombres: ['Inter', 'Milán'], cifras: ['5'] });
+});
+test('no deja dar por hecho lo que no pasó', () => {
+  assert.deepEqual(pasadosNuevos('Estudiantes y Gimnasia sortearon la Copa', 'Atentos: se sortea la Copa Argentina'), ['sortearon']);
+  assert.deepEqual(pasadosNuevos('Estudiantes compró a Palacios', 'compra definitiva. Estudiantes compró el pase'), []);
 });
 test('glosario', () => {
   assert.equal(aplicarGlosario('en', 'the white\u2011and\u2011blue family', 'la familia albirroja'), 'the red-and-white family');

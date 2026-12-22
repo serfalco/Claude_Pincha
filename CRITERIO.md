@@ -41,3 +41,5 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 - No mezclar datos de dos noticias: Mancuso salió como "defensor del Inter de Milán", que era el club de Palacios. (código: un nombre que no está en la nota de esa noticia la deja afuera)
 - Repetidas: de un día al otro siguen como mucho 2 de las 7, salvo que haya un hecho nuevo y el título lo cuente, o que no haya otras noticias. (código)
 - Traducciones: "albirroja" es red-and-white / alvirrubra, nunca con azul; en portugués, "meio-campista", no "midfielder". (código)
+- No dar por hecho lo que todavía no pasó: si la nota dice "se sortea", no va "sortearon". (código: se rechaza esa corrección)
+- Hay dos Medina: Alexander es el DT y Cristian es futbolista. No mezclarlos.
