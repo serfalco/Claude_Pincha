@@ -20,6 +20,19 @@ ACTIVO = True
 SITIO = "https://golgolgol.com.ar"
 HASHTAGS = "#FútbolArgentino #LigaProfesional"
 HORA = time(9, 0)
+HORA_CAMPANA = time(18, 0)
+CAMPANA = {  # un tuit por día a las 18 ART hasta el lanzamiento (aprobado por Tres 22/12/2026)
+    '2026-12-23': "Elegís tu club y todo GOL GOL GOL se pone tu camiseta: colores, escudo, tu equipo primero en cada tabla.\nNo es un sitio de fútbol. Es TU sitio de fútbol. 🏟️\nhttps://golgolgol.com.ar\n#FútbolArgentino",
+    '2026-12-24': "Feliz Nochebuena, hinchas. 🎄\nQue el brindis sea por el ascenso, la copa o no irse al descenso, según toque. Nos vemos el 24/1 con el Apertura 2027.\n#FútbolArgentino",
+    '2026-12-25': "¿Cuándo juega tu equipo? ¿Contra quién viene? ¿Cómo le fue la última vez?\nFixture del Apertura 2027, historial y formaciones, todo desde tu club.\nhttps://golgolgol.com.ar\n#LigaProfesional",
+    '2026-12-26': "Goles, rojas y resultado de tu equipo en el celu, aunque no tengas la web abierta. 🔔\nGratis, sin app, sin registrarte.\nhttps://golgolgol.com.ar\n#FútbolArgentino",
+    '2026-12-27': "Promedios, tabla anual, zona de copas y de descenso.\nY siempre con una pregunta arriba: ¿dónde está tu equipo? 📊\nhttps://golgolgol.com.ar\n#LigaProfesional",
+    '2026-12-28': "Las noticias de tu club, de medios que conocés, sin cebo y sin links que te llevan a otro lado.\nLo que pasa, contado corto. 📰\nhttps://golgolgol.com.ar\n#FútbolArgentino",
+    '2026-12-29': "En GOL GOL GOL no hay apuestas, ni publicidad de casas de apuestas. Nunca.\nEl fútbol se juega en la cancha. ⚽\nhttps://golgolgol.com.ar\n#FútbolArgentino",
+    '2026-12-30': "La tribuna de los hinchas: hablá de tu club con hinchas de todo el país. 🗣️\nCon códigos: se discute de fútbol, nunca de personas.\nhttps://golgolgol.com.ar/tribuna/\n#FútbolArgentino",
+    '2026-12-31': "Último día del año. Mañana salimos a la cancha. 🔥\nSeguinos y enterate de todo lo de tu club en 2027.\n#FútbolArgentino",
+    '2027-01-01': "Arrancó 2027 y salimos a la cancha. ⚽\nGOL GOL GOL: el fútbol argentino desde tu club. En vivo, tablas, formaciones, historial y avisos al celu, todo con tus colores.\nElegí tu equipo 👉 https://golgolgol.com.ar\nSeguinos. ¡Siempre gol!\n#FútbolArgentino #LigaProfesional",
+}
 MAX_FINALES = 8  # por corrida; el plan gratis de Buffer guarda hasta 10 en cola
 GRANDES = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
            "estudiantes-la-plata", "velez-sarsfield", "rosario-central", "newells-old-boys",
@@ -110,6 +123,12 @@ def main():
             t = texto()
             if t and publicar(CANAL, t, cuando):
                 marcar(clave)
+
+    texto = CAMPANA.get(hoy.isoformat())
+    clave = f"gol-campana-{hoy}"
+    if texto and not ya_hecho(clave) and ahora_ar().time() < time(22, 0):
+        if publicar(CANAL, texto, datetime.combine(hoy, HORA_CAMPANA, tzinfo=AR)):
+            marcar(clave)
 
     ahora = datetime.now(timezone.utc)
     hechos = 0
