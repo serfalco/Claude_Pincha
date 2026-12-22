@@ -176,16 +176,32 @@ export const linkOriginal = async (url) => {
   return original;
 };
 
+const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
+// Ante un 429 ("demasiados pedidos") espera y prueba una vez más.
+const conReintento = async (fn, espera = 20000) => {
+  try { return await fn(); } catch (e) {
+    if (!/HTTP 429/.test(e.message)) throw e;
+    await dormir(espera);
+    return fn();
+  }
+};
+
 // Marca cada nota con fechaVerificada. Las de feeds propios del medio o del club ya traen la fecha del medio.
 // Las de Google Noticias se abren: si la fecha del medio tiene más de `horas`, o no se puede leer, quedan afuera.
-export const verificarFechas = async (notas, horas = 72, { lotes = 6 } = {}) => {
+// De a pocas y con pausa: Google corta con HTTP 429 si se le pide todo junto (21/12/2026: 22 notas perdidas).
+// Un medio que no deja abrir sus notas (HTTP 403) dos veces no se vuelve a pedir en esta corrida: sus notas quedan
+// afuera igual, y no gastan los pedidos a Google que necesitan las demás.
+export const verificarFechas = async (notas, horas = 72, { lotes = 2, pausa = 1500, espera = 20000 } = {}) => {
+  const bloqueos = {};
   const desde = Date.now() - horas * 3600e3;
   const pendientes = notas.filter((n) => n.agregador);
   for (const n of notas) if (!n.agregador) n.fechaVerificada = true;
   for (let i = 0; i < pendientes.length; i += lotes) {
+    if (i && pendientes.slice(i, i + lotes).some((n) => !(bloqueos[n.fuente] >= 2))) await dormir(pausa);
     await Promise.all(pendientes.slice(i, i + lotes).map(async (n) => {
       try {
-        const original = await linkOriginal(n.url);
+        if (bloqueos[n.fuente] >= 2) throw new Error('el medio no deja abrir sus notas');
+        const original = await conReintento(() => linkOriginal(n.url), espera);
         const f = fechaPublicacion(await bajar(original), original);
         if (!f) throw new Error('la nota no dice su fecha');
         n.url = original;
@@ -194,6 +210,7 @@ export const verificarFechas = async (notas, horas = 72, { lotes = 6 } = {}) => 
         n.fechaVerificada = f.getTime() >= desde;
         if (!n.fechaVerificada) n.motivo = `el medio la publicó el ${n.fecha.slice(0, 10)}`;
       } catch (e) {
+        if (/^HTTP 403$/.test(e.message)) bloqueos[n.fuente] = (bloqueos[n.fuente] ?? 0) + 1;
         n.fechaVerificada = false;
         n.motivo = `fecha sin comprobar (${e.message})`;
       }
@@ -220,7 +237,7 @@ const leer = async (f) => {
         crudos = parsear(await bajar(f.rss));
       }
     } else if (f.html) crudos = await desdeHTML(f);
-    else crudos = parsear(await bajar(f.url));
+    else crudos = parsear(await (f.agregador ? conReintento(() => bajar(f.url)) : bajar(f.url)));
     let items = crudos.filter((n) => n.titulo && n.url && !Number.isNaN(n.fecha.getTime()));
     if (f.agregador) {
       items = items.map((n) => {
@@ -241,7 +258,14 @@ const main = async () => {
   const horas = i > 0 ? Number(process.argv[i + 1]) : 72;
   const desde = Date.now() - horas * 3600e3;
 
-  const resultados = await Promise.all(FUENTES.map(leer));
+  // Las búsquedas de Google van de a una y con pausa; el resto, a la vez. Se mantiene el orden de FUENTES.
+  const directas = Promise.all(FUENTES.map((f) => (f.agregador ? null : leer(f))));
+  const deGoogle = new Map();
+  for (const f of FUENTES.filter((x) => x.agregador)) {
+    if (deGoogle.size) await dormir(1500);
+    deGoogle.set(f, await leer(f));
+  }
+  const resultados = (await directas).map((r, k) => r ?? deGoogle.get(FUENTES[k]));
   const vistos = new Map();
   for (const { f, items } of resultados) {
     for (const n of items) {

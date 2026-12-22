@@ -34,3 +34,10 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 ## Corrección del 20/12/2026
 
 - Nunca publicar una nota si no está comprobado que tiene menos de 3 días. "Avanza el acuerdo con Foster Gillett pese a denuncias" (Infocielo, vía Google Noticias) era una nota vieja que Google mostró con fecha de hoy, y sobre un tema sensible. La fecha que vale es la que pone el medio en su nota, no la de Google. Sin fecha comprobada, no va: ni en las Siete, ni en Notipinchas, ni en X. (código: cobertura abre cada nota de Google en el medio y descarta las viejas o sin fecha)
+
+## Corrección del 21/12/2026
+
+- Títulos bien escritos: una oración con sujeto y verbo, no un telegrama. "Tomás Palacios compra definitiva, contrato hasta 2030" → "Estudiantes compró a Tomás Palacios y firmó hasta 2030". (código: una segunda pasada de IA corrige los textos)
+- No mezclar datos de dos noticias: Mancuso salió como "defensor del Inter de Milán", que era el club de Palacios. (código: un nombre que no está en la nota de esa noticia la deja afuera)
+- Repetidas: de un día al otro siguen como mucho 2 de las 7, salvo que haya un hecho nuevo y el título lo cuente, o que no haya otras noticias. (código)
+- Traducciones: "albirroja" es red-and-white / alvirrubra, nunca con azul; en portugués, "meio-campista", no "midfielder". (código)
