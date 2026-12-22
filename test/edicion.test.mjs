@@ -38,6 +38,7 @@ test('glosario', () => {
   assert.equal(aplicarGlosario('en', 'the white\u2011and\u2011blue family', 'la familia albirroja'), 'the red-and-white family');
   assert.equal(aplicarGlosario('en', 'the blue-and-white shirt', 'la camiseta azul y blanca'), 'the blue-and-white shirt');
   assert.equal(aplicarGlosario('pt', 'O midfielder da família albirroja', ''), 'O meio-campista da família alvirrubra');
+  assert.equal(aplicarGlosario('pt', 'comprou a passagem de Tomás Palacios', ''), 'comprou o passe de Tomás Palacios');
 });
 test('fechas: no insiste con un medio que bloquea y nunca aprueba sin fecha', async (t) => {
   const pedidos = [];

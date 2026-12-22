@@ -138,7 +138,7 @@ anotar(`Notipinchas: ${linea.length} notas (${Object.entries(porMedio).map(([f, 
 
 // Titulares con intriga (criterio del dueño, 19/12/2026): el dato va en el título, nunca "un jugador del Pincha",
 // "el motivo", "¿qué pasó?". "River avanza en su objetivo de fichar a un jugador del Pincha" no decía quién era.
-const INTRIGA = /\b(un|una|otro|otra) (jugador|futbolista|figura|refuerzo|pieza|referente|crack|titular|juvenil|defensor|zaguero|lateral|delantero|atacante|volante|mediocampista|arquero|goleador|dirigente|histórico|ídolo)( clave)? (del|de|de la) (pincha|estudiantes|club|plantel|edlp|selecci[oó]n)\b|\b(dos|tres|varios) (jugadores|futbolistas|piezas|referentes) (clave|importantes)|^(el|la) (motivo|razón|elegido|elegida|nombre|sorpresa|verdad|bomba)\b|\b(el|la) (motivo|razón|verdad) (de|del|por)\b|\bsorpresa\b|\bbomba\b|inesperad|¿|\bqu[ée] (pas[óo]|dijo|se sabe|hay)\b|\blo que (dijo|se viene|hay que saber|nadie)\b|\brevel(a|ó|aron)\b|\bmisterio|\bpor qu[ée]\b|\b(este|esta|estos|estas) (jugador|futbolista|figura|refuerzo|club)/i;
+const INTRIGA = /\b(un|una|otro|otra) (nuev[oa] )?(jugador|futbolista|refuerzo|defensor|zaguero|lateral|delantero|volante|mediocampista|arquero) (entra|apunta|suena|aparece|se suma|llega)\b|\b(un|una|otro|otra) (jugador|futbolista|figura|refuerzo|pieza|referente|crack|titular|juvenil|defensor|zaguero|lateral|delantero|atacante|volante|mediocampista|arquero|goleador|dirigente|histórico|ídolo)( clave)? (del|de|de la) (pincha|estudiantes|club|plantel|edlp|selecci[oó]n)\b|\b(dos|tres|varios) (jugadores|futbolistas|piezas|referentes) (clave|importantes)|^(el|la) (motivo|razón|elegido|elegida|nombre|sorpresa|verdad|bomba)\b|\b(el|la) (motivo|razón|verdad) (de|del|por)\b|\bsorpresa\b|\bbomba\b|inesperad|¿|\bqu[ée] (pas[óo]|dijo|se sabe|hay)\b|\blo que (dijo|se viene|hay que saber|nadie)\b|\brevel(a|ó|aron)\b|\bmisterio|\bpor qu[ée]\b|\b(este|esta|estos|estas) (jugador|futbolista|figura|refuerzo|club)/i;
 
 // ---------- 3. Las Siete: candidatas, reglas y orden ----------
 const { edadDe, temaEn, diaAntes } = rotacion(hoyF, previos);
@@ -214,9 +214,10 @@ const opcionesIA = process.argv.includes('--sin-ia') ? [] : proveedores();
 let ia = null; // la opción que respondió
 const CRITERIO = (await existe('CRITERIO.md')) ? await readFile(join(root, 'CRITERIO.md'), 'utf8') : '';
 const ESTILO = `- Cada título es una oración completa y natural, con sujeto y verbo conjugado, como la diría un hincha. Mal: "Tomás Palacios compra definitiva, contrato hasta 2030". Bien: "Estudiantes compró a Tomás Palacios y firmó hasta 2030". Mal: "Country Club abre puertas en verano, ingreso gratis socios". Bien: "El Country abre en verano, gratis para los socios".
-- Con artículos y preposiciones, sin estilo telegrama; nada de frases infladas ("dio a conocer la incorporación de" → "presentó a").`;
+- Con artículos y preposiciones, sin estilo telegrama; palabras de acá: arquero, plantel, hinchada (no "guardameta", "plantilla" ni "afición"); nada de frases infladas ("dio a conocer la incorporación de" → "presentó a").`;
 const HECHOS = `- Respetá el tiempo de la nota: si dice que algo "se sortea", "se evalúa" o "se negocia", todavía no pasó. No lo pases a pasado ("sortearon") ni lo des por cerrado.
-- Hay dos Medina: Alexander Medina es el DT y Cristian Medina es futbolista. Si la nota dice solo "Medina", escribí solo "Medina" y no mezcles una noticia con la otra.`;
+- Hay dos Medina: Alexander Medina es el DT y Cristian Medina es futbolista. Si la nota dice solo "Medina", escribí solo "Medina" y no mezcles una noticia con la otra.
+- Título y texto cuentan lo mismo: el título no exagera ("se pierde parte de la pretemporada" no es "queda fuera") y el texto no da por hecho lo que el título anuncia. Cada fecha va con el hecho que le corresponde en la nota.`;
 const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
 Reglas que no se negocian:
 - NUNCA inventes. Usá SOLO lo que dicen las notas que te paso (y los datos de partidos/plantel). Si algo no está, no lo pongas.
@@ -428,7 +429,7 @@ const PAUTAS = {
   hi: 'hindi (hi-IN) en devanagari, registro de prensa deportiva; términos de fútbol como se usan en India (फ़ाइनल, राउंड, अंक); clubes y jugadores en letras latinas',
 };
 const PUESTOS = {
-  en: 'lateral = full-back, volante o mediocampista = midfielder',
+  en: 'defensor = defender (nunca full-back), lateral = full-back, volante o mediocampista = midfielder',
   pt: 'lateral = lateral, volante o mediocampista = meio-campista, defensor = zagueiro o defensor',
 };
 const base = {

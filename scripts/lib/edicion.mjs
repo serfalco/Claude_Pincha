@@ -75,6 +75,8 @@ const GLOSARIO = {
     [/\b(?:full-back|right-back|left-back)\b/gi, 'lateral'], [/\bdefender\b/g, 'defensor'],
     [/\balbirroj(o|a)(s?)\b/gi, 'alvirrubr$1$2'],
     [/\bInter de Mil[áa]n\b/g, 'Inter de Milão'],
+    // "El pase" de un jugador es "o passe"; "passagem" es otra cosa.
+    [/\b(a|da|na) passagem d([eo])\b/g, (_, art, d) => `${{ a: 'o', da: 'do', na: 'no' }[art]} passe d${d}`],
   ],
 };
 // `es` es el texto original: una regla con excepción no se aplica si el original la justifica.
