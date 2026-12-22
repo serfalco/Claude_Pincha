@@ -1,14 +1,14 @@
 {
   "fecha": "2026-12-22",
   "titular": {
-    "es": "Estudiantes y Gimnasia son cabezas de serie en el sorteo de la Copa Argentina…",
-    "en": "Estudiantes and Gimnasia are seeded in the Copa Argentina draw…",
-    "pt": "Estudiantes e Gimnasia são cabeças de chave no sorteio da Copa Argentina…"
+    "es": "Hoy se sortean el Torneo y la Copa Argentina: el Pincha espera rivales",
+    "en": "Torneo and Copa Argentina draws take place today, with the Pincha awaiting their opponents",
+    "pt": "Torneo e Copa Argentina têm sorteio hoje, e o Pincha espera os adversários"
   },
   "resumen": {
-    "es": "El sorteo de la Copa Argentina 2027 dejó a Estudiantes y a Gimnasia como cabezas de serie. También se confirmó la operación de meniscos de Tomás Palacios y se reabrieron negociaciones por Eros Mancuso.",
-    "en": "The draw for the Copa Argentina 2027 left Estudiantes and Gimnasia as seeded teams. Tomás Palacios' meniscus operation was also confirmed and negotiations for Eros Mancuso were re‑opened.",
-    "pt": "O sorteio da Copa Argentina 2027 deixou Estudiantes e Gimnasia como cabeças de chave. Também foi confirmada a cirurgia no menisco de Tomás Palacios e reabertas as negociações por Eros Mancuso."
+    "es": "El sorteo del Torneo es hoy a las 11 y el de la Copa Argentina, a las 14, en Ezeiza. Además, Tomás Palacios se opera de meniscos el 26 de diciembre y el club negocia con Fortaleza por Eros Mancuso.",
+    "en": "The Torneo draw is today at 11:00 and the Copa Argentina draw at 14:00 (Argentina time), in Ezeiza. Tomás Palacios will also have meniscus surgery on 26 December, and the club are negotiating with Fortaleza for Eros Mancuso.",
+    "pt": "O sorteio do Torneo é hoje às 11h e o da Copa Argentina, às 14h (horário da Argentina), em Ezeiza. Além disso, Tomás Palacios opera o menisco em 26 de dezembro e o clube negocia com o Fortaleza por Eros Mancuso."
   },
   "ultimo": {
     "rival": "Palmeiras",
@@ -21,95 +21,95 @@
   },
   "siete": [
     {
-      "tema": "copa-argentina-draw",
+      "tema": "sorteo-copa-argentina",
       "titulo": {
-        "es": "Estudiantes y Gimnasia son cabezas de serie en el sorteo de la Copa Argentina 2027",
-        "en": "Estudiantes and Gimnasia are seeded in the Copa Argentina 2027 draw",
-        "pt": "Estudiantes e Gimnasia são cabeças de chave no sorteio da Copa Argentina 2027"
+        "es": "Hoy se sortean el Torneo y la Copa Argentina, con Estudiantes en los dos",
+        "en": "Torneo and Copa Argentina draws take place today, with Estudiantes in both",
+        "pt": "Torneo e Copa Argentina têm sorteio hoje, com o Estudiantes nos dois"
       },
       "texto": {
-        "es": "El sorteo de la Copa Argentina 2027 se realizó hoy y el Pincha quedó cabeza de serie junto a Gimnasia, definiendo sus posibles rivales.",
-        "en": "The Copa Argentina 2027 draw took place today and the Pincha was seeded alongside Gimnasia, outlining their possible opponents.",
-        "pt": "O sorteio da Copa Argentina 2027 foi realizado hoje e o Pincha ficou como cabeça de chave ao lado do Gimnasia, definindo seus possíveis adversários."
+        "es": "El sorteo del Torneo es a las 11 y el de la Copa Argentina, a las 14, en el predio de la AFA en Ezeiza. Ahí el Pincha conocerá su fixture y su primer rival de la Copa.",
+        "en": "The Torneo draw is at 11:00 and the Copa Argentina draw at 14:00 (Argentina time), at the AFA complex in Ezeiza. The Pincha will learn their fixtures and their first cup opponents.",
+        "pt": "O sorteio do Torneo é às 11h e o da Copa Argentina, às 14h (horário da Argentina), no centro da AFA em Ezeiza. O Pincha vai conhecer sua tabela e seu primeiro adversário na Copa."
       }
     },
     {
       "tema": "cristian-medina-regreso",
       "titulo": {
-        "es": "Cristian Medina ilusionó a la hinchada con su nuevo video",
-        "en": "Cristian Medina thrilled the supporters with his new video",
-        "pt": "Cristian Medina animou a torcida com seu novo vídeo"
+        "es": "Cristian Medina entrenó con un short de Estudiantes e ilusionó a los hinchas",
+        "en": "Cristian Medina trained in Estudiantes shorts and got fans dreaming",
+        "pt": "Cristian Medina treinou com um calção do Estudiantes e animou a torcida"
       },
       "texto": {
-        "es": "El video mostró a Cristian Medina entrenando de nuevo, generando expectativa en la pretemporada.",
-        "en": "The video showed Cristian Medina training again, building anticipation in the pre‑season.",
-        "pt": "O vídeo mostrou Cristian Medina treinando novamente, gerando expectativa na pré-temporada."
+        "es": "El video lo publicó su entrenador. El mediocampista está sin club y su vuelta es una posibilidad lejana, según 0221.",
+        "en": "His trainer posted the video. The midfielder is without a club and a return is a distant possibility, according to 0221.",
+        "pt": "O vídeo foi publicado por seu treinador. O meio-campista está sem clube e a volta é uma possibilidade distante, segundo o 0221."
       }
     },
     {
       "tema": "pretemporada-uruguay",
       "titulo": {
-        "es": "Estudiantes viajará a Uruguay para la Serie Río de la Plata",
-        "en": "Estudiantes will travel to Uruguay for the Serie Río de la Plata",
-        "pt": "Estudiantes viajará ao Uruguai para a Série Río de la Plata"
+        "es": "Estudiantes viaja a Montevideo el 11 de enero para la pretemporada",
+        "en": "Estudiantes travel to Montevideo on 11 January for pre-season",
+        "pt": "Estudiantes viaja a Montevidéu em 11 de janeiro para a pré-temporada"
       },
       "texto": {
-        "es": "El club entrenará en La Plata hasta el 28 de diciembre y luego se trasladará a Montevideo para disputar la Serie Río de la Plata contra Peñarol.",
-        "en": "The club will train in La Plata until 28 December and then move to Montevideo to contest the Serie Río de la Plata against Peñarol.",
-        "pt": "O clube treinará em La Plata até 28 de dezembro e depois se deslocará a Montevidéu para disputar a Série Río de la Plata contra o Peñarol."
+        "es": "El plantel vuelve a entrenar el 28 de diciembre en City Bell. En Uruguay jugará la Serie Río de la Plata; el partido con Peñarol está previsto para el 15 de enero, a confirmar.",
+        "en": "The squad return to training on 28 December in City Bell. In Uruguay they will play the Serie Río de la Plata; the match against Peñarol is pencilled in for 15 January, to be confirmed.",
+        "pt": "O elenco volta a treinar em 28 de dezembro, em City Bell. No Uruguai, disputará a Serie Río de la Plata; o jogo contra o Peñarol está previsto para 15 de janeiro, a confirmar."
       }
     },
     {
-      "tema": "arquero-competencia",
+      "tema": "sergio-rochet",
       "titulo": {
-        "es": "Estudiantes tiene a un nuevo arquero en la mira tras la salida de Muslera",
-        "en": "Estudiantes have a new goalkeeper in sight following Muslera's departure",
-        "pt": "Estudiantes tem novo goleiro na mira após a saída de Muslera"
+        "es": "Vinculan a Sergio Rochet con Estudiantes tras la salida de Muslera",
+        "en": "Sergio Rochet linked with Estudiantes after Muslera's departure",
+        "pt": "Sergio Rochet é ligado ao Estudiantes após a saída de Muslera"
       },
       "texto": {
-        "es": "El club tiene a un nuevo arquero que competiría con Fabricio Iacovich por la titularidad tras la salida de Muslera.",
-        "en": "The club have a new goalkeeper who would compete with Fabricio Iacovich for the starting spot after Muslera's departure.",
-        "pt": "O clube tem um novo goleiro que disputará a vaga com Fabricio Iacovich após a saída de Muslera."
+        "es": "El arquero uruguayo tiene contrato con Inter de Porto Alegre hasta el 31 de diciembre. No hay una negociación confirmada, y la idea es que Fabricio Iacovich sea el titular.",
+        "en": "The Uruguayan goalkeeper is under contract with Internacional of Porto Alegre until 31 December. No negotiation has been confirmed, and the plan is for Fabricio Iacovich to start.",
+        "pt": "O goleiro uruguaio tem contrato com o Internacional de Porto Alegre até 31 de dezembro. Não há negociação confirmada, e a ideia é que Fabricio Iacovich seja o titular."
       }
     },
     {
       "tema": "franco-dominguez",
       "titulo": {
         "es": "Franco Domínguez Ávila vuelve a los planes del Pincha tras la polémica foto",
-        "en": "Franco Domínguez Ávila returns to the Pincha's plans after the controversial photo",
-        "pt": "Franco Domínguez Ávila volta aos planos do Pincha após a polêmica foto"
+        "en": "Franco Domínguez Ávila back in the Pincha's plans after controversial photo",
+        "pt": "Franco Domínguez Ávila volta aos planos do Pincha após foto polêmica"
       },
       "texto": {
-        "es": "El delantero, que había sido relegado tras la polémica foto con Rosario Central, vuelve a estar entre las opciones del Pincha para la próxima temporada.",
-        "en": "The forward, who had been dropped after the controversial photo with Rosario Central, is back among the Pincha's options for the upcoming season.",
-        "pt": "O atacante, que havia sido afastado após a polêmica foto com o Rosario Central, volta a integrar as opções do Pincha para a próxima temporada."
+        "es": "Agustín Alayes confirmó que el delantero, relegado por una foto en los festejos de Rosario Central, peleará por un lugar en el plantel.",
+        "en": "Agustín Alayes confirmed that the forward, sidelined over a photo at Rosario Central's celebrations, will compete for a place in the squad.",
+        "pt": "Agustín Alayes confirmou que o atacante, afastado por uma foto na festa do Rosario Central, vai brigar por um lugar no elenco."
       }
     },
     {
       "tema": "tomas-palacios",
       "novedad": "se operará de meniscos",
       "titulo": {
-        "es": "Tomás Palacios se operará de meniscos antes de la pretemporada",
-        "en": "Tomás Palacios will undergo meniscus surgery before the pre‑season",
-        "pt": "Tomás Palacios será operado no menisco antes da pré-temporada"
+        "es": "Tomás Palacios se opera de meniscos el 26 de diciembre",
+        "en": "Tomás Palacios to have meniscus surgery on 26 December",
+        "pt": "Tomás Palacios opera o menisco em 26 de dezembro"
       },
       "texto": {
-        "es": "El defensor tendrá una intervención quirúrgica en los meniscos, con fecha programada para los próximos días, lo que retrasará su puesta a punto.",
-        "en": "The defender will have a meniscus operation scheduled for the coming days, which will delay his readiness.",
-        "pt": "O zagueiro passará por cirurgia no menisco nos próximos dias, o que atrasará sua preparação."
+        "es": "El defensor tiene una pequeña fisura en la rodilla. Empezará el año con trabajo diferenciado, sin fecha de regreso confirmada.",
+        "en": "The defender has a small tear in his knee. He will start the year on individual training, with no confirmed return date.",
+        "pt": "O defensor tem uma pequena fissura no joelho. Começará o ano com trabalho separado do grupo, sem data de retorno confirmada."
       }
     },
     {
       "tema": "eros-mancuso",
       "titulo": {
-        "es": "Estudiantes reabre negociaciones para comprar a Eros Mancuso",
-        "en": "Estudiantes re‑opens negotiations to sign Eros Mancuso",
-        "pt": "Estudiantes reabre negociações para contratar Eros Mancuso"
+        "es": "Estudiantes negocia con Fortaleza la compra de Eros Mancuso",
+        "en": "Estudiantes negotiate with Fortaleza to buy Eros Mancuso",
+        "pt": "Estudiantes negocia com o Fortaleza a compra de Eros Mancuso"
       },
       "texto": {
-        "es": "El club volvió a trabajar en la compra del defensor, buscando cerrar el fichaje antes del inicio de la pretemporada.",
-        "en": "The club resumed work on signing the defender, aiming to complete the transfer before the start of the pre‑season.",
-        "pt": "O clube retomou as tratativas para a compra do zagueiro, buscando concluir a contratação antes do início da pré-temporada."
+        "es": "El club quiere quedarse con una parte del pase del defensor y ofrecerle tres temporadas más. Todavía no hay acuerdo.",
+        "en": "The club want to acquire part of the defender's rights and offer him three more seasons. There is no agreement yet.",
+        "pt": "O clube quer ficar com uma parte dos direitos do defensor e oferecer mais três temporadas. Ainda não há acordo."
       }
     }
   ],
@@ -127,9 +127,9 @@
       "fuente": "Punto Capital",
       "url": "https://www.puntocapitalnoticias.com/estudiantes-cierra-el-ano-en-1-y-57-con-un-concierto-de-su-coro/",
       "texto": {
-        "es": "El coro cerró el año con un concierto en la sede 1 y 57.",
-        "en": "The choir closed the year with a concert at venue 1 and 57.",
-        "pt": "O coro encerrou o ano com um concerto nas sedes 1 e 57."
+        "es": "El coro de Estudiantes cierra el año con un concierto hoy a las 19:30 en UNO.",
+        "en": "The Estudiantes choir close the year with a concert today at 19:30 (Argentina time) at UNO.",
+        "pt": "O coro do Estudiantes encerra o ano com um concerto hoje às 19h30 (horário da Argentina) no UNO."
       }
     },
     {
@@ -137,9 +137,9 @@
       "fuente": "0221",
       "url": "https://www.0221.com.ar/deportes/se-sortea-la-copa-argentina-2027-estudiantes-y-gimnasia-como-cabezas-serie-sus-posibles-rivales-n139317",
       "texto": {
-        "es": "Se definieron los posibles rivales de Estudiantes y Gimnasia en la Copa Argentina 2027.",
-        "en": "The possible opponents for Estudiantes and Gimnasia in the Copa Argentina 2027 were defined.",
-        "pt": "Foram definidos os possíveis adversários de Estudiantes e Gimnasia na Copa Argentina 2027."
+        "es": "La Copa Argentina 2027 se sortea hoy a las 14: los posibles rivales de Estudiantes y Gimnasia.",
+        "en": "The Copa Argentina 2027 draw is today at 14:00 (Argentina time): the possible opponents for Estudiantes and Gimnasia.",
+        "pt": "A Copa Argentina 2027 é sorteada hoje às 14h (horário da Argentina): os possíveis adversários de Estudiantes e Gimnasia."
       }
     },
     {
@@ -147,9 +147,9 @@
       "fuente": "El Día",
       "url": "https://www.eldia.com/deportes/estudiantes-y-gimnasia-atentos-se-sortea-el-torneo-y-la-copa-argentina-deportes_1797922161",
       "texto": {
-        "es": "El sorteo de la Copa Argentina dejó a Estudiantes y a Gimnasia como cabezas de serie.",
-        "en": "The Copa Argentina draw left Estudiantes and Gimnasia as seeded teams.",
-        "pt": "O sorteio da Copa Argentina deixou Estudiantes e Gimnasia como cabeças de chave."
+        "es": "El Torneo se sortea hoy a las 11 y la Copa Argentina, a las 14, en Ezeiza.",
+        "en": "The Torneo draw is today at 11:00 and the Copa Argentina draw at 14:00 (Argentina time), in Ezeiza.",
+        "pt": "O Torneo é sorteado hoje às 11h e a Copa Argentina, às 14h (horário da Argentina), em Ezeiza."
       }
     }
   ]
