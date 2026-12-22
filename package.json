@@ -8,6 +8,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "test": "node --test",
     "preview": "node scripts/build.mjs && npx --yes serve dist",
     "cobertura": "node scripts/cobertura.mjs",
     "datos": "node scripts/datos.mjs",

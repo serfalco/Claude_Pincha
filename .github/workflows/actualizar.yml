@@ -21,6 +21,10 @@ on:
         description: "Actualizar aunque hoy ya se haya actualizado"
         type: boolean
         default: false
+      prueba:
+        description: "Prueba: arma la edición y la muestra, sin publicar nada"
+        type: boolean
+        default: false
       sin_ia:
         description: "Modo respaldo, sin IA"
         type: boolean
@@ -54,7 +58,7 @@ jobs:
           HOY=$(TZ=America/Argentina/Buenos_Aires date +%F)
           ULT=$(node -p "require('./data/home.json').actualizado.slice(0,10)")
           SINIA=$(git log -1 --format=%s -- data/home.json | grep -c "sin IA" || true)
-          if [ "$HOY" = "$ULT" ] && [ "$SINIA" = "0" ] && [ "${{ inputs.forzar }}" != "true" ]; then
+          if [ "$HOY" = "$ULT" ] && [ "$SINIA" = "0" ] && [ "${{ inputs.forzar }}" != "true" ] && [ "${{ inputs.prueba }}" != "true" ]; then
             echo "saltar=1" >> "$GITHUB_OUTPUT"
             echo "Ya se actualizó hoy ($ULT): no se hace nada." | tee -a "$GITHUB_STEP_SUMMARY"
           fi
@@ -88,18 +92,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IA_MODELO: ${{ vars.IA_MODELO }}
           SIN_IA: ${{ inputs.sin_ia && '1' || '' }}
-        run: node scripts/auto.mjs
+        run: node scripts/auto.mjs ${{ inputs.prueba && '--prueba' || '' }}
 
       - name: Archivar el día e imágenes
-        if: steps.hoy.outputs.saltar != '1'
+        if: steps.hoy.outputs.saltar != '1' && !inputs.prueba
         run: npm run archivar
 
       - name: Build (valida todo; si falla no se publica)
-        if: steps.hoy.outputs.saltar != '1'
+        if: steps.hoy.outputs.saltar != '1' && !inputs.prueba
         run: npm run build
 
       - name: Publicar (commit y push)
-        if: steps.hoy.outputs.saltar != '1'
+        if: steps.hoy.outputs.saltar != '1' && !inputs.prueba
         run: |
           git config user.name "El Pincha Hoy (automático)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

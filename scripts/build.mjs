@@ -122,9 +122,12 @@ const build = async () => {
     ogAlt: porIdioma[lang].hoy.foto?.alt,
   }));
 
+  // El archivo de un día guarda las notas fechadas ese día: a las 7 de la mañana es una sola (21/12/2026).
+  // Mientras es la edición vigente, su página muestra las mismas notas que la portada (el post de X enlaza ahí).
+  const medios = base.hoy.linea?.map((n, i) => ({ ...n, texto: Object.fromEntries(site.idiomas.map((l) => [l, porIdioma[l].hoy.linea[i].texto])) }));
   for (const [i, d] of listaDias.entries()) {
     await pagina(`dia/${d.fecha}`, d.fecha, (ctx) =>
-      dia({ ...ctx, og: ogDe(d.fecha) }, d, {
+      dia({ ...ctx, og: ogDe(d.fecha), medios: d.fecha === base.actualizado.slice(0, 10) ? medios : undefined }, d, {
         anterior: listaDias[i + 1] && ctx.ruta(`dia/${listaDias[i + 1].fecha}`),
         siguiente: listaDias[i - 1] && ctx.ruta(`dia/${listaDias[i - 1].fecha}`),
         todos: ctx.ruta('dias'),

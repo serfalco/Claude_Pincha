@@ -71,9 +71,9 @@ ${header(ctx)}
       ${dia.siete?.length ? siete(dia.siete.map((n) => ({ titulo: tx(n.titulo), texto: tx(n.texto) })), t) : ''}
       <div class="linea">
         <ol class="linea__lista">
-          ${dia.linea.map(
+          ${(ctx.medios ?? dia.linea).map(
             (n) => html`<li class="linea__item">
-            <time class="linea__hora" datetime="${n.hora}">${sinHora(n.hora) ? '·' : f.hora(n.hora)}</time>
+            <time class="linea__hora" datetime="${n.hora}">${sinHora(n.hora) || n.hora.slice(0, 10) !== dia.fecha ? '·' : f.hora(n.hora)}</time>
             <p class="linea__texto">${n.url ? html`<a href="${n.url}" rel="noopener">${tx(n.texto)}</a>` : tx(n.texto)} <span class="linea__fuente">${n.fuente === 'Club' ? t.menu.club : n.fuente}</span></p>
           </li>`
           )}
