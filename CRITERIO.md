@@ -43,3 +43,8 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 - Traducciones: "albirroja" es red-and-white / alvirrubra, nunca con azul; en portugués, "meio-campista", no "midfielder". (código)
 - No dar por hecho lo que todavía no pasó: si la nota dice "se sortea", no va "sortearon". (código: se rechaza esa corrección)
 - Hay dos Medina: Alexander es el DT y Cristian es futbolista. No mezclarlos.
+
+## Corrección del 22/12/2026
+
+- Salió como titular que el sorteo de la Copa Argentina "se realizó hoy" y dejó a Estudiantes y Gimnasia como cabezas de serie. Las notas decían que se sorteaba esa tarde. Lo que está anunciado va en presente o futuro, con su hora; si dos medios no coinciden en un dato, ese dato no va. (código: cada noticia se compara con el texto completo de su nota; si un nombre, una cifra o un hecho en pasado no está ahí, no sale)
+- Cristian Medina no es jugador del club (22/12/2026: está sin club). Un video o un rumor no es un regreso.

@@ -31,18 +31,25 @@ const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 // Aproximación: ~3,5 caracteres por token en español.
 export const tokens = (s) => Math.ceil(s.length / 3.5);
 
+// Lo que gastó la corrida. Precio de gpt-oss-120b en Workers AI (dic 2026): 31.818 neuronas por millón de tokens de
+// entrada y 68.182 por millón de salida; el plan gratis da 10.000 por día y se renueva a las 00:00 UTC (21:00 ART).
+export const consumo = { pedidos: 0, entrada: 0, salida: 0, neuronas: 0 };
 let ultimaLlamada = 0;
+// Opciones que fallaron en esta corrida (sin cupo o caídas): no se vuelven a probar, cada una cuesta minutos.
+const caidas = new Set();
 // Prueba cada opción de la lista hasta que una responda. Devuelve { r, p } (respuesta y opción usada).
 export const pedirConRespaldo = async (lista, armar, opciones) => {
   const errores = [];
-  for (const p of lista) {
+  const vivas = lista.filter((p) => !caidas.has(p));
+  for (const p of vivas) {
+    if (opciones?.hasta && Date.now() >= opciones.hasta) { errores.push('se acabó el tiempo para la IA'); break; }
     try { const [sis, usu] = armar(p); const r = await pedirJSON(p, sis, usu, opciones); if (errores.length) console.log(`⚠ IA de respaldo: ${errores.join(' | ')}`); return { r, p, errores }; }
-    catch (e) { errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
+    catch (e) { if (e.sinCupo || (opciones?.intentos ?? 3) > 1 && (e.reintentar || e.name === 'TimeoutError')) caidas.add(p); errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
   }
   throw new Error(errores.join(' | ') || 'sin IA');
 };
 // Pide una respuesta JSON. Reintenta ante 429/5xx. Devuelve el objeto o tira error.
-export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura = 0.4 } = {}) => {
+export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura = 0.4, hasta = Infinity, espera = 30000 } = {}) => {
   let error;
   for (let i = 0; i < intentos; i++) {
     const falta = (p.pausa ?? 0) - (Date.now() - ultimaLlamada);
@@ -56,11 +63,19 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
           model: p.modelo, temperature: temperatura, max_tokens: 8000, response_format: { type: 'json_object' },
           messages: [{ role: 'system', content: sistema }, { role: 'user', content: usuario }],
         }),
-        signal: AbortSignal.timeout(180000),
+        signal: AbortSignal.timeout(Math.max(1000, Math.min(180000, hasta - Date.now()))),
       });
-      if (r.status === 429 || r.status >= 500) throw Object.assign(new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`), { reintentar: true });
+      if (r.status === 429 || r.status >= 500) {
+        const t = await r.text();
+        // Sin cupo del día (Cloudflare: 10.000 neuronas): esperar no sirve, se pasa a la siguiente opción.
+        const sinCupo = /daily free allocation/i.test(t);
+        throw Object.assign(new Error(`HTTP ${r.status}: ${t.slice(0, 200)}`), { reintentar: !sinCupo, sinCupo });
+      }
       if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`);
       const j = await r.json();
+      const { prompt_tokens: ent = 0, completion_tokens: sal = 0 } = j.usage ?? {};
+      consumo.pedidos++; consumo.entrada += ent; consumo.salida += sal;
+      if (/gpt-oss-120b/.test(p.modelo)) consumo.neuronas += ent * 0.031818 + sal * 0.068182;
       const txt = j.choices?.[0]?.message?.content ?? '';
       const a = txt.indexOf('{'), b = txt.lastIndexOf('}');
       if (a < 0 || b < a) throw Object.assign(new Error(`respuesta sin JSON: ${txt.slice(0, 200)}`), { reintentar: true });
@@ -68,7 +83,9 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
     } catch (e) {
       error = e;
       if (!e.reintentar && !(e instanceof SyntaxError) && e.name !== 'TimeoutError') break;
-      if (i < intentos - 1) await esperar(30000 * (i + 1));
+      const pausa = espera * (i + 1);
+      if (Date.now() + pausa >= hasta) break;
+      if (i < intentos - 1) await esperar(pausa);
     }
   }
   throw error;

@@ -45,22 +45,77 @@ export const ubicar = (cands, { puestos = 7, max = MAX_REPETIDAS } = {}) => {
 export const sinRespaldo = (texto, evidencia) => {
   const ev = sinTildes(evidencia);
   const enEv = new Set(ev.match(/[a-z0-9]+/g) ?? []);
-  const cifrasEv = new Set((ev.match(/\d[\d.,]*/g) ?? []).map((x) => x.replace(/\D/g, '')));
+  // "19:30" y "19.30" son la misma hora: valen el número entero (1930, 6.500) y sus partes.
+  const cifrasEv = new Set((ev.match(/\d[\d.,:]*/g) ?? []).flatMap((x) => [x.replace(/\D/g, ''), ...x.split(/\D+/)]));
   const nombres = [...texto.matchAll(/(^|[.!?:;]\s+|["“”«(¡¿]\s*)?([A-ZÁÉÍÓÚÑÜ][\p{L}]{2,})/gu)]
-    .filter((m) => m[1] === undefined && !enEv.has(sinTildes(m[2]))).map((m) => m[2]);
+    .filter((m) => m.index > 0 && m[1] === undefined && !enEv.has(sinTildes(m[2]))).map((m) => m[2]);
   const cifras = (texto.match(/\d[\d.,]*/g) ?? []).map((x) => x.replace(/[.,]+$/, '')).filter((x) => !cifrasEv.has(x.replace(/\D/g, '')));
   return { nombres: [...new Set(nombres)], cifras: [...new Set(cifras)] };
 };
 
-// Verbos que un corrector pasó a pasado cuando la nota no lo da por hecho ("se sortea" → "sortearon", 22/12/2026).
-export const pasadosNuevos = (nuevo, evidencia) => {
-  const pal = (s) => s.toLowerCase().match(/\p{L}+/gu) ?? [];
-  const ev = [...new Set(pal(evidencia))];
-  return pal(nuevo).filter((w) => {
-    const raiz = w.match(/^(\p{L}{4,}?)(?:ó|aron|ieron)$/u)?.[1];
-    return raiz && !ev.includes(w) && ev.some((e) => e.startsWith(raiz) && !/(ó|aron|ieron)$/.test(e));
+// ---------- Control final: lo que no coincide con la nota no sale ----------
+// El 22/12/2026 salió que un sorteo de la tarde "se realizó hoy". Estos controles no dependen de la IA.
+const SUFIJO = /(ió|ó|aron|ieron|ad[oa]s?|id[oa]s?)$/u;
+const IRREGULARES = new Set('fue fueron hizo hicieron dijo dijeron tuvo tuvieron puso pusieron quiso trajo pudo'.split(' '));
+const palabras = (s) => s.toLowerCase().match(/\p{L}+/gu) ?? [];
+// Verbos en pasado del texto que la nota no tiene en pasado (ni como participio: "fue confirmado").
+export const pasadosSinRespaldo = (texto, evidencia) => {
+  const ev = new Set(palabras(evidencia));
+  const raices = new Set([...ev].filter((w) => SUFIJO.test(w)).map((w) => w.replace(SUFIJO, '')));
+  return [...new Set(palabras(texto).filter((w) => {
+    if (ev.has(w)) return false;
+    if (IRREGULARES.has(w)) return true;
+    return /\p{L}{2,}(ó|aron|ieron)$/u.test(w) && !raices.has(w.replace(SUFIJO, ''));
+  }))];
+};
+// Parte del texto que habla de lo mismo que la nota (0 a 1). Detecta el resumen de una nota puesto en otra.
+export const parecido = (texto, evidencia) => {
+  const raiz = (s) => new Set([...claves(s)].map((w) => w.slice(0, 5)));
+  const t = raiz(texto), ev = raiz(evidencia);
+  return t.size ? [...t].filter((w) => ev.has(w)).length / t.size : 1;
+};
+// Nombres que no hace falta que estén en la nota: el club, la ciudad y los meses.
+const PROPIOS = 'Estudiantes La Plata Pincha Pincharrata UNO enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre';
+// Lista de motivos por los que un texto no puede salir; vacía si está todo respaldado.
+export const problemas = (texto, evidencia) => {
+  const { nombres } = sinRespaldo(texto, `${evidencia} ${PROPIOS}`);
+  const { cifras } = sinRespaldo(texto, evidencia);
+  const pasados = pasadosSinRespaldo(texto, evidencia);
+  const limites = limitesCambiados(texto, evidencia);
+  return [
+    ...(nombres.length ? [`nombres que no están en la nota: ${nombres.join(', ')}`] : []),
+    ...(cifras.length ? [`cifras que no están en la nota: ${cifras.join(', ')}`] : []),
+    ...(pasados.length ? [`da por hecho algo que la nota no cuenta en pasado: ${pasados.join(', ')}`] : []),
+    ...(limites.length ? [`fecha cambiada: ${limites.join(', ')}`] : []),
+    ...(parecido(texto, evidencia) < 0.5 ? ['habla de otra cosa que la nota'] : []),
+  ];
+};
+// La cita que da el verificador tiene que estar, palabra por palabra, en la nota.
+export const citaReal = (cita, evidencia) => {
+  const norm = (s) => sinTildes(s).replace(/[^a-z0-9]+/g, ' ').trim();
+  const ev = norm(evidencia);
+  // La IA a veces corta la cita con "…" o le cambia una palabra: tiene que coincidir casi toda, de a 4 palabras seguidas.
+  const tramos = String(cita ?? '').split(/…|\.\.\.|\[|\]/).map((x) => norm(x).split(' ')).filter((x) => x.length >= 4)
+    .flatMap((w) => w.slice(3).map((_, i) => w.slice(i, i + 4).join(' ')));
+  return tramos.length > 0 && tramos.filter((x) => ev.includes(x)).length / tramos.length >= 0.7;
+};
+// Límites de fecha cambiados: "entrena hasta el 28" cuando la nota dice que vuelve el 28 (22/12/2026).
+export const limitesCambiados = (texto, evidencia) => {
+  const ev = sinTildes(evidencia);
+  return [...sinTildes(texto).matchAll(/\b(hasta|desde|antes|despues|a partir)\b (?:de |del |el |las )*(\d+)/g)]
+    .filter(([, limite, n]) => !new RegExp(`\\b${limite}\\b[^.\\d]{0,20}\\b${n}\\b`).test(ev)).map(([x]) => x);
+};
+// Lo de ayer puede quedar viejo: si después salió una nota que nombra a los mismos, no se usa para completar.
+export const superada = (vieja, notasNuevas) => {
+  const comunes = new Set(palabras(PROPIOS));
+  const nombres = [...new Set((vieja.titulo.match(/[A-ZÁÉÍÓÚÑ]\p{L}{2,}(?= [A-ZÁÉÍÓÚÑ])|(?<=\S )[A-ZÁÉÍÓÚÑ]\p{L}{2,}/gu) ?? []).map((w) => w.toLowerCase()))].filter((w) => !comunes.has(w));
+  return nombres.length > 0 && notasNuevas.some((n) => {
+    const t = new Set(palabras(n.titulo));
+    return nombres.filter((w) => t.has(w)).length >= Math.min(2, nombres.length);
   });
 };
+// Una noticia de ayer que dice "hoy" o "mañana" ya no es cierta.
+export const VENCE_SOLA = /\b(hoy|mañana|esta (mañana|tarde|noche)|en las próximas horas)(?![\p{L}])/iu;
 
 // ---------- Traducciones ----------
 // Errores que la IA ya cometió: se corrigen siempre, sin depender de que ella los vea.

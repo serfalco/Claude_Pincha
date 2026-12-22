@@ -6,7 +6,9 @@
 // 2. Notipinchas (hoy.linea): las notas de las últimas 72 h de la cobertura, máx. 3 por medio, máx. 14.
 // 3. Las 7 del Pincha, titular, resumen y foto: con un modelo de IA gratis (scripts/lib/ia.mjs), que solo puede
 //    usar las notas de la cobertura. Las reglas de rotación, plazos y bajas las aplica este script, no la IA.
-//    Una segunda pasada corrige la redacción y saca lo que no está en las notas; si falla, queda la primera versión.
+//    Se escribe con la nota completa. Una segunda pasada corrige la redacción; una tercera tiene que citar la frase de
+//    la nota que prueba cada noticia. Después el código compara nombres, cifras, tiempos verbales y citas con la nota:
+//    lo que no coincide no sale, y en su lugar va el título del medio, atribuido. El titular sale de las Siete ya controladas.
 // 4. Traducciones (en, pt) con la misma IA, también revisadas. Si una falla, ese idioma muestra el español (nunca texto viejo).
 // Sin IA (sin clave o si falla): partidos + Notipinchas con los títulos de los medios, y las Siete se arman con lo
 // que sigue vigente de ayer más titulares atribuidos al medio. Es un respaldo: el sitio no queda congelado.
@@ -18,8 +20,8 @@ import { fileURLToPath } from 'node:url';
 
 import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
-import { proveedores, pedirConRespaldo, tokens } from './lib/ia.mjs';
-import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, pasadosNuevos, aplicarGlosario } from './lib/edicion.mjs';
+import { proveedores, pedirConRespaldo, tokens, consumo } from './lib/ia.mjs';
+import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, problemas, citaReal, parecido, superada, VENCE_SOLA, aplicarGlosario } from './lib/edicion.mjs';
 import { sinHora } from '../src/lib/fechas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -42,7 +44,7 @@ const recortar = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*
 // ---------- Datos ----------
 const IDIOMAS = site.idiomas.slice(1);
 const home = await leer('data/home.json');
-const homeAntes = structuredClone(home.hoy);
+const homeAntes = { ...structuredClone(home.hoy), fechaEdicion: home.actualizado };
 const trads = Object.fromEntries(await Promise.all(IDIOMAS.map(async (l) => [l, await leer(`data/i18n/home.${l}.json`, {})])));
 const plantel = await leer('data/plantel.json', { bajas: [] });
 const cob = await leer('cobertura/ultimas.json', { notas: [] });
@@ -165,6 +167,7 @@ const elegirSiete = (cands) => {
     const deAyerIgual = !sieteAyer.some((a) => a.tema === n.tema) && sieteAyer.find((a) => mismaHistoria(a, n));
     if (deAyerIgual) n.tema = deAyerIgual.tema;
     if (vistos.has(n.tema)) { fuera(n, 'tema repetido'); continue; }
+    if (validas.some(({ n: x }) => mismaHistoria(x, n) || parecido(n.titulo, x.titulo) >= 0.8)) { fuera(n, 'ya hay otra sobre lo mismo'); continue; }
     if (INTRIGA.test(n.titulo)) { fuera(n, 'titular con intriga: el dato tiene que estar en el título'); continue; }
     if (OTRO_DEPORTE.test(`${n.titulo} ${n.texto}`.replace(SELECCION_JUVENIL, ''))) { fuera(n, 'fuera del criterio (otro deporte o inferiores)'); continue; }
     if (n.novedad && (novedadUsada(n) || !novedadEnTitulo(n))) delete n.novedad;
@@ -210,12 +213,16 @@ const fotosPosibles = banco.imagenes.filter((img) => img.alt?.trim() && img.publ
 const cambiarFoto = actual && seguidos >= MAX_DIAS_FOTO;
 
 // ---------- IA ----------
+// Tope de tiempo: el job se corta a los 25 minutos y una edición sin corregir es mejor que ninguna (22/12/2026).
+const inicioIA = Date.now();
+const LIMITE = { edicion: inicioIA + 7 * 60e3, revision: inicioIA + 8 * 60e3, verificacion: inicioIA + 10 * 60e3, traduccion: inicioIA + 13 * 60e3 };
 const opcionesIA = process.argv.includes('--sin-ia') ? [] : proveedores();
 let ia = null; // la opción que respondió
 const CRITERIO = (await existe('CRITERIO.md')) ? await readFile(join(root, 'CRITERIO.md'), 'utf8') : '';
 const ESTILO = `- Cada título es una oración completa y natural, con sujeto y verbo conjugado, como la diría un hincha. Mal: "Tomás Palacios compra definitiva, contrato hasta 2030". Bien: "Estudiantes compró a Tomás Palacios y firmó hasta 2030". Mal: "Country Club abre puertas en verano, ingreso gratis socios". Bien: "El Country abre en verano, gratis para los socios".
 - Con artículos y preposiciones, sin estilo telegrama; palabras de acá: arquero, plantel, hinchada (no "guardameta", "plantilla" ni "afición"); nada de frases infladas ("dio a conocer la incorporación de" → "presentó a").`;
-const HECHOS = `- Respetá el tiempo de la nota: si dice que algo "se sortea", "se evalúa" o "se negocia", todavía no pasó. No lo pases a pasado ("sortearon") ni lo des por cerrado.
+const HECHOS = `- Contá lo que pasó con los mismos verbos y en el mismo tiempo que la nota. Lo que la nota anuncia para hoy o más adelante va en presente o futuro, con su hora si la dice.
+- Respetá el tiempo de la nota: si dice que algo "se sortea", "se evalúa" o "se negocia", todavía no pasó. No lo pases a pasado ("sortearon") ni lo des por cerrado.
 - Hay dos Medina: Alexander Medina es el DT y Cristian Medina es futbolista. Si la nota dice solo "Medina", escribí solo "Medina" y no mezcles una noticia con la otra.
 - Título y texto cuentan lo mismo: el título no exagera ("se pierde parte de la pretemporada" no es "queda fuera") y el texto no da por hecho lo que el título anuncia. Cada fecha va con el hecho que le corresponde en la nota.`;
 const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
@@ -239,21 +246,19 @@ Criterio del dueño del sitio (manda sobre todo lo anterior):
 ${CRITERIO}
 Respondé SOLO un objeto JSON válido.`;
 
-const contexto = (lim = { notas: 60, txt: 500 }) => ({
+const contexto = (lim = { notas: 40, txt: 1200 }) => ({
   hoy: ahora,
   partidos: { ultimo: home.ultimo, proximos: home.proximos },
   puestos_del_plantel: (datos.puestos ?? []).map(({ jugador, puesto }) => `${jugador}: ${puesto}`),
   plantel: (plantel.bajas ?? []).filter((b) => b.estado !== 'disponible').map(({ jugador, equipo, estado, motivo, detalle }) => ({ jugador, equipo, estado, motivo, detalle })),
   siete_de_ayer: (home.hoy.siete ?? []).map((n) => ({ tema: n.tema, titulo: n.titulo, texto: n.texto, ...(n.vence ? { vence: n.vence } : {}), dias_seguidos_si_sigue: edadDe(n) })),
   temas_que_no_pueden_volver_hoy: vedados,
-  notas: notas.slice(0, lim.notas).map((n, i) => ({ n: i + 1, fecha: horaAR(n.fecha), medio: medio(n), titulo: n.titulo, ...(n.tipo === 'club' ? { texto: (n.texto ?? n.resumen ?? '').slice(0, lim.txt) } : n.via ? {} : { resumen: (n.resumen ?? '').slice(0, 200) }), ...(n.confirman ? { confirman: n.confirman } : {}) })),
+  notas: notas.slice(0, lim.notas).map((n, i) => ({ n: i + 1, fecha: horaAR(n.fecha), medio: medio(n), titulo: n.titulo, ...(n.cuerpo ? { texto: n.cuerpo.slice(0, lim.txt) } : { solo_titulo: true }), ...(n.confirman ? { confirman: n.confirman } : {}) })),
   notipinchas_a_resumir: linea.map((n, i) => ({ i, medio: n.fuente, titulo: n._nota.titulo, ...(n._nota.resumen ? { resumen: n._nota.resumen.slice(0, 200) } : {}) })),
   ...(cambiarFoto || !actual ? { fotos_posibles: fotosPosibles.slice(0, 40).map((f) => ({ id: f.id, alt: f.alt, nota: f.nota })) } : {}),
 });
 const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
 {
- "titular": "titular del día, corto (máx. 60 caracteres), con el hecho más importante y el nombre propio (ej. 'José Sosa renovó un año y el Pincha va por Borbas'), nunca genérico ni con intriga",
- "resumen": "2 frases con lo más importante del día",
  "siete": [ 12 noticias candidatas, ordenadas de más a menos importante para el hincha: { "tema": "slug-estable", "titulo": "corto e informativo: quién + qué pasó (con nombres y resultado), se entiende solo, sin intriga", "texto": "1-2 frases con la info completa", "vence": "ISO opcional", "novedad": "opcional", "notas": [números "n" de las notas de donde sale] } ],
  "linea": [ { "i": número de notipinchas_a_resumir, "texto": una frase propia que resuma esa nota } … uno por cada ítem ],
  "foto": "id de fotos_posibles que acompañe el tema del día (solo si viene fotos_posibles), o null"
@@ -263,6 +268,8 @@ Sobre "siete":
 - "novedad" solo si hoy hay un hecho NUEVO confirmado en las notas sobre un tema de ayer (una frase: "el jugador recibió el alta"). Si no, no lo pongas.
 - El lector entra todos los días: de siete_de_ayer salen como mucho 2. Al menos 9 candidatas tienen que ser temas que NO están en siete_de_ayer.
 - "novedad" tiene que estar contada en el "titulo" (ej. "Palacios se opera los meniscos", no otra vez "Palacios firmó hasta 2030").
+- No armes noticias con notas marcadas "solo_titulo": falta la información. Todas las noticias llevan "notas".
+- Si dos notas se contradicen en un dato, no pongas ese dato.
 - Cada noticia usa solo los datos de sus "notas": no le pases el club, el puesto ni la cifra de otra noticia.
 - No uses ningún tema de temas_que_no_pueden_volver_hoy.
 - Priorizá: entradas/socios en curso, fútbol profesional de Estudiantes (lesiones, mercado, declaraciones, calendario, rivales) e info institucional del club. Nada de otros deportes ni inferiores.
@@ -274,7 +281,7 @@ let modo = 'sin IA';
 if (opcionesIA.length) {
   try {
     const armar = (p) => {
-      let lim = { notas: 60, txt: 500 };
+      let lim = { notas: 40, txt: 1200 };
       let usuario = `${PEDIDO}\n\nDATOS:\n${JSON.stringify(contexto(lim))}`;
       while (tokens(REGLAS + usuario) > p.maxEntrada && lim.notas > 8) {
         lim = { notas: Math.floor(lim.notas * 0.7), txt: Math.floor(lim.txt * 0.6) };
@@ -282,7 +289,7 @@ if (opcionesIA.length) {
       }
       return [REGLAS, usuario];
     };
-    const { r, p, errores } = await pedirConRespaldo(opcionesIA, armar);
+    const { r, p, errores } = await pedirConRespaldo(opcionesIA, armar, { hasta: LIMITE.edicion });
     salida = r; ia = p;
     if (errores.length) anotar(`⚠ Fallaron antes: ${errores.join(' | ')}`);
     modo = `IA (${ia.nombre} · ${ia.modelo})`;
@@ -291,61 +298,54 @@ if (opcionesIA.length) {
   }
 } else anotar('Sin IA configurada (GEMINI_API_KEY o GITHUB_TOKEN): modo respaldo.');
 
-// ---------- Segunda pasada: corrige la redacción y saca lo que no está en las notas ----------
-const textoNota = (n) => [n.titulo, n.resumen, n.texto].filter(Boolean).join('. ');
-const deContexto = JSON.stringify([home.ultimo, home.proximos, datos.puestos ?? [], plantel.bajas ?? []])
-  + ' Estudiantes La Plata Pincha Pincharrata Principito Country Club UNO Jorge Luis Hirschi AFA Liga Profesional Verón Juan Sebastián Medina Alexander enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre';
-const todasLasNotas = notas.map(textoNota).join(' ');
+// ---------- Segunda pasada (redacción), verificación con cita y control por código ----------
+const textoNota = (n) => [n.titulo, n.resumen, n.cuerpo ?? n.texto].filter(Boolean).join('. ');
 const pedirIA = (armar, opciones) => pedirConRespaldo([ia, ...opcionesIA.filter((x) => x !== ia)], armar, opciones);
-const evidenciaDe = (c) => {
-  const citadas = (Array.isArray(c.notas) ? c.notas : []).map((k) => notas[k - 1]).filter(Boolean);
-  const ayer = sieteAyer.find((a) => a.tema === slug(c.tema || c.titulo));
-  // Sin nota citada: lo de ayer si el tema sigue; si es nueva, cualquiera de las notas.
-  return citadas.length ? citadas.map(textoNota) : ayer ? [`${ayer.titulo}. ${ayer.texto}`] : [todasLasNotas];
-};
+const citadas = (c) => (Array.isArray(c.notas) ? c.notas : []).map((k) => notas[k - 1]).filter((n) => n?.cuerpo);
+// Otras notas del mismo tema: si dicen otra cosa, el verificador lo tiene que ver.
+const relacionadas = (c, propias) => notas.filter((n) => n.cuerpo && !propias.includes(n))
+  .map((n) => ({ n, p: parecido(`${c.titulo}`, n.titulo) })).filter((x) => x.p >= 0.5).sort((x, y) => y.p - x.p).slice(0, 2).map((x) => x.n);
 const revisar = async () => {
-  const cands = (salida.siete ?? []).filter((c) => typeof c?.titulo === 'string' && typeof c?.texto === 'string');
-  const evidencia = new Map(cands.map((c) => [c, evidenciaDe(c)]));
-  const flojos = (c) => sinRespaldo(`${c.titulo}. ${c.texto}`, `${evidencia.get(c).join(' ')} ${deContexto}`);
+  // Sin una nota leída completa no hay con qué comprobar la noticia.
+  const cands = (salida.siete ?? []).filter((c) => {
+    if (typeof c?.titulo !== 'string' || typeof c?.texto !== 'string') return false;
+    if (!citadas(c).length) { anotar(`  descartada "${c.titulo}": no cita una nota con el texto completo`); return false; }
+    return true;
+  });
+  const evidencia = new Map(cands.map((c) => [c, citadas(c).map(textoNota).join(' ')]));
+  const errores = (c) => problemas(`${c.titulo}. ${c.texto}`, evidencia.get(c));
   const frases = (salida.linea ?? []).filter((x) => typeof x?.texto === 'string' && linea[x.i]);
-  const pedido = {
-    titular: salida.titular, resumen: salida.resumen,
-    siete: cands.map((c, i) => {
-      const { nombres, cifras } = flojos(c);
-      return { i, titulo: c.titulo, texto: c.texto, ...(evidencia.get(c)[0] === todasLasNotas ? {} : { notas: evidencia.get(c).map((t) => t.slice(0, 700)) }), ...(nombres.length || cifras.length ? { no_esta_en_las_notas: [...nombres, ...cifras] } : {}) };
-    }),
-    linea: frases.map((x) => ({ i: x.i, texto: x.texto, nota: linea[x.i]._nota.titulo })),
-  };
+
+  // 1. Redacción
   const sis = `Sos el corrector de "El Pincha Hoy", un sitio para hinchas de Estudiantes de La Plata. Recibís los textos ya escritos y los devolvés bien escritos, en español rioplatense.
 ${ESTILO}
 ${HECHOS}
 - Corregí gramática, concordancia y puntuación. Lo que ya está bien, dejalo igual.
-- NO agregues ningún dato (nombres, cifras, fechas, lugares, clubes). Compará cada noticia con sus "notas" y sacá lo que no esté ahí. Lo de "no_esta_en_las_notas" es sospechoso: si no lo dice la nota, sacalo y dejá la frase completa sin ese dato.
+- NO agregues ningún dato (nombres, cifras, fechas, lugares, clubes). Compará cada noticia con sus "notas" y corregí lo que no coincida. "problemas" lista lo que hay que arreglar sí o sí: con un problema sin arreglar, la noticia no se publica.
 - No saques el dato principal ni los nombres que sí están en las notas. Sin intriga: el título dice quién y qué.
-- Títulos de hasta 90 caracteres; "titular" de hasta 70.
-Respondé SOLO JSON: { "titular": "", "resumen": "", "siete": [ { "i": 0, "titulo": "", "texto": "" } ], "linea": [ { "i": 0, "texto": "" } ] }, con los mismos "i".`;
+- Títulos de hasta 80 caracteres.
+Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ], "linea": [ { "i": 0, "texto": "" } ] }, con los mismos "i".`;
+  const pedido = {
+    siete: cands.map((c, i) => ({ i, titulo: c.titulo, texto: c.texto, notas: citadas(c).slice(0, 2).map((n) => textoNota(n).slice(0, 1200)), ...(errores(c).length ? { problemas: errores(c) } : {}) })),
+    linea: frases.map((x) => ({ i: x.i, texto: x.texto, nota: textoNota(linea[x.i]._nota).slice(0, 400) })),
+  };
   try {
-    const { r } = await pedirIA(() => [sis, JSON.stringify(pedido)], { temperatura: 0.2 });
+    const { r } = await pedirIA(() => [sis, JSON.stringify(pedido)], { temperatura: 0.2, intentos: 1, hasta: LIMITE.revision });
     let cambios = 0;
-    // Un cambio se acepta si trae texto y no suma datos que no estaban en el original ni en las notas.
+    // Se acepta un cambio si no deja más problemas de los que había.
     const aceptar = (obj, clave, nuevo, ev) => {
-      if (typeof nuevo !== 'string' || !nuevo.trim() || typeof obj[clave] !== 'string' || nuevo.trim() === obj[clave].trim()) return;
-      const { nombres, cifras } = sinRespaldo(nuevo, `${obj[clave]} ${ev} ${deContexto}`);
-      if (nombres.length || cifras.length) { anotar(`  Corrección rechazada (suma ${[...nombres, ...cifras].join(', ')}): "${nuevo}"`); return; }
-      const pasados = pasadosNuevos(nuevo, `${obj[clave]} ${ev}`);
-      if (pasados.length) { anotar(`  Corrección rechazada (da por hecho: ${pasados.join(', ')}): "${nuevo}"`); return; }
-      if (clave === 'titulo' || clave === 'titular') anotar(`  Corregido: "${obj[clave]}" → "${nuevo.trim()}"`);
+      if (typeof nuevo !== 'string' || !nuevo.trim() || nuevo.trim() === obj[clave].trim()) return;
+      const malos = problemas(nuevo, ev);
+      if (malos.length && malos.length >= problemas(obj[clave], ev).length) { anotar(`  Corrección rechazada (${malos.join('; ')}): "${nuevo}"`); return; }
+      if (clave === 'titulo') anotar(`  Corregido: "${obj[clave]}" → "${nuevo.trim()}"`);
       obj[clave] = nuevo.trim();
       cambios++;
     };
-    aceptar(salida, 'titular', r.titular, todasLasNotas);
-    aceptar(salida, 'resumen', r.resumen, todasLasNotas);
     for (const x of r.siete ?? []) {
       const c = cands[x?.i];
       if (!c) continue;
-      const ev = `${c.titulo} ${c.texto} ${evidencia.get(c).join(' ')}`;
-      aceptar(c, 'titulo', x.titulo, ev);
-      aceptar(c, 'texto', x.texto, ev);
+      aceptar(c, 'titulo', x.titulo, evidencia.get(c));
+      aceptar(c, 'texto', x.texto, evidencia.get(c));
     }
     for (const x of r.linea ?? []) {
       const f = frases.find((y) => y.i === x?.i);
@@ -355,18 +355,43 @@ Respondé SOLO JSON: { "titular": "", "resumen": "", "siete": [ { "i": 0, "titul
   } catch (e) {
     anotar(`⚠ Segunda pasada: ${e.message}. Quedan los textos de la primera.`);
   }
-  // Un nombre que no está en la nota de esa noticia puede ser de otra (Mancuso "del Inter", 21/12/2026): no se publica.
-  salida.siete = cands.filter((c) => {
-    const { nombres, cifras } = flojos(c);
-    if (cifras.length) anotar(`  ⚠ "${c.titulo}": cifra sin nota que la respalde (${cifras.join(', ')})`);
-    if (nombres.length) anotar(`  descartada "${c.titulo}": ${nombres.join(', ')} no está en su nota`);
-    return !nombres.length;
+
+  // 2. Control por código
+  let quedan = cands.filter((c) => {
+    const malos = errores(c);
+    if (malos.length) anotar(`  descartada "${c.titulo}": ${malos.join('; ')}`);
+    return !malos.length;
   });
+
+  // 3. Verificación: tiene que citar la frase de la nota que prueba la noticia, y la cita tiene que existir.
+  const sisV = `Sos verificador de datos. Para cada noticia compará "titulo" y "texto" con sus "notas". Buscá diferencias: algo que todavía no pasó contado como hecho, una fecha cambiada, un jugador puesto en un club donde no está, un rumor contado como confirmado, algo exagerado o que la nota no dice. "otras_notas" son del mismo tema: si contradicen un dato de la noticia, también es un error.
+Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase copiada palabra por palabra de una de sus notas que prueba el dato principal", "error": "qué está mal, si no es correcta" } ] }. Ante la duda, "correcta": false.`;
+  try {
+    const { r } = quedan.length ? await pedirIA(() => [sisV, JSON.stringify({ ahora, siete: quedan.map((c, i) => {
+      const propias = citadas(c);
+      return { i, titulo: c.titulo, texto: c.texto, notas: propias.slice(0, 2).map((n) => textoNota(n).slice(0, 2500)), otras_notas: relacionadas(c, propias).map((n) => textoNota(n).slice(0, 1200)) };
+    }) })], { temperatura: 0, intentos: 2, hasta: LIMITE.verificacion }) : { r: {} };
+    quedan = quedan.filter((c, i) => {
+      const v = (r.siete ?? []).find((x) => x?.i === i);
+      if (v && !citaReal(v.cita, evidencia.get(c))) anotar(`  cita dudosa para "${c.titulo}": "${String(v.cita).slice(0, 160)}"`);
+      const motivo = !v ? 'sin verificar' : v.correcta !== true ? `el verificador dice: ${v.error || 'no es correcta'}` : !citaReal(v.cita, `${evidencia.get(c)} ${relacionadas(c, citadas(c)).map(textoNota).join(' ')}`) ? 'la cita que la prueba no está en la nota' : '';
+      if (motivo) anotar(`  descartada "${c.titulo}": ${motivo}`);
+      return !motivo;
+    });
+    anotar(`Verificación: ${quedan.length} de ${cands.length} noticias comprobadas contra su nota`);
+  } catch (e) {
+    // Sin verificar no se publica lo que escribió la IA: salen títulos de los medios, atribuidos.
+    anotar(`⚠ Verificación: ${e.message}. No se usa ninguna noticia de la IA.`);
+    quedan = [];
+  }
+  salida.siete = quedan;
 };
 if (salida) await revisar();
 
 // Siete: lo de la IA; si no alcanza, se completa con lo vigente de ayer y titulares atribuidos.
-const deAyer = (home.hoy.siete ?? []).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
+const nuevasDesdeAyer = notas.filter((n) => Date.parse(n.fecha) > Date.parse(homeAntes.fechaEdicion));
+const deAyer = (home.hoy.siete ?? [])
+  .filter((n) => !VENCE_SOLA.test(`${n.titulo} ${n.texto}`) && !superada(n, nuevasDesdeAyer)).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
 let eleccion = elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : deAyer)]);
 if (!eleccion.siete) {
   const relleno = [...(salida ? deAyer : []), ...candidatasSinIA().map((n) => ({ ...n, _relleno: Boolean(salida) }))];
@@ -383,14 +408,9 @@ const siete = eleccion.siete;
 anotar(`Repetidas de ayer: ${eleccion.repetidas}${eleccion.repetidas > MAX_REPETIDAS ? ` (más de ${MAX_REPETIDAS}: no había otras noticias)` : ''}`);
 
 // Titular, resumen, Notipinchas
-if (salida?.titular?.trim() && INTRIGA.test(salida.titular)) anotar(`⚠ Titular con intriga descartado: "${salida.titular}"`);
-if (salida?.titular?.trim() && salida?.resumen?.trim() && !OTRO_DEPORTE.test(salida.titular) && !INTRIGA.test(salida.titular)) {
-  home.hoy.titular = recortar(salida.titular.trim(), 80);
-  home.hoy.resumen = salida.resumen.trim();
-} else {
-  home.hoy.titular = recortar(siete[0].titulo, 80);
-  home.hoy.resumen = siete.slice(0, 2).map((n) => n.texto.replace(/\s*\([^)]*\)$/, '')).join(' ');
-}
+// El titular y el resumen salen de las Siete ya controladas: es lo más visible y no puede tener datos propios.
+home.hoy.titular = recortar(siete[0].titulo, 80);
+home.hoy.resumen = siete.slice(0, 2).map((n) => n.texto.replace(/\s*\([^)]*\)$/, '')).join(' ');
 if (Array.isArray(salida?.linea))
   for (const x of salida.linea) {
     const n = linea[x?.i];
@@ -399,6 +419,12 @@ if (Array.isArray(salida?.linea))
     if (n && x.texto === null && n._nueva) { n._fuera = true; anotar(`  Notipinchas: la IA descartó "${n._nota.titulo}" (no es del Pincha o es vieja)`); continue; }
     if (n?._nueva && typeof x.texto === 'string' && x.texto.trim()) n.texto = x.texto.trim();
   }
+// Notipinchas: una frase que no coincide con su propia nota se cambia por el título del medio.
+for (const n of linea) {
+  if (n._fuera || n.texto === n._nota.titulo) continue;
+  const malos = problemas(n.texto, textoNota(n._nota));
+  if (malos.length) { anotar(`  Notipinchas: va el título del medio en vez de "${n.texto}" (${malos.join('; ')})`); n.texto = n._nota.titulo; n._nueva = true; delete n._vieja; }
+}
 for (let i = linea.length - 1; i >= 0; i--) if (linea[i]._fuera) linea.splice(i, 1);
 home.hoy.siete = siete;
 home.hoy.linea = linea.map(({ hora, texto, fuente, url }) => ({ hora, texto, fuente, url }));
@@ -440,6 +466,7 @@ const texto = (x) => typeof x === 'string' && x.trim();
 const completa = (tr) => tr && texto(tr.titular) && texto(tr.resumen) && tr.siete?.length === base.siete.length && tr.linea?.length === base.linea.length
   && tr.siete.every((x) => texto(x?.titulo) && texto(x?.texto)) && tr.linea.every(texto);
 // Segunda pasada de cada traducción, contra el español. Si falla, queda la primera; los errores conocidos se corrigen igual.
+const cifrasNuevas = (t, ev) => sinRespaldo(t, ev).cifras;
 const revisarTraduccion = async (l, tr) => {
   let rev = tr;
   try {
@@ -448,7 +475,7 @@ const revisarTraduccion = async (l, tr) => {
 - Que diga lo mismo que el español: ni un dato de más ni de menos. Puestos: ${PUESTOS[l]}. Los colores de Estudiantes son rojo y blanco.
 - No se traducen: Pincha, Pincharrata, el UNO, torneos, clubes, estadios ni personas. Lo que ya está bien, dejalo igual.
 Respondé SOLO JSON con las mismas claves de "traduccion" y la misma cantidad de elementos en cada lista.`;
-    const { r } = await pedirIA(() => [sis, JSON.stringify({ es: base, traduccion: tr })], { temperatura: 0.2 });
+    const { r } = await pedirIA(() => [sis, JSON.stringify({ es: base, traduccion: tr })], { temperatura: 0.2, intentos: 1, hasta: LIMITE.revision });
     if (!completa(r)) throw new Error('no respeta la estructura');
     rev = r;
   } catch (e) {
@@ -457,7 +484,7 @@ Respondé SOLO JSON con las mismas claves de "traduccion" y la misma cantidad de
   let cambios = 0;
   // Una corrección con una cifra que no está en el español ni en la primera traducción no se acepta.
   const elegir = (nuevo, viejo, orig) => {
-    const v = sinRespaldo(nuevo, `${viejo} ${orig}`).cifras.length ? viejo : nuevo;
+    const v = cifrasNuevas(nuevo, `${viejo} ${orig}`).length ? viejo : nuevo;
     const final = aplicarGlosario(l, v, orig);
     if (final !== viejo) cambios++;
     return final;
@@ -479,7 +506,7 @@ for (const l of IDIOMAS) {
     try {
       const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma, pero los años van sin separador (2030, nunca "2,030"); los títulos siguen siendo informativos, con el nombre y el dato, sin intriga; montos en pesos como ARS, pero NUNCA agregues una moneda ni una cifra que no esté en el texto ("oferta millonaria" → "big-money offer", no "million-ARS"). Los puestos van en el idioma de destino (${PUESTOS[l]}). "Albirrojo/a" son los colores de Estudiantes, rojo y blanco (${l === 'pt' ? 'alvirrubro/a' : 'red-and-white'}); nunca azul. Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
       // Primero la opción que ya respondió; si se satura, las demás.
-      ({ r: tr } = await pedirIA(() => [sis, JSON.stringify(base)], { temperatura: 0.2 }));
+      ({ r: tr } = await pedirIA(() => [sis, JSON.stringify(base)], { temperatura: 0.2, hasta: LIMITE.traduccion }));
       if (!completa(tr)) throw new Error('la traducción no respeta la estructura');
       tr = await revisarTraduccion(l, tr);
     } catch (e) {
@@ -514,6 +541,7 @@ for (const l of IDIOMAS) {
 
 // ---------- Guardar ----------
 anotar(`Modo: ${modo}`);
+if (consumo.pedidos) anotar(`Consumo de IA: ${consumo.pedidos} pedidos, ${consumo.entrada} tokens de entrada y ${consumo.salida} de salida${consumo.neuronas ? `; Cloudflare: unas ${Math.round(consumo.neuronas)} de 10.000 neuronas del día` : ''}`);
 anotar(`Titular: ${home.hoy.titular}`);
 siete.forEach((n, i) => anotar(`  ${i + 1}. ${n.titulo} [${n.tema}, día ${edadDe(n)}${n.vence ? `, vence ${n.vence.slice(0, 16)}` : ''}]`));
 if (!prueba) {
