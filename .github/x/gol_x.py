@@ -15,9 +15,8 @@ from datetime import datetime, time, timedelta, timezone
 from buffer_x import AR, ahora_ar, ajustar, largo_x, marcar, publicar, ya_hecho
 
 CANAL = "6af9e06aece6dfde5fd48ed5"  # el canal de X en Buffer (ex @ElPinchaHoy, ahora GOL GOL GOL)
-# Apagado hasta que la cuenta de X tenga el nombre de GOL GOL GOL: asi no sale nada de GOL
-# con el nombre de El Pincha Hoy. Se prende cambiando a True.
-ACTIVO = False
+# Prendido el 22/12/2026 (la cuenta ya se llama GOL GOL GOL). Para pausar, poner False.
+ACTIVO = True
 SITIO = "https://golgolgol.com.ar"
 HASHTAGS = "#FútbolArgentino #LigaProfesional"
 HORA = time(9, 0)

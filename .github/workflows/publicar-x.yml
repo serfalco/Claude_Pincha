@@ -2,8 +2,7 @@ name: Publicar en X
 
 # La cuenta de X que era @ElPinchaHoy pasa a ser la de GOL GOL GOL (decisión de Tres, 22/12/2026).
 # El sitio elpinchahoy.com.ar sigue igual; solo deja de publicar en X.
-# Script: .github/x/gol_x.py (lee golgolgol.com.ar). Queda apagado (ACTIVO = False)
-# hasta que la cuenta de X tenga el nombre nuevo.
+# Script: .github/x/gol_x.py (lee golgolgol.com.ar). Prendido desde el 22/12/2026 (ACTIVO en gol_x.py)
 #
 # Publica a traves de Buffer (plan gratis). Secret BUFFER_API_KEY (vence al año:
 # se regenera en publish.buffer.com/settings/api).
