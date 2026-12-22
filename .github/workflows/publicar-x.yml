@@ -20,6 +20,9 @@ on:
         description: "Prueba en seco (no publica)"
         type: boolean
         default: true
+      texto:
+        description: "Posteo puntual: este texto sale YA en la cuenta de GOL (sin los automáticos)"
+        required: false
 
 permissions:
   contents: read
@@ -49,7 +52,12 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           X_ESTADO: ${{ github.workspace }}/.x-estado/hechos.json
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.prueba && '1' || '' }}
+          TEXTO: ${{ inputs.texto }}
         run: |
+          if [ -n "$TEXTO" ]; then
+            python3 -c "import os,buffer_x,gol_x,sys; sys.exit(0 if buffer_x.publicar(gol_x.CANAL, os.environ['TEXTO']) else 1)"
+            exit $?
+          fi
           if [ -n "$DRY_RUN" ]; then
             python3 -c "import buffer_x,sys; sys.exit(0 if buffer_x.verificar('6af9e06aece6dfde5fd48ed5') else 1)" || true
           fi
