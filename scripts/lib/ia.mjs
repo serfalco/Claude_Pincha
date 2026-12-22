@@ -31,6 +31,9 @@ const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 // Aproximación: ~3,5 caracteres por token en español.
 export const tokens = (s) => Math.ceil(s.length / 3.5);
 
+// Lo que gastó la corrida. Precio de gpt-oss-120b en Workers AI (dic 2026): 31.818 neuronas por millón de tokens de
+// entrada y 68.182 por millón de salida; el plan gratis da 10.000 por día y se renueva a las 00:00 UTC (21:00 ART).
+export const consumo = { pedidos: 0, entrada: 0, salida: 0, neuronas: 0 };
 let ultimaLlamada = 0;
 // Opciones que fallaron en esta corrida (sin cupo o caídas): no se vuelven a probar, cada una cuesta minutos.
 const caidas = new Set();
@@ -70,6 +73,9 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
       }
       if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`);
       const j = await r.json();
+      const { prompt_tokens: ent = 0, completion_tokens: sal = 0 } = j.usage ?? {};
+      consumo.pedidos++; consumo.entrada += ent; consumo.salida += sal;
+      if (/gpt-oss-120b/.test(p.modelo)) consumo.neuronas += ent * 0.031818 + sal * 0.068182;
       const txt = j.choices?.[0]?.message?.content ?? '';
       const a = txt.indexOf('{'), b = txt.lastIndexOf('}');
       if (a < 0 || b < a) throw Object.assign(new Error(`respuesta sin JSON: ${txt.slice(0, 200)}`), { reintentar: true });

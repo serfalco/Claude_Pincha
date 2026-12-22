@@ -20,8 +20,8 @@ import { fileURLToPath } from 'node:url';
 
 import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
-import { proveedores, pedirConRespaldo, tokens } from './lib/ia.mjs';
-import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, problemas, citaReal, parecido, VENCE_SOLA, aplicarGlosario } from './lib/edicion.mjs';
+import { proveedores, pedirConRespaldo, tokens, consumo } from './lib/ia.mjs';
+import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, problemas, citaReal, parecido, superada, VENCE_SOLA, aplicarGlosario } from './lib/edicion.mjs';
 import { sinHora } from '../src/lib/fechas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -44,7 +44,7 @@ const recortar = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*
 // ---------- Datos ----------
 const IDIOMAS = site.idiomas.slice(1);
 const home = await leer('data/home.json');
-const homeAntes = structuredClone(home.hoy);
+const homeAntes = { ...structuredClone(home.hoy), fechaEdicion: home.actualizado };
 const trads = Object.fromEntries(await Promise.all(IDIOMAS.map(async (l) => [l, await leer(`data/i18n/home.${l}.json`, {})])));
 const plantel = await leer('data/plantel.json', { bajas: [] });
 const cob = await leer('cobertura/ultimas.json', { notas: [] });
@@ -373,7 +373,8 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase cop
     }) })], { temperatura: 0, intentos: 2, hasta: LIMITE.verificacion }) : { r: {} };
     quedan = quedan.filter((c, i) => {
       const v = (r.siete ?? []).find((x) => x?.i === i);
-      const motivo = !v ? 'sin verificar' : v.correcta !== true ? `el verificador dice: ${v.error || 'no es correcta'}` : !citaReal(v.cita, evidencia.get(c)) ? 'la cita que la prueba no está en la nota' : '';
+      if (v && !citaReal(v.cita, evidencia.get(c))) anotar(`  cita dudosa para "${c.titulo}": "${String(v.cita).slice(0, 160)}"`);
+      const motivo = !v ? 'sin verificar' : v.correcta !== true ? `el verificador dice: ${v.error || 'no es correcta'}` : !citaReal(v.cita, `${evidencia.get(c)} ${relacionadas(c, citadas(c)).map(textoNota).join(' ')}`) ? 'la cita que la prueba no está en la nota' : '';
       if (motivo) anotar(`  descartada "${c.titulo}": ${motivo}`);
       return !motivo;
     });
@@ -388,7 +389,9 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase cop
 if (salida) await revisar();
 
 // Siete: lo de la IA; si no alcanza, se completa con lo vigente de ayer y titulares atribuidos.
-const deAyer = (home.hoy.siete ?? []).filter((n) => !VENCE_SOLA.test(`${n.titulo} ${n.texto}`)).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
+const nuevasDesdeAyer = notas.filter((n) => Date.parse(n.fecha) > Date.parse(homeAntes.fechaEdicion));
+const deAyer = (home.hoy.siete ?? [])
+  .filter((n) => !VENCE_SOLA.test(`${n.titulo} ${n.texto}`) && !superada(n, nuevasDesdeAyer)).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
 let eleccion = elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : deAyer)]);
 if (!eleccion.siete) {
   const relleno = [...(salida ? deAyer : []), ...candidatasSinIA().map((n) => ({ ...n, _relleno: Boolean(salida) }))];
@@ -538,6 +541,7 @@ for (const l of IDIOMAS) {
 
 // ---------- Guardar ----------
 anotar(`Modo: ${modo}`);
+if (consumo.pedidos) anotar(`Consumo de IA: ${consumo.pedidos} pedidos, ${consumo.entrada} tokens de entrada y ${consumo.salida} de salida${consumo.neuronas ? `; Cloudflare: unas ${Math.round(consumo.neuronas)} de 10.000 neuronas del día` : ''}`);
 anotar(`Titular: ${home.hoy.titular}`);
 siete.forEach((n, i) => anotar(`  ${i + 1}. ${n.titulo} [${n.tema}, día ${edadDe(n)}${n.vence ? `, vence ${n.vence.slice(0, 16)}` : ''}]`));
 if (!prueba) {

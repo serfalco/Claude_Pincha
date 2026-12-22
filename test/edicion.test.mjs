@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, problemas, citaReal, VENCE_SOLA, aplicarGlosario } from '../scripts/lib/edicion.mjs';
+import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, problemas, citaReal, superada, VENCE_SOLA, aplicarGlosario } from '../scripts/lib/edicion.mjs';
 import { verificarFechas, cuerpoNota } from '../scripts/cobertura.mjs';
 
 const nueva = (n) => ({ n, desde: 0 });
@@ -48,6 +48,30 @@ test('la cita del verificador tiene que existir en la nota', () => {
   assert.ok(citaReal('el de la Copa Argentina 2027, desde las 14', SORTEO));
   assert.ok(!citaReal('el sorteo se realizó esta mañana en Ezeiza', SORTEO));
   assert.ok(!citaReal('', SORTEO));
+});
+test('la cita puede venir cortada, pero no inventada', () => {
+  assert.ok(citaReal('El sorteo del Torneo será desde las 11 … desde las 14, en Ezeiza', SORTEO));
+});
+test('la misma hora escrita distinto vale', () => {
+  assert.deepEqual(problemas('El coro canta a las 19:30 en UNO.', 'El coro canta el martes a partir de las 19.30 en UNO.'), []);
+});
+// Las otras noticias mal del 22/12/2026. Notas resumidas con los datos de cada original.
+const CASOS = [
+  ['pretemporada: vuelve el 28, no entrena hasta el 28', 'El club entrenará en La Plata hasta el 28 de diciembre y luego se trasladará a Montevideo.', 'Estudiantes retomará los entrenamientos el 28 de diciembre en City Bell. El club viajará a Montevideo el 11 de enero.', /hasta el 28/],
+  ['Mancuso: abrió negociaciones, no volvió a negociar', 'El club volvió a trabajar en la compra del defensor Mancuso.', 'Estudiantes abrió negociaciones y trabaja en la compra del defensor Eros Mancuso.', /volvió/],
+  ['coro: es a la noche', 'El coro de Estudiantes cerró el año con un concierto en UNO.', 'El coro de Estudiantes cierra el año con un concierto hoy a las 19.30 en UNO.', /cerró/],
+  ['rivales sin definir', 'Se definieron los posibles rivales de Estudiantes en la Copa Argentina.', SORTEO, /definieron/],
+];
+for (const [nombre, texto, nota, motivo] of CASOS) test(`caso 22/12: ${nombre}`, () => assert.match(problemas(texto, nota).join(), motivo));
+// Este lo tiene que ver el verificador: todas las palabras están en la nota y el código solo no alcanza.
+test('caso 22/12: Medina no es del plantel (solo lo ve el verificador)', { todo: 'depende de la IA' }, () => {
+  assert.ok(problemas('El video mostró a Cristian Medina en la pretemporada de Estudiantes.', 'El video de Cristian Medina, sin club, se mostró durante la pretemporada de Estudiantes.').length);
+});
+test('una noticia de ayer con novedades hoy no se usa para completar', () => {
+  const vieja = { titulo: 'Cristian Medina entrenó con un short de Estudiantes e ilusionó a los hinchas' };
+  assert.ok(superada(vieja, [{ titulo: 'Cristian Medina, a un paso de Inter Miami' }]));
+  assert.ok(!superada(vieja, [{ titulo: 'Estudiantes sigue con Alexander Medina' }]));
+  assert.ok(!superada({ titulo: 'Vinculan a Sergio Rochet con Estudiantes' }, [{ titulo: 'Estudiantes conoce su rival' }]));
 });
 test('lo de ayer que dice "hoy" no se repite', () => {
   assert.ok(VENCE_SOLA.test('Hoy se sortean el Torneo y la Copa')); assert.ok(VENCE_SOLA.test('se juega mañana.'));
