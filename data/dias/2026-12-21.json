@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-08-17_los-que-viajaron-a-chile_1",
+    "alt": {
+      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina, smiling, during an Estudiantes training.",
+      "pt": "Alexander Medina, sorridente, durante um treino do Estudiantes."
+    }
+  },
   "siete": [
     {
       "tema": "tomas-palacios",
@@ -113,23 +121,65 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-08-17_los-que-viajaron-a-chile_1",
-    "alt": {
-      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina, smiling, during an Estudiantes training.",
-      "pt": "Alexander Medina, sorridente, durante um treino do Estudiantes."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-21T19:18:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-video-cristian-medina-que-ilusiono-los-hinchas-estudiantes-su-regreso-n139341",
+      "texto": {
+        "es": "Un video de Cristian Medina con un short del Pincha ilusionó a los hinchas; su vuelta es una posibilidad lejana.",
+        "en": "A video of Cristian Medina in Pincha shorts got fans dreaming; a return is a distant possibility.",
+        "pt": "Um vídeo de Cristian Medina com um calção do Pincha animou a torcida; a volta é uma possibilidade distante."
+      }
+    },
+    {
+      "hora": "2026-12-21T17:32:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-ya-tiene-fecha-viajar-uruguay-y-prepara-su-pretemporada-montevideo-n139333",
+      "texto": {
+        "es": "Estudiantes vuelve a entrenar el 28 de diciembre y viaja a Montevideo el 11 de enero.",
+        "en": "Estudiantes return to training on 28 December and travel to Montevideo on 11 January.",
+        "pt": "O Estudiantes volta a treinar em 28 de dezembro e viaja a Montevidéu em 11 de janeiro."
+      }
+    },
+    {
+      "hora": "2026-12-21T13:10:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/el-coro-de-estudiantes-cierra-su-primer-ano-en-uno/",
+      "texto": {
+        "es": "El coro del club canta hoy a las 19:30 en UNO, con entrada gratuita y reserva previa.",
+        "en": "The club choir sing today at 19:30 (Argentina time) at UNO; entry is free with advance booking.",
+        "pt": "O coro do clube canta hoje às 19h30 (horário da Argentina) no UNO, com entrada gratuita e reserva prévia."
+      }
+    },
+    {
+      "hora": "2026-12-21T10:00:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015",
+      "texto": {
+        "es": "Los 64 equipos de la Copa Argentina 2027 y el bombo de Estudiantes y Gimnasia.",
+        "en": "The 64 teams in the Copa Argentina 2027, and which pot Estudiantes and Gimnasia are in.",
+        "pt": "Os 64 times da Copa Argentina 2027 e o pote de Estudiantes e Gimnasia."
+      }
+    },
+    {
+      "hora": "2026-12-21T07:55:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-abrio-la-temporada-de-verano-en-city-bell-horarios-y-precios-para-disfrutar-de-la-pileta/",
+      "texto": {
+        "es": "El Country de City Bell abrió la temporada de verano: los horarios de la pileta.",
+        "en": "The City Bell Country Club opened its summer season: pool opening times.",
+        "pt": "O Country de City Bell abriu a temporada de verão: os horários da piscina."
+      }
+    },
     {
       "hora": "2026-12-21T02:26:00-03:00",
       "fuente": "El Día",
       "url": "https://www.eldia.com/deportes/estudiantes-mueve-el-tablero-antes-de-volver-a-los-entrenamientos-deportes_1797830772",
       "texto": {
-        "es": "El club reorganizó su planificación antes de iniciar la pretemporada.",
-        "en": "The club reorganised its planning before starting the pre‑season.",
-        "pt": "O clube reorganizou seu planejamento antes de iniciar a pré-temporada."
+        "es": "El mercado del Pincha antes de volver a entrenar: Borbas es el pedido principal de Medina.",
+        "en": "The Pincha's transfer plans before training resumes: Borbas is Medina's main request.",
+        "pt": "O mercado do Pincha antes da volta aos treinos: Borbas é o principal pedido de Medina."
       }
     }
   ]

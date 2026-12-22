@@ -202,6 +202,16 @@
       }
     },
     {
+      "hora": "2026-12-19T14:45:00-03:00",
+      "fuente": "Canal Showsport",
+      "url": "https://canalshowsport.com.ar/estudiantes-anuncio-la-compra-de-tomas-palacios-cuanto-recibira-talleres/",
+      "texto": {
+        "es": "Talleres recibirá el 4% de la venta de Tomás Palacios por el mecanismo de solidaridad.",
+        "en": "Talleres will receive 4% of the Tomás Palacios transfer through the solidarity mechanism.",
+        "pt": "O Talleres receberá 4% da venda de Tomás Palacios pelo mecanismo de solidariedade."
+      }
+    },
+    {
       "hora": "2026-12-19T13:25:00-03:00",
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/video-estudiantes-arranco-una-nueva-navidad-pincha-juan-sebastian-veron-la-cabeza-n139242",
@@ -229,6 +239,16 @@
         "es": "Clarín mostró fotos de la final de la Libertadores donde Palmeiras se impuso.",
         "en": "Clarín showed photos of the Libertadores final where Palmeiras prevailed.",
         "pt": "Clarín mostrou fotos da final da Libertadores onde o Palmeiras se impôs."
+      }
+    },
+    {
+      "hora": "2026-12-19T10:32:00-03:00",
+      "fuente": "Bolavip Argentina",
+      "url": "https://bolavip.com/ar/boca/la-verdad-detras-de-las-fotos-de-tomas-aranda-con-la-camiseta-de-estudiantes-de-la-plata",
+      "texto": {
+        "es": "Las fotos de Tomás Aranda son reales: la camiseta es de Estudiantes de Udaondo, donde jugó de chico.",
+        "en": "The photos of Tomás Aranda are real: the shirt is from Estudiantes de Udaondo, where he played as a boy.",
+        "pt": "As fotos de Tomás Aranda são reais: a camisa é do Estudiantes de Udaondo, onde jogou quando criança."
       }
     },
     {
