@@ -32,17 +32,21 @@ const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 export const tokens = (s) => Math.ceil(s.length / 3.5);
 
 let ultimaLlamada = 0;
+// Opciones que fallaron en esta corrida (sin cupo o caídas): no se vuelven a probar, cada una cuesta minutos.
+const caidas = new Set();
 // Prueba cada opción de la lista hasta que una responda. Devuelve { r, p } (respuesta y opción usada).
 export const pedirConRespaldo = async (lista, armar, opciones) => {
   const errores = [];
-  for (const p of lista) {
+  const vivas = lista.filter((p) => !caidas.has(p));
+  for (const p of vivas) {
+    if (opciones?.hasta && Date.now() >= opciones.hasta) { errores.push('se acabó el tiempo para la IA'); break; }
     try { const [sis, usu] = armar(p); const r = await pedirJSON(p, sis, usu, opciones); if (errores.length) console.log(`⚠ IA de respaldo: ${errores.join(' | ')}`); return { r, p, errores }; }
-    catch (e) { errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
+    catch (e) { if ((opciones?.intentos ?? 3) > 1 && (e.reintentar || e.name === 'TimeoutError')) caidas.add(p); errores.push(`${p.nombre} ${p.modelo}: ${e.message.slice(0, 120)}`); }
   }
   throw new Error(errores.join(' | ') || 'sin IA');
 };
 // Pide una respuesta JSON. Reintenta ante 429/5xx. Devuelve el objeto o tira error.
-export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura = 0.4 } = {}) => {
+export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura = 0.4, hasta = Infinity, espera = 30000 } = {}) => {
   let error;
   for (let i = 0; i < intentos; i++) {
     const falta = (p.pausa ?? 0) - (Date.now() - ultimaLlamada);
@@ -56,7 +60,7 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
           model: p.modelo, temperature: temperatura, max_tokens: 8000, response_format: { type: 'json_object' },
           messages: [{ role: 'system', content: sistema }, { role: 'user', content: usuario }],
         }),
-        signal: AbortSignal.timeout(180000),
+        signal: AbortSignal.timeout(Math.max(1000, Math.min(180000, hasta - Date.now()))),
       });
       if (r.status === 429 || r.status >= 500) throw Object.assign(new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`), { reintentar: true });
       if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 300)}`);
@@ -68,7 +72,9 @@ export const pedirJSON = async (p, sistema, usuario, { intentos = 3, temperatura
     } catch (e) {
       error = e;
       if (!e.reintentar && !(e instanceof SyntaxError) && e.name !== 'TimeoutError') break;
-      if (i < intentos - 1) await esperar(30000 * (i + 1));
+      const pausa = espera * (i + 1);
+      if (Date.now() + pausa >= hasta) break;
+      if (i < intentos - 1) await esperar(pausa);
     }
   }
   throw error;

@@ -210,6 +210,9 @@ const fotosPosibles = banco.imagenes.filter((img) => img.alt?.trim() && img.publ
 const cambiarFoto = actual && seguidos >= MAX_DIAS_FOTO;
 
 // ---------- IA ----------
+// Tope de tiempo: el job se corta a los 25 minutos y una edición sin corregir es mejor que ninguna (22/12/2026).
+const inicioIA = Date.now();
+const LIMITE = { edicion: inicioIA + 7 * 60e3, revision: inicioIA + 9 * 60e3, traduccion: inicioIA + 12 * 60e3 };
 const opcionesIA = process.argv.includes('--sin-ia') ? [] : proveedores();
 let ia = null; // la opción que respondió
 const CRITERIO = (await existe('CRITERIO.md')) ? await readFile(join(root, 'CRITERIO.md'), 'utf8') : '';
@@ -282,7 +285,7 @@ if (opcionesIA.length) {
       }
       return [REGLAS, usuario];
     };
-    const { r, p, errores } = await pedirConRespaldo(opcionesIA, armar);
+    const { r, p, errores } = await pedirConRespaldo(opcionesIA, armar, { hasta: LIMITE.edicion });
     salida = r; ia = p;
     if (errores.length) anotar(`⚠ Fallaron antes: ${errores.join(' | ')}`);
     modo = `IA (${ia.nombre} · ${ia.modelo})`;
@@ -325,7 +328,7 @@ ${HECHOS}
 - Títulos de hasta 90 caracteres; "titular" de hasta 70.
 Respondé SOLO JSON: { "titular": "", "resumen": "", "siete": [ { "i": 0, "titulo": "", "texto": "" } ], "linea": [ { "i": 0, "texto": "" } ] }, con los mismos "i".`;
   try {
-    const { r } = await pedirIA(() => [sis, JSON.stringify(pedido)], { temperatura: 0.2 });
+    const { r } = await pedirIA(() => [sis, JSON.stringify(pedido)], { temperatura: 0.2, intentos: 1, hasta: LIMITE.revision });
     let cambios = 0;
     // Un cambio se acepta si trae texto y no suma datos que no estaban en el original ni en las notas.
     const aceptar = (obj, clave, nuevo, ev) => {
@@ -448,7 +451,7 @@ const revisarTraduccion = async (l, tr) => {
 - Que diga lo mismo que el español: ni un dato de más ni de menos. Puestos: ${PUESTOS[l]}. Los colores de Estudiantes son rojo y blanco.
 - No se traducen: Pincha, Pincharrata, el UNO, torneos, clubes, estadios ni personas. Lo que ya está bien, dejalo igual.
 Respondé SOLO JSON con las mismas claves de "traduccion" y la misma cantidad de elementos en cada lista.`;
-    const { r } = await pedirIA(() => [sis, JSON.stringify({ es: base, traduccion: tr })], { temperatura: 0.2 });
+    const { r } = await pedirIA(() => [sis, JSON.stringify({ es: base, traduccion: tr })], { temperatura: 0.2, intentos: 1, hasta: LIMITE.revision });
     if (!completa(r)) throw new Error('no respeta la estructura');
     rev = r;
   } catch (e) {
@@ -479,7 +482,7 @@ for (const l of IDIOMAS) {
     try {
       const sis = `Traducís el sitio "El Pincha Hoy" (hinchas de Estudiantes de La Plata) al ${PAUTAS[l]}. No se traducen: Pincha, Pincharrata, el UNO, nombres de torneos (Torneo Clausura, Copa Libertadores, Supercopa Argentina), clubes, estadios ni personas. Números en el formato del idioma, pero los años van sin separador (2030, nunca "2,030"); los títulos siguen siendo informativos, con el nombre y el dato, sin intriga; montos en pesos como ARS, pero NUNCA agregues una moneda ni una cifra que no esté en el texto ("oferta millonaria" → "big-money offer", no "million-ARS"). Los puestos van en el idioma de destino (${PUESTOS[l]}). "Albirrojo/a" son los colores de Estudiantes, rojo y blanco (${l === 'pt' ? 'alvirrubro/a' : 'red-and-white'}); nunca azul. Respondé SOLO JSON con exactamente las mismas claves y la misma cantidad de elementos en cada lista.`;
       // Primero la opción que ya respondió; si se satura, las demás.
-      ({ r: tr } = await pedirIA(() => [sis, JSON.stringify(base)], { temperatura: 0.2 }));
+      ({ r: tr } = await pedirIA(() => [sis, JSON.stringify(base)], { temperatura: 0.2, hasta: LIMITE.traduccion }));
       if (!completa(tr)) throw new Error('la traducción no respeta la estructura');
       tr = await revisarTraduccion(l, tr);
     } catch (e) {
