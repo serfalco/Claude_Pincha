@@ -1,25 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { resumir, candidatasDeGOL, leerGOL } from '../scripts/lib/gol.mjs';
+import { leerGOL, CLUB } from '../scripts/lib/gol.mjs';
 
-test('resumir: una o dos frases enteras, sin partir iniciales', () => {
-  assert.equal(resumir('El técnico A. Medina sigue en el club. Firma en enero. Después viaja.'), 'El técnico A. Medina sigue en el club. Firma en enero.');
-  const larga = `${'Palabra larga '.repeat(20)}fin. Segunda frase.`;
-  assert.equal(resumir(larga), larga.replace(' Segunda frase.', ''));
-  assert.equal(resumir(''), '');
+const ahora = Date.parse('2026-12-23T12:00:00Z');
+const con = (d) => async () => ({ ok: true, json: async () => d });
+const nota = { id: 'n-1', titulo: 'Título', corto: 'Texto.', texto: 'Texto. Más.' };
+
+test('GOL: toma título y versión corta, con el id como tema', async () => {
+  const n = await leerGOL(con({ club: CLUB, revisado: '2026-12-23T11:00:00Z', notas: [nota, { id: 'n-2', titulo: 'Sin texto' }] }), ahora);
+  assert.deepEqual(n, [{ tema: 'n-1', titulo: 'Título', texto: 'Texto.' }]);
 });
 
-test('candidatas: solo las de 72 horas con texto, la más nueva primero', () => {
-  const ahora = Date.parse('2026-12-23T12:00:00Z');
-  const n = candidatasDeGOL([
-    { title: 'Vieja', body: 'Texto viejo.', at: '2026-12-19T12:00:00Z' },
-    { title: 'Sin texto', at: '2026-12-23T10:00:00Z' },
-    { title: 'Segunda', body: 'Dos cosas.', at: '2026-12-22T12:00:00Z' },
-    { title: 'Primera', sub: 'Una cosa.', at: '2026-12-23T11:00:00Z' },
-  ], ahora);
-  assert.deepEqual(n.map((x) => x.titulo), ['Primera', 'Segunda']);
-});
-
-test('si GOL falla, avisa con un error y sigue el proceso de siempre', async () => {
-  await assert.rejects(leerGOL(async () => ({ ok: false, status: 503 })), /503/);
+test('GOL caído, frenado o de otro club: error, y sigue el proceso de siempre', async () => {
+  await assert.rejects(leerGOL(async () => ({ ok: false, status: 503 }), ahora), /503/);
+  await assert.rejects(leerGOL(con({ club: CLUB, revisado: '2026-12-22T11:00:00Z', notas: [nota] }), ahora), /no revisa/);
+  await assert.rejects(leerGOL(con({ club: 'boca-juniors', revisado: '2026-12-23T11:00:00Z', notas: [nota] }), ahora), /inesperada/);
 });

@@ -296,7 +296,7 @@ try {
   const cands = await leerGOL();
   const e = elegirSiete([...cands, ...vigentesDeAyer]);
   const propias = (e.siete ?? []).filter((n) => cands.some((c) => c.titulo === n.titulo)).length;
-  anotar(`GOL: ${cands.length} notas de menos de 72 h, ${propias} entran en las Siete`);
+  anotar(`GOL: ${cands.length} notas, ${propias} entran en las Siete`);
   if (e.siete && propias >= MIN_GOL) deGOL = e;
   else {
     e.descartes.slice(0, 10).forEach((d) => anotar(`  descartada ${d}`));
