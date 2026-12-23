@@ -2,9 +2,9 @@ name: Actualizar el sitio (sin Claude)
 
 # Actualización diaria de El Pincha Hoy hecha 100 % en GitHub, sin tokens de Claude.
 # Datos (ESPN + futbolargentino) y notas (RSS del club y los medios) con scripts propios;
-# los textos (Las 7, titular, Notipinchas, traducciones) con una IA gratis (scripts/lib/ia.mjs):
-#   - secret CLOUDFLARE_AI_TOKEN (Workers AI, gratis) → se usa primero
-#   - secret GEMINI_API_KEY (Google AI Studio, gratis) → respaldo
+# Las 7 se toman de GOL GOL GOL (scripts/lib/gol.mjs); si no alcanza, y para las traducciones, con una IA gratis (scripts/lib/ia.mjs):
+#   - secret GEMINI_API_KEY (Google AI Studio, gratis) → se usa primero
+#   - secret CLOUDFLARE_AI_TOKEN (Workers AI, gratis, compartido con GOL GOL GOL) → respaldo
 #   - si ninguna anda, modo respaldo: datos + Notipinchas + titulares atribuidos al medio.
 # Si Claude ya actualizó hoy, no hace nada (salvo "forzar").
 # El build valida todo (rotación, plazos, bajas, fotos): si falla, no se publica.
@@ -87,7 +87,8 @@ jobs:
         if: steps.hoy.outputs.saltar != '1'
         env:
           CLOUDFLARE_ACCOUNT_ID: bc6bf274983c4007fcb7603bccfe4829
-          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          # Las pruebas no gastan Cloudflare: el cupo de 24 horas es compartido con GOL y con la edición de las 7.
+          CLOUDFLARE_AI_TOKEN: ${{ !inputs.prueba && secrets.CLOUDFLARE_AI_TOKEN || '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IA_MODELO: ${{ vars.IA_MODELO }}

@@ -22,6 +22,7 @@ import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
 import { proveedores, pedirConRespaldo, tokens, consumo } from './lib/ia.mjs';
 import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, problemas, citaReal, parecido, superada, previaVencida, cambiaTiempo, buscarRespaldo, sinMedio, VENCE_SOLA, aplicarGlosario } from './lib/edicion.mjs';
+import { leerGOL, MIN_GOL } from './lib/gol.mjs';
 import { sinHora } from '../src/lib/fechas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -289,7 +290,24 @@ Sobre "siete":
 
 let salida;
 let modo = 'sin IA';
-if (opcionesIA.length) {
+// Primero, las notas ya escritas y controladas en GOL GOL GOL: no gastan IA. Se completa con lo vigente de ayer.
+let deGOL = null;
+try {
+  const cands = await leerGOL();
+  const e = elegirSiete([...cands, ...vigentesDeAyer]);
+  const propias = (e.siete ?? []).filter((n) => cands.some((c) => c.titulo === n.titulo)).length;
+  anotar(`GOL: ${cands.length} notas, ${propias} entran en las Siete`);
+  if (e.siete && propias >= MIN_GOL) deGOL = e;
+  else {
+    e.descartes.slice(0, 10).forEach((d) => anotar(`  descartada ${d}`));
+    anotar('⚠ Las notas de GOL no alcanzan: se escribe la edición acá, como siempre.');
+  }
+} catch (e) { anotar(`⚠ GOL no respondió (${e.message}): se escribe la edición acá, como siempre.`); }
+if (deGOL) {
+  salida = { siete: [], linea: [] };
+  ia = opcionesIA[0]; // solo para traducir
+  modo = 'notas de GOL';
+} else if (opcionesIA.length) {
   try {
     const armar = (p) => {
       let lim = { notas: 40, txt: 1200 };
@@ -444,10 +462,10 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ] }, con
   }
   salida.siete = quedan;
 };
-if (salida) await revisar();
+if (salida && !deGOL) await revisar();
 
 // Siete: lo de la IA; si no alcanza, se completa con lo vigente de ayer y titulares atribuidos.
-let eleccion = elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : vigentesDeAyer)]);
+let eleccion = deGOL ?? elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : vigentesDeAyer)]);
 if (!eleccion.siete) {
   const relleno = [...(salida ? vigentesDeAyer : []), ...candidatasSinIA().map((n) => ({ ...n, _relleno: Boolean(salida) }))];
   eleccion = elegirSiete([...eleccion.parcial.map((n) => ({ ...n })), ...(salida?.siete ?? []), ...relleno]);
