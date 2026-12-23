@@ -1,135 +1,134 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-22T09:09:00-03:00",
+  "actualizado": "2026-12-23T07:09:00-03:00",
   "hoy": {
-    "titular": "Hoy se sortean el Torneo y la Copa Argentina: el Pincha espera rivales",
+    "titular": "Estudiantes perdió a Alberto “Flaco” Poletti, ídolo histórico del arco",
     "foto": {
-      "id": "2026-08-17_los-que-viajaron-a-chile_1",
-      "alt": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes."
+      "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
+      "alt": "La hinchada de Estudiantes llena la tribuna del estadio UNO."
     },
-    "resumen": "El sorteo del Torneo es hoy a las 11 y el de la Copa Argentina, a las 14, en Ezeiza. Además, Tomás Palacios se opera de meniscos el 26 de diciembre y el club negocia con Fortaleza por Eros Mancuso.",
+    "resumen": "El club confirmó que Alberto “Flaco” Poletti falleció a los 80 años; fue arquero histórico del Pincha y protagonista de la Intercontinental de 1968. El Pincha jugará el clásico contra Gimnasia el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO.",
     "siete": [
       {
-        "tema": "sorteo-copa-argentina",
-        "titulo": "Hoy se sortean el Torneo y la Copa Argentina, con Estudiantes en los dos",
-        "texto": "El sorteo del Torneo es a las 11 y el de la Copa Argentina, a las 14, en el predio de la AFA en Ezeiza. Ahí el Pincha conocerá su fixture y su primer rival de la Copa."
+        "tema": "fallecimiento-poletti",
+        "titulo": "Estudiantes perdió a Alberto “Flaco” Poletti, ídolo histórico del arco",
+        "texto": "El club confirmó que Alberto “Flaco” Poletti falleció a los 80 años; fue arquero histórico del Pincha y protagonista de la Intercontinental de 1968."
       },
       {
-        "tema": "cristian-medina-regreso",
-        "titulo": "Cristian Medina entrenó con un short de Estudiantes e ilusionó a los hinchas",
-        "texto": "El video lo publicó su entrenador. El mediocampista está sin club y su vuelta es una posibilidad lejana, según 0221."
+        "tema": "clasico-platense-fechas",
+        "titulo": "El clásico platense se jugará el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO",
+        "texto": "El Pincha jugará el clásico contra Gimnasia el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO."
+      },
+      {
+        "tema": "mercado-pases-general",
+        "titulo": "Estudiantes avanza en el mercado y busca reforzar ataque y defensa",
+        "texto": "El club trabaja en la posible llegada de Jorge Rodríguez y Cristian Gallardo, y evalúa opciones para el arco y la delantera."
+      },
+      {
+        "tema": "arzamendia-interes-libertad",
+        "titulo": "Libertad muestra interés en el lateral izquierdo Santiago Arzamendia, pero no presenta oferta formal",
+        "texto": "El club paraguayo sigue evaluando al defensor, que se incorporará a la pretemporada el 28 de diciembre, sin haber presentado aún una oferta formal."
+      },
+      {
+        "tema": "lucas-alario-decision",
+        "titulo": "Lucas Alario confirmó que se presentará a la pretemporada y evaluará ofertas",
+        "texto": "El delantero se presentará al entrenamiento del 28 de diciembre en City Bell y evaluará cualquier oferta antes del cierre del mercado."
       },
       {
         "tema": "pretemporada-uruguay",
-        "titulo": "Estudiantes viaja a Montevideo el 11 de enero para la pretemporada",
-        "texto": "El plantel vuelve a entrenar el 28 de diciembre en City Bell. En Uruguay jugará la Serie Río de la Plata; el partido con Peñarol está previsto para el 15 de enero, a confirmar."
+        "titulo": "Estudiantes viajará a Montevideo el 11 de enero para la pretemporada",
+        "texto": "El plantel entrenará en Uruguay y tiene previsto un amistoso contra Peñarol el 15 de enero."
       },
       {
-        "tema": "sergio-rochet",
-        "titulo": "Vinculan a Sergio Rochet con Estudiantes tras la salida de Muslera",
-        "texto": "El arquero uruguayo tiene contrato con Inter de Porto Alegre hasta el 31 de diciembre. No hay una negociación confirmada, y la idea es que Fabricio Iacovich sea el titular."
-      },
-      {
-        "tema": "franco-dominguez",
-        "titulo": "Franco Domínguez Ávila vuelve a los planes del Pincha tras la polémica foto",
-        "texto": "Agustín Alayes confirmó que el delantero, relegado por una foto en los festejos de Rosario Central, peleará por un lugar en el plantel."
-      },
-      {
-        "tema": "tomas-palacios",
-        "titulo": "Tomás Palacios se opera de meniscos el 26 de diciembre",
-        "texto": "El defensor tiene una pequeña fisura en la rodilla. Empezará el año con trabajo diferenciado, sin fecha de regreso confirmada.",
-        "novedad": "se operará de meniscos"
-      },
-      {
-        "tema": "eros-mancuso",
-        "titulo": "Estudiantes negocia con Fortaleza la compra de Eros Mancuso",
-        "texto": "El club quiere quedarse con una parte del pase del defensor y ofrecerle tres temporadas más. Todavía no hay acuerdo."
+        "tema": "sorteo-copa-argentina",
+        "titulo": "Se sortea el fixture de la Copa Argentina 2027 y Estudiantes queda como cabeza de serie",
+        "texto": "El Pincha quedó como cabeza de serie en el sorteo de la Copa Argentina 2027."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-22T08:03:00-03:00",
-        "texto": "El coro de Estudiantes cierra el año con un concierto hoy a las 19:30 en UNO.",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-cierra-el-ano-en-1-y-57-con-un-concierto-de-su-coro/"
-      },
-      {
-        "hora": "2026-12-22T07:16:00-03:00",
-        "texto": "La Copa Argentina 2027 se sortea hoy a las 14: los posibles rivales de Estudiantes y Gimnasia.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/deportes/se-sortea-la-copa-argentina-2027-estudiantes-y-gimnasia-como-cabezas-serie-sus-posibles-rivales-n139317"
-      },
-      {
-        "hora": "2026-12-22T03:49:00-03:00",
-        "texto": "El Torneo se sortea hoy a las 11 y la Copa Argentina, a las 14, en Ezeiza.",
+        "hora": "2026-12-23T02:51:00-03:00",
+        "texto": "Poletti, el adiós a una leyenda de Estudiantes",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/estudiantes-y-gimnasia-atentos-se-sortea-el-torneo-y-la-copa-argentina-deportes_1797922161"
+        "url": "https://www.eldia.com/deportes/murio-alberto-poletti-una-gloria-de-estudiantes-deportes_1797951743"
       },
       {
-        "hora": "2026-12-21T19:18:00-03:00",
-        "texto": "Un video de Cristian Medina con un short del Pincha ilusionó a los hinchas; su vuelta es una posibilidad lejana.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/el-video-cristian-medina-que-ilusiono-los-hinchas-estudiantes-su-regreso-n139341"
-      },
-      {
-        "hora": "2026-12-21T17:32:00-03:00",
-        "texto": "Estudiantes vuelve a entrenar el 28 de diciembre y viaja a Montevideo el 11 de enero.",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-ya-tiene-fecha-viajar-uruguay-y-prepara-su-pretemporada-montevideo-n139333"
-      },
-      {
-        "hora": "2026-12-21T13:10:00-03:00",
-        "texto": "El coro del club canta hoy a las 19:30 en UNO, con entrada gratuita y reserva previa.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/el-coro-de-estudiantes-cierra-su-primer-ano-en-uno/"
-      },
-      {
-        "hora": "2026-12-21T10:00:00-03:00",
-        "texto": "Los 64 equipos de la Copa Argentina 2027 y el bombo de Estudiantes y Gimnasia.",
+        "hora": "2026-12-23T01:50:00-03:00",
+        "texto": "El mundo Estudiantes le dijo adiós al Flaco Poletti",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015"
+        "url": "https://www.eldia.com/deportes/el-mundo-estudiantes-le-dijo-adios-al-flaco-poletti-deportes_1798001448"
       },
       {
-        "hora": "2026-12-21T07:55:00-03:00",
-        "texto": "El Country de City Bell abrió la temporada de verano: los horarios de la pileta.",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-abrio-la-temporada-de-verano-en-city-bell-horarios-y-precios-para-disfrutar-de-la-pileta/"
+        "hora": "2026-12-22T21:57:00-03:00",
+        "texto": "Boca envió una oferta formal de 4 millones de dólares por Tiago Palacios, que Estudiantes consideró insuficiente.",
+        "fuente": "puntal.com.ar",
+        "url": "https://www.puntal.com.ar/boca-juniors/boca-hizo-una-oferta-formal-un-atacante-estudiantes-la-plata-n270416"
       },
       {
-        "hora": "2026-12-21T02:26:00-03:00",
-        "texto": "El mercado del Pincha antes de volver a entrenar: Borbas es el pedido principal de Medina.",
+        "hora": "2026-12-22T21:28:00-03:00",
+        "texto": "Boca acelera por Tiago Palacios: primera oferta formal y la postura de Estudiantes",
+        "fuente": "Perfil",
+        "url": "https://www.perfil.com/deportes/boca-acelera-por-tiago-palacios-primera-oferta-formal-y-la-postura-de-estudiantes-aKHvk5k95JrH"
+      },
+      {
+        "hora": "2026-12-22T20:22:00-03:00",
+        "texto": "Estudiantes espera una oferta de Boca por Tiago Palacios cercana a los 6 millones de dólares",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-espera-una-oferta-boca-tiago-palacios-cercana-los-6-millones-dolares-n139411"
+      },
+      {
+        "hora": "2026-12-22T20:01:00-03:00",
+        "texto": "Murió Alberto Poletti, el arquero de Estudiantes de La Plata que hizo historia en Old Trafford ante Manchester United",
+        "fuente": "La 100",
+        "url": "https://la100.cienradios.com/deportes/murio-alberto-poletti-el-arquero-de-estudiantes-de-la-plata-que-hizo-historia-en-old-trafford-ante-manchester-united/"
+      },
+      {
+        "hora": "2026-12-22T19:24:00-03:00",
+        "texto": "Murió Alberto Poletti: un arquero fantástico, un guapo que jamás tembló en ningún estadio",
+        "fuente": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/murio-alberto-poletti-un-arquero-fantastico-un-guapo-que-jamas-temblo-en-ningun-estadio-nid22122026/"
+      },
+      {
+        "hora": "2026-12-22T19:12:00-03:00",
+        "texto": "La verdad sobre el futuro de Santiago Arzamendia en Estudiantes y el interés de Libertad",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/la-verdad-el-futuro-santiago-arzamendia-estudiantes-y-el-interes-libertad-n139406"
+      },
+      {
+        "hora": "2026-12-22T17:42:00-03:00",
+        "texto": "Boca avanzó por Tiago Palacios pero Estudiantes no aceptó la oferta",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/estudiantes-mueve-el-tablero-antes-de-volver-a-los-entrenamientos-deportes_1797830772"
+        "url": "https://www.eldia.com/deportes/boca-avanzo-por-tiago-palacios-pero-estudiantes-no-acepto-la-oferta-deportes_1797972141"
       },
       {
-        "hora": "2026-12-20T15:45:00-03:00",
-        "texto": "El club homenajeó en UNO a más de 160 nuevos socios vitalicios.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/estudiantes-homenajeo-a-sus-nuevos-vitalicios-y-vitalicias/"
+        "hora": "2026-12-22T17:33:00-03:00",
+        "texto": "Falleció Alberto Poletti, una leyenda del fútbol argentino y del Estudiantes de La Plata",
+        "fuente": "Cadena 3 Argentina",
+        "url": "https://www.cadena3.com/noticia/deportes/fallecio-alberto-poletti-una-leyenda-del-futbol-argentino-y-del-estudiantes-de-la-plata_624130"
       },
       {
-        "hora": "2026-12-20T14:19:00-03:00",
-        "texto": "El Country Club Mariano Mangano abre sus puertas en verano con ingreso gratuito para socios.",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/verano-en-el-country-horarios-y-precios/"
+        "hora": "2026-12-22T17:12:00-03:00",
+        "texto": "El historial que favorece a Estudiantes frente a Arsenal antes de su primer cruce por Copa Argentina",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/el-historial-que-favorece-estudiantes-frente-arsenal-antes-su-primer-cruce-copa-argentina-n139396"
       },
       {
-        "hora": "2026-12-20T13:32:00-03:00",
-        "texto": "Verón encabezó la Navidad solidaria del Pincha, entregando juguetes y pelotas en varios barrios.",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/veron-y-estudiantes-llevaron-la-navidad-solidaria-a-distintos-barrios-de-la-ciudad/"
+        "hora": "2026-12-22T17:08:00-03:00",
+        "texto": "Boca Juniors envió una oferta por una de las figuras de Estudiantes: el jugador que podría entrar en la negociación",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/deportes/2026/12/22/boca-juniors-envio-una-oferta-por-una-de-las-figuras-de-estudiantes-el-jugador-que-podria-entrar-en-la-negociacion/"
       },
       {
-        "hora": "2026-12-19T14:45:00-03:00",
-        "texto": "Talleres recibirá el 4% de la venta de Tomás Palacios por el mecanismo de solidaridad.",
-        "fuente": "Canal Showsport",
-        "url": "https://canalshowsport.com.ar/estudiantes-anuncio-la-compra-de-tomas-palacios-cuanto-recibira-talleres/"
+        "hora": "2026-12-22T16:33:00-03:00",
+        "texto": "Perfil anunció la muerte de Alberto “Flaco” Poletti, gloria de Estudiantes.",
+        "fuente": "Perfil",
+        "url": "https://www.perfil.com/deportes/murio-alberto-flaco-poletti-gloria-de-estudiantes-de-la-plata-a9vlr4F89afR"
       },
       {
-        "hora": "2026-12-19T10:32:00-03:00",
-        "texto": "Las fotos de Tomás Aranda son reales: la camiseta es de Estudiantes de Udaondo, donde jugó de chico.",
-        "fuente": "Bolavip Argentina",
-        "url": "https://bolavip.com/ar/boca/la-verdad-detras-de-las-fotos-de-tomas-aranda-con-la-camiseta-de-estudiantes-de-la-plata"
+        "hora": "2026-12-22T14:56:00-03:00",
+        "texto": "Dolor por la muerte del legendario Flaco Poletti, el arquero que ganó la Copa Intercontinental con Estudiantes de La Plata",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/deportes/2026/12/22/dolor-por-la-muerte-del-legendario-flaco-poletti-el-arquero-que-gano-la-copa-intercontinental-con-estudiantes-de-la-plata/"
       }
     ]
   },

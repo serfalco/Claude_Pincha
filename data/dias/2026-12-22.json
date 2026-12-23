@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-08-17_los-que-viajaron-a-chile_1",
+    "alt": {
+      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina, smiling, during an Estudiantes training session.",
+      "pt": "Alexander Medina, sorridente, durante um treinamento do Estudiantes."
+    }
+  },
   "siete": [
     {
       "tema": "sorteo-copa-argentina",
@@ -113,15 +121,127 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-08-17_los-que-viajaron-a-chile_1",
-    "alt": {
-      "es": "Alexander Medina, sonriente, durante un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina, smiling, during an Estudiantes training session.",
-      "pt": "Alexander Medina, sorridente, durante um treinamento do Estudiantes."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-22T21:57:00-03:00",
+      "fuente": "puntal.com.ar",
+      "url": "https://www.puntal.com.ar/boca-juniors/boca-hizo-una-oferta-formal-un-atacante-estudiantes-la-plata-n270416",
+      "texto": {
+        "es": "Boca envió una oferta formal de 4 millones de dólares por Tiago Palacios, que Estudiantes consideró insuficiente.",
+        "en": "Boca have sent a formal offer of $4 million for Tiago Palacios, which Estudiantes consider insufficient.",
+        "pt": "Boca enviou uma oferta formal de 4 milhões de dólares por Tiago Palacios, que o Estudiantes considerou insuficiente."
+      }
+    },
+    {
+      "hora": "2026-12-22T21:28:00-03:00",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/deportes/boca-acelera-por-tiago-palacios-primera-oferta-formal-y-la-postura-de-estudiantes-aKHvk5k95JrH",
+      "texto": {
+        "es": "Boca acelera por Tiago Palacios: primera oferta formal y la postura de Estudiantes",
+        "en": "Boca push for Tiago Palacios: first formal offer and Estudiantes' response",
+        "pt": "Boca acelera por Tiago Palacios: primeira oferta formal e a postura do Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-22T20:22:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-espera-una-oferta-boca-tiago-palacios-cercana-los-6-millones-dolares-n139411",
+      "texto": {
+        "es": "Estudiantes espera una oferta de Boca por Tiago Palacios cercana a los 6 millones de dólares",
+        "en": "Estudiantes expect a Boca offer for Tiago Palacios close to $6 million",
+        "pt": "Estudiantes espera uma oferta do Boca por Tiago Palacios próxima a 6 milhões de dólares"
+      }
+    },
+    {
+      "hora": "2026-12-22T20:01:00-03:00",
+      "fuente": "La 100",
+      "url": "https://la100.cienradios.com/deportes/murio-alberto-poletti-el-arquero-de-estudiantes-de-la-plata-que-hizo-historia-en-old-trafford-ante-manchester-united/",
+      "texto": {
+        "es": "Murió Alberto Poletti, el arquero de Estudiantes de La Plata que hizo historia en Old Trafford ante Manchester United",
+        "en": "Alberto Poletti died, the Estudiantes goalkeeper who made history at Old Trafford against Manchester United",
+        "pt": "Faleceu Alberto Poletti, o goleiro do Estudiantes de La Plata que fez história no Old Trafford contra Manchester United"
+      }
+    },
+    {
+      "hora": "2026-12-22T19:24:00-03:00",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/murio-alberto-poletti-un-arquero-fantastico-un-guapo-que-jamas-temblo-en-ningun-estadio-nid22122026/",
+      "texto": {
+        "es": "Murió Alberto Poletti: un arquero fantástico, un guapo que jamás tembló en ningún estadio",
+        "en": "Alberto Poletti died: a fantastic goalkeeper, a brave man who never trembled in any stadium",
+        "pt": "Faleceu Alberto Poletti: um goleiro fantástico, um valente que nunca tremeu em nenhum estádio"
+      }
+    },
+    {
+      "hora": "2026-12-22T19:12:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-verdad-el-futuro-santiago-arzamendia-estudiantes-y-el-interes-libertad-n139406",
+      "texto": {
+        "es": "La verdad sobre el futuro de Santiago Arzamendia en Estudiantes y el interés de Libertad",
+        "en": "The truth about Santiago Arzamendia's future at Estudiantes and Libertad's interest",
+        "pt": "A verdade sobre o futuro de Santiago Arzamendia no Estudiantes e o interesse do Libertad"
+      }
+    },
+    {
+      "hora": "2026-12-22T17:42:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/boca-avanzo-por-tiago-palacios-pero-estudiantes-no-acepto-la-oferta-deportes_1797972141",
+      "texto": {
+        "es": "Boca avanzó por Tiago Palacios pero Estudiantes no aceptó la oferta",
+        "en": "Boca have progressed with Tiago Palacios but Estudiantes have not accepted the offer",
+        "pt": "Boca avançou por Tiago Palacios, mas o Estudiantes não aceitou a oferta"
+      }
+    },
+    {
+      "hora": "2026-12-22T17:33:00-03:00",
+      "fuente": "Cadena 3 Argentina",
+      "url": "https://www.cadena3.com/noticia/deportes/fallecio-alberto-poletti-una-leyenda-del-futbol-argentino-y-del-estudiantes-de-la-plata_624130",
+      "texto": {
+        "es": "Falleció Alberto Poletti, una leyenda del fútbol argentino y del Estudiantes de La Plata",
+        "en": "Alberto Poletti has passed away, an Argentine football legend and Estudiantes of La Plata",
+        "pt": "Faleceu Alberto Poletti, uma lenda do futebol argentino e do Estudiantes de La Plata"
+      }
+    },
+    {
+      "hora": "2026-12-22T17:12:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-historial-que-favorece-estudiantes-frente-arsenal-antes-su-primer-cruce-copa-argentina-n139396",
+      "texto": {
+        "es": "El historial que favorece a Estudiantes frente a Arsenal antes de su primer cruce por Copa Argentina",
+        "en": "The record that favours Estudiantes against Arsenal ahead of their first Copa Argentina tie",
+        "pt": "O histórico que favorece o Estudiantes frente ao Arsenal antes de seu primeiro confronto pela Copa Argentina"
+      }
+    },
+    {
+      "hora": "2026-12-22T17:08:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/boca-juniors-envio-una-oferta-por-una-de-las-figuras-de-estudiantes-el-jugador-que-podria-entrar-en-la-negociacion/",
+      "texto": {
+        "es": "Boca Juniors envió una oferta por una de las figuras de Estudiantes: el jugador que podría entrar en la negociación",
+        "en": "Boca Juniors have sent an offer for one of Estudiantes' stars: the player who could enter negotiations",
+        "pt": "Boca Juniors enviou uma oferta por uma das figuras do Estudiantes: o jogador que poderia entrar na negociação"
+      }
+    },
+    {
+      "hora": "2026-12-22T16:33:00-03:00",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/deportes/murio-alberto-flaco-poletti-gloria-de-estudiantes-de-la-plata-a9vlr4F89afR",
+      "texto": {
+        "es": "Perfil anunció la muerte de Alberto “Flaco” Poletti, gloria de Estudiantes.",
+        "en": "Perfil announced the death of Alberto “Flaco” Poletti, Estudiantes' glory.",
+        "pt": "Perfil anunciou a morte de Alberto “Flaco” Poletti, glória do Estudiantes."
+      }
+    },
+    {
+      "hora": "2026-12-22T14:56:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/22/dolor-por-la-muerte-del-legendario-flaco-poletti-el-arquero-que-gano-la-copa-intercontinental-con-estudiantes-de-la-plata/",
+      "texto": {
+        "es": "Dolor por la muerte del legendario Flaco Poletti, el arquero que ganó la Copa Intercontinental con Estudiantes de La Plata",
+        "en": "Grief over the death of legendary Flaco Poletti, the goalkeeper who won the Intercontinental Cup with Estudiantes of La Plata",
+        "pt": "Dor pela morte do lendário Flaco Poletti, o goleiro que ganhou a Copa Intercontinental com o Estudiantes de La Plata"
+      }
+    },
     {
       "hora": "2026-12-22T08:03:00-03:00",
       "fuente": "Punto Capital",

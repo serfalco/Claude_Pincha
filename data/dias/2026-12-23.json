@@ -1,0 +1,145 @@
+{
+  "fecha": "2026-12-23",
+  "titular": {
+    "es": "Estudiantes perdió a Alberto “Flaco” Poletti, ídolo histórico del arco",
+    "en": "Estudiantes lose Alberto “Flaco” Poletti, historic goalkeeper",
+    "pt": "Estudiantes perde Alberto “Flaco” Poletti, ídolo histórico do gol"
+  },
+  "resumen": {
+    "es": "El club confirmó que Alberto “Flaco” Poletti falleció a los 80 años; fue arquero histórico del Pincha y protagonista de la Intercontinental de 1968. El Pincha jugará el clásico contra Gimnasia el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO.",
+    "en": "The club confirmed that Alberto “Flaco” Poletti died aged 80; the former Pincha goalkeeper was a key figure in the 1968 Intercontinental Cup. The Pincha will contest the derby against Gimnasia on 7 March at the Bosque and on 22 August at the UNO stadium.",
+    "pt": "O clube confirmou que Alberto “Flaco” Poletti faleceu aos 80 anos; foi goleiro histórico do Pincha e protagonista da Intercontinental de 1968. O Pincha disputará o clássico contra o Gimnasia em 7 de março, no Bosque, e em 22 de agosto, no estádio UNO."
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "fallecimiento-poletti",
+      "titulo": {
+        "es": "Estudiantes perdió a Alberto “Flaco” Poletti, ídolo histórico del arco",
+        "en": "Estudiantes lose Alberto “Flaco” Poletti, historic goalkeeper",
+        "pt": "Estudiantes perde Alberto “Flaco” Poletti, ídolo histórico do gol"
+      },
+      "texto": {
+        "es": "El club confirmó que Alberto “Flaco” Poletti falleció a los 80 años; fue arquero histórico del Pincha y protagonista de la Intercontinental de 1968.",
+        "en": "The club confirmed that Alberto “Flaco” Poletti died aged 80; the former Pincha goalkeeper was a key figure in the 1968 Intercontinental Cup.",
+        "pt": "O clube confirmou que Alberto “Flaco” Poletti faleceu aos 80 anos; foi goleiro histórico do Pincha e protagonista da Intercontinental de 1968."
+      }
+    },
+    {
+      "tema": "clasico-platense-fechas",
+      "titulo": {
+        "es": "El clásico platense se jugará el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO",
+        "en": "The La Plata derby will be played on 7 March at the Bosque and on 22 August at the UNO stadium",
+        "pt": "O clássico platense será disputado em 7 de março, no Bosque, e em 22 de agosto, no estádio UNO"
+      },
+      "texto": {
+        "es": "El Pincha jugará el clásico contra Gimnasia el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO.",
+        "en": "The Pincha will play the derby against Gimnasia on 7 March at the Bosque and on 22 August at the UNO stadium.",
+        "pt": "O Pincha disputará o clássico contra o Gimnasia em 7 de março, no Bosque, e em 22 de agosto, no estádio UNO."
+      }
+    },
+    {
+      "tema": "mercado-pases-general",
+      "titulo": {
+        "es": "Estudiantes avanza en el mercado y busca reforzar ataque y defensa",
+        "en": "Estudiantes make progress in the transfer window and aim to strengthen attack and defence",
+        "pt": "Estudiantes avança no mercado e busca reforçar ataque e defesa"
+      },
+      "texto": {
+        "es": "El club trabaja en la posible llegada de Jorge Rodríguez y Cristian Gallardo, y evalúa opciones para el arco y la delantera.",
+        "en": "The club is working on the possible arrivals of Jorge Rodríguez and Cristian Gallardo and is assessing options for the goalkeeper position and the attack.",
+        "pt": "O clube trabalha na possível chegada de Jorge Rodríguez e Cristian Gallardo, e avalia opções para o gol e o ataque."
+      }
+    },
+    {
+      "tema": "arzamendia-interes-libertad",
+      "titulo": {
+        "es": "Libertad muestra interés en el lateral izquierdo Santiago Arzamendia, pero no presenta oferta formal",
+        "en": "Libertad shows interest in left‑back Santiago Arzamendia, but has not made a formal offer",
+        "pt": "Libertad demonstra interesse no lateral esquerdo Santiago Arzamendia, mas não apresenta oferta formal"
+      },
+      "texto": {
+        "es": "El club paraguayo sigue evaluando al defensor, que se incorporará a la pretemporada el 28 de diciembre, sin haber presentado aún una oferta formal.",
+        "en": "The Paraguayan side continues to evaluate the defender, who will join pre‑season on 28 December, having yet to make a formal offer.",
+        "pt": "O clube paraguaio continua avaliando o zagueiro, que se incorporará à pré-temporada em 28 de dezembro, sem ainda ter apresentado uma oferta formal."
+      }
+    },
+    {
+      "tema": "lucas-alario-decision",
+      "titulo": {
+        "es": "Lucas Alario confirmó que se presentará a la pretemporada y evaluará ofertas",
+        "en": "Lucas Alario confirmed he will report for pre‑season and will evaluate offers",
+        "pt": "Lucas Alario confirmou que se apresentará à pré-temporada e avaliará ofertas"
+      },
+      "texto": {
+        "es": "El delantero se presentará al entrenamiento del 28 de diciembre en City Bell y evaluará cualquier oferta antes del cierre del mercado.",
+        "en": "The forward will report to training on 28 December at City Bell and will evaluate any offer before the transfer window closes.",
+        "pt": "O atacante se apresentará ao treinamento em 28 de dezembro em City Bell e avaliará qualquer oferta antes do fechamento do mercado."
+      }
+    },
+    {
+      "tema": "pretemporada-uruguay",
+      "titulo": {
+        "es": "Estudiantes viajará a Montevideo el 11 de enero para la pretemporada",
+        "en": "Estudiantes will travel to Montevideo on 11 January for pre‑season",
+        "pt": "Estudiantes viaja a Montevidéu em 11 de janeiro para a pré-temporada"
+      },
+      "texto": {
+        "es": "El plantel entrenará en Uruguay y tiene previsto un amistoso contra Peñarol el 15 de enero.",
+        "en": "The squad will train in Uruguay and has a friendly scheduled against Peñarol on 15 January.",
+        "pt": "O plantel treinará no Uruguai e tem previsto um amistoso contra Peñarol em 15 de janeiro."
+      }
+    },
+    {
+      "tema": "sorteo-copa-argentina",
+      "titulo": {
+        "es": "Se sortea el fixture de la Copa Argentina 2027 y Estudiantes queda como cabeza de serie",
+        "en": "The draw for the 2027 Copa Argentina has been made and Estudiantes are seeded",
+        "pt": "É sorteado o calendário da Copa Argentina 2027 e Estudiantes fica como cabeça de chave"
+      },
+      "texto": {
+        "es": "El Pincha quedó como cabeza de serie en el sorteo de la Copa Argentina 2027.",
+        "en": "The Pincha were seeded in the draw for the 2027 Copa Argentina.",
+        "pt": "O Pincha ficou como cabeça de chave no sorteio da Copa Argentina 2027."
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
+    "alt": {
+      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
+      "en": "The Estudiantes supporters fill the stands of the UNO stadium.",
+      "pt": "A torcida do Estudiantes enche a arquibancada do estádio UNO."
+    }
+  },
+  "linea": [
+    {
+      "hora": "2026-12-23T02:51:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/murio-alberto-poletti-una-gloria-de-estudiantes-deportes_1797951743",
+      "texto": {
+        "es": "Poletti, el adiós a una leyenda de Estudiantes",
+        "en": "Poletti: farewell to an Estudiantes legend",
+        "pt": "Poletti, o adeus a uma lenda do Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-23T01:50:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/el-mundo-estudiantes-le-dijo-adios-al-flaco-poletti-deportes_1798001448",
+      "texto": {
+        "es": "El mundo Estudiantes le dijo adiós al Flaco Poletti",
+        "en": "The Estudiantes community said goodbye to Flaco Poletti",
+        "pt": "O mundo Estudiantes deu adeus ao Flaco Poletti"
+      }
+    }
+  ]
+}
