@@ -3,8 +3,8 @@ name: Actualizar el sitio (sin Claude)
 # Actualización diaria de El Pincha Hoy hecha 100 % en GitHub, sin tokens de Claude.
 # Datos (ESPN + futbolargentino) y notas (RSS del club y los medios) con scripts propios;
 # los textos (Las 7, titular, Notipinchas, traducciones) con una IA gratis (scripts/lib/ia.mjs):
-#   - secret CLOUDFLARE_AI_TOKEN (Workers AI, gratis) → se usa primero
-#   - secret GEMINI_API_KEY (Google AI Studio, gratis) → respaldo
+#   - secret GEMINI_API_KEY (Google AI Studio, gratis) → se usa primero
+#   - secret CLOUDFLARE_AI_TOKEN (Workers AI, gratis, compartido con GOL GOL GOL) → respaldo
 #   - si ninguna anda, modo respaldo: datos + Notipinchas + titulares atribuidos al medio.
 # Si Claude ya actualizó hoy, no hace nada (salvo "forzar").
 # El build valida todo (rotación, plazos, bajas, fotos): si falla, no se publica.
