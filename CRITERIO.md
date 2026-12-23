@@ -48,3 +48,9 @@ Lo marcado con (código) además lo hace cumplir `scripts/auto.mjs`, aunque la I
 
 - Salió como titular que el sorteo de la Copa Argentina "se realizó hoy" y dejó a Estudiantes y Gimnasia como cabezas de serie. Las notas decían que se sorteaba esa tarde. Lo que está anunciado va en presente o futuro, con su hora; si dos medios no coinciden en un dato, ese dato no va. (código: cada noticia se compara con el texto completo de su nota; si un nombre, una cifra o un hecho en pasado no está ahí, no sale)
 - Cristian Medina no es jugador del club (22/12/2026: está sin club). Un video o un rumor no es un regreso.
+
+## Corrección del 23/12/2026
+
+- Salió "Se sortea el fixture de la Copa Argentina… queda como cabeza de serie" un día después del sorteo, sin el rival (Arsenal). Lo anunciado que ya pasó se cuenta con su resultado. (código: una previa de ayer no se usa como fuente, y la corrección de redacción no puede cambiar el tiempo del hecho)
+- "Alario confirmó…" cuando lo contaban fuentes del medio: "confirmó", "dijo" o "aseguró" van solo si la nota cita a esa persona.
+- Si las notas no coinciden en una cifra (la oferta de Boca por Tiago Palacios), se saca la cifra, no la noticia. (código: se reescribe una vez y se vuelve a comprobar)

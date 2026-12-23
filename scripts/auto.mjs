@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 import site from '../site.config.mjs';
 import { rotacion, CON_PLAZO, OTRO_DEPORTE, MAX_DIAS_NOTICIA, DESCANSO_NOTICIA, MAX_DIAS_FOTO, FOTO_SIN_REPETIR_DIAS, validarVerificacion } from '../src/lib/validar.mjs';
 import { proveedores, pedirConRespaldo, tokens, consumo } from './lib/ia.mjs';
-import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, problemas, citaReal, parecido, superada, VENCE_SOLA, aplicarGlosario } from './lib/edicion.mjs';
+import { MAX_REPETIDAS, mismaHistoria, novedadEnTitulo, ubicar, sinRespaldo, problemas, citaReal, parecido, superada, previaVencida, cambiaTiempo, buscarRespaldo, sinMedio, VENCE_SOLA, aplicarGlosario } from './lib/edicion.mjs';
 import { sinHora } from '../src/lib/fechas.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -122,7 +122,7 @@ const fueraDeCriterio = (n) => {
 const SELECCION_JUVENIL = /selecci[oó]n[^.]{0,40}?sub[- ]?\d+/gi;
 // Solo notas con la fecha del medio comprobada (cobertura.mjs abre las de Google Noticias): una nota vieja
 // reindexada por Google no se publica nunca (Foster Gillett, 20/12/2026).
-const vigentes = (cob.notas ?? []).filter((n) => n.fechaVerificada && Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n));
+const vigentes = (cob.notas ?? []).filter((n) => n.fechaVerificada && Date.now() - Date.parse(n.fecha) <= 72 * 3600e3 && !fueraDeCriterio(n) && !previaVencida({ titulo: n.titulo, fecha: horaAR(n.fecha) }, hoyF));
 // Medios de reserva (criterio del dueño): solo entran si no hay nada más, y al final de la lista.
 const RESERVA = /^Diario Hoy$/i;
 const principales = vigentes.filter((n) => !RESERVA.test(medio(n)));
@@ -224,6 +224,8 @@ const ESTILO = `- Cada título es una oración completa y natural, con sujeto y 
 const HECHOS = `- Contá lo que pasó con los mismos verbos y en el mismo tiempo que la nota. Lo que la nota anuncia para hoy o más adelante va en presente o futuro, con su hora si la dice.
 - Respetá el tiempo de la nota: si dice que algo "se sortea", "se evalúa" o "se negocia", todavía no pasó. No lo pases a pasado ("sortearon") ni lo des por cerrado.
 - Hay dos Medina: Alexander Medina es el DT y Cristian Medina es futbolista. Si la nota dice solo "Medina", escribí solo "Medina" y no mezcles una noticia con la otra.
+- Quién lo dice: "confirmó", "dijo" o "aseguró" van solo si la nota cita a esa persona. Si lo cuenta el medio o sus fuentes, escribí "según 0221…".
+- Una previa ("se sortea", "será cabeza de serie") no sirve si otra nota más nueva cuenta el resultado: contá el resultado.
 - Título y texto cuentan lo mismo: el título no exagera ("se pierde parte de la pretemporada" no es "queda fuera") y el texto no da por hecho lo que el título anuncia. Cada fecha va con el hecho que le corresponde en la nota.`;
 const REGLAS = `Sos el editor de "El Pincha Hoy", un sitio diario para hinchas de Estudiantes de La Plata. Escribís en español rioplatense, tono de hincha pero informativo, frases cortas y concretas.
 Reglas que no se negocian:
@@ -260,7 +262,7 @@ const contexto = (lim = { notas: 40, txt: 1200 }) => ({
 const PEDIDO = `Armá la edición de hoy. Devolvé este JSON:
 {
  "siete": [ 12 noticias candidatas, ordenadas de más a menos importante para el hincha: { "tema": "slug-estable", "titulo": "corto e informativo: quién + qué pasó (con nombres y resultado), se entiende solo, sin intriga", "texto": "1-2 frases con la info completa", "vence": "ISO opcional", "novedad": "opcional", "notas": [números "n" de las notas de donde sale] } ],
- "linea": [ { "i": número de notipinchas_a_resumir, "texto": una frase propia que resuma esa nota } … uno por cada ítem ],
+ "linea": [ { "i": número de notipinchas_a_resumir, "texto": una frase propia que cuente el hecho, sin nombrar al medio ni decir "informó que" } … uno por cada ítem ],
  "foto": "id de fotos_posibles que acompañe el tema del día (solo si viene fotos_posibles), o null"
 }
 Sobre "siete":
@@ -306,6 +308,15 @@ const citadas = (c) => (Array.isArray(c.notas) ? c.notas : []).map((k) => notas[
 const relacionadas = (c, propias) => notas.filter((n) => n.cuerpo && !propias.includes(n))
   .map((n) => ({ n, p: parecido(`${c.titulo}`, n.titulo) })).filter((x) => x.p >= 0.5).sort((x, y) => y.p - x.p).slice(0, 2).map((x) => x.n);
 const revisar = async () => {
+  // Si citó mal el número de nota, se corrige con la que respalda lo que dice.
+  const conCuerpo = notas.map((n) => (n.cuerpo ? textoNota(n) : ''));
+  const reubicar = (c) => {
+    const t = `${c.titulo}. ${c.texto}`;
+    if (citadas(c).length && !problemas(t, citadas(c).map(textoNota).join(' ')).length) return;
+    const i = buscarRespaldo(t, conCuerpo);
+    if (i >= 0) { c.notas = [i + 1]; anotar(`  Nota corregida para "${c.titulo}": ${notas[i].titulo}`); }
+  };
+  (salida.siete ?? []).forEach((c) => typeof c?.titulo === 'string' && typeof c?.texto === 'string' && reubicar(c));
   // Sin una nota leída completa no hay con qué comprobar la noticia.
   const cands = (salida.siete ?? []).filter((c) => {
     if (typeof c?.titulo !== 'string' || typeof c?.texto !== 'string') return false;
@@ -336,6 +347,7 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ], "line
     const aceptar = (obj, clave, nuevo, ev) => {
       if (typeof nuevo !== 'string' || !nuevo.trim() || nuevo.trim() === obj[clave].trim()) return;
       const malos = problemas(nuevo, ev);
+      if (!problemas(obj[clave], ev).length && cambiaTiempo(obj[clave], nuevo)) { anotar(`  Corrección rechazada (cambia el tiempo del hecho): "${nuevo}"`); return; }
       if (malos.length && malos.length >= problemas(obj[clave], ev).length) { anotar(`  Corrección rechazada (${malos.join('; ')}): "${nuevo}"`); return; }
       if (clave === 'titulo') anotar(`  Corregido: "${obj[clave]}" → "${nuevo.trim()}"`);
       obj[clave] = nuevo.trim();
@@ -364,20 +376,45 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ], "line
   });
 
   // 3. Verificación: tiene que citar la frase de la nota que prueba la noticia, y la cita tiene que existir.
-  const sisV = `Sos verificador de datos. Para cada noticia compará "titulo" y "texto" con sus "notas". Buscá diferencias: algo que todavía no pasó contado como hecho, una fecha cambiada, un jugador puesto en un club donde no está, un rumor contado como confirmado, algo exagerado o que la nota no dice. "otras_notas" son del mismo tema: si contradicen un dato de la noticia, también es un error.
+  const sisV = `Sos verificador de datos. Para cada noticia compará "titulo" y "texto" con sus "notas". Buscá diferencias: algo que todavía no pasó contado como hecho, una fecha cambiada, un jugador puesto en un club donde no está, un rumor contado como confirmado, algo exagerado o que la nota no dice, algo anunciado que según otra nota ya pasó, una declaración atribuida a quien no la hizo. "otras_notas" son del mismo tema: si contradicen un dato de la noticia, también es un error.
 Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase copiada palabra por palabra de una de sus notas que prueba el dato principal", "error": "qué está mal, si no es correcta" } ] }. Ante la duda, "correcta": false.`;
-  try {
-    const { r } = quedan.length ? await pedirIA(() => [sisV, JSON.stringify({ ahora, siete: quedan.map((c, i) => {
+  const objetadas = [];
+  const verificar = async (lista) => {
+    const { r } = lista.length ? await pedirIA(() => [sisV, JSON.stringify({ ahora, siete: lista.map((c, i) => {
       const propias = citadas(c);
       return { i, titulo: c.titulo, texto: c.texto, notas: propias.slice(0, 2).map((n) => textoNota(n).slice(0, 2500)), otras_notas: relacionadas(c, propias).map((n) => textoNota(n).slice(0, 1200)) };
     }) })], { temperatura: 0, intentos: 2, hasta: LIMITE.verificacion }) : { r: {} };
-    quedan = quedan.filter((c, i) => {
+    return lista.filter((c, i) => {
       const v = (r.siete ?? []).find((x) => x?.i === i);
       if (v && !citaReal(v.cita, evidencia.get(c))) anotar(`  cita dudosa para "${c.titulo}": "${String(v.cita).slice(0, 160)}"`);
       const motivo = !v ? 'sin verificar' : v.correcta !== true ? `el verificador dice: ${v.error || 'no es correcta'}` : !citaReal(v.cita, `${evidencia.get(c)} ${relacionadas(c, citadas(c)).map(textoNota).join(' ')}`) ? 'la cita que la prueba no está en la nota' : '';
       if (motivo) anotar(`  descartada "${c.titulo}": ${motivo}`);
+      if (v?.correcta === false && v.error) objetadas.push({ c, error: v.error });
       return !motivo;
     });
+  };
+  try {
+    const orden = [...quedan];
+    quedan = await verificar(quedan);
+    // Una noticia importante no se pierde por un dato: se reescribe una vez sin lo objetado y se vuelve a controlar.
+    if (objetadas.length) {
+      try {
+        const sisR = `Sos el corrector de "El Pincha Hoy". Cada noticia tiene un "error" que encontró el verificador. Reescribila sin ese error, usando solo sus "notas". Si las notas no coinciden en un dato (una cifra, un jugador incluido), sacá ese dato.
+${ESTILO}
+${HECHOS}
+Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ] }, con los mismos "i".`;
+        const { r } = await pedirIA(() => [sisR, JSON.stringify({ siete: objetadas.map(({ c, error }, i) => ({ i, titulo: c.titulo, texto: c.texto, error, notas: [...citadas(c), ...relacionadas(c, citadas(c))].slice(0, 3).map((n) => textoNota(n).slice(0, 1500)) })) })], { temperatura: 0.2, intentos: 1, hasta: LIMITE.verificacion });
+        const arregladas = objetadas.map(({ c }, i) => {
+          const x = (r.siete ?? []).find((y) => y?.i === i);
+          if (typeof x?.titulo !== 'string' || typeof x?.texto !== 'string' || !x.titulo.trim() || !x.texto.trim()) return null;
+          Object.assign(c, { titulo: x.titulo.trim(), texto: x.texto.trim() });
+          return errores(c).length ? null : c;
+        }).filter(Boolean);
+        const recuperadas = await verificar(arregladas);
+        recuperadas.forEach((c) => anotar(`  Recuperada: "${c.titulo}"`));
+        quedan = orden.filter((c) => quedan.includes(c) || recuperadas.includes(c));
+      } catch (e) { anotar(`⚠ Reescritura: ${e.message}. Quedan las que ya estaban comprobadas.`); }
+    }
     anotar(`Verificación: ${quedan.length} de ${cands.length} noticias comprobadas contra su nota`);
   } catch (e) {
     // Sin verificar no se publica lo que escribió la IA: salen títulos de los medios, atribuidos.
@@ -422,6 +459,7 @@ if (Array.isArray(salida?.linea))
 // Notipinchas: una frase que no coincide con su propia nota se cambia por el título del medio.
 for (const n of linea) {
   if (n._fuera || n.texto === n._nota.titulo) continue;
+  n.texto = sinMedio(n.texto, n.fuente);
   const malos = problemas(n.texto, textoNota(n._nota));
   if (malos.length) { anotar(`  Notipinchas: va el título del medio en vez de "${n.texto}" (${malos.join('; ')})`); n.texto = n._nota.titulo; n._nueva = true; delete n._vieja; }
 }

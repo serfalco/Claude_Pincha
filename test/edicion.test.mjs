@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, problemas, citaReal, superada, VENCE_SOLA, aplicarGlosario } from '../scripts/lib/edicion.mjs';
+import { ubicar, mismaHistoria, novedadEnTitulo, sinRespaldo, problemas, citaReal, superada, previaVencida, cambiaTiempo, buscarRespaldo, sinMedio, VENCE_SOLA, aplicarGlosario } from '../scripts/lib/edicion.mjs';
 import { verificarFechas, cuerpoNota } from '../scripts/cobertura.mjs';
 
 const nueva = (n) => ({ n, desde: 0 });
@@ -101,4 +101,28 @@ test('fechas: no insiste con un medio que bloquea y nunca aprueba sin fecha', as
   await verificarFechas(notas, 72, { pausa: 0, espera: 0 });
   assert.deepEqual(notas.map((n) => n.fechaVerificada), [false, false, false, false, false, true]);
   assert.equal(pedidos.filter((u) => u.includes('bloquea')).length, 2);
+});
+// Los errores del 23/12/2026.
+test('caso 23/12: una previa de ayer no se usa como noticia', () => {
+  const ayer = '2026-12-22T09:00:00-03:00', hoy = '2026-12-23';
+  assert.ok(previaVencida({ titulo: 'Se sortea la Copa Argentina 2027: Estudiantes y Gimnasia como cabezas de serie', fecha: ayer }, hoy));
+  assert.ok(previaVencida({ titulo: 'Estudiantes conoce el fixture: seguí el sorteo en vivo', fecha: ayer }, hoy));
+  assert.ok(!previaVencida({ titulo: 'Se sortea la Copa Argentina 2027', fecha: '2026-12-23T06:00:00-03:00' }, hoy));
+  assert.ok(!previaVencida({ titulo: 'Se sorteó el fixture de la Copa Argentina', fecha: ayer }, hoy));
+  assert.ok(!previaVencida({ titulo: 'Palacios se opera el 26 de diciembre - Diario Hoy', fecha: ayer }, hoy));
+});
+test('caso 23/12: la redacción no cambia "se sorteó" por "se sortea"', () => {
+  assert.ok(cambiaTiempo('Se sorteó el fixture y Estudiantes quedó como cabeza de serie', 'Se sortea el fixture y Estudiantes queda como cabeza de serie'));
+  assert.ok(cambiaTiempo('Castro renovó su contrato', 'Castro renueva su contrato'));
+  assert.ok(!cambiaTiempo('Falleció Alberto Poletti, ídolo del Pincha', 'Estudiantes perdió a Alberto Poletti, ídolo del arco'));
+  assert.ok(!cambiaTiempo('Boca presentó una oferta', 'Boca ofreció 4,5 millones'));
+});
+test('caso 23/12: si citó otra nota, se encuentra la correcta', () => {
+  const notas = ['El sorteo de la Liga: Estudiantes debuta con Boca en UNO.', 'Estudiantes enfrentará a Arsenal de Sarandí en los 32avos de final de la Copa Argentina 2027, según el sorteo.', ''];
+  assert.equal(buscarRespaldo('Estudiantes enfrentará a Arsenal de Sarandí en los 32avos de la Copa Argentina 2027.', notas), 1);
+  assert.equal(buscarRespaldo('Estudiantes enfrentará a Racing en la Copa Argentina 2027.', notas), -1);
+});
+test('Notipinchas: sin "El Día informó que"', () => {
+  assert.equal(sinMedio('El Día informó que Boca avanzó con una oferta.', 'El Día'), 'Boca avanzó con una oferta.');
+  assert.equal(sinMedio('El Día del Hincha se festeja en UNO.', 'El Día'), 'El Día del Hincha se festeja en UNO.');
 });
