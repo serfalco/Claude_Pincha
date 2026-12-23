@@ -90,6 +90,32 @@ export const problemas = (texto, evidencia) => {
     ...(parecido(texto, evidencia) < 0.5 ? ['habla de otra cosa que la nota'] : []),
   ];
 };
+// Previas que ya vencieron: el 23/12/2026 salió "Se sortea la Copa" porque una nota del día anterior al sorteo seguía
+// entre las fuentes. Si el título anuncia algo para "hoy", "mañana" o "se sortea" y no es de hoy, no sirve más.
+const ANUNCIA = /(?<!\p{L})(se (sortea|sortean|juega|juegan|disputa|disputan)|hoy|mañana|en vivo|en directo|minuto a minuto)(?!\p{L})/iu;
+const YA_PASO = /\p{L}{2,}(ó|aron|ieron)(?!\p{L})/u;
+export const previaVencida = ({ titulo, fecha }, hoy) => {
+  const t = titulo.replace(/diario hoy/gi, '');
+  return fecha.slice(0, 10) < hoy && ANUNCIA.test(t) && !YA_PASO.test(t);
+};
+// Una corrección de redacción no puede cambiar el tiempo del hecho: "Se sorteó…" → "Se sortea…" (23/12/2026).
+export const cambiaTiempo = (viejo, nuevo) => {
+  const pasados = (s) => palabras(s).filter((w) => /\p{L}{3,}(ó|aron|ieron)$/u.test(w));
+  const raiz = (w) => sinTildes(w.replace(/(ó|aron|ieron)$/u, ''));
+  // "renueva" y "renovó" son el mismo verbo: se compara también sin el diptongo.
+  const despues = new Set(palabras(nuevo).flatMap((w) => [w, w.replace('ue', 'o'), w.replace('ie', 'e')]));
+  return pasados(viejo).some((w) => !despues.has(w) && [...despues].some((x) => !SUFIJO.test(x) && new RegExp(`^${raiz(w)}(a|e|an|en|ará|erá|irá|arán|erán|irán)$`, 'u').test(x)));
+};
+// La IA a veces cita el número de otra nota (23/12/2026: perdió el cruce con Arsenal, que sí estaba en las notas).
+// Si lo que citó no respalda la noticia, se busca la que sí: la más parecida que no deje ningún problema.
+export const buscarRespaldo = (texto, evidencias) => evidencias
+  .map((ev, i) => ({ i, p: parecido(texto, ev) })).filter(({ i, p }) => p >= 0.6 && !problemas(texto, evidencias[i]).length)
+  .sort((a, b) => b.p - a.p)[0]?.i ?? -1;
+// "El Día informó que Boca ofertó" → "Boca ofertó": el sitio ya muestra el medio al lado.
+export const sinMedio = (texto, medio) => {
+  const r = texto.replace(new RegExp(`^(el diario |la radio )?${medio.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\p{L}+ que `, 'iu'), '');
+  return r === texto ? texto : r[0].toUpperCase() + r.slice(1);
+};
 // La cita que da el verificador tiene que estar, palabra por palabra, en la nota.
 export const citaReal = (cita, evidencia) => {
   const norm = (s) => sinTildes(s).replace(/[^a-z0-9]+/g, ' ').trim();
