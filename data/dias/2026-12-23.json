@@ -69,20 +69,20 @@
       "texto": {
         "es": "El club paraguayo sigue evaluando al defensor, que se incorporará a la pretemporada el 28 de diciembre, sin haber presentado aún una oferta formal.",
         "en": "The Paraguayan side continues to evaluate the defender, who will join pre‑season on 28 December, having yet to make a formal offer.",
-        "pt": "O clube paraguaio continua avaliando o zagueiro, que se incorporará à pré-temporada em 28 de dezembro, sem ainda ter apresentado uma oferta formal."
+        "pt": "O clube paraguaio continua avaliando o lateral, que se incorporará à pré-temporada em 28 de dezembro, sem ainda ter apresentado uma oferta formal."
       }
     },
     {
       "tema": "lucas-alario-decision",
       "titulo": {
-        "es": "Lucas Alario confirmó que se presentará a la pretemporada y evaluará ofertas",
-        "en": "Lucas Alario confirmed he will report for pre‑season and will evaluate offers",
-        "pt": "Lucas Alario confirmou que se apresentará à pré-temporada e avaliará ofertas"
+        "es": "Lucas Alario se presentará a la pretemporada y evaluará ofertas",
+        "en": "Lucas Alario will report for pre-season and consider any offers",
+        "pt": "Lucas Alario vai se apresentar à pré-temporada e avaliará propostas"
       },
       "texto": {
-        "es": "El delantero se presentará al entrenamiento del 28 de diciembre en City Bell y evaluará cualquier oferta antes del cierre del mercado.",
-        "en": "The forward will report to training on 28 December at City Bell and will evaluate any offer before the transfer window closes.",
-        "pt": "O atacante se apresentará ao treinamento em 28 de dezembro em City Bell e avaliará qualquer oferta antes do fechamento do mercado."
+        "es": "Según 0221, el delantero estará el 28 de diciembre en City Bell y, si llega una propuesta en el mercado de pases, la analizará. Tiene contrato hasta diciembre de 2027.",
+        "en": "According to 0221, the forward will be in City Bell on 28 December and will consider any offer that arrives in the transfer window. He is under contract until December 2027.",
+        "pt": "Segundo o 0221, o atacante estará em City Bell em 28 de dezembro e, se chegar uma proposta na janela de transferências, vai analisá-la. Tem contrato até dezembro de 2027."
       }
     },
     {
@@ -99,16 +99,16 @@
       }
     },
     {
-      "tema": "sorteo-copa-argentina",
+      "tema": "copa-argentina-arsenal",
       "titulo": {
-        "es": "Se sortea el fixture de la Copa Argentina 2027 y Estudiantes queda como cabeza de serie",
-        "en": "The draw for the 2027 Copa Argentina has been made and Estudiantes are seeded",
-        "pt": "É sorteado o calendário da Copa Argentina 2027 e Estudiantes fica como cabeça de chave"
+        "es": "Estudiantes debutará ante Arsenal de Sarandí en la Copa Argentina 2027",
+        "en": "Estudiantes to open their 2027 Copa Argentina against Arsenal de Sarandí",
+        "pt": "Estudiantes vai estrear contra o Arsenal de Sarandí na Copa Argentina 2027"
       },
       "texto": {
-        "es": "El Pincha quedó como cabeza de serie en el sorteo de la Copa Argentina 2027.",
-        "en": "The Pincha were seeded in the draw for the 2027 Copa Argentina.",
-        "pt": "O Pincha ficou como cabeça de chave no sorteio da Copa Argentina 2027."
+        "es": "Será en los 32avos de final, en cancha neutral, según el sorteo del martes. Si pasa, el Pincha jugará con el ganador de Aldosivi y Almirante Brown.",
+        "en": "It will be in the round of 64, at a neutral ground, after Tuesday's draw. If they go through, the Pincha will face the winner of Aldosivi v Almirante Brown.",
+        "pt": "Será na fase de 64 equipes, em campo neutro, segundo o sorteio de terça-feira. Se avançar, o Pincha enfrentará o vencedor de Aldosivi x Almirante Brown."
       }
     }
   ],
