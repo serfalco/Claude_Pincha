@@ -151,6 +151,11 @@ const vedados = [...new Set(previos.slice(0, DESCANSO_NOTICIA + 1).flatMap((d) =
 
 const sieteAyer = (previos.find((d) => d.fecha === diaAntes(hoyF, 1))?.siete ?? []).map((n) => ({ tema: n.tema, titulo: es(n.titulo), texto: es(n.texto) }));
 
+// Lo de ayer que sigue siendo cierto: sin "hoy" ni "mañana" y sin notas nuevas sobre lo mismo.
+const nuevasDesdeAyer = notas.filter((n) => Date.parse(n.fecha) > Date.parse(homeAntes.fechaEdicion));
+const vigentesDeAyer = (home.hoy.siete ?? [])
+  .filter((n) => !VENCE_SOLA.test(`${n.titulo} ${n.texto}`) && !superada(n, nuevasDesdeAyer)).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
+
 // Filtra y ordena: cada candidata va en un puesto >= su edad (baja un puesto por día); lo que tiene "vence" puede
 // ir arriba. Máximo MAX_REPETIDAS de ayer, salvo que no haya con qué llegar a 7. Devuelve { siete, descartes }.
 const elegirSiete = (cands) => {
@@ -172,6 +177,10 @@ const elegirSiete = (cands) => {
     if (OTRO_DEPORTE.test(`${n.titulo} ${n.texto}`.replace(SELECCION_JUVENIL, ''))) { fuera(n, 'fuera del criterio (otro deporte o inferiores)'); continue; }
     if (n.novedad && (novedadUsada(n) || !novedadEnTitulo(n))) delete n.novedad;
     const edad = edadDe(n);
+    // Sigue de ayer sin nada nuevo: va el texto de ayer, que ya se revisó. Reescribirlo solo agrega errores
+    // (prueba del 23/12/2026: "viajará a Montevideo el 11" pasó a "iniciará la pretemporada el 11").
+    const ayer = edad > 1 && !n.novedad && vigentesDeAyer.find((a) => a.tema === n.tema);
+    if (ayer) Object.assign(n, { titulo: ayer.titulo, texto: ayer.texto });
     if (edad > MAX_DIAS_NOTICIA) { fuera(n, `lleva ${edad - 1} días (máx. ${MAX_DIAS_NOTICIA})`); continue; }
     if (edad === 1 && !n.novedad && vedados.includes(n.tema)) { fuera(n, 'salió hace poco (descanso)'); continue; }
     if (n.vence && Date.parse(n.vence) <= Date.parse(ahora)) { fuera(n, 'ya venció'); continue; }
@@ -377,8 +386,9 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ], "line
 
   // 3. Verificación: tiene que citar la frase de la nota que prueba la noticia, y la cita tiene que existir.
   const sisV = `Sos verificador de datos. Para cada noticia compará "titulo" y "texto" con sus "notas". Buscá diferencias: algo que todavía no pasó contado como hecho, una fecha cambiada, un jugador puesto en un club donde no está, un rumor contado como confirmado, algo exagerado o que la nota no dice, algo anunciado que según otra nota ya pasó, una declaración atribuida a quien no la hizo. "otras_notas" son del mismo tema: si contradicen un dato de la noticia, también es un error.
-Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase copiada palabra por palabra de una de sus notas que prueba el dato principal", "error": "qué está mal, si no es correcta" } ] }. Ante la duda, "correcta": false.`;
+Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase copiada palabra por palabra de una de sus notas que prueba el dato principal", "error": "qué está mal, si no es correcta" } ] }. La "cita" se copia tal cual, sin resumir ni cambiar palabras: el programa la busca en la nota y, si no está, la noticia se descarta. Ante la duda, "correcta": false.`;
   const objetadas = [];
+  let citaFloja = [];
   const verificar = async (lista) => {
     const { r } = lista.length ? await pedirIA(() => [sisV, JSON.stringify({ ahora, siete: lista.map((c, i) => {
       const propias = citadas(c);
@@ -389,6 +399,7 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase cop
       if (v && !citaReal(v.cita, evidencia.get(c))) anotar(`  cita dudosa para "${c.titulo}": "${String(v.cita).slice(0, 160)}"`);
       const motivo = !v ? 'sin verificar' : v.correcta !== true ? `el verificador dice: ${v.error || 'no es correcta'}` : !citaReal(v.cita, `${evidencia.get(c)} ${relacionadas(c, citadas(c)).map(textoNota).join(' ')}`) ? 'la cita que la prueba no está en la nota' : '';
       if (motivo) anotar(`  descartada "${c.titulo}": ${motivo}`);
+      if (motivo && v?.correcta === true) citaFloja.push(c);
       if (v?.correcta === false && v.error) objetadas.push({ c, error: v.error });
       return !motivo;
     });
@@ -396,6 +407,16 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "correcta": true, "cita": "frase cop
   try {
     const orden = [...quedan];
     quedan = await verificar(quedan);
+    // Dijo que es correcta pero parafraseó la cita (Arsenal, prueba del 23/12/2026): se le pide una vez más.
+    if (citaFloja.length) {
+      const otra = citaFloja;
+      citaFloja = [];
+      try {
+        const ok = await verificar(otra);
+        ok.forEach((c) => anotar(`  Recuperada: "${c.titulo}"`));
+        quedan = orden.filter((c) => quedan.includes(c) || ok.includes(c));
+      } catch (e) { anotar(`⚠ Segunda cita: ${e.message}. Quedan las que ya estaban comprobadas.`); }
+    }
     // Una noticia importante no se pierde por un dato: se reescribe una vez sin lo objetado y se vuelve a controlar.
     if (objetadas.length) {
       try {
@@ -426,12 +447,9 @@ Respondé SOLO JSON: { "siete": [ { "i": 0, "titulo": "", "texto": "" } ] }, con
 if (salida) await revisar();
 
 // Siete: lo de la IA; si no alcanza, se completa con lo vigente de ayer y titulares atribuidos.
-const nuevasDesdeAyer = notas.filter((n) => Date.parse(n.fecha) > Date.parse(homeAntes.fechaEdicion));
-const deAyer = (home.hoy.siete ?? [])
-  .filter((n) => !VENCE_SOLA.test(`${n.titulo} ${n.texto}`) && !superada(n, nuevasDesdeAyer)).map(({ tema, titulo, texto, vence }) => ({ tema, titulo, texto, ...(vence ? { vence } : {}) }));
-let eleccion = elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : deAyer)]);
+let eleccion = elegirSiete([...(salida?.siete ?? []), ...(salida ? [] : vigentesDeAyer)]);
 if (!eleccion.siete) {
-  const relleno = [...(salida ? deAyer : []), ...candidatasSinIA().map((n) => ({ ...n, _relleno: Boolean(salida) }))];
+  const relleno = [...(salida ? vigentesDeAyer : []), ...candidatasSinIA().map((n) => ({ ...n, _relleno: Boolean(salida) }))];
   eleccion = elegirSiete([...eleccion.parcial.map((n) => ({ ...n })), ...(salida?.siete ?? []), ...relleno]);
   if (salida) anotar('⚠ La IA no dio 7 noticias válidas: se completó con lo de ayer y titulares de los medios.');
 }
