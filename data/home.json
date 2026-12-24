@@ -1,62 +1,104 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-23T07:09:00-03:00",
+  "actualizado": "2026-12-24T07:09:00-03:00",
   "hoy": {
-    "titular": "Estudiantes perdió a Alberto “Flaco” Poletti, ídolo histórico del arco",
+    "titular": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno",
     "foto": {
       "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
       "alt": "La hinchada de Estudiantes llena la tribuna del estadio UNO."
     },
-    "resumen": "El club confirmó que Alberto “Flaco” Poletti falleció a los 80 años; fue arquero histórico del Pincha y protagonista de la Intercontinental de 1968. El Pincha jugará el clásico contra Gimnasia el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO.",
+    "resumen": "Estudiantes avanzó en las negociaciones para incorporar al arquero Agustín Marchesín de cara a la temporada 2027. El jugador de 38 años no continuará en Boca, donde su contrato vence el próximo 31 de diciembre, y ya cuenta con el visto bueno de Alexander Medina. Tras la pérdida de la final de la Copa Libertadores frente a Palmeiras, la dirigencia de Estudiantes de La Plata acelera para reforzar su plantel con miras a la Sudamericana 2027.",
     "siete": [
+      {
+        "tema": "n-3b0igt",
+        "titulo": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno",
+        "texto": "Estudiantes avanzó en las negociaciones para incorporar al arquero Agustín Marchesín de cara a la temporada 2027. El jugador de 38 años no continuará en Boca, donde su contrato vence el próximo 31 de diciembre, y ya cuenta con el visto bueno de Alexander Medina."
+      },
+      {
+        "tema": "n-1cf0n5x",
+        "titulo": "Estudiantes negocia por Marchesín y busca el regreso de Jorge Rodríguez",
+        "texto": "Tras la pérdida de la final de la Copa Libertadores frente a Palmeiras, la dirigencia de Estudiantes de La Plata acelera para reforzar su plantel con miras a la Sudamericana 2027."
+      },
+      {
+        "tema": "n-15p76y",
+        "titulo": "Jorge Rodríguez define su regreso a Estudiantes en una reunión clave en City Bell",
+        "texto": "La representación de Jorge Rodríguez mantiene una reunión con la Secretaría Técnica de Estudiantes en el Country Club de City Bell para avanzar en su regreso al club."
+      },
+      {
+        "tema": "n-7ps1vo",
+        "titulo": "Tiago Palacios es objetivo de Boca tras una oferta formal del Xeneize",
+        "texto": "Boca Juniors realizó una oferta formal por el volante Tiago Palacios con el objetivo de potenciar su frente ofensivo. El movimiento del club Xeneize busca fortalecer su plantel de cara a la Copa Libertadores 2027."
+      },
+      {
+        "tema": "n-16wco1p",
+        "titulo": "Santiago Arzamendia negocia su salida a préstamo a Libertad de Paraguay",
+        "texto": "Santiago Arzamendia podría continuar su carrera en Libertad de Paraguay, club que insiste por sumarlo a préstamo por 18 meses con opción de compra de cara a la temporada 2027."
+      },
       {
         "tema": "fallecimiento-poletti",
         "titulo": "Estudiantes perdió a Alberto “Flaco” Poletti, ídolo histórico del arco",
         "texto": "El club confirmó que Alberto “Flaco” Poletti falleció a los 80 años; fue arquero histórico del Pincha y protagonista de la Intercontinental de 1968."
       },
       {
-        "tema": "clasico-platense-fechas",
-        "titulo": "El clásico platense se jugará el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO",
-        "texto": "El Pincha jugará el clásico contra Gimnasia el 7 de marzo en el Bosque y el 22 de agosto en el estadio UNO."
-      },
-      {
-        "tema": "mercado-pases-general",
-        "titulo": "Estudiantes avanza en el mercado y busca reforzar ataque y defensa",
-        "texto": "El club trabaja en la posible llegada de Jorge Rodríguez y Cristian Gallardo, y evalúa opciones para el arco y la delantera."
-      },
-      {
-        "tema": "arzamendia-interes-libertad",
-        "titulo": "Libertad muestra interés en el lateral izquierdo Santiago Arzamendia, pero no presenta oferta formal",
-        "texto": "El club paraguayo sigue evaluando al defensor, que se incorporará a la pretemporada el 28 de diciembre, sin haber presentado aún una oferta formal."
-      },
-      {
-        "tema": "lucas-alario-decision",
-        "titulo": "Lucas Alario se presentará a la pretemporada y evaluará ofertas",
-        "texto": "Según 0221, el delantero estará el 28 de diciembre en City Bell y, si llega una propuesta en el mercado de pases, la analizará. Tiene contrato hasta diciembre de 2027."
-      },
-      {
-        "tema": "pretemporada-uruguay",
-        "titulo": "Estudiantes viajará a Montevideo el 11 de enero para la pretemporada",
-        "texto": "El plantel entrenará en Uruguay y tiene previsto un amistoso contra Peñarol el 15 de enero."
-      },
-      {
-        "tema": "copa-argentina-arsenal",
-        "titulo": "Estudiantes debutará ante Arsenal de Sarandí en la Copa Argentina 2027",
-        "texto": "Será en los 32avos de final, en cancha neutral, según el sorteo del martes. Si pasa, el Pincha jugará con el ganador de Aldosivi y Almirante Brown."
+        "tema": "n-1orhpz6",
+        "titulo": "Estudiantes jugará contra Arsenal de Sarandí en los 32avos de final de la Copa Argentina 2027",
+        "texto": "El sorteo de los 32avos de final de la Copa Argentina 2027 determinó que Estudiantes comenzará su participación frente a Arsenal de Sarandí. Será la primera vez que ambos equipos se crucen en esta competencia nacional."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-24T02:15:00-03:00",
+        "texto": "Boca avanza y Tiago se aleja de Estudiantes",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/boca-avanza-y-tiago-se-aleja-de-estudiantes-deportes_1798088960"
+      },
+      {
+        "hora": "2026-12-23T20:19:00-03:00",
+        "texto": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno para su llegada",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-agustin-marchesin-y-alexander-medina-dio-el-visto-bueno-su-llegada-n139469"
+      },
+      {
+        "hora": "2026-12-23T19:55:00-03:00",
+        "texto": "\"Bilardista\": la camiseta de Estudiantes volvió a aparecer en el despacho de Milei",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/politica-y-economia/bilardista-la-camiseta-de-estudiantes-volvio-a-aparecer-en-el-despacho-de-milei-politica-y-economia_1798066506"
+      },
+      {
+        "hora": "2026-12-23T17:47:00-03:00",
+        "texto": "La camiseta de Estudiantes sigue en el despacho de Javier Milei y volvió a quedar en escena",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/la-camiseta-estudiantes-sigue-el-despacho-javier-milei-y-volvio-quedar-escena-n139461"
+      },
+      {
+        "hora": "2026-12-23T14:15:00-03:00",
+        "texto": "Jorge Rodríguez quedó a un paso de volver a Estudiantes: ¿qué falta?",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/jorge-rodriguez-quedo-un-paso-volver-estudiantes-que-falta-n139446"
+      },
+      {
+        "hora": "2026-12-23T10:23:00-03:00",
+        "texto": "El Club pone en marcha su Dispositivo de Protección de Niñez",
+        "fuente": "Club",
+        "url": "https://estudiantesdelaplata.com/el-club-pone-en-marcha-su-dispositivo-de-proteccion-de-ninez/"
+      },
+      {
+        "hora": "2026-12-23T10:21:00-03:00",
+        "texto": "Estudiantes acelera por el regreso del \"Corcho\" Rodríguez: reunión clave en City Bell",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/estudiantes-acelera-por-el-regreso-del-corcho-rodriguez-reunion-clave-en-city-bell/"
+      },
+      {
+        "hora": "2026-12-23T08:52:00-03:00",
+        "texto": "Ganó tres Copas Libertadores: dolor en Estudiantes por la muerte un emblema el club",
+        "fuente": "0223.com.ar",
+        "url": "https://www.0223.com.ar/nota/2026-12-23-8-41-0-gano-tres-copas-libertadores-dolor-en-estudiantes-por-la-muerte-un-emblema-el-club"
+      },
       {
         "hora": "2026-12-23T02:51:00-03:00",
         "texto": "Poletti, el adiós a una leyenda de Estudiantes",
         "fuente": "El Día",
         "url": "https://www.eldia.com/deportes/murio-alberto-poletti-una-gloria-de-estudiantes-deportes_1797951743"
-      },
-      {
-        "hora": "2026-12-23T01:50:00-03:00",
-        "texto": "El mundo Estudiantes le dijo adiós al Flaco Poletti",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/el-mundo-estudiantes-le-dijo-adios-al-flaco-poletti-deportes_1798001448"
       },
       {
         "hora": "2026-12-22T21:57:00-03:00",
@@ -71,12 +113,6 @@
         "url": "https://www.perfil.com/deportes/boca-acelera-por-tiago-palacios-primera-oferta-formal-y-la-postura-de-estudiantes-aKHvk5k95JrH"
       },
       {
-        "hora": "2026-12-22T20:22:00-03:00",
-        "texto": "Estudiantes espera una oferta de Boca por Tiago Palacios cercana a los 6 millones de dólares",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-espera-una-oferta-boca-tiago-palacios-cercana-los-6-millones-dolares-n139411"
-      },
-      {
         "hora": "2026-12-22T20:01:00-03:00",
         "texto": "Murió Alberto Poletti, el arquero de Estudiantes de La Plata que hizo historia en Old Trafford ante Manchester United",
         "fuente": "La 100",
@@ -89,46 +125,10 @@
         "url": "https://www.lanacion.com.ar/deportes/futbol/murio-alberto-poletti-un-arquero-fantastico-un-guapo-que-jamas-temblo-en-ningun-estadio-nid22122026/"
       },
       {
-        "hora": "2026-12-22T19:12:00-03:00",
-        "texto": "La verdad sobre el futuro de Santiago Arzamendia en Estudiantes y el interés de Libertad",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/la-verdad-el-futuro-santiago-arzamendia-estudiantes-y-el-interes-libertad-n139406"
-      },
-      {
-        "hora": "2026-12-22T17:42:00-03:00",
-        "texto": "Boca avanzó por Tiago Palacios pero Estudiantes no aceptó la oferta",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/boca-avanzo-por-tiago-palacios-pero-estudiantes-no-acepto-la-oferta-deportes_1797972141"
-      },
-      {
         "hora": "2026-12-22T17:33:00-03:00",
         "texto": "Falleció Alberto Poletti, una leyenda del fútbol argentino y del Estudiantes de La Plata",
         "fuente": "Cadena 3 Argentina",
         "url": "https://www.cadena3.com/noticia/deportes/fallecio-alberto-poletti-una-leyenda-del-futbol-argentino-y-del-estudiantes-de-la-plata_624130"
-      },
-      {
-        "hora": "2026-12-22T17:12:00-03:00",
-        "texto": "El historial que favorece a Estudiantes frente a Arsenal antes de su primer cruce por Copa Argentina",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/el-historial-que-favorece-estudiantes-frente-arsenal-antes-su-primer-cruce-copa-argentina-n139396"
-      },
-      {
-        "hora": "2026-12-22T17:08:00-03:00",
-        "texto": "Boca Juniors envió una oferta por una de las figuras de Estudiantes: el jugador que podría entrar en la negociación",
-        "fuente": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/12/22/boca-juniors-envio-una-oferta-por-una-de-las-figuras-de-estudiantes-el-jugador-que-podria-entrar-en-la-negociacion/"
-      },
-      {
-        "hora": "2026-12-22T16:33:00-03:00",
-        "texto": "Perfil anunció la muerte de Alberto “Flaco” Poletti, gloria de Estudiantes.",
-        "fuente": "Perfil",
-        "url": "https://www.perfil.com/deportes/murio-alberto-flaco-poletti-gloria-de-estudiantes-de-la-plata-a9vlr4F89afR"
-      },
-      {
-        "hora": "2026-12-22T14:56:00-03:00",
-        "texto": "Dolor por la muerte del legendario Flaco Poletti, el arquero que ganó la Copa Intercontinental con Estudiantes de La Plata",
-        "fuente": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/12/22/dolor-por-la-muerte-del-legendario-flaco-poletti-el-arquero-que-gano-la-copa-intercontinental-con-estudiantes-de-la-plata/"
       }
     ]
   },

@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
+    "alt": {
+      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
+      "en": "The Estudiantes supporters fill the stands of the UNO stadium.",
+      "pt": "A torcida do Estudiantes enche a arquibancada do estádio UNO."
+    }
+  },
   "siete": [
     {
       "tema": "fallecimiento-poletti",
@@ -112,15 +120,77 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
-    "alt": {
-      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
-      "en": "The Estudiantes supporters fill the stands of the UNO stadium.",
-      "pt": "A torcida do Estudiantes enche a arquibancada do estádio UNO."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-23T20:19:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-agustin-marchesin-y-alexander-medina-dio-el-visto-bueno-su-llegada-n139469",
+      "texto": {
+        "es": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno para su llegada",
+        "en": "Estudiantes make progress for Agustín Marchesín as Alexander Medina approves his arrival",
+        "pt": "Estudiantes avançou por Agustín Marchesín e Alexander Medina deu o aval para sua chegada"
+      }
+    },
+    {
+      "hora": "2026-12-23T19:55:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/politica-y-economia/bilardista-la-camiseta-de-estudiantes-volvio-a-aparecer-en-el-despacho-de-milei-politica-y-economia_1798066506",
+      "texto": {
+        "es": "\"Bilardista\": la camiseta de Estudiantes volvió a aparecer en el despacho de Milei",
+        "en": "\"Bilardista\": the Estudiantes shirt appears again in Milei's office",
+        "pt": "\"Bilardista\": a camisa do Estudiantes voltou a aparecer no gabinete de Milei"
+      }
+    },
+    {
+      "hora": "2026-12-23T17:47:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-camiseta-estudiantes-sigue-el-despacho-javier-milei-y-volvio-quedar-escena-n139461",
+      "texto": {
+        "es": "La camiseta de Estudiantes sigue en el despacho de Javier Milei y volvió a quedar en escena",
+        "en": "The Estudiantes shirt remains in Javier Milei's office and takes the spotlight once more",
+        "pt": "A camisa do Estudiantes segue no gabinete de Javier Milei e voltou a ficar em evidência"
+      }
+    },
+    {
+      "hora": "2026-12-23T14:15:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/jorge-rodriguez-quedo-un-paso-volver-estudiantes-que-falta-n139446",
+      "texto": {
+        "es": "Jorge Rodríguez quedó a un paso de volver a Estudiantes: ¿qué falta?",
+        "en": "Jorge Rodríguez on the verge of returning to Estudiantes: what is left to agree?",
+        "pt": "Jorge Rodríguez fica a um passo de voltar ao Estudiantes: o que falta?"
+      }
+    },
+    {
+      "hora": "2026-12-23T10:23:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/el-club-pone-en-marcha-su-dispositivo-de-proteccion-de-ninez/",
+      "texto": {
+        "es": "El Club pone en marcha su Dispositivo de Protección de Niñez",
+        "en": "The Club launches its Child Protection Framework",
+        "pt": "O Clube implementa seu Dispositivo de Proteção à Infância"
+      }
+    },
+    {
+      "hora": "2026-12-23T10:21:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-acelera-por-el-regreso-del-corcho-rodriguez-reunion-clave-en-city-bell/",
+      "texto": {
+        "es": "Estudiantes acelera por el regreso del \"Corcho\" Rodríguez: reunión clave en City Bell",
+        "en": "Estudiantes step up pursuit for return of \"Corcho\" Rodríguez: key meeting at City Bell",
+        "pt": "Estudiantes acelera pelo retorno do \"Corcho\" Rodríguez: reunião decisiva em City Bell"
+      }
+    },
+    {
+      "hora": "2026-12-23T08:52:00-03:00",
+      "fuente": "0223.com.ar",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-8-41-0-gano-tres-copas-libertadores-dolor-en-estudiantes-por-la-muerte-un-emblema-el-club",
+      "texto": {
+        "es": "Ganó tres Copas Libertadores: dolor en Estudiantes por la muerte un emblema el club",
+        "en": "Three-time Copa Libertadores winner: grief at Estudiantes following death of club icon",
+        "pt": "Ganhou três Copas Libertadores: luto no Estudiantes pela morte de um ícone do clube"
+      }
+    },
     {
       "hora": "2026-12-23T02:51:00-03:00",
       "fuente": "El Día",
