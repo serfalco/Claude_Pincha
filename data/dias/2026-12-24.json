@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
+    "alt": {
+      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
+      "en": "Estudiantes supporters pack the stands at estadio UNO.",
+      "pt": "A torcida do Estudiantes lota a arquibancada do estadio UNO."
+    }
+  },
   "siete": [
     {
       "tema": "n-3b0igt",
@@ -112,22 +120,74 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-05-25_accesos-y-recomendaciones-ante-dim_1",
-    "alt": {
-      "es": "La hinchada de Estudiantes llena la tribuna del estadio UNO.",
-      "en": "Estudiantes supporters pack the stands at estadio UNO.",
-      "pt": "A torcida do Estudiantes lota a arquibancada do estadio UNO."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-24T16:35:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/un-jugador-por-linea-tendria-asegurado-medina-en-estudiantes-deportes_1798140942",
+      "texto": {
+        "es": "Un jugador por línea tendría asegurado Medina en Estudiantes",
+        "en": "Medina would guarantee a player per line at Estudiantes",
+        "pt": "Um jogador por linha teria Medina assegurado no Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-24T16:29:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/video-lugares-que-te-eligen-emotivo-balance-de-tomas-palacios-en-estudiantes-deportes_1798140565",
+      "texto": {
+        "es": "VIDEO | “Lugares que te eligen”: emotivo balance de Tomás Palacios en Estudiantes",
+        "en": "VIDEO | “Places that choose you”: emotional review by Tomás Palacios at Estudiantes",
+        "pt": "VÍDEO | “Lugares que te eligen”: balanço emotivo de Tomás Palacios no Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-24T13:22:00-03:00",
+      "fuente": "Vive La Plata",
+      "url": "https://vivelaplata.com.ar/estudiantes-homenajeo-a-mas-de-160-nuevos-socios-vitalicios-en-uno/",
+      "texto": {
+        "es": "Estudiantes homenajeó a más de 160 nuevos socios vitalicios en UNO",
+        "en": "Estudiantes honoured over 160 new lifelong members at el UNO",
+        "pt": "Estudiantes homenageou mais de 160 novos sócios vitalícios no UNO"
+      }
+    },
+    {
+      "hora": "2026-12-24T11:27:00-03:00",
+      "fuente": "El Observador",
+      "url": "https://www.elobservador.com.uy/futbol-internacional/en-argentina-informan-que-estudiantes-la-plata-busca-un-arquero-uruguayo-reemplazar-muslera-n6068215",
+      "texto": {
+        "es": "Mercado de Pases: Estudiantes de La Plata busca un arquero uruguayo para reemplazar a Fernando Muslera",
+        "en": "Transfer Window: Estudiantes de La Plata look for a Uruguayan goalkeeper to replace Fernando Muslera",
+        "pt": "Mercado de Transferências: Estudiantes de La Plata busca um goleiro uruguaio para substituir Fernando Muslera"
+      }
+    },
+    {
+      "hora": "2026-12-24T09:36:00-03:00",
+      "fuente": "El Observador",
+      "url": "https://www.elobservador.com.uy/futbol-internacional/se-enfrio-la-negociacion-boca-juniors-y-estudiantes-la-plata-tiago-palacios-los-detalles-n6068211",
+      "texto": {
+        "es": "Se enfrió la negociación entre Boca Juniors y Estudiantes de La Plata por Tiago Palacios: los detalles",
+        "en": "Talks between Boca Juniors and Estudiantes de La Plata for Tiago Palacios cool down: the details",
+        "pt": "A negociação entre Boca Juniors e Estudiantes de La Plata por Tiago Palacios esfriou: os detalhes"
+      }
+    },
+    {
+      "hora": "2026-12-24T07:59:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-lanzo-un-dispositivo-de-proteccion-de-ninas-ninos-y-adolescentes-en-todos-sus-espacios/",
+      "texto": {
+        "es": "Estudiantes lanzó un dispositivo de protección de niñas, niños y adolescentes en todos sus espacios",
+        "en": "Estudiantes launch a protection protocol for children and adolescents across all club facilities",
+        "pt": "Estudiantes lançou um dispositivo de proteção de meninas, meninos e adolescentes em todos os seus espaços"
+      }
+    },
     {
       "hora": "2026-12-24T02:15:00-03:00",
       "fuente": "El Día",
       "url": "https://www.eldia.com/deportes/boca-avanza-y-tiago-se-aleja-de-estudiantes-deportes_1798088960",
       "texto": {
         "es": "Boca avanza y Tiago se aleja de Estudiantes",
-        "en": "Boca advance and Tiago moves further from Estudiantes",
+        "en": "Boca advance and Tiago drifts away from Estudiantes",
         "pt": "Boca avança e Tiago se afasta do Estudiantes"
       }
     }
