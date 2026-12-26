@@ -1,6 +1,7 @@
 """Pases en X: arma solo el tuit y la placa a partir de un pase ya verificado.
 
-Lee /api/pases de golgolgol.com.ar (posteo del periodista controlado y prensa que lo confirma). El dato sale sin chistes:
+Lee /api/pases de golgolgol.com.ar (posteo leído y periodista de la lista de
+confiables). No espera a la prensa (Tres, 26/12/2026): si todavía no lo confirmó, abre con "Según @". El dato sale sin chistes:
 los tuits con remate los escribe y aprueba una persona, y van por AGENDA en gol_x.py.
 
 APAGADO: no publica nada hasta que Tres lo apruebe (ACTIVO en False).
@@ -34,7 +35,7 @@ def valido(p):
     destino, origen = p.get("destino") or {}, p.get("origen") or {}
     return bool(p.get("id") and len((p.get("jugador") or "").split()) >= 2 and destino.get("nombre")
                 and origen.get("nombre") and (destino.get("id") or origen.get("id"))
-                and p.get("prensa") and p.get("estado") in CARAS and USUARIO_X.match(p.get("periodista") or "")
+                and p.get("estado") in CARAS and USUARIO_X.match(p.get("periodista") or "")
                 and momento(p))
 
 
@@ -69,9 +70,12 @@ def armar(p):
     else:
         texto = f"{destino['nombre']} tiene en la mira a {jugador}. {de} Por ahora es un rumor."
         renglones = [(destino["nombre"], llega), ("mira a", False), (f"{corto}.", not llega)]
-    texto += f" Lo contó {quien}."
+    if p.get("prensa"):
+        texto, bajada = f"{texto} Lo contó {quien}.", f"Lo contó {quien}"
+    else:  # solo lo dice el periodista: que se lea antes que el dato
+        texto, bajada = f"Según {quien}, {texto[0].lower() + texto[1:] if estado == 'HECHO' else texto}", f"Según {quien}"
     cara = CARAS[estado] if llega else "empatamos"
-    return texto, {"renglones": renglones, "bajada": f"Lo contó {quien}", "club": club, "cara": cara}
+    return texto, {"renglones": renglones, "bajada": bajada, "club": club, "cara": cara}
 
 
 def plano(t):

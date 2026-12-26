@@ -26,10 +26,18 @@ class Pases(unittest.TestCase):
         self.assertIn("Todavía falta la firma", texto)
         self.assertIn("rumor", pases.armar(pase(estado="RUMOR"))[0])
 
-    def test_sin_datos_o_sin_prensa_no_sale(self):
-        malos = [pase(prensa=False), pase(jugador="Zalazar"), pase(periodista=None), pase(estado="OTRO"),
+    def test_sin_datos_no_sale(self):
+        malos = [pase(jugador="Zalazar"), pase(periodista=None), pase(estado="OTRO"),
                  pase(at=None), pase(destino={}), pase(periodista="CLMerlo hoy")]
         self.assertEqual(elegidos(malos), [])
+
+    def test_sin_prensa_abre_con_segun(self):
+        solo = pase(prensa=False)
+        self.assertEqual(elegidos([solo]), ["zalazar"])
+        for estado in pases.CARAS:
+            texto, placa = pases.armar({**solo, "estado": estado})
+            self.assertTrue(texto.startswith("Según @CLMerlo, "))
+            self.assertEqual(placa["bajada"], "Según @CLMerlo")
 
     def test_viejo_no_sale(self):
         self.assertEqual(elegidos([pase(at=(AHORA - timedelta(hours=13)).isoformat())]), [])
