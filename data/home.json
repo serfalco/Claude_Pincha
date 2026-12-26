@@ -1,23 +1,28 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-25T07:09:00-03:00",
+  "actualizado": "2026-12-26T07:09:00-03:00",
   "hoy": {
-    "titular": "Matías Pellegrini es pretendido por el CSKA Sofía de Bulgaria",
+    "titular": "Gastón Benedetti suena para jugar en el Coritiba de Brasil",
     "foto": {
       "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
       "alt": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes."
     },
-    "resumen": "El exjugador de Estudiantes, Matías Pellegrini, suena para tener su primera experiencia en el Viejo Continente. El CSKA Sofía, equipo de la capital de Bulgaria, inició negociaciones para fichar al volante ofensivo de 26 años. El futuro de Tiago Palacios se convirtió en un tema central del mercado de pases de diciembre de 2026. El extremo uruguayo suena para integrarse a Boca Juniors tras tres temporadas en Estudiantes, donde acumuló 125 partidos, 24 goles y 18 asistencias.",
+    "resumen": "El lateral izquierdo de Estudiantes, Gastón Benedetti, suena para jugar en el fútbol brasileño tras el avance del Coritiba en las gestiones. Santiago Arzamendia tiene definido su futuro y dejará a Estudiantes para continuar su carrera en Libertad de Paraguay mediante un préstamo por 12 meses con opción de compra.",
     "siete": [
+      {
+        "tema": "n-1b2biek",
+        "titulo": "Gastón Benedetti suena para jugar en el Coritiba de Brasil",
+        "texto": "El lateral izquierdo de Estudiantes, Gastón Benedetti, suena para jugar en el fútbol brasileño tras el avance del Coritiba en las gestiones."
+      },
+      {
+        "tema": "n-eom6u8",
+        "titulo": "Santiago Arzamendia dejará Estudiantes para regresar a Libertad de Paraguay",
+        "texto": "Santiago Arzamendia tiene definido su futuro y dejará a Estudiantes para continuar su carrera en Libertad de Paraguay mediante un préstamo por 12 meses con opción de compra."
+      },
       {
         "tema": "n-twz0jo",
         "titulo": "Matías Pellegrini es pretendido por el CSKA Sofía de Bulgaria",
         "texto": "El exjugador de Estudiantes, Matías Pellegrini, suena para tener su primera experiencia en el Viejo Continente. El CSKA Sofía, equipo de la capital de Bulgaria, inició negociaciones para fichar al volante ofensivo de 26 años."
-      },
-      {
-        "tema": "n-1mub0a2",
-        "titulo": "Tiago Palacios suena en Boca por una posible salida",
-        "texto": "El futuro de Tiago Palacios se convirtió en un tema central del mercado de pases de diciembre de 2026. El extremo uruguayo suena para integrarse a Boca Juniors tras tres temporadas en Estudiantes, donde acumuló 125 partidos, 24 goles y 18 asistencias."
       },
       {
         "tema": "n-1eb6niz",
@@ -28,11 +33,6 @@
         "tema": "n-qq9vv6",
         "titulo": "Javier Correa definió a Estudiantes como un club obrero y destacó su identidad",
         "texto": "El delantero Javier Correa, quien actualmente juega en Colo-Colo, recordó su paso por Estudiantes de La Plata y destacó la esencia de la institución."
-      },
-      {
-        "tema": "n-lb9ukl",
-        "titulo": "Gastón Benedetti dejará Estudiantes y tiene todo arreglado con Coritiba de Brasil",
-        "texto": "El defensor de 25 años cerrará su etapa en Estudiantes y continuará su carrera en el Coritiba de Brasil."
       },
       {
         "tema": "n-3b0igt",
@@ -47,16 +47,40 @@
     ],
     "linea": [
       {
-        "hora": "2026-12-24T16:35:00-03:00",
-        "texto": "Un jugador por línea tendría asegurado Medina en Estudiantes",
+        "hora": "2026-12-26T02:37:00-03:00",
+        "texto": "Los jugadores de Estudiantes y Gimnasia pasaron la Navidad con sus familias",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/un-jugador-por-linea-tendria-asegurado-medina-en-estudiantes-deportes_1798140942"
+        "url": "https://www.eldia.com/deportes/asi-pasaron-la-navidad-los-jugadores-de-gimnasia-y-estudiantes-antes-del-inicio-de-la-pretemporada-deportes_1798233711"
       },
       {
-        "hora": "2026-12-24T16:29:00-03:00",
-        "texto": "VIDEO | “Lugares que te eligen”: emotivo balance de Tomás Palacios en Estudiantes",
+        "hora": "2026-12-25T18:20:00-03:00",
+        "texto": "Hace 119 años el Pincha empezaba a jugar en 1 y 55",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/video-lugares-que-te-eligen-emotivo-balance-de-tomas-palacios-en-estudiantes-deportes_1798140565"
+        "url": "https://www.eldia.com/deportes/hace-119-anos-el-pincha-empezaba-a-jugar-en-1-y-55-deportes_1798233628"
+      },
+      {
+        "hora": "2026-12-25T17:31:00-03:00",
+        "texto": "Se formó en Estudiantes, se destacó en el ascenso y podría jugar la Copa Libertadores en un club de Ecuador",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/se-formo-estudiantes-se-destaco-el-ascenso-y-podria-jugar-la-copa-libertadores-un-club-ecuador-n139528"
+      },
+      {
+        "hora": "2026-12-25T16:44:00-03:00",
+        "texto": "Los posibles destinos de Gastón Benedetti y el club que toma la delantera para sacarlo de Estudiantes",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/los-posibles-destinos-gaston-benedetti-y-el-club-que-toma-la-delantera-sacarlo-estudiantes-n139521"
+      },
+      {
+        "hora": "2026-12-25T15:36:00-03:00",
+        "texto": "Santiago Arzamendia se va de Estudiantes: ¿dónde seguirá su carrera?",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/santiago-arzamendia-se-va-estudiantes-donde-seguira-su-carrera-n139520"
+      },
+      {
+        "hora": "2026-12-25T08:29:00-03:00",
+        "texto": "Así saludaron Estudiantes y Gimnasia a sus hinchas por Navidad",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/asi-saludaron-estudiantes-y-gimnasia-a-sus-hinchas-por-navidad-deportes_1798198150"
       },
       {
         "hora": "2026-12-24T13:22:00-03:00",
@@ -83,30 +107,6 @@
         "url": "https://www.puntocapitalnoticias.com/estudiantes-lanzo-un-dispositivo-de-proteccion-de-ninas-ninos-y-adolescentes-en-todos-sus-espacios/"
       },
       {
-        "hora": "2026-12-24T02:15:00-03:00",
-        "texto": "Boca avanza y Tiago se aleja de Estudiantes",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/boca-avanza-y-tiago-se-aleja-de-estudiantes-deportes_1798088960"
-      },
-      {
-        "hora": "2026-12-23T20:19:00-03:00",
-        "texto": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno para su llegada",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-agustin-marchesin-y-alexander-medina-dio-el-visto-bueno-su-llegada-n139469"
-      },
-      {
-        "hora": "2026-12-23T17:47:00-03:00",
-        "texto": "La camiseta de Estudiantes sigue en el despacho de Javier Milei y volvió a quedar en escena",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/la-camiseta-estudiantes-sigue-el-despacho-javier-milei-y-volvio-quedar-escena-n139461"
-      },
-      {
-        "hora": "2026-12-23T14:15:00-03:00",
-        "texto": "Jorge Rodríguez quedó a un paso de volver a Estudiantes: ¿qué falta?",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/jorge-rodriguez-quedo-un-paso-volver-estudiantes-que-falta-n139446"
-      },
-      {
         "hora": "2026-12-23T10:23:00-03:00",
         "texto": "El Club pone en marcha su Dispositivo de Protección de Niñez",
         "fuente": "Club",
@@ -117,18 +117,6 @@
         "texto": "Estudiantes acelera por el regreso del \"Corcho\" Rodríguez: reunión clave en City Bell",
         "fuente": "Punto Capital",
         "url": "https://www.puntocapitalnoticias.com/estudiantes-acelera-por-el-regreso-del-corcho-rodriguez-reunion-clave-en-city-bell/"
-      },
-      {
-        "hora": "2026-12-23T08:52:00-03:00",
-        "texto": "Ganó tres Copas Libertadores: dolor en Estudiantes por la muerte un emblema el club",
-        "fuente": "0223.com.ar",
-        "url": "https://www.0223.com.ar/nota/2026-12-23-8-41-0-gano-tres-copas-libertadores-dolor-en-estudiantes-por-la-muerte-un-emblema-el-club"
-      },
-      {
-        "hora": "2026-12-22T21:57:00-03:00",
-        "texto": "Boca envió una oferta formal de 4 millones de dólares por Tiago Palacios, que Estudiantes consideró insuficiente.",
-        "fuente": "puntal.com.ar",
-        "url": "https://www.puntal.com.ar/boca-juniors/boca-hizo-una-oferta-formal-un-atacante-estudiantes-la-plata-n270416"
       }
     ]
   },

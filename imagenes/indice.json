@@ -6217,6 +6217,23 @@
       "mediaId": 166704,
       "alt": "",
       "usos": []
+    },
+    {
+      "id": "2026-12-19_tomas-palacios-es-de-estudiantes_1",
+      "archivo": "primera/2026-12-19_tomas-palacios-es-de-estudiantes_1.jpg",
+      "categoria": "primera",
+      "ancho": 1024,
+      "alto": 683,
+      "orientacion": "horizontal",
+      "nota": "Tomás Palacios es de Estudiantes",
+      "notaUrl": "https://estudiantesdelaplata.com/tomas-palacios-es-de-estudiantes/",
+      "publicada": "2026-12-19",
+      "tomada": null,
+      "credito": null,
+      "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/12/IMG-3680-1024x683.jpg",
+      "mediaId": 166901,
+      "alt": "",
+      "usos": []
     }
   ]
 }

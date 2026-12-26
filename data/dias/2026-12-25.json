@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
+    "alt": {
+      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina gives instructions to a player during an Estudiantes training session",
+      "pt": "Alexander Medina dá instruções a um jogador em um treino do Estudiantes."
+    }
+  },
   "siete": [
     {
       "tema": "n-twz0jo",
@@ -112,13 +120,56 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
-    "alt": {
-      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina gives instructions to a player during an Estudiantes training session",
-      "pt": "Alexander Medina dá instruções a um jogador em um treino do Estudiantes."
+  "linea": [
+    {
+      "hora": "2026-12-25T18:20:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/hace-119-anos-el-pincha-empezaba-a-jugar-en-1-y-55-deportes_1798233628",
+      "texto": {
+        "es": "Hace 119 años el Pincha empezaba a jugar en 1 y 55",
+        "en": "119 years ago, the Pincha started playing at 1 and 55",
+        "pt": "Há 119 anos o Pincha começava a jogar em 1 y 55"
+      }
+    },
+    {
+      "hora": "2026-12-25T17:31:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/se-formo-estudiantes-se-destaco-el-ascenso-y-podria-jugar-la-copa-libertadores-un-club-ecuador-n139528",
+      "texto": {
+        "es": "Se formó en Estudiantes, se destacó en el ascenso y podría jugar la Copa Libertadores en un club de Ecuador",
+        "en": "A product of Estudiantes, he impressed in the lower divisions and could appear in the Copa Libertadores with an Ecuadorian side",
+        "pt": "Foi formado em Estudiantes, se destacou no acesso e pode disputar a Copa Libertadores por um clube do Equador"
+      }
+    },
+    {
+      "hora": "2026-12-25T16:44:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/los-posibles-destinos-gaston-benedetti-y-el-club-que-toma-la-delantera-sacarlo-estudiantes-n139521",
+      "texto": {
+        "es": "Los posibles destinos de Gastón Benedetti y el club que toma la delantera para sacarlo de Estudiantes",
+        "en": "Gastón Benedetti eyes potential destinations as clubs race to sign him from Estudiantes",
+        "pt": "Os possíveis destinos de Gastón Benedetti e o clube que lidera a corrida para tirá-lo de Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-25T15:36:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/santiago-arzamendia-se-va-estudiantes-donde-seguira-su-carrera-n139520",
+      "texto": {
+        "es": "Santiago Arzamendia se va de Estudiantes: ¿dónde seguirá su carrera?",
+        "en": "Santiago Arzamendia leaves Estudiantes; where will he continue his career?",
+        "pt": "Santiago Arzamendia sai de Estudiantes e jogará no Libertad"
+      }
+    },
+    {
+      "hora": "2026-12-25T08:29:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/asi-saludaron-estudiantes-y-gimnasia-a-sus-hinchas-por-navidad-deportes_1798198150",
+      "texto": {
+        "es": "Así saludaron Estudiantes y Gimnasia a sus hinchas por Navidad",
+        "en": "Estudiantes and Gimnasia send Christmas wishes to their supporters",
+        "pt": "Assim Estudiantes e Gimnasia desejaram Feliz Natal aos seus torcedores"
+      }
     }
-  },
-  "linea": []
+  ]
 }
