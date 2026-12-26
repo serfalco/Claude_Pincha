@@ -34,6 +34,8 @@ CAMPANA = {  # un tuit por día a las 18 ART (aprobado por Tres 22/12/2026); des
 AGENDA = [
     ("2026-12-26 21:00", "En 2026 el fútbol argentino repartió siete títulos. Parecían muchos, así que en 2027 van a ser ocho. "
      "Escribimos sobre eso: https://golgolgol.com.ar/columna/futbol-argentino-devaluado/", "2026-12-26-titulos.png"),
+    ("2026-12-27 10:00", "Boca le dijo que no al Steaua y Maxi Zalazar cerró de palabra en Atlético Tucumán: préstamo por un año, "
+     "con opción de compra. En Rumania ya le estaban buscando abrigo. Lo contó @CLMerlo.", "2026-12-27-zalazar.png"),
     ("2026-12-27 13:00", "A los árbitros no los sortean: los eligen a dedo. Pedimos algo simple: sorteo a la vista de todos, "
      "y que se vea y se escuche cada revisión del VAR. El que no tiene nada que esconder, abre la puerta.",
      "2026-12-27-arbitros.png"),
