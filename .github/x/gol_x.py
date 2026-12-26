@@ -2,6 +2,7 @@
 
 - Todos los dias a las 9:00 ART: tres titulares del dia, de clubes distintos (primero los grandes),
   + link a golgolgol.com.ar. Sale solo si hay titulares de las ultimas 24 h.
+- AGENDA: tuits con día, hora e imagen propia.
 - Cada partido de Primera terminado (ultimas 30 h): "Final: A 2-1 B", al momento.
 - Dia con partidos: "Hoy se juega" a las 9:00 con los horarios.
 
@@ -21,18 +22,22 @@ SITIO = "https://golgolgol.com.ar"
 HASHTAGS = "#FútbolArgentino #LigaProfesional"
 HORA = time(9, 0)
 HORA_CAMPANA = time(18, 0)
-CAMPANA = {  # un tuit por día a las 18 ART hasta el lanzamiento (aprobado por Tres 22/12/2026)
+CAMPANA = {  # un tuit por día a las 18 ART (aprobado por Tres 22/12/2026); desde el 27/12 sigue AGENDA
     '2026-12-23': "Elegís tu club y todo GOL GOL GOL se pone tu camiseta: colores, escudo, tu equipo primero en cada tabla.\nNo es un sitio de fútbol. Es TU sitio de fútbol. 🏟️\nhttps://golgolgol.com.ar\n#FútbolArgentino",
     '2026-12-24': "Feliz Nochebuena, hinchas. 🎄\nQue el brindis sea por el ascenso, la copa o no irse al descenso, según toque. Nos vemos el 24/1 con el Apertura 2027.\n#FútbolArgentino",
     '2026-12-25': "¿Cuándo juega tu equipo? ¿Contra quién viene? ¿Cómo le fue la última vez?\nFixture del Apertura 2027, historial y formaciones, todo a partir de tu club.\nhttps://golgolgol.com.ar\n#LigaProfesional",
     '2026-12-26': "Goles, rojas y resultado de tu equipo en el celu, aunque no tengas la web abierta. 🔔\nGratis, sin app, sin registrarte.\nhttps://golgolgol.com.ar\n#FútbolArgentino",
-    '2026-12-27': "Promedios, tabla anual, zona de copas y de descenso.\nY siempre con una pregunta arriba: ¿dónde está tu equipo? 📊\nhttps://golgolgol.com.ar\n#LigaProfesional",
-    '2026-12-28': "Las noticias de tu club, de medios que conocés, sin cebo y sin links que te llevan a otro lado.\nLo que pasa, contado corto. 📰\nhttps://golgolgol.com.ar\n#FútbolArgentino",
-    '2026-12-29': "En GOL GOL GOL no hay apuestas, ni publicidad de casas de apuestas. Nunca.\nEl fútbol se juega en la cancha. ⚽\nhttps://golgolgol.com.ar\n#FútbolArgentino",
-    '2026-12-30': "La tribuna de los hinchas: hablá de tu club con hinchas de todo el país. 🗣️\nCon códigos: se discute de fútbol, nunca de personas.\nhttps://golgolgol.com.ar/tribuna/\n#FútbolArgentino",
-    '2026-12-31': "Último día del año. Mañana salimos a la cancha. 🔥\nSeguinos y enterate de todo lo de tu club en 2027.\n#FútbolArgentino",
-    '2027-01-01': "Arrancó 2027 y salimos a la cancha. ⚽\nGOL GOL GOL: el fútbol argentino a partir de tu club. En vivo, tablas, formaciones, historial y avisos al celu, todo con tus colores.\nElegí tu equipo 👉 https://golgolgol.com.ar\nSeguinos. ¡Siempre gol!\n#FútbolArgentino #LigaProfesional",
 }
+# Tuits con día, hora e imagen propia, solo los aprobados por Tres.
+# (fecha y hora ART, texto, imagen en .github/x/img o None)
+AGENDA = [
+    ("2026-12-26 21:00", "En 2026 el fútbol argentino repartió siete títulos. Parecían muchos, así que en 2027 van a ser ocho. "
+     "Escribimos sobre eso: https://golgolgol.com.ar/columna/futbol-argentino-devaluado/", "2026-12-26-titulos.png"),
+    ("2026-12-27 13:00", "A los árbitros no los sortean: los eligen a dedo. Pedimos algo simple: sorteo a la vista de todos, "
+     "y que se vea y se escuche cada revisión del VAR. El que no tiene nada que esconder, abre la puerta.",
+     "2026-12-27-arbitros.png"),
+    ("2026-12-31 18:00", "Que en 2027 tu club te haga sufrir un poco menos. Feliz año, hinchas.", None),
+]
 MAX_FINALES = 8  # por corrida; el plan gratis de Buffer guarda hasta 10 en cola
 GRANDES = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
            "estudiantes-la-plata", "velez-sarsfield", "rosario-central", "newells-old-boys",
@@ -106,6 +111,18 @@ def post_final(m):
     return ajustar(cabeza, datos, pie)
 
 
+def programar_agenda():
+    """Deja en Buffer los tuits de AGENDA de las próximas 24 h, una sola vez cada uno."""
+    ahora = ahora_ar()
+    for cuando, texto, imagen in AGENDA:
+        momento = datetime.strptime(cuando, "%Y-%m-%d %H:%M").replace(tzinfo=AR)
+        clave = f"gol-agenda-{cuando}"
+        if not ahora < momento <= ahora + timedelta(hours=24) or ya_hecho(clave):
+            continue
+        if publicar(CANAL, texto, momento, f"img/{imagen}" if imagen else None):
+            marcar(clave)
+
+
 def main():
     if not ACTIVO:
         print("GOL GOL GOL en X todavía apagado (ACTIVO = False): no se publica nada.")
@@ -129,6 +146,8 @@ def main():
     if texto and not ya_hecho(clave) and ahora_ar().time() < time(22, 0):
         if publicar(CANAL, texto, datetime.combine(hoy, HORA_CAMPANA, tzinfo=AR)):
             marcar(clave)
+
+    programar_agenda()
 
     ahora = datetime.now(timezone.utc)
     hechos = 0

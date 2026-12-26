@@ -7,6 +7,7 @@ Sin dependencias: solo la libreria estandar de Python.
   muestra el texto y listo.
 - Si algo falla, avisa y sigue. Un dia sin post no rompe nada.
 """
+import base64
 import json
 import os
 import re
@@ -16,6 +17,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 API = "https://api.buffer.com"
+SUBIDAS = "https://uploads.buffer.com/uploads"
 AR = timezone(timedelta(hours=-3))  # Argentina no tiene horario de verano
 
 MUTACION = """
@@ -92,8 +94,63 @@ def ajustar(cabeza, items, pie, limite=280):
         items.pop()
 
 
-def publicar(canal, texto, cuando=None):
+def consultar(consulta, variables=None):
+    """Hace una consulta GraphQL a Buffer y devuelve `data` (lanza error si falla)."""
+    pedido = urllib.request.Request(
+        API,
+        data=json.dumps({"query": consulta, "variables": variables or {}}).encode(),
+        headers={"Content-Type": "application/json", "User-Agent": "movete-redes/1.0",
+                 "Authorization": f"Bearer {os.environ['BUFFER_API_KEY'].strip()}"},
+    )
+    with urllib.request.urlopen(pedido, timeout=30) as r:
+        resp = json.load(r)
+    if resp.get("errors"):
+        raise RuntimeError(resp["errors"])
+    return resp["data"]
+
+
+def organizacion():
+    return consultar("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+
+
+def cola(canal):
+    """Posts programados en Buffer para el canal: [{id, text, dueAt, assets}]."""
+    datos = consultar(
+        "query Cola($input: PostsInput!) { posts(first: 50, input: $input)"
+        " { edges { node { id text dueAt assets { mimeType } } } } }",
+        {"input": {"organizationId": organizacion(),
+                   "filter": {"status": ["scheduled"], "channelIds": [canal]}}},
+    )
+    return [e["node"] for e in datos["posts"]["edges"]]
+
+
+def subir_imagen(ruta):
+    """Sube una imagen a Buffer y devuelve su id. No publica nada."""
+    contenido = open(ruta, "rb").read()
+    datos = {"filename": os.path.basename(ruta), "organizationId": organizacion()}
+    pedido = urllib.request.Request(
+        SUBIDAS,
+        data=contenido,
+        headers={
+            "Authorization": f"Bearer {os.environ['BUFFER_API_KEY'].strip()}",
+            "User-Agent": "movete-redes/1.0",
+            "Tus-Resumable": "1.0.0",
+            "Content-Type": "application/offset+octet-stream",
+            "Upload-Length": str(len(contenido)),
+            "Upload-Metadata": ",".join(f"{k} {base64.b64encode(v.encode()).decode()}" for k, v in datos.items()),
+        },
+    )
+    with urllib.request.urlopen(pedido, timeout=60) as r:
+        imagen = json.load(r)
+    if imagen.get("status") != "ready":
+        raise RuntimeError(f"la imagen no quedo lista: {imagen}")
+    return imagen["id"]
+
+
+def publicar(canal, texto, cuando=None, imagen=None):
     """Programa `texto` en el canal de Buffer para `cuando` (datetime con zona).
+
+    `imagen`: ruta de un archivo local. Si no se puede subir, el post no sale.
 
     Si `cuando` es None o ya paso, sale ahora. Devuelve True si salio bien.
     """
@@ -108,10 +165,17 @@ def publicar(canal, texto, cuando=None):
     else:
         entrada["mode"] = "shareNow"
 
-    print(f"--- X ({momento}, {largo_x(texto)} caracteres) ---\n{texto}\n---")
+    print(f"--- X ({momento}, {largo_x(texto)} caracteres{', imagen ' + imagen if imagen else ''}) ---\n{texto}\n---")
     if seco or not clave:
         print("Sin publicar (prueba en seco o sin BUFFER_API_KEY).")
         return True
+
+    if imagen:
+        try:
+            entrada["assets"] = [{"image": {"id": subir_imagen(imagen)}}]
+        except Exception as e:
+            print(f"::warning::No pude subir la imagen, no se publica: {e}")
+            return False
 
     cuerpo = json.dumps({"query": MUTACION, "variables": {"input": entrada}}).encode()
     pedido = urllib.request.Request(
@@ -153,10 +217,17 @@ def verificar(canal):
     try:
         with urllib.request.urlopen(pedido, timeout=30) as r:
             print("Buffer:", json.dumps(json.load(r), ensure_ascii=False))
-        return True
     except Exception as e:
         print(f"::warning::No pude leer la cuenta: {e}")
         return False
+    for nombre, prueba in (("Cola", lambda: cola(canal)),
+                           ("Imagen de prueba subida", lambda: subir_imagen("img/prueba.png"))):
+        try:
+            print(f"{nombre}:", json.dumps(prueba(), ensure_ascii=False))
+        except Exception as e:
+            detalle = e.read().decode()[:500] if hasattr(e, "read") else ""
+            print(f"::warning::{nombre}: {e} {detalle}")
+    return True
 
 
 if __name__ == "__main__":
