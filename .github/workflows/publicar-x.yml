@@ -69,6 +69,8 @@ jobs:
           if [ -n "$DRY_RUN" ]; then
             python3 -c "import buffer_x,sys; sys.exit(0 if buffer_x.verificar('6af9e06aece6dfde5fd48ed5') else 1)" || true
           fi
+          # Pillow dibuja las placas de los pases; sin él, el resto se publica igual.
+          python3 -c "import PIL" 2>/dev/null || pip install -q --break-system-packages pillow || true
           python3 gol_x.py
       - name: Guardar estado
         if: always() && hashFiles('.x-estado/hechos.json') != ''

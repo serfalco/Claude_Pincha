@@ -13,6 +13,7 @@ import json
 import urllib.request
 from datetime import datetime, time, timedelta, timezone
 
+import pases
 from buffer_x import AR, ahora_ar, ajustar, borrar, cola, desmarcar, largo_x, marcar, publicar, ya_hecho
 
 CANAL = "6af9e06aece6dfde5fd48ed5"  # el canal de X en Buffer (ex @ElPinchaHoy, ahora GOL GOL GOL)
@@ -161,6 +162,12 @@ def main():
             marcar(clave)
 
     programar_agenda()
+
+    try:  # apagado hasta que Tres lo apruebe (ACTIVO en pases.py); si falla, el resto sale igual
+        if pases.prendido():
+            pases.correr(CANAL, (api("/api/pases") or {}).get("items") or [])
+    except Exception as e:
+        print(f"::warning::Pases en X: {e}")
 
     ahora = datetime.now(timezone.utc)
     hechos = 0
