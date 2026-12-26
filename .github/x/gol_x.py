@@ -13,7 +13,7 @@ import json
 import urllib.request
 from datetime import datetime, time, timedelta, timezone
 
-from buffer_x import AR, ahora_ar, ajustar, largo_x, marcar, publicar, ya_hecho
+from buffer_x import AR, ahora_ar, ajustar, borrar, cola, desmarcar, largo_x, marcar, publicar, ya_hecho
 
 CANAL = "6af9e06aece6dfde5fd48ed5"  # el canal de X en Buffer (ex @ElPinchaHoy, ahora GOL GOL GOL)
 # Prendido el 22/12/2026 (la cuenta ya se llama GOL GOL GOL). Para pausar, poner False.
@@ -121,6 +121,19 @@ def programar_agenda():
             continue
         if publicar(CANAL, texto, momento, f"img/{imagen}" if imagen else None):
             marcar(clave)
+
+
+def rehacer(cuando):
+    """Cambia en la cola el tuit de AGENDA de `cuando` ("AAAA-MM-DD HH:MM") por su versión actual."""
+    textos = [t for c, t, _ in AGENDA if c == cuando]
+    if not textos:
+        raise SystemExit(f"No hay nada en AGENDA para {cuando}.")
+    momento = datetime.strptime(cuando, "%Y-%m-%d %H:%M").replace(tzinfo=AR)
+    for post in cola(CANAL):
+        if fecha(post["dueAt"]) == momento and not borrar(post["id"]):
+            raise SystemExit("No se pudo borrar el anterior: no programo el nuevo, para no duplicar.")
+    desmarcar(f"gol-agenda-{cuando}")
+    programar_agenda()
 
 
 def main():

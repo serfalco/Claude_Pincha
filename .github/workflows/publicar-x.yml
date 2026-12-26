@@ -23,6 +23,9 @@ on:
       texto:
         description: "Posteo puntual: este texto sale YA en la cuenta de GOL (sin los automáticos)"
         required: false
+      rehacer:
+        description: "Reemplaza en la cola el tuit de AGENDA de esa hora (AAAA-MM-DD HH:MM)"
+        required: false
 
 permissions:
   contents: read
@@ -53,9 +56,14 @@ jobs:
           X_ESTADO: ${{ github.workspace }}/.x-estado/hechos.json
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.prueba && '1' || '' }}
           TEXTO: ${{ inputs.texto }}
+          REHACER: ${{ inputs.rehacer }}
         run: |
           if [ -n "$TEXTO" ]; then
             python3 -c "import os,buffer_x,gol_x,sys; sys.exit(0 if buffer_x.publicar(gol_x.CANAL, os.environ['TEXTO']) else 1)"
+            exit $?
+          fi
+          if [ -n "$REHACER" ] && [ -z "$DRY_RUN" ]; then
+            python3 -c "import os,gol_x; gol_x.rehacer(os.environ['REHACER'])"
             exit $?
           fi
           if [ -n "$DRY_RUN" ]; then

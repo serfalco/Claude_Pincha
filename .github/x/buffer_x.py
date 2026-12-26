@@ -61,6 +61,16 @@ def marcar(clave):
     json.dump(hechos, open(ESTADO, "w", encoding="utf-8"), indent=1)
 
 
+def desmarcar(clave):
+    """Olvida un post marcado, para poder programarlo de nuevo."""
+    try:
+        hechos = json.load(open(ESTADO, encoding="utf-8"))
+    except Exception:
+        return
+    if hechos.pop(clave, None):
+        json.dump(hechos, open(ESTADO, "w", encoding="utf-8"), indent=1)
+
+
 def proxima(hora):
     """Fecha (date) de la proxima vez que toca `hora` ART: hoy si no paso, si no mañana."""
     ahora = ahora_ar()
@@ -122,6 +132,17 @@ def cola(canal):
                    "filter": {"status": ["scheduled"], "channelIds": [canal]}}},
     )
     return [e["node"] for e in datos["posts"]["edges"]]
+
+
+def borrar(id_post):
+    """Saca de la cola de Buffer un post todavía no publicado. Devuelve True si salió bien."""
+    datos = consultar(
+        "mutation Borrar($input: DeletePostInput!) { deletePost(input: $input)"
+        " { __typename ... on DeletePostSuccess { id } ... on MutationError { message } } }",
+        {"input": {"id": id_post}},
+    )["deletePost"]
+    print("Borrado de la cola:", json.dumps(datos, ensure_ascii=False))
+    return bool(datos.get("id"))
 
 
 def subir_imagen(ruta):
