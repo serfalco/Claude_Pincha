@@ -33,8 +33,10 @@ USUARIO_X = re.compile(r"^@[A-Za-z0-9_]{1,15}$")
 def valido(p):
     """Solo se publica un pase con todos los datos: ante la duda, no sale."""
     destino, origen = p.get("destino") or {}, p.get("origen") or {}
+    if p.get("tipo", "pase") != "pase":  # renovaciones y salidas sin destino: no hay plantilla, van a mano
+        return False
     return bool(p.get("id") and len((p.get("jugador") or "").split()) >= 2 and destino.get("nombre")
-                and origen.get("nombre") and (destino.get("id") or origen.get("id"))
+                and (destino.get("id") or (origen.get("id") and origen.get("nombre")))
                 and p.get("estado") in CARAS and USUARIO_X.match(p.get("periodista") or "")
                 and momento(p))
 
@@ -53,11 +55,11 @@ def apellido(p):
 
 def armar(p):
     """Devuelve (texto del tuit, argumentos de la placa)."""
-    origen, destino, estado, quien = p["origen"], p["destino"], p["estado"], p["periodista"]
+    origen, destino, estado, quien = p.get("origen") or {}, p["destino"], p["estado"], p["periodista"]
     jugador, corto = p["jugador"], apellido(p)
     llega = bool(destino.get("id"))
     club = destino["id"] if llega else origen["id"]
-    de = f"Quedó libre de {origen['nombre']}." if p.get("libre") else f"Viene de {origen['nombre']}."
+    de = "" if not origen.get("nombre") else f"Quedó libre de {origen['nombre']}." if p.get("libre") else f"Viene de {origen['nombre']}."
     if not llega:
         de = f"Deja {origen['nombre']}."
 
@@ -70,6 +72,7 @@ def armar(p):
     else:
         texto = f"{destino['nombre']} tiene en la mira a {jugador}. {de} Por ahora es un rumor."
         renglones = [(destino["nombre"], llega), ("mira a", False), (f"{corto}.", not llega)]
+    texto = " ".join(texto.split())  # sin origen queda un espacio de más
     if p.get("prensa"):
         texto, bajada = f"{texto} Lo contó {quien}.", f"Lo contó {quien}"
     else:  # solo lo dice el periodista: que se lea antes que el dato
@@ -97,7 +100,7 @@ def sigue_en_pie(p):
 
 
 def prioridad(p):
-    clubes = [c.get("id") for c in (p["destino"], p["origen"])]
+    clubes = [c.get("id") for c in (p["destino"], p.get("origen") or {})]
     return (min(ORDEN.index(c) if c in ORDEN else len(ORDEN) for c in clubes),
             list(CARAS).index(p["estado"]))
 
