@@ -1,122 +1,134 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-26T07:09:00-03:00",
+  "actualizado": "2026-12-27T07:08:00-03:00",
   "hoy": {
-    "titular": "Gastón Benedetti suena para jugar en el Coritiba de Brasil",
+    "titular": "Matías Mansilla negocia su salida de Estudiantes hacia Independiente Medellín",
     "foto": {
-      "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
-      "alt": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes."
+      "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
+      "alt": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell."
     },
-    "resumen": "El lateral izquierdo de Estudiantes, Gastón Benedetti, suena para jugar en el fútbol brasileño tras el avance del Coritiba en las gestiones. Santiago Arzamendia tiene definido su futuro y dejará a Estudiantes para continuar su carrera en Libertad de Paraguay mediante un préstamo por 12 meses con opción de compra.",
+    "resumen": "El arquero de 30 años, que tiene contrato vigente con el Pincha hasta el 31 de diciembre de 2027, negocia su salida hacia Independiente Medellín. El arquero Agustín Marchesín tiene un acuerdo para incorporarse a Estudiantes de La Plata tras finalizar su vínculo con Boca Juniors. El experimentado guardameta de 38 años llegará para reemplazar a Fernando Muslera, tras el retiro de este último.",
     "siete": [
+      {
+        "tema": "n-16oyiwg",
+        "titulo": "Matías Mansilla negocia su salida de Estudiantes hacia Independiente Medellín",
+        "texto": "El arquero de 30 años, que tiene contrato vigente con el Pincha hasta el 31 de diciembre de 2027, negocia su salida hacia Independiente Medellín."
+      },
+      {
+        "tema": "n-1x2m9y0",
+        "titulo": "Agustín Marchesín acordó su llegada a Estudiantes tras quedar libre de Boca",
+        "texto": "El arquero Agustín Marchesín tiene un acuerdo para incorporarse a Estudiantes de La Plata tras finalizar su vínculo con Boca Juniors. El experimentado guardameta de 38 años llegará para reemplazar a Fernando Muslera, tras el retiro de este último."
+      },
+      {
+        "tema": "n-18wncpo",
+        "titulo": "Universidad Católica de Ecuador negocia por el defensor Valente Pierani",
+        "texto": "Universidad Católica de Ecuador inició gestiones para incorporar a Valente Pierani de cara a la temporada 2027. Los clubes ya negocian una cesión por una temporada que incluiría una opción de compra al finalizar el vínculo."
+      },
+      {
+        "tema": "n-k1jpyt",
+        "titulo": "Estudiantes recorrerá 12.186 kilómetros en la próxima temporada de Liga Profesional",
+        "texto": "Con el fixture de la Liga Profesional 2027 confirmado, Estudiantes de La Plata acumulará aproximadamente 12.186 kilómetros en sus 15 presentaciones como visitante."
+      },
+      {
+        "tema": "n-xbyi4k",
+        "titulo": "Alexander Medina busca sumar entre seis y siete refuerzos para la temporada 2027",
+        "texto": "El cuerpo técnico de Estudiantes de La Plata, liderado por Alexander Medina, realizó una serie de pedidos a la dirigencia para afrontar la temporada 2027. La idea del deté y sus colaboradores es sumar entre seis o siete refuerzos nuevos."
+      },
+      {
+        "tema": "n-102wxxu",
+        "titulo": "Brian Aguirre deja Estudiantes para regresar a Boca tras no ejecutarse su compra",
+        "texto": "El extremo Brian Aguirre finalizó su ciclo en Estudiantes tras la decisión de la dirigencia albirroja de no ejecutar la opción de compra para adquirir el 50% de su pase por 2 millones de dólares."
+      },
       {
         "tema": "n-1b2biek",
         "titulo": "Gastón Benedetti suena para jugar en el Coritiba de Brasil",
         "texto": "El lateral izquierdo de Estudiantes, Gastón Benedetti, suena para jugar en el fútbol brasileño tras el avance del Coritiba en las gestiones."
-      },
-      {
-        "tema": "n-eom6u8",
-        "titulo": "Santiago Arzamendia dejará Estudiantes para regresar a Libertad de Paraguay",
-        "texto": "Santiago Arzamendia tiene definido su futuro y dejará a Estudiantes para continuar su carrera en Libertad de Paraguay mediante un préstamo por 12 meses con opción de compra."
-      },
-      {
-        "tema": "n-twz0jo",
-        "titulo": "Matías Pellegrini es pretendido por el CSKA Sofía de Bulgaria",
-        "texto": "El exjugador de Estudiantes, Matías Pellegrini, suena para tener su primera experiencia en el Viejo Continente. El CSKA Sofía, equipo de la capital de Bulgaria, inició negociaciones para fichar al volante ofensivo de 26 años."
-      },
-      {
-        "tema": "n-1eb6niz",
-        "titulo": "Estudiantes es el quinto plantel más valorizado de Argentina con 55 millones de euros",
-        "texto": "Estudiantes de La Plata logró posicionarse en el quinto lugar del ranking de valores de los planteles de la Primera División, con una cifra de 55 millones de euros. Esta marca representa un crecimiento importante respecto a los 46,5 millones con los que cerró el 2025."
-      },
-      {
-        "tema": "n-qq9vv6",
-        "titulo": "Javier Correa definió a Estudiantes como un club obrero y destacó su identidad",
-        "texto": "El delantero Javier Correa, quien actualmente juega en Colo-Colo, recordó su paso por Estudiantes de La Plata y destacó la esencia de la institución."
-      },
-      {
-        "tema": "n-3b0igt",
-        "titulo": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno",
-        "texto": "Estudiantes avanzó en las negociaciones para incorporar al arquero Agustín Marchesín de cara a la temporada 2027. El jugador de 38 años no continuará en Boca, donde su contrato vence el próximo 31 de diciembre, y ya cuenta con el visto bueno de Alexander Medina."
-      },
-      {
-        "tema": "n-1cf0n5x",
-        "titulo": "Estudiantes acuerda el regreso de Jorge Rodríguez y negocia por Marchesín",
-        "texto": "Estudiantes avanzó en el mercado de pases con dos movimientos clave para el ciclo de Alexander Medina. El club alcanzó un acuerdo de palabra para el regreso de Jorge Rodríguez, quien firmaría un contrato hasta diciembre de 2028."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-26T02:37:00-03:00",
-        "texto": "Los jugadores de Estudiantes y Gimnasia pasaron la Navidad con sus familias",
+        "hora": "2026-12-27T03:03:00-03:00",
+        "texto": "Estudiantes: los momentos importantes de un año que tuvo de todo",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/asi-pasaron-la-navidad-los-jugadores-de-gimnasia-y-estudiantes-antes-del-inicio-de-la-pretemporada-deportes_1798233711"
+        "url": "https://www.eldia.com/deportes/estudiantes-los-momentos-importantes-de-un-ano-que-tuvo-de-todo-deportes_1798351396"
       },
       {
-        "hora": "2026-12-25T18:20:00-03:00",
-        "texto": "Hace 119 años el Pincha empezaba a jugar en 1 y 55",
+        "hora": "2026-12-26T22:09:00-03:00",
+        "texto": "Un jugador de Boca tiene todo arreglado para irse a Estudiantes de La Plata",
+        "fuente": "Lmneuquen.com",
+        "url": "https://www.lmneuquen.com/deportes/un-jugador-boca-tiene-todo-arreglado-irse-estudiantes-la-plata-n1266339"
+      },
+      {
+        "hora": "2026-12-26T21:40:00-03:00",
+        "texto": "Una pieza clave de Estudiantes de La Plata fue intervenida quirúrgicamente con éxito",
+        "fuente": "Agencia Noticias Argentinas",
+        "url": "https://noticiasargentinas.com/deportes/una-pieza-clave-de-estudiantes-de-la-plata-fue-intervenida-quirurgicamente-con-exito_a6b3058bb0ff5a9b20c268652"
+      },
+      {
+        "hora": "2026-12-26T21:26:00-03:00",
+        "texto": "Marchesín se va de Boca y seguirá su carrera en Estudiantes de La Plata",
+        "fuente": "www.examedia.com.ar",
+        "url": "https://www.examedia.com.ar/portada/post/88501763"
+      },
+      {
+        "hora": "2026-12-26T20:22:00-03:00",
+        "texto": "Agustín Marchesín se une a Estudiantes de La Plata tras su salida de Boca",
+        "fuente": "Radio El Condor",
+        "url": "https://fmradioelcondor.com.ar/agustin-marchesin-se-une-a-estudiantes-de-la-plata-tras-su-salida-de-boca/"
+      },
+      {
+        "hora": "2026-12-26T18:33:00-03:00",
+        "texto": "Mercado de pases: la negociación por Zapiola que ilusiona a Estudiantes con un nuevo ingreso de dinero",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/hace-119-anos-el-pincha-empezaba-a-jugar-en-1-y-55-deportes_1798233628"
+        "url": "https://www.eldia.com/deportes/mercado-de-pases-la-negociacion-por-zapiola-que-ilusiona-a-estudiantes-con-un-nuevo-ingreso-de-dinero-deportes_1798320826"
       },
       {
-        "hora": "2026-12-25T17:31:00-03:00",
-        "texto": "Se formó en Estudiantes, se destacó en el ascenso y podría jugar la Copa Libertadores en un club de Ecuador",
+        "hora": "2026-12-26T18:30:00-03:00",
+        "texto": "Agustín Marchesín dejó Boca y ya tiene nuevo equipo: jugará en Estudiantes de La Plata",
+        "fuente": "Futbolargentino.com",
+        "url": "https://www.futbolargentino.com/primera-division/noticias/agustin-marchesin-jugara-en-otro-equipo-del-futbol-argentino-618240"
+      },
+      {
+        "hora": "2026-12-26T16:12:00-03:00",
+        "texto": "Video: Ramiro Funes Mori sorprendió a los hinchas de Estudiantes con su baile",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/se-formo-estudiantes-se-destaco-el-ascenso-y-podria-jugar-la-copa-libertadores-un-club-ecuador-n139528"
+        "url": "https://www.0221.com.ar/estudiantes/video-ramiro-funes-mori-sorprendio-los-hinchas-estudiantes-su-baile-n139558"
       },
       {
-        "hora": "2026-12-25T16:44:00-03:00",
-        "texto": "Los posibles destinos de Gastón Benedetti y el club que toma la delantera para sacarlo de Estudiantes",
+        "hora": "2026-12-26T14:38:00-03:00",
+        "texto": "Agustín Marchesín se va de Boca y se unirá a Estudiantes de La Plata en 2027",
+        "fuente": "Cadena 3 Argentina",
+        "url": "https://www.cadena3.com/noticia/deportes/agustin-marchesin-se-va-de-boca-y-se-unira-a-estudiantes-de-la-plata-en-2027_625197"
+      },
+      {
+        "hora": "2026-12-26T14:30:00-03:00",
+        "texto": "Agustín Marchesín reforzará el arco de Estudiantes",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/los-posibles-destinos-gaston-benedetti-y-el-club-que-toma-la-delantera-sacarlo-estudiantes-n139521"
+        "url": "https://www.0221.com.ar/estudiantes/agustin-marchesin-reforzara-el-arco-estudiantes-n139553"
       },
       {
-        "hora": "2026-12-25T15:36:00-03:00",
-        "texto": "Santiago Arzamendia se va de Estudiantes: ¿dónde seguirá su carrera?",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/santiago-arzamendia-se-va-estudiantes-donde-seguira-su-carrera-n139520"
-      },
-      {
-        "hora": "2026-12-25T08:29:00-03:00",
-        "texto": "Así saludaron Estudiantes y Gimnasia a sus hinchas por Navidad",
+        "hora": "2026-12-26T13:24:00-03:00",
+        "texto": "Tomás Palacios pasó por el quirófano y en Estudiantes lo esperan para la pretemporada",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/asi-saludaron-estudiantes-y-gimnasia-a-sus-hinchas-por-navidad-deportes_1798198150"
+        "url": "https://www.eldia.com/deportes/tomas-palacios-paso-por-el-quirofano-y-en-estudiantes-creen-que-llega-a-la-pretemporada-deportes_1798302295"
+      },
+      {
+        "hora": "2026-12-26T11:29:00-03:00",
+        "texto": "Tomás Palacios será operado de una lesión en los meniscos: ¿cuándo vuelve?",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/tomas-palacios-sera-operado-una-lesion-los-meniscos-cuando-vuelve-n139544"
+      },
+      {
+        "hora": "2026-12-26T08:01:00-03:00",
+        "texto": "Agustín Marchesín, a un paso de Estudiantes",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/agustin-marchesin-a-un-paso-de-estudiantes/"
       },
       {
         "hora": "2026-12-24T13:22:00-03:00",
         "texto": "Estudiantes homenajeó a más de 160 nuevos socios vitalicios en UNO",
         "fuente": "Vive La Plata",
         "url": "https://vivelaplata.com.ar/estudiantes-homenajeo-a-mas-de-160-nuevos-socios-vitalicios-en-uno/"
-      },
-      {
-        "hora": "2026-12-24T11:27:00-03:00",
-        "texto": "Mercado de Pases: Estudiantes de La Plata busca un arquero uruguayo para reemplazar a Fernando Muslera",
-        "fuente": "El Observador",
-        "url": "https://www.elobservador.com.uy/futbol-internacional/en-argentina-informan-que-estudiantes-la-plata-busca-un-arquero-uruguayo-reemplazar-muslera-n6068215"
-      },
-      {
-        "hora": "2026-12-24T09:36:00-03:00",
-        "texto": "Se enfrió la negociación entre Boca Juniors y Estudiantes de La Plata por Tiago Palacios: los detalles",
-        "fuente": "El Observador",
-        "url": "https://www.elobservador.com.uy/futbol-internacional/se-enfrio-la-negociacion-boca-juniors-y-estudiantes-la-plata-tiago-palacios-los-detalles-n6068211"
-      },
-      {
-        "hora": "2026-12-24T07:59:00-03:00",
-        "texto": "Estudiantes lanzó un dispositivo de protección de niñas, niños y adolescentes en todos sus espacios",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-lanzo-un-dispositivo-de-proteccion-de-ninas-ninos-y-adolescentes-en-todos-sus-espacios/"
-      },
-      {
-        "hora": "2026-12-23T10:23:00-03:00",
-        "texto": "El Club pone en marcha su Dispositivo de Protección de Niñez",
-        "fuente": "Club",
-        "url": "https://estudiantesdelaplata.com/el-club-pone-en-marcha-su-dispositivo-de-proteccion-de-ninez/"
-      },
-      {
-        "hora": "2026-12-23T10:21:00-03:00",
-        "texto": "Estudiantes acelera por el regreso del \"Corcho\" Rodríguez: reunión clave en City Bell",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-acelera-por-el-regreso-del-corcho-rodriguez-reunion-clave-en-city-bell/"
       }
     ]
   },

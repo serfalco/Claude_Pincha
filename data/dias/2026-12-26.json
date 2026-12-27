@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
+    "alt": {
+      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
+      "en": "Alexander Medina giving instructions to a player during an Estudiantes training session.",
+      "pt": "Alexander Medina dá instruções a um jogador em um treino de Estudiantes."
+    }
+  },
   "siete": [
     {
       "tema": "n-1b2biek",
@@ -112,15 +120,127 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-30_medina-convoco-a-24-futbolistas_1",
-    "alt": {
-      "es": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
-      "en": "Alexander Medina giving instructions to a player during an Estudiantes training session.",
-      "pt": "Alexander Medina dá instruções a um jogador em um treino de Estudiantes."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-26T22:09:00-03:00",
+      "fuente": "Lmneuquen.com",
+      "url": "https://www.lmneuquen.com/deportes/un-jugador-boca-tiene-todo-arreglado-irse-estudiantes-la-plata-n1266339",
+      "texto": {
+        "es": "Un jugador de Boca tiene todo arreglado para irse a Estudiantes de La Plata",
+        "en": "Boca player set to join Estudiantes de La Plata",
+        "pt": "Um jogador do Boca tem tudo acertado para ir para o Estudiantes de La Plata"
+      }
+    },
+    {
+      "hora": "2026-12-26T21:40:00-03:00",
+      "fuente": "Agencia Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/deportes/una-pieza-clave-de-estudiantes-de-la-plata-fue-intervenida-quirurgicamente-con-exito_a6b3058bb0ff5a9b20c268652",
+      "texto": {
+        "es": "Una pieza clave de Estudiantes de La Plata fue intervenida quirúrgicamente con éxito",
+        "en": "Key Estudiantes de La Plata player undergoes successful surgery",
+        "pt": "Uma peça chave do Estudiantes de La Plata foi submetida a cirurgia com sucesso"
+      }
+    },
+    {
+      "hora": "2026-12-26T21:26:00-03:00",
+      "fuente": "www.examedia.com.ar",
+      "url": "https://www.examedia.com.ar/portada/post/88501763",
+      "texto": {
+        "es": "Marchesín se va de Boca y seguirá su carrera en Estudiantes de La Plata",
+        "en": "Marchesín leaves Boca to continue career at Estudiantes de La Plata",
+        "pt": "Marchesín deixa o Boca e continuará sua carreira no Estudiantes de La Plata"
+      }
+    },
+    {
+      "hora": "2026-12-26T20:22:00-03:00",
+      "fuente": "Radio El Condor",
+      "url": "https://fmradioelcondor.com.ar/agustin-marchesin-se-une-a-estudiantes-de-la-plata-tras-su-salida-de-boca/",
+      "texto": {
+        "es": "Agustín Marchesín se une a Estudiantes de La Plata tras su salida de Boca",
+        "en": "Agustín Marchesín joins Estudiantes de La Plata after leaving Boca",
+        "pt": "Agustín Marchesín se une ao Estudiantes de La Plata após sua saída do Boca"
+      }
+    },
+    {
+      "hora": "2026-12-26T18:33:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/mercado-de-pases-la-negociacion-por-zapiola-que-ilusiona-a-estudiantes-con-un-nuevo-ingreso-de-dinero-deportes_1798320826",
+      "texto": {
+        "es": "Mercado de pases: la negociación por Zapiola que ilusiona a Estudiantes con un nuevo ingreso de dinero",
+        "en": "Transfer window: Zapiola negotiations give Estudiantes financial boost",
+        "pt": "Mercado da bola: a negociação por Zapiola que ilumina o Estudiantes com uma nova entrada de dinheiro"
+      }
+    },
+    {
+      "hora": "2026-12-26T18:30:00-03:00",
+      "fuente": "Futbolargentino.com",
+      "url": "https://www.futbolargentino.com/primera-division/noticias/agustin-marchesin-jugara-en-otro-equipo-del-futbol-argentino-618240",
+      "texto": {
+        "es": "Agustín Marchesín dejó Boca y ya tiene nuevo equipo: jugará en Estudiantes de La Plata",
+        "en": "Agustín Marchesín leaves Boca and finds new club: he will play for Estudiantes de La Plata",
+        "pt": "Agustín Marchesín deixou o Boca e já tem novo time: jogará no Estudiantes de La Plata"
+      }
+    },
+    {
+      "hora": "2026-12-26T16:12:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/video-ramiro-funes-mori-sorprendio-los-hinchas-estudiantes-su-baile-n139558",
+      "texto": {
+        "es": "Video: Ramiro Funes Mori sorprendió a los hinchas de Estudiantes con su baile",
+        "en": "Video: Ramiro Funes Mori surprises Estudiantes fans with dance moves",
+        "pt": "Vídeo: Ramiro Funes Mori surpreendeu os torcedores do Estudiantes com sua dança"
+      }
+    },
+    {
+      "hora": "2026-12-26T14:38:00-03:00",
+      "fuente": "Cadena 3 Argentina",
+      "url": "https://www.cadena3.com/noticia/deportes/agustin-marchesin-se-va-de-boca-y-se-unira-a-estudiantes-de-la-plata-en-2027_625197",
+      "texto": {
+        "es": "Agustín Marchesín se va de Boca y se unirá a Estudiantes de La Plata en 2027",
+        "en": "Agustín Marchesín leaves Boca to join Estudiantes de La Plata in 2027",
+        "pt": "Agustín Marchesín deixa o Boca e se unirá ao Estudiantes de La Plata em 2027"
+      }
+    },
+    {
+      "hora": "2026-12-26T14:30:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/agustin-marchesin-reforzara-el-arco-estudiantes-n139553",
+      "texto": {
+        "es": "Agustín Marchesín reforzará el arco de Estudiantes",
+        "en": "Agustín Marchesín to bolster Estudiantes goal",
+        "pt": "Agustín Marchesín reforçará o gol do Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-26T13:24:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/tomas-palacios-paso-por-el-quirofano-y-en-estudiantes-creen-que-llega-a-la-pretemporada-deportes_1798302295",
+      "texto": {
+        "es": "Tomás Palacios pasó por el quirófano y en Estudiantes lo esperan para la pretemporada",
+        "en": "Tomás Palacios undergoes surgery as Estudiantes await him for pre-season",
+        "pt": "Tomás Palacios passou por cirurgia e no Estudiantes o esperam para a pré-temporada"
+      }
+    },
+    {
+      "hora": "2026-12-26T11:29:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/tomas-palacios-sera-operado-una-lesion-los-meniscos-cuando-vuelve-n139544",
+      "texto": {
+        "es": "Tomás Palacios será operado de una lesión en los meniscos: ¿cuándo vuelve?",
+        "en": "Tomás Palacios to undergo meniscus surgery: when will he return?",
+        "pt": "Tomás Palacios será operado de uma lesão nos meniscos: quando volta?"
+      }
+    },
+    {
+      "hora": "2026-12-26T08:01:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/agustin-marchesin-a-un-paso-de-estudiantes/",
+      "texto": {
+        "es": "Agustín Marchesín, a un paso de Estudiantes",
+        "en": "Agustín Marchesín on the verge of joining Estudiantes",
+        "pt": "Agustín Marchesín, a um passo do Estudiantes"
+      }
+    },
     {
       "hora": "2026-12-26T02:37:00-03:00",
       "fuente": "El Día",

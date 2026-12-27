@@ -254,6 +254,23 @@
       "usos": []
     },
     {
+      "id": "2026-12-20_verano-en-el-country-horarios-y-precios_1",
+      "archivo": "country-city-bell/2026-12-20_verano-en-el-country-horarios-y-precios_1.jpg",
+      "categoria": "country-city-bell",
+      "ancho": 1024,
+      "alto": 683,
+      "orientacion": "horizontal",
+      "nota": "Verano en el Country: horarios y precios",
+      "notaUrl": "https://estudiantesdelaplata.com/verano-en-el-country-horarios-y-precios/",
+      "publicada": "2026-12-20",
+      "tomada": null,
+      "credito": null,
+      "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/12/MAT01282-1024x683.jpg",
+      "mediaId": 166922,
+      "alt": "",
+      "usos": []
+    },
+    {
       "id": "2026-02-10_sabella-tendra-su-estatua_1",
       "archivo": "estadio-uno/2026-02-10_sabella-tendra-su-estatua_1.jpg",
       "categoria": "estadio-uno",
@@ -5129,9 +5146,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/Copia-de-IMG-0557-1024x768.jpg",
       "alt": "Alexander Medina da indicaciones a un jugador en un entrenamiento de Estudiantes.",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.6,
         0.4
@@ -5231,7 +5246,9 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/IMG_8891-1024x640.jpg",
       "alt": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
-      "usos": [],
+      "usos": [
+        "hoy"
+      ],
       "foco": [
         0.45,
         0.6
