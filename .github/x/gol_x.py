@@ -39,7 +39,18 @@ AGENDA = [
     ("2026-12-27 13:00", "A los árbitros no los sortean: los eligen a dedo. Pedimos algo simple: sorteo a la vista de todos, "
      "y que se vea y se escuche cada revisión del VAR. El que no tiene nada que esconder, abre la puerta.",
      "2026-12-27-arbitros.png"),
+    # 5 placas con datos (OK de Tres 27/12/2026); a la misma hora salen en Instagram y Facebook desde el sitio.
+    ("2026-12-28 12:00", "Boca abrió la puerta y ya salen cuatro. ¿A cuál te hubieras quedado? "
+     "Lo contaron @CLMerlo y @urieliugt.\n\nhttps://golgolgol.com.ar/mercado/\n#Boca #MercadoDePases", "2026-12-28-pases-boca.png"),
+    ("2026-12-29 19:00", "Los números de los clásicos desde 2000, solo partidos oficiales. ¿Cuál te duele más?\n\n"
+     "https://golgolgol.com.ar/clubes/\n#Boca #River", "2026-12-29-clasicos.png"),
+    ("2026-12-30 19:00", "Todavía no rodó la pelota y ya hay cinco haciendo cuentas. ¿Quién zafa en 2027?\n\n"
+     "https://golgolgol.com.ar/promedios/\n#LigaProfesional", "2026-12-30-promedios.png"),
     ("2026-12-31 18:00", "Que en 2027 tu club te haga sufrir un poco menos. Feliz año, hinchas.", None),
+    ("2027-01-02 19:00", "Tranqui, hincha o enfermo: elegís cuánto te avisamos al celu cuando juega tu club. "
+     "Con la mano en el corazón, ¿cuál sos?\n\nhttps://golgolgol.com.ar/alertas/\n#FutbolArgentino", "2027-01-02-que-hincha.png"),
+    ("2027-01-04 19:00", "Elegís tu club y el sitio se pone tu camiseta. Están los 30 de Primera. ¿Vos de quién sos?\n\n"
+     "https://golgolgol.com.ar/clubes/\n#LigaProfesional #FutbolArgentino", "2027-01-04-tu-club.png"),
 ]
 MAX_FINALES = 8  # por corrida; el plan gratis de Buffer guarda hasta 10 en cola
 GRANDES = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
