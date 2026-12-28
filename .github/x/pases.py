@@ -4,7 +4,7 @@ Lee /api/pases de golgolgol.com.ar (posteo leído y periodista de la lista de
 confiables). No espera a la prensa (Tres, 26/12/2026): si todavía no lo confirmó, abre con "Según @". El dato sale sin chistes:
 los tuits con remate los escribe y aprueba una persona, y van por AGENDA en gol_x.py.
 
-APAGADO: no publica nada hasta que Tres lo apruebe (ACTIVO en False).
+Para pausarlo: ACTIVO en False.
 Prueba con un archivo local:  DRY_RUN=1 python3 pases.py --datos pases.json --salida /tmp/placas
 """
 import argparse
@@ -19,8 +19,16 @@ from datetime import datetime, time, timedelta, timezone
 
 from buffer_x import ahora_ar, largo_x, marcar, publicar, ya_hecho
 
-ACTIVO = False
-MAX_POR_DIA = 3
+ACTIVO = True
+MAX_POR_DIA = 2
+HASHTAGS = "\n\n#MercadoDePases"
+# Pases que ya salieron con texto propio (AGENDA) y con qué estado: no se repiten salvo que después se concreten.
+A_MANO = {
+    "fernando-martinez--argentinos-juniors": "HECHO", "francisco-alvarez--boca-juniors": "AVANZADO",
+    "alexis-cuello--racing-club": "RUMOR", "agustin-marchesin--estudiantes-la-plata": "AVANZADO",
+    "maximiliano-zalazar--atletico-tucuman": "AVANZADO", "renzo-giampaoli--platense": "HECHO",
+    "joaquin-ruiz--godoy-cruz": "HECHO",
+}
 DESDE, HASTA = time(10, 0), time(22, 0)
 FRESCO = timedelta(hours=12)
 ORDEN = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
@@ -78,7 +86,7 @@ def armar(p):
     else:  # solo lo dice el periodista: que se lea antes que el dato
         texto, bajada = f"Según {quien}, {texto[0].lower() + texto[1:] if estado == 'HECHO' else texto}", f"Según {quien}"
     cara = CARAS[estado] if llega else "empatamos"
-    return texto, {"renglones": renglones, "bajada": bajada, "club": club, "cara": cara}
+    return texto + HASHTAGS, {"renglones": renglones, "bajada": bajada, "club": club, "cara": cara}
 
 
 def plano(t):
@@ -109,9 +117,9 @@ def elegir(pases, ahora, hechos=ya_hecho, cupo=MAX_POR_DIA):
     """Los pases que toca publicar: frescos, sin repetir jugador salvo que se concrete."""
     elegidos = []
     for p in sorted((p for p in pases if valido(p)), key=prioridad):
-        if ahora - momento(p) > FRESCO or hechos(f"gol-pase-{p['id']}-HECHO"):
+        if ahora - momento(p) > FRESCO or hechos(f"gol-pase-{p['id']}-HECHO") or A_MANO.get(p["id"]) == "HECHO":
             continue
-        ya = any(hechos(f"gol-pase-{p['id']}-{e}") for e in CARAS)
+        ya = p["id"] in A_MANO or any(hechos(f"gol-pase-{p['id']}-{e}") for e in CARAS)
         if ya and p["estado"] != "HECHO":
             continue
         if largo_x(armar(p)[0]) <= 280 and len(elegidos) < cupo:

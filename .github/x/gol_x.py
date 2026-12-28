@@ -1,12 +1,11 @@
 """GOL GOL GOL -> X (la cuenta que antes era @ElPinchaHoy, mismo canal de Buffer).
 
-- Todos los dias a las 9:00 ART: tres titulares del dia, de clubes distintos (primero los grandes),
-  + link a golgolgol.com.ar. Sale solo si hay titulares de las ultimas 24 h.
+- Pases del dia: hasta dos, armados por pases.py.
 - AGENDA: tuits con día, hora e imagen propia.
 - Cada partido de Primera terminado (ultimas 30 h): "Final: A 2-1 B", al momento.
 - Dia con partidos: "Hoy se juega" a las 9:00 con los horarios.
 
-Lee la API publica de golgolgol.com.ar (/api/headlines y /api/fixtures). Uso:
+Lee la API publica de golgolgol.com.ar (/api/pases y /api/fixtures). Uso:
   python3 gol_x.py
 """
 import json
@@ -51,11 +50,27 @@ AGENDA = [
      "Con la mano en el corazón, ¿cuál sos?\n\nhttps://golgolgol.com.ar/alertas/\n#FutbolArgentino", "2027-01-02-que-hincha.png"),
     ("2027-01-04 19:00", "Elegís tu club y el sitio se pone tu camiseta. Están los 30 de Primera. ¿Vos de quién sos?\n\n"
      "https://golgolgol.com.ar/clubes/\n#LigaProfesional #FutbolArgentino", "2027-01-04-tu-club.png"),
+    # Semana del 28/12 al 3/1: cada uno se entiende solo, aunque no conteste nadie (Tres 28/12/2026).
+    ("2026-12-28 16:00", "Argentinos presentó a Fernando Martínez, que firmó hasta diciembre de 2028. Va a poder jugar cuando el club levante las inhibiciones. Es estrenar el auto y que la nafta venga en cuotas. Lo contó @GerGarciaGrova.\n\n#MercadoDePases", "2026-12-28-argentinos.png"),
+    ("2026-12-28 18:30", "River decidió no negociar por Francisco Álvarez y Boca lo tiene avanzado. Es un superclásico de diciembre: sin pelota, sin VAR y con los dos diciendo que ganaron. Lo contó @RenzoMPantich.\n\n#Boca #River", "2026-12-28-alvarez.png"),
+    ("2026-12-28 21:30", "Alexis Cuello hizo las inferiores en Racing y no tuvo su lugar en Primera. Ahora Racing prepara una oferta para comprárselo a San Lorenzo. Es donar el sillón y después ir a comprarlo a la feria. Lo contó @CLMerlo.\n\n#MercadoDePases", "2026-12-28-cuello.png"),
+    ("2026-12-29 10:00", "¿Quién llega, quién se va y quién está \"a detalles\" desde octubre? Noticias todos los días, con las de tu club primero, la fuente al pie y sin títulos tramposos.\n\nhttps://golgolgol.com.ar/clubes/\n#FutbolArgentino", "2026-12-29-noticias.png"),
+    ("2026-12-29 13:00", "Boca y River ya tienen cuatro superclásicos confirmados en 2027, y dos son finales: la Supercopa Argentina y la Supercopa Internacional. Vayan pidiendo turno con el cardiólogo.\n\n#Boca #River", "2026-12-29-finales.png"),
+    ("2026-12-29 16:30", "El hincha en diciembre: \"Este año no me ilusiono con nadie\".\n\nEl mismo hincha, veinte minutos después: viendo un video de 11 minutos de un 9 que juega en la segunda de Ecuador.\n\n#MercadoDePases", None),
+    ("2026-12-30 10:00", "Diccionario del mercado de pases:\n\n\"Está a detalles\": falta la plata.\n\"Gusta mucho\": lo ofreció el representante.\n\"Se evalúa su situación\": que se busque club.\n\"Es una apuesta\": no lo conoce nadie.\n\n#MercadoDePases", None),
+    ("2026-12-30 13:00", "El VAR revisa los partidos desde Ezeiza. A veces parece que los mira con la tele del vecino. Que se escuche el audio en vivo y nos ahorramos la mitad de las discusiones.\n\n#LigaProfesional", "2026-12-30-var.png"),
+    ("2026-12-30 16:30", "Hay dos clases de hincha: el que quiere salir campeón y el que quiere que se vaya a la B el de enfrente. El segundo duerme mejor, porque necesita mucho menos.\n\n#FutbolArgentino", None),
+    ("2026-12-31 11:00", "Los equipos argentinos ganaron nueve títulos en 2026 y se los repartieron entre seis clubes. Los otros 24 de Primera brindamos igual, que para eso tenemos experiencia.\n\n#FutbolArgentino", "2026-12-31-nueve.png"),
+    ("2026-12-31 14:30", "Boca ganó la Sudamericana, la Copa Argentina, la tabla anual y los dos superclásicos. River ganó el Clausura y el Trofeo de Campeones. Los dos van a decir que el mejor 2026 fue el suyo, y los dos van a gritar.\n\n#Boca #River", "2026-12-31-mejor.png"),
+    ("2027-01-01 13:00", "Hoy tu equipo está puntero, invicto y con la valla en cero. Los otros 29 también, pero no lo arruinemos. Dura hasta el 24.\n\n#LigaProfesional", "2027-01-01-punteros.png"),
+    ("2027-01-01 19:00", "Propósitos del hincha para 2027:\n\n1. No discutir de fútbol con desconocidos.\n2. No mirar la tabla de promedios antes de dormir.\n3. No decir \"este año sí\".\n\nSe cumplen hasta el 24 de enero.\n\n#FutbolArgentino", None),
+    ("2027-01-02 11:00", "En 2025 la Liga le dio un título a Central en una oficina. No hubo final: se la entregaron ahí mismo y la copa viajó en combi. En cualquier otro país es un trámite. Acá es una estrella.\n\n#LigaProfesional", "2027-01-02-combi.png"),
+    ("2027-01-02 15:00", "Las cinco etapas de un refuerzo:\n\n1. ¿Quién es?\n2. Vi un video y es un crack.\n3. Es un crack.\n4. Hay que darle tiempo.\n5. Yo siempre dije que no.\n\n#MercadoDePases", None),
+    ("2027-01-03 11:00", "Faltan 21 días para volver a sufrir. En la primera fecha del Apertura hay Estudiantes-Boca, River-Gimnasia y Racing-Godoy Cruz. ¿Contra quién debuta el tuyo?\n\nhttps://golgolgol.com.ar/fecha/\n#LigaProfesional", "2027-01-03-faltan.png"),
+    ("2027-01-03 15:00", "Títulos que tiene un hincha argentino sin haber estudiado: medicina, cuando se lesiona el 9; derecho, cuando hay una sanción; economía, cuando venden a un pibe. Y arbitraje, desde que nació.\n\n#FutbolArgentino", None),
+    ("2027-01-03 19:00", "En 2024 la AFA sacó los descensos cuando faltaban diez fechas. Es como cambiar el reglamento del truco cuando vas perdiendo. Tiene que haber siempre, también cuando no conviene.\n\n#LigaProfesional", "2027-01-03-descensos.png"),
 ]
 MAX_FINALES = 8  # por corrida; el plan gratis de Buffer guarda hasta 10 en cola
-GRANDES = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
-           "estudiantes-la-plata", "velez-sarsfield", "rosario-central", "newells-old-boys",
-           "talleres", "belgrano", "huracan", "atletico-tucuman"]
 
 
 def api(ruta):
@@ -77,31 +92,6 @@ def fecha(iso):
         return datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
     except ValueError:
         return None
-
-
-def orden_club(club):
-    return GRANDES.index(club) if club in GRANDES else len(GRANDES)
-
-
-def post_titulares(headlines, hoy):
-    ahora = datetime.now(timezone.utc)
-    vistos, items = set(), []
-    notas = [n for n in headlines.get("items") or []
-             if n.get("club") and (n.get("hook") or n.get("title")) and fecha(n.get("at"))
-             and ahora - fecha(n["at"]) <= timedelta(hours=24)]
-    notas.sort(key=lambda n: (orden_club(n["club"]), n["at"]), reverse=False)
-    for n in notas:
-        if n["club"] in vistos:
-            continue
-        vistos.add(n["club"])
-        items.append("• " + (n.get("hook") or n["title"]).strip())
-        if len(items) == 3:
-            break
-    if not items:
-        return None
-    cabeza = "☀️ Buen día. Lo que pasa hoy en el fútbol argentino:"
-    pie = f"Todo, a partir de tu club 👉 {utm('dia-' + hoy.isoformat())}\n{HASHTAGS}"
-    return ajustar(cabeza, items, pie)
 
 
 def post_hoy_se_juega(fixtures, hoy):
@@ -159,14 +149,10 @@ def main():
 
     if ahora_ar().time() < time(12, 0):  # los posts de la mañana no salen tarde
         cuando = datetime.combine(hoy, HORA, tzinfo=AR)
-        for clave, texto in ((f"gol-titulares-{hoy}", lambda: post_titulares(api("/api/headlines"), hoy)),
-                             (f"gol-hoy-{hoy}", lambda: post_hoy_se_juega(fixtures, hoy))):
-            if ya_hecho(clave):
-                print(f"{clave}: ya programado.")
-                continue
-            t = texto()
-            if t and publicar(CANAL, t, cuando):
-                marcar(clave)
+        clave = f"gol-hoy-{hoy}"
+        t = None if ya_hecho(clave) else post_hoy_se_juega(fixtures, hoy)
+        if t and publicar(CANAL, t, cuando):
+            marcar(clave)
 
     texto = CAMPANA.get(hoy.isoformat())
     clave = f"gol-campana-{hoy}"
@@ -176,7 +162,7 @@ def main():
 
     programar_agenda()
 
-    try:  # apagado hasta que Tres lo apruebe (ACTIVO en pases.py); si falla, el resto sale igual
+    try:  # si falla, el resto sale igual
         if pases.prendido():
             pases.correr(CANAL, (api("/api/pases") or {}).get("items") or [])
     except Exception as e:
