@@ -127,8 +127,8 @@
       "url": "https://www.lmneuquen.com/deportes/un-jugador-boca-tiene-todo-arreglado-irse-estudiantes-la-plata-n1266339",
       "texto": {
         "es": "Un jugador de Boca tiene todo arreglado para irse a Estudiantes de La Plata",
-        "en": "Boca player set to join Estudiantes de La Plata",
-        "pt": "Um jogador do Boca tem tudo acertado para ir para o Estudiantes de La Plata"
+        "en": "A Boca player has everything agreed to join Estudiantes de La Plata",
+        "pt": "Um jogador do Boca tem tudo acertado para ir ao Estudiantes de La Plata"
       }
     },
     {
@@ -137,8 +137,8 @@
       "url": "https://noticiasargentinas.com/deportes/una-pieza-clave-de-estudiantes-de-la-plata-fue-intervenida-quirurgicamente-con-exito_a6b3058bb0ff5a9b20c268652",
       "texto": {
         "es": "Una pieza clave de Estudiantes de La Plata fue intervenida quirúrgicamente con éxito",
-        "en": "Key Estudiantes de La Plata player undergoes successful surgery",
-        "pt": "Uma peça chave do Estudiantes de La Plata foi submetida a cirurgia com sucesso"
+        "en": "A key Estudiantes de La Plata player undergoes successful surgery",
+        "pt": "Peça‑chave do Estudiantes de La Plata passa por cirurgia com sucesso"
       }
     },
     {
@@ -147,8 +147,18 @@
       "url": "https://www.examedia.com.ar/portada/post/88501763",
       "texto": {
         "es": "Marchesín se va de Boca y seguirá su carrera en Estudiantes de La Plata",
-        "en": "Marchesín leaves Boca to continue career at Estudiantes de La Plata",
-        "pt": "Marchesín deixa o Boca e continuará sua carreira no Estudiantes de La Plata"
+        "en": "Marchesín leaves Boca and will continue his career at Estudiantes de La Plata",
+        "pt": "Marchesín deixa o Boca e seguirá no Estudiantes de La Plata"
+      }
+    },
+    {
+      "hora": "2026-12-26T21:00:00-03:00",
+      "fuente": "Mendoza 24",
+      "url": "https://mendoza24.com.ar/noticias_argentina/40708-Un-jugador-de-Boca-acordo-su-llegada-a-Estudiantes-de-La-Plata",
+      "texto": {
+        "es": "Un jugador de Boca acordó su llegada a Estudiantes de La Plata (mobile)",
+        "en": "A Boca player agrees to join Estudiantes de La Plata (mobile)",
+        "pt": "Jogador do Boca confirma chegada ao Estudiantes de La Plata (mobile)"
       }
     },
     {
@@ -182,13 +192,23 @@
       }
     },
     {
+      "hora": "2026-12-26T17:38:00-03:00",
+      "fuente": "Agencia Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/deportes/todo-listo--marchesin-se-va-libre-de-boca-para-jugar-en-estudiantes-de-la-plata_a6b3028770ff5a9b20c24ae82",
+      "texto": {
+        "es": "Todo listo: Marchesín se va libre de Boca para jugar en Estudiantes de La Plata",
+        "en": "All set: Marchesín leaves Boca on a free transfer to play for Estudiantes de La Plata",
+        "pt": "Tudo pronto: Marchesín sai livre do Boca para jogar no Estudiantes de La Plata"
+      }
+    },
+    {
       "hora": "2026-12-26T16:12:00-03:00",
       "fuente": "0221",
       "url": "https://www.0221.com.ar/estudiantes/video-ramiro-funes-mori-sorprendio-los-hinchas-estudiantes-su-baile-n139558",
       "texto": {
         "es": "Video: Ramiro Funes Mori sorprendió a los hinchas de Estudiantes con su baile",
-        "en": "Video: Ramiro Funes Mori surprises Estudiantes fans with dance moves",
-        "pt": "Vídeo: Ramiro Funes Mori surpreendeu os torcedores do Estudiantes com sua dança"
+        "en": "Video: Ramiro Funes Mori surprises Estudiantes fans with his dancing",
+        "pt": "Vídeo: Ramiro Funes Mori surpreende torcedores do Estudiantes com dança"
       }
     },
     {
@@ -197,8 +217,8 @@
       "url": "https://www.cadena3.com/noticia/deportes/agustin-marchesin-se-va-de-boca-y-se-unira-a-estudiantes-de-la-plata-en-2027_625197",
       "texto": {
         "es": "Agustín Marchesín se va de Boca y se unirá a Estudiantes de La Plata en 2027",
-        "en": "Agustín Marchesín leaves Boca to join Estudiantes de La Plata in 2027",
-        "pt": "Agustín Marchesín deixa o Boca e se unirá ao Estudiantes de La Plata em 2027"
+        "en": "Agustín Marchesín leaves Boca and will join Estudiantes de La Plata in 2027",
+        "pt": "Agustín Marchesín deixa o Boca e se juntará ao Estudiantes de La Plata em 2027"
       }
     },
     {

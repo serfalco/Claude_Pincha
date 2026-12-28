@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
+    "alt": {
+      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
+      "en": "Two Estudiantes players battle for the ball during a training session at City Bell.",
+      "pt": "Dois jogadores do Estudiantes disputam a bola em um treinamento em City Bell."
+    }
+  },
   "siete": [
     {
       "tema": "n-16oyiwg",
@@ -112,15 +120,57 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
-    "alt": {
-      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
-      "en": "Two Estudiantes players battle for the ball during a training session at City Bell.",
-      "pt": "Dois jogadores do Estudiantes disputam a bola em um treinamento em City Bell."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-27T16:50:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/el-corcho-rodriguez-se-entrena-en-monterrey-llega-a-estudiantes-deportes_1798401046",
+      "texto": {
+        "es": "El Corcho Rodríguez se entrena en Monterrey: ¿llega a Estudiantes?",
+        "en": "Corcho Rodríguez trains with Monterrey: will he sign for Estudiantes?",
+        "pt": "Corcho Rodríguez treina no Monterrey: virá ao Estudiantes?"
+      }
+    },
+    {
+      "hora": "2026-12-27T16:50:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/deportes/cuando-arranca-el-futbol-argentino-2027-n139589",
+      "texto": {
+        "es": "¿Cuándo arranca el fútbol argentino en 2027?",
+        "en": "When does Argentine football kick off in 2027?",
+        "pt": "Quando começa o futebol argentino em 2027?"
+      }
+    },
+    {
+      "hora": "2026-12-27T10:15:00-03:00",
+      "fuente": "365Scores",
+      "url": "https://www.365scores.com/es/news/estudiantes-desafios-pretemporada-copa/",
+      "texto": {
+        "es": "Estudiantes de la Plata y los desafíos que marcarán su pretemporada tras la Libertadores",
+        "en": "Estudiantes de La Plata and the challenges that will shape their pre-season following the Copa Libertadores",
+        "pt": "Estudiantes de La Plata e os desafios que marcarão sua pré-temporada após a Libertadores"
+      }
+    },
+    {
+      "hora": "2026-12-27T09:35:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-descansa-tandil-junto-su-amigo-pico-monaco-n139569",
+      "texto": {
+        "es": "Juan Sebastián Verón descansa en Tandil junto a su amigo Pico Mónaco",
+        "en": "Juan Sebastián Verón relaxes in Tandil alongside his friend Pico Mónaco",
+        "pt": "Juan Sebastián Verón descansa em Tandil ao lado do amigo Pico Mónaco"
+      }
+    },
+    {
+      "hora": "2026-12-27T09:08:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-podria-renovar-sus-dos-laterales-cuatro-futbolistas-tienen-su-futuro-en-duda/",
+      "texto": {
+        "es": "Estudiantes podría renovar sus dos laterales: cuatro futbolistas tienen su futuro en duda",
+        "en": "Estudiantes could overhaul their full-backs: four players have their futures up in the air",
+        "pt": "Estudiantes pode renovar suas duas laterais: quatro jogadores têm futuro em dúvida"
+      }
+    },
     {
       "hora": "2026-12-27T03:03:00-03:00",
       "fuente": "El Día",
