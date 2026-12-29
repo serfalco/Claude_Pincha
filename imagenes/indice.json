@@ -5246,9 +5246,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/IMG_8891-1024x640.jpg",
       "alt": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
-      "usos": [
-        "hoy"
-      ],
+      "usos": [],
       "foco": [
         0.45,
         0.6
@@ -5679,7 +5677,9 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/Copia-de-IMG-0471-1024x551.jpg",
       "alt": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
-      "usos": []
+      "usos": [
+        "hoy"
+      ]
     },
     {
       "id": "2026-10-22_a-todo-o-nada-en-el-maracana_1",

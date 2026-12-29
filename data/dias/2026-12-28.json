@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
+    "alt": {
+      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
+      "en": "Two Estudiantes players battle for the ball during a training session in City Bell.",
+      "pt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell."
+    }
+  },
   "siete": [
     {
       "tema": "n-1de87gx",
@@ -112,15 +120,87 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-04_una-sorpresa-entre-los-convocados_1",
-    "alt": {
-      "es": "Dos jugadores de Estudiantes disputan la pelota en un entrenamiento en City Bell.",
-      "en": "Two Estudiantes players battle for the ball during a training session in City Bell.",
-      "pt": "Dois jogadores do Estudiantes disputam a bola em um treino em City Bell."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-28T23:01:00-03:00",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/",
+      "texto": {
+        "es": "Gastón Benedetti deja Estudiantes de La Plata y se suma a Botafogo",
+        "en": "Gastón Benedetti leaves Estudiantes de La Plata to join Botafogo",
+        "pt": "Gastón Benedetti deixa o Estudiantes de La Plata e se junta ao Botafogo"
+      }
+    },
+    {
+      "hora": "2026-12-28T17:10:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/un-viejo-conocido-alexander-medina-se-sumo-al-cuerpo-tecnico-y-tiene-un-antecedente-frente-estudiantes-n139646",
+      "texto": {
+        "es": "Un viejo conocido de Alexander Medina se sumó al cuerpo técnico y tiene un antecedente frente a Estudiantes",
+        "en": "An old acquaintance of Alexander Medina joins the coaching staff with a past against Estudiantes",
+        "pt": "Velho conhecido de Alexander Medina integra comissão técnica e tem histórico contra o Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-28T15:51:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/pretemporada-en-marcha-4/",
+      "texto": {
+        "es": "Pretemporada en marcha",
+        "en": "Pre-season gets under way",
+        "pt": "Pré-temporada em andamento"
+      }
+    },
+    {
+      "hora": "2026-12-28T15:35:00-03:00",
+      "fuente": "Olé",
+      "url": "https://www.ole.com.ar/futbol-internacional/america/botafogo-estudiantes-gaston-benedetti-refuerzo-brasileirao-descenso_0_KKRmV7sSed.html",
+      "texto": {
+        "es": "Tras el descenso, Botafogo sumó a un finalista de Libertadores con Estudiantes para volver a Primera",
+        "en": "Following relegation, Botafogo sign a Copa Libertadores finalist with Estudiantes to return to the top flight",
+        "pt": "Após rebaixamento, Botafogo contrata finalista da Libertadores com o Estudiantes para voltar à Primeira Divisão"
+      }
+    },
+    {
+      "hora": "2026-12-28T14:35:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-enfrio-la-posible-llegada-tiago-palacios-boca-y-revelo-que-espera-otra-oferta-n139636",
+      "texto": {
+        "es": "Estudiantes enfrió la posible llegada de Tiago Palacios a Boca y reveló que espera otra oferta",
+        "en": "Estudiantes cool Tiago Palacios' potential move to Boca and reveal they are expecting another offer",
+        "pt": "Estudiantes esfria possível chegada de Tiago Palacios ao Boca e revela que espera outra proposta"
+      }
+    },
+    {
+      "hora": "2026-12-28T13:51:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-tiene-nuevos-rivales-confirmados-la-serie-rio-la-plata-uruguay-n139633",
+      "texto": {
+        "es": "Estudiantes tiene nuevos rivales confirmados para la Serie Río de La Plata en Uruguay",
+        "en": "Estudiantes confirm new opponents for the Serie Río de La Plata in Uruguay",
+        "pt": "Estudiantes tem novos adversários confirmados para a Serie Río de La Plata no Uruguai"
+      }
+    },
+    {
+      "hora": "2026-12-28T12:49:00-03:00",
+      "fuente": "DeporTV",
+      "url": "https://deportv.gob.ar/futbol/pincha-puso-country-club-miras-temporada-2027-nid:20059",
+      "texto": {
+        "es": "El Pincha puso primera en el Country Club, con miras a la temporada 2027",
+        "en": "Pincha get under way at Country Club with sights set on the 2027 season",
+        "pt": "O Pincha dá a largada no Country Club visando à temporada 2027"
+      }
+    },
+    {
+      "hora": "2026-12-28T07:52:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/matias-mansilla-podria-dejar-estudiantes-y-avanzar-hacia-el-futbol-colombiano/",
+      "texto": {
+        "es": "Matías Mansilla podría dejar Estudiantes y avanzar hacia el fútbol colombiano",
+        "en": "Matías Mansilla could leave Estudiantes and move to Colombian football",
+        "pt": "Matías Mansilla pode deixar o Estudiantes e rumar ao futebol colombiano"
+      }
+    },
     {
       "hora": "2026-12-28T02:43:00-03:00",
       "fuente": "El Día",
