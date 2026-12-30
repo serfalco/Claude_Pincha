@@ -1,51 +1,99 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-29T07:08:00-03:00",
+  "actualizado": "2026-12-30T07:09:00-03:00",
   "hoy": {
-    "titular": "Tiago Palacios: la negociación con Boca Juniors quedó en stand by",
+    "titular": "Alexander Medina busca rearmar el plantel tras la final de Libertadores",
     "foto": {
       "id": "2026-10-21_medina-los-lleva-a-todos_1",
       "alt": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell."
     },
-    "resumen": "El secretario técnico del Pincha, Agustín Alayes, aseguró que el tema está muy frío, aunque la propuesta del Xeneize sigue siendo una opción. Germán García Grova (@GerGarciaGrova) lo contó en X: \"Alexis Castro renueva con Estudiantes. dos años.\"",
+    "resumen": "Tras la obtención de la medalla de plata en la Copa Libertadores, la comisión directiva de Estudiantes trabaja en el rearmado del equipo de Alexander Medina. El arquero de 34 años tiene su primera oportunidad como titular en la Premier League frente a Everton por la fecha 18 del campeonato inglés.",
     "siete": [
+      {
+        "tema": "n-ju391g",
+        "titulo": "Alexander Medina busca rearmar el plantel tras la final de Libertadores",
+        "texto": "Tras la obtención de la medalla de plata en la Copa Libertadores, la comisión directiva de Estudiantes trabaja en el rearmado del equipo de Alexander Medina."
+      },
+      {
+        "tema": "n-1k7lmo9",
+        "titulo": "Gerónimo Rulli tiene la chance de ser titular en el Manchester City",
+        "texto": "El arquero de 34 años tiene su primera oportunidad como titular en la Premier League frente a Everton por la fecha 18 del campeonato inglés."
+      },
+      {
+        "tema": "n-5w215s",
+        "titulo": "Atlético Mineiro busca el pase de Tiago Palacios",
+        "texto": "El conjunto brasileño desplegó intenciones por el volante y resta la oferta formal."
+      },
+      {
+        "tema": "n-rf8qmj",
+        "titulo": "Estudiantes negocia con Argentinos Juniors por el pase de Tomás Molina",
+        "texto": "Estudiantes retomó las conversaciones con Argentinos Juniors para intentar concretar la llegada del delantero Tomás Molina, quien tiene deseos de vestir la camiseta albirroja."
+      },
+      {
+        "tema": "n-ocwi42",
+        "titulo": "Benedetti, Kociubinski y Arzamendia dejan Estudiantes para jugar en el exterior",
+        "texto": "En el marco del inicio de la pretemporada en City Bell, Estudiantes resolvió la salida de Gastón Benedetti, Bautista Kociubinski y Santiago Arzamendia."
+      },
+      {
+        "tema": "n-nzt7vi",
+        "titulo": "Alexis Castro renueva su contrato con Estudiantes hasta diciembre de 2028",
+        "texto": "Tras la renovación de José Sosa, Estudiantes concretó la extensión del contrato de Alexis Castro, quien permanecerá en el club hasta diciembre de 2028."
+      },
       {
         "tema": "n-aptwpl",
         "titulo": "Tiago Palacios: la negociación con Boca Juniors quedó en stand by",
         "texto": "El secretario técnico del Pincha, Agustín Alayes, aseguró que el tema está muy frío, aunque la propuesta del Xeneize sigue siendo una opción."
-      },
-      {
-        "tema": "n-19luitp",
-        "titulo": "Alexis Castro renovó con Estudiantes, según Germán García Grova",
-        "texto": "Germán García Grova (@GerGarciaGrova) lo contó en X: \"Alexis Castro renueva con Estudiantes. dos años.\""
-      },
-      {
-        "tema": "n-1lsvebp",
-        "titulo": "Cetré regresó a los entrenamientos en City Bell",
-        "texto": "El colombiano volvió a las prácticas tras un inicio de 2026 complicado."
-      },
-      {
-        "tema": "n-zey32x",
-        "titulo": "Gastón Benedetti es refuerzo de Botafogo de Brasil, según Germán García Grova",
-        "texto": "Germán García Grova (@GerGarciaGrova) lo contó en X: \"Gastón Benedetti refuerza Botafogo. Estudiantes lo da a préstamo con cargo por un año y una opción de compra de por el 70%, tal se destapó en exclusiva.\""
-      },
-      {
-        "tema": "n-rqpz8d",
-        "titulo": "Bautista Kociubinski es refuerzo de Montevideo City Torque de Uruguay, según César Luis Merlo",
-        "texto": "César Luis Merlo (@CLMerlo) lo contó en X: \"Estudiantes (LP) vendió un porcentaje del pase de Bautista Kociubinski a Montevideo City Torque, que lo firmará hasta diciembre de 2028. Además, Alexis Castro renovará mañana con el 'Pincha' por 2 años con opción a un tercero.\""
-      },
-      {
-        "tema": "n-1hqw5q4",
-        "titulo": "Estudiantes jugará la Serie Río de La Plata ante Talleres y Banfield",
-        "texto": "El equipo dirigido por Alexander Medina ya conoce sus rivales y fechas para la Serie Río de La Plata en Uruguay. El Pincha se medirá ante Talleres de Córdoba el martes 12 de enero y frente a Banfield el viernes 15 de ese mismo mes."
-      },
-      {
-        "tema": "n-uvmy4",
-        "titulo": "Sebastián Grazzini dejó el cuerpo técnico de Alexander Medina por motivos familiares",
-        "texto": "El Pincha retomó los entrenamientos el lunes en el Country Club de City Bell para iniciar la pretemporada de cara al 2027, pero con una ausencia en el staff de Alexander Medina."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-30T03:37:00-03:00",
+        "texto": "Estudiantes vuelve a insistir para quedarse con Tomás Molina",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/estudiantes-vuelve-a-insistir-para-quedarse-con-tomas-molina-deportes_1798612663"
+      },
+      {
+        "hora": "2026-12-30T01:14:00-03:00",
+        "texto": "Banfield debutará en la Serie Río de la Plata con pruebas ante Racing y Estudiantes",
+        "fuente": "VAVEL.com",
+        "url": "https://www.vavel.com/ar/futbol-argentino/2026/12/30/banfield/1285535-banfield-disputara-en-enero-la-serie-rio-de-la-plata-2027.html"
+      },
+      {
+        "hora": "2026-12-29T20:46:00-03:00",
+        "texto": "Éxodo en Estudiantes tras la final de la Libertadores: qué jugadores podrían salir",
+        "fuente": "Olé",
+        "url": "https://www.ole.com.ar/estudiantes/estudiantes-salidas-bajas-benedetti-arzamendia-pincha-mansilla_0_yiO8BmkYGQ.html"
+      },
+      {
+        "hora": "2026-12-29T17:40:00-03:00",
+        "texto": "La oportunidad que recibió Gerónimo Rulli en el Manchester City reabre un interrogante en Estudiantes",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/la-oportunidad-que-recibio-geronimo-rulli-el-manchester-city-reabre-un-interrogante-estudiantes-n139711"
+      },
+      {
+        "hora": "2026-12-29T16:39:00-03:00",
+        "texto": "Alexander Medina y una alternativa inesperada que le dio la pretemporada de Estudiantes",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/alexander-medina-y-una-alternativa-inesperada-que-le-dio-la-pretemporada-estudiantes-n139707"
+      },
+      {
+        "hora": "2026-12-29T16:12:00-03:00",
+        "texto": "Benedetti se despide de Estudiantes y seguirá su carrera en Botafogo",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/benedetti-cada-vez-mas-cerca-de-seguir-su-carrera-en-botafogo-deportes_1798492677"
+      },
+      {
+        "hora": "2026-12-29T15:33:00-03:00",
+        "texto": "Estudiantes acordó la salida de Gastón Benedetti al Botafogo",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-acordo-la-salida-gaston-benedetti-al-botafogo-n139702"
+      },
+      {
+        "hora": "2026-12-29T12:27:00-03:00",
+        "texto": "La gran oportunidad de Rulli en Manchester City, ¿lo aleja de Estudiantes?",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/la-gran-oportunidad-de-rulli-en-manchester-city-lo-aleja-de-estudiantes-deportes_1798558063"
+      },
       {
         "hora": "2026-12-29T06:02:00-03:00",
         "texto": "Estudiantes La Plata cede a un jugador clave en la Libertadores a Botafogo",
@@ -53,34 +101,10 @@
         "url": "https://elintransigente.com/2026/12/29/estudiantes-plata-cede-jugador-clave-libertadores-botafogo/"
       },
       {
-        "hora": "2026-12-29T03:30:00-03:00",
-        "texto": "Las caras nuevas en el regreso de Estudiantes",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/las-caras-nuevas-en-el-regreso-de-estudiantes-deportes_1798524248"
-      },
-      {
-        "hora": "2026-12-29T03:29:00-03:00",
-        "texto": "¿Qué falta para que firmen los refuerzos?",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/en-estudiantes-aguardan-por-agustin-marchesin-y-jorge-rodriguez-deportes_1798502168"
-      },
-      {
-        "hora": "2026-12-29T03:28:00-03:00",
-        "texto": "Por ahora, lo de Tiago Palacios a Boca está frío",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/por-ahora-lo-de-tiago-palacios-a-boca-esta-frio-deportes_1798495644"
-      },
-      {
         "hora": "2026-12-28T23:01:00-03:00",
         "texto": "Gastón Benedetti deja Estudiantes de La Plata y se suma a Botafogo",
         "fuente": "La Nación",
         "url": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/"
-      },
-      {
-        "hora": "2026-12-28T17:10:00-03:00",
-        "texto": "Un viejo conocido de Alexander Medina se sumó al cuerpo técnico y tiene un antecedente frente a Estudiantes",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/un-viejo-conocido-alexander-medina-se-sumo-al-cuerpo-tecnico-y-tiene-un-antecedente-frente-estudiantes-n139646"
       },
       {
         "hora": "2026-12-28T15:51:00-03:00",
@@ -95,40 +119,10 @@
         "url": "https://www.ole.com.ar/futbol-internacional/america/botafogo-estudiantes-gaston-benedetti-refuerzo-brasileirao-descenso_0_KKRmV7sSed.html"
       },
       {
-        "hora": "2026-12-28T14:35:00-03:00",
-        "texto": "Estudiantes enfrió la posible llegada de Tiago Palacios a Boca y reveló que espera otra oferta",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-enfrio-la-posible-llegada-tiago-palacios-boca-y-revelo-que-espera-otra-oferta-n139636"
-      },
-      {
-        "hora": "2026-12-28T13:51:00-03:00",
-        "texto": "Estudiantes tiene nuevos rivales confirmados para la Serie Río de La Plata en Uruguay",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-tiene-nuevos-rivales-confirmados-la-serie-rio-la-plata-uruguay-n139633"
-      },
-      {
         "hora": "2026-12-28T12:49:00-03:00",
         "texto": "El Pincha puso primera en el Country Club, con miras a la temporada 2027",
         "fuente": "DeporTV",
         "url": "https://deportv.gob.ar/futbol/pincha-puso-country-club-miras-temporada-2027-nid:20059"
-      },
-      {
-        "hora": "2026-12-28T07:52:00-03:00",
-        "texto": "Matías Mansilla podría dejar Estudiantes y avanzar hacia el fútbol colombiano",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/matias-mansilla-podria-dejar-estudiantes-y-avanzar-hacia-el-futbol-colombiano/"
-      },
-      {
-        "hora": "2026-12-27T09:08:00-03:00",
-        "texto": "Estudiantes podría renovar sus dos laterales: cuatro futbolistas tienen su futuro en duda",
-        "fuente": "Punto Capital",
-        "url": "https://www.puntocapitalnoticias.com/estudiantes-podria-renovar-sus-dos-laterales-cuatro-futbolistas-tienen-su-futuro-en-duda/"
-      },
-      {
-        "hora": "2026-12-26T22:09:00-03:00",
-        "texto": "Un jugador de Boca tiene todo arreglado para irse a Estudiantes de La Plata",
-        "fuente": "Lmneuquen.com",
-        "url": "https://www.lmneuquen.com/deportes/un-jugador-boca-tiene-todo-arreglado-irse-estudiantes-la-plata-n1266339"
       }
     ]
   },

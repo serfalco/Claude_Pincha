@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-21_medina-los-lleva-a-todos_1",
+    "alt": {
+      "es": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
+      "en": "The Estudiantes coaching staff talk during a training session at City Bell.",
+      "pt": "A comissão técnica de Estudiantes conversa durante um treino em City Bell."
+    }
+  },
   "siete": [
     {
       "tema": "n-aptwpl",
@@ -112,23 +120,75 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-21_medina-los-lleva-a-todos_1",
-    "alt": {
-      "es": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
-      "en": "The Estudiantes coaching staff talk during a training session at City Bell.",
-      "pt": "A comissão técnica de Estudiantes conversa durante um treino em City Bell."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-29T20:46:00-03:00",
+      "fuente": "Olé",
+      "url": "https://www.ole.com.ar/estudiantes/estudiantes-salidas-bajas-benedetti-arzamendia-pincha-mansilla_0_yiO8BmkYGQ.html",
+      "texto": {
+        "es": "Éxodo en Estudiantes tras la final de la Libertadores: qué jugadores podrían salir",
+        "en": "Exodus at Estudiantes following Libertadores final: which players could leave",
+        "pt": "Êxodo no Estudiantes após a final da Libertadores: quais jogadores podem sair"
+      }
+    },
+    {
+      "hora": "2026-12-29T17:40:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/la-oportunidad-que-recibio-geronimo-rulli-el-manchester-city-reabre-un-interrogante-estudiantes-n139711",
+      "texto": {
+        "es": "La oportunidad que recibió Gerónimo Rulli en el Manchester City reabre un interrogante en Estudiantes",
+        "en": "Gerónimo Rulli's opportunity at Manchester City reopens question at Estudiantes",
+        "pt": "A oportunidade que Gerónimo Rulli recebeu no Manchester City reabre um interrogação no Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-29T16:39:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/alexander-medina-y-una-alternativa-inesperada-que-le-dio-la-pretemporada-estudiantes-n139707",
+      "texto": {
+        "es": "Alexander Medina y una alternativa inesperada que le dio la pretemporada de Estudiantes",
+        "en": "Alexander Medina handed unexpected option during Estudiantes pre-season",
+        "pt": "Alexander Medina e uma alternativa inesperada que a pré-temporada do Estudiantes lhe proporcionou"
+      }
+    },
+    {
+      "hora": "2026-12-29T16:12:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/benedetti-cada-vez-mas-cerca-de-seguir-su-carrera-en-botafogo-deportes_1798492677",
+      "texto": {
+        "es": "Benedetti se despide de Estudiantes y seguirá su carrera en Botafogo",
+        "en": "Benedetti bids farewell to Estudiantes and will continue his career at Botafogo",
+        "pt": "Benedetti se despede do Estudiantes e continuará sua carreira no Botafogo"
+      }
+    },
+    {
+      "hora": "2026-12-29T15:33:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-acordo-la-salida-gaston-benedetti-al-botafogo-n139702",
+      "texto": {
+        "es": "Estudiantes acordó la salida de Gastón Benedetti al Botafogo",
+        "en": "Estudiantes agree Gastón Benedetti departure to Botafogo",
+        "pt": "Estudiantes acertou a saída de Gastón Benedetti para o Botafogo"
+      }
+    },
+    {
+      "hora": "2026-12-29T12:27:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/la-gran-oportunidad-de-rulli-en-manchester-city-lo-aleja-de-estudiantes-deportes_1798558063",
+      "texto": {
+        "es": "La gran oportunidad de Rulli en Manchester City, ¿lo aleja de Estudiantes?",
+        "en": "Rulli's big opportunity at Manchester City: does it take him away from Estudiantes?",
+        "pt": "A grande oportunidade de Rulli no Manchester City, o afasta do Estudiantes?"
+      }
+    },
     {
       "hora": "2026-12-29T06:02:00-03:00",
       "fuente": "El Intransigente",
       "url": "https://elintransigente.com/2026/12/29/estudiantes-plata-cede-jugador-clave-libertadores-botafogo/",
       "texto": {
         "es": "Estudiantes La Plata cede a un jugador clave en la Libertadores a Botafogo",
-        "en": "Estudiantes loan a key Copa Libertadores player to Botafogo",
-        "pt": "Estudiantes de La Plata cede jogador-chave na Libertadores ao Botafogo"
+        "en": "Estudiantes La Plata let key Copa Libertadores player join Botafogo",
+        "pt": "Estudiantes La Plata empresta jogador chave na Libertadores ao Botafogo"
       }
     },
     {

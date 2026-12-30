@@ -1,83 +1,80 @@
 {
   "hoy": {
-    "titular": "Tiago Palacios: negociação com o Boca Juniors fica em stand-by",
-    "resumen": "O secretário técnico do Pincha, Agustín Alayes, garantiu que o assunto está muito frio, embora a proposta do Xeneize continue sendo uma opção. Germán García Grova (@GerGarciaGrova) publicou no X: \"Alexis Castro renueva con Estudiantes. dos años.\"",
+    "titular": "Alexander Medina busca reformular o elenco após a final da Libertadores",
+    "resumen": "Após a conquista da medalha de prata na Copa Libertadores, a diretoria do Estudiantes trabalha na reformulação da equipe de Alexander Medina. O goleiro de 34 anos tem sua primeira oportunidade como titular na Premier League diante do Everton pela rodada 18 do campeonato inglês.",
     "siete": [
       {
-        "titulo": "Tiago Palacios: negociação com o Boca Juniors fica em stand-by",
+        "titulo": "Alexander Medina busca reformular o elenco após a final da Libertadores",
+        "texto": "Após a conquista da medalha de prata na Copa Libertadores, a diretoria do Estudiantes trabalha na reformulação da equipe de Alexander Medina."
+      },
+      {
+        "titulo": "Gerónimo Rulli tem a chance de ser titular no Manchester City",
+        "texto": "O goleiro de 34 anos tem sua primeira oportunidade como titular na Premier League diante do Everton pela rodada 18 do campeonato inglês."
+      },
+      {
+        "titulo": "Atlético Mineiro busca a contratação de Tiago Palacios",
+        "texto": "A equipe brasileira demonstrou interesse pelo meio-campista e resta a oferta formal."
+      },
+      {
+        "titulo": "Estudiantes negocia com o Argentinos Juniors pela contratação de Tomás Molina",
+        "texto": "O Estudiantes retomou as conversas com o Argentinos Juniors para tentar concretizar a chegada do atacante Tomás Molina, que tem o desejo de vestir a camisa alvirrubra."
+      },
+      {
+        "titulo": "Benedetti, Kociubinski e Arzamendia deixam o Estudiantes para jogar no exterior",
+        "texto": "No âmbito do início da pré-temporada em City Bell, o Estudiantes definiu a saída de Gastón Benedetti, Bautista Kociubinski e Santiago Arzamendia."
+      },
+      {
+        "titulo": "Alexis Castro renova seu contrato com o Estudiantes até dezembro de 2028",
+        "texto": "Após a renovação de José Sosa, o Estudiantes concretizou a extensão do contrato de Alexis Castro, que permanecerá no clube até dezembro de 2028."
+      },
+      {
+        "titulo": "Tiago Palacios: a negociação com o Boca Juniors ficou em stand by",
         "texto": "O secretário técnico do Pincha, Agustín Alayes, garantiu que o assunto está muito frio, embora a proposta do Xeneize continue sendo uma opção."
-      },
-      {
-        "titulo": "Alexis Castro renovou com o Estudiantes, segundo Germán García Grova",
-        "texto": "Germán García Grova (@GerGarciaGrova) publicou no X: \"Alexis Castro renueva con Estudiantes. dos años.\""
-      },
-      {
-        "titulo": "Cetré retorna aos treinos em City Bell",
-        "texto": "O colombiano voltou aos treinamentos após um início de 2026 complicado."
-      },
-      {
-        "titulo": "Gastón Benedetti é reforço do Botafogo do Brasil, segundo Germán García Grova",
-        "texto": "Germán García Grova (@GerGarciaGrova) publicou no X: \"Gastón Benedetti refuerza Botafogo. Estudiantes lo da a préstamo con cargo por un año y una opción de compra de por el 70%, tal se destapó en exclusiva.\""
-      },
-      {
-        "titulo": "Bautista Kociubinski é reforço do Montevideo City Torque do Uruguai, segundo César Luis Merlo",
-        "texto": "César Luis Merlo (@CLMerlo) publicou no X: \"Estudiantes (LP) vendió un porcentaje del pase de Bautista Kociubinski a Montevideo City Torque, que lo firmará hasta diciembre de 2028. Además, Alexis Castro renovará mañana con el 'Pincha' por 2 años con opción a un tercero.\""
-      },
-      {
-        "titulo": "Estudiantes disputará a Serie Río de La Plata contra Talleres e Banfield",
-        "texto": "A equipe comandada por Alexander Medina já conhece seus adversários e datas para a Serie Río de La Plata no Uruguai. O Pincha enfrentará o Talleres de Córdoba na terça-feira, 12 de janeiro, e o Banfield na sexta-feira, 15 desse mesmo mês."
-      },
-      {
-        "titulo": "Sebastián Grazzini deixa a comissão técnica de Alexander Medina por motivos familiares",
-        "texto": "O Pincha retomou os treinos na segunda-feira no Country Club de City Bell para iniciar a pré-temporada visando a 2027, mas com uma ausência na comissão de Alexander Medina."
       }
     ],
     "linea": [
       {
-        "texto": "Estudiantes de La Plata cede jogador-chave na Libertadores ao Botafogo"
+        "texto": "Estudiantes volta a insistir para contratar Tomás Molina"
       },
       {
-        "texto": "As caras novas na reapresentação do Estudiantes"
+        "texto": "Banfield estreará na Serie Río de la Plata com testes contra Racing e Estudiantes"
       },
       {
-        "texto": "O que falta para os reforços assinarem?"
+        "texto": "Êxodo no Estudiantes após a final da Libertadores: quais jogadores podem sair"
       },
       {
-        "texto": "Por enquanto, ida de Tiago Palacios ao Boca está fria"
+        "texto": "A oportunidade que Gerónimo Rulli recebeu no Manchester City reabre um interrogação no Estudiantes"
+      },
+      {
+        "texto": "Alexander Medina e uma alternativa inesperada que a pré-temporada do Estudiantes lhe proporcionou"
+      },
+      {
+        "texto": "Benedetti se despede do Estudiantes e continuará sua carreira no Botafogo"
+      },
+      {
+        "texto": "Estudiantes acertou a saída de Gastón Benedetti para o Botafogo"
+      },
+      {
+        "texto": "A grande oportunidade de Rulli no Manchester City, o afasta do Estudiantes?"
+      },
+      {
+        "texto": "Estudiantes La Plata empresta jogador chave na Libertadores ao Botafogo"
       },
       {
         "texto": "Gastón Benedetti deixa o Estudiantes de La Plata e se junta ao Botafogo"
       },
       {
-        "texto": "Velho conhecido de Alexander Medina integra comissão técnica e tem histórico contra o Estudiantes"
-      },
-      {
         "texto": "Pré-temporada em andamento"
       },
       {
-        "texto": "Após rebaixamento, Botafogo contrata finalista da Libertadores com o Estudiantes para voltar à Primeira Divisão"
+        "texto": "Após o rebaixamento, o Botafogo contratou um finalista da Libertadores com o Estudiantes para voltar à Primeira Divisão"
       },
       {
-        "texto": "Estudiantes esfria possível chegada de Tiago Palacios ao Boca e revela que espera outra proposta"
-      },
-      {
-        "texto": "Estudiantes tem novos adversários confirmados para a Serie Río de La Plata no Uruguai"
-      },
-      {
-        "texto": "O Pincha dá a largada no Country Club visando à temporada 2027"
-      },
-      {
-        "texto": "Matías Mansilla pode deixar o Estudiantes e rumar ao futebol colombiano"
-      },
-      {
-        "texto": "Estudiantes pode renovar suas duas laterais: quatro jogadores têm futuro indefinido"
-      },
-      {
-        "texto": "Jogador do Boca tem tudo acertado para ir ao Estudiantes de La Plata"
+        "texto": "O Pincha acelerou no Country Club, de olho na temporada 2027"
       }
     ],
     "foto": {
-      "alt": "A comissão técnica de Estudiantes conversa durante um treino em City Bell."
+      "alt": "A comissão técnica do Estudiantes conversa durante um treinamento em City Bell."
     }
   },
   "proximos": [
