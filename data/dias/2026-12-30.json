@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-10-21_medina-los-lleva-a-todos_1",
+    "alt": {
+      "es": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
+      "en": "The Estudiantes coaching staff talk during training in City Bell.",
+      "pt": "A comissão técnica do Estudiantes conversa durante um treinamento em City Bell."
+    }
+  },
   "siete": [
     {
       "tema": "n-ju391g",
@@ -112,15 +120,87 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-10-21_medina-los-lleva-a-todos_1",
-    "alt": {
-      "es": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
-      "en": "The Estudiantes coaching staff talk during training in City Bell.",
-      "pt": "A comissão técnica do Estudiantes conversa durante um treinamento em City Bell."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-30T19:39:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/deportes/la-continuidad-eros-mancuso-estudiantes-se-complica-que-paso-n139785",
+      "texto": {
+        "es": "La continuidad de Eros Mancuso en Estudiantes se complica: ¿qué pasó?",
+        "en": "Eros Mancuso's stay at Estudiantes hits a snag: what happened?",
+        "pt": "A continuidade de Eros Mancuso no Estudiantes se complica: o que aconteceu?"
+      }
+    },
+    {
+      "hora": "2026-12-30T18:37:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2026/12/30/giro-inesperado-en-el-futuro-de-agustin-marchesin-planto-a-estudiantes-y-jugara-en-otro-grande-tras-su-salida-de-boca/",
+      "texto": {
+        "es": "Giro inesperado en el futuro de Agustín Marchesín: plantó a Estudiantes y jugará en otro “grande” tras su salida de Boca",
+        "en": "Unexpected twist in Agustín Marchesín's future: he snubbed Estudiantes and will play for another 'big' club after leaving Boca",
+        "pt": "Reviravolta no futuro de Agustín Marchesín: deixou o Estudiantes na mão e jogará em outro “grande” após sua saída do Boca"
+      }
+    },
+    {
+      "hora": "2026-12-30T18:28:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/deportes/matias-pellegrini-se-despidio-velez-se-puede-ilusionar-estudiantes-su-regreso-n139781",
+      "texto": {
+        "es": "Matías Pellegrini se despidió de Vélez: ¿se puede ilusionar Estudiantes con su regreso?",
+        "en": "Matías Pellegrini bids farewell to Vélez: can Estudiantes dream of his return?",
+        "pt": "Matías Pellegrini se despediu do Vélez: o Estudiantes pode se iludir com seu retorno?"
+      }
+    },
+    {
+      "hora": "2026-12-30T15:59:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-renovacion-alexis-castro-dos-anos-mas-n139778",
+      "texto": {
+        "es": "Estudiantes anunció la renovación de Alexis Castro por dos años más",
+        "en": "Estudiantes announced Alexis Castro's renewal for two more years",
+        "pt": "Estudiantes anunciou a renovação de Alexis Castro por mais dois anos"
+      }
+    },
+    {
+      "hora": "2026-12-30T15:58:00-03:00",
+      "fuente": "Club",
+      "url": "https://estudiantesdelaplata.com/final-del-primer-mini-ciclo/",
+      "texto": {
+        "es": "Final del primer «mini ciclo»",
+        "en": "End of the first 'mini cycle'",
+        "pt": "Fim do primeiro «miniciclo»"
+      }
+    },
+    {
+      "hora": "2026-12-30T13:58:00-03:00",
+      "fuente": "Lmneuquen.com",
+      "url": "https://www.lmneuquen.com/deportes/agustin-marchesin-planto-estudiantes-la-plata-y-atajara-uno-los-cinco-grandes-n1266814",
+      "texto": {
+        "es": "Agustín Marchesín plantó a Estudiantes de La Plata y atajará en uno de los cinco grandes",
+        "en": "Agustín Marchesín snubs Estudiantes de La Plata and will keep goal for one of the big five",
+        "pt": "Agustín Marchesín deixou o Estudiantes de La Plata na mão e vai defensor um dos cinco grandes"
+      }
+    },
+    {
+      "hora": "2026-12-30T12:56:00-03:00",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/fixture-de-boca-en-el-torneo-apertura-2026-nid30122026/",
+      "texto": {
+        "es": "Fixture de Boca en el Torneo Apertura 2026",
+        "en": "Boca's fixture list in the Torneo Apertura 2026",
+        "pt": "Tabela do Boca no Torneo Apertura 2026"
+      }
+    },
+    {
+      "hora": "2026-12-30T11:55:00-03:00",
+      "fuente": "www.examedia.com.ar",
+      "url": "https://www.examedia.com.ar/portada/post/88523597",
+      "texto": {
+        "es": "Gastón Benedetti El larroquense se despide de Estudiantes de La Plata y seguirá su carrera en Botafogo de Brasil",
+        "en": "Gastón Benedetti: The Larroque native says goodbye to Estudiantes de La Plata and will continue his career at Botafogo in Brazil",
+        "pt": "Gastón Benedetti: o larroquense se despede do Estudiantes de La Plata e seguirá sua carreira no Botafogo, do Brasil"
+      }
+    },
     {
       "hora": "2026-12-30T03:37:00-03:00",
       "fuente": "El Día",

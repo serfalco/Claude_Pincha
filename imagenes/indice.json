@@ -4927,7 +4927,9 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/09/IMG_7111-1024x768.jpg",
       "alt": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
-      "usos": [],
+      "usos": [
+        "hoy"
+      ],
       "foco": [
         0.5,
         0.68
@@ -5677,9 +5679,7 @@
       "credito": null,
       "original": "https://estudiantesdelaplata.com/wp-content/uploads/2026/10/Copia-de-IMG-0471-1024x551.jpg",
       "alt": "El cuerpo técnico de Estudiantes conversa durante un entrenamiento en City Bell.",
-      "usos": [
-        "hoy"
-      ]
+      "usos": []
     },
     {
       "id": "2026-10-22_a-todo-o-nada-en-el-maracana_1",
