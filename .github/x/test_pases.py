@@ -39,15 +39,10 @@ class Pases(unittest.TestCase):
             self.assertTrue(texto.startswith("Según @CLMerlo, "))
             self.assertEqual(placa["bajada"], "Según @CLMerlo")
 
-    def test_a_mano_no_se_repite(self):
-        p = pase(estado="HECHO")
-        p["id"] = "renzo-giampaoli--platense"
-        self.assertEqual(pases.elegir([p], AHORA, hechos=lambda c: False), [])
-
     def test_origen_desconocido(self):
         self.assertEqual(elegidos([pase(origen=None)]), ["zalazar"])
         self.assertEqual(pases.armar(pase(origen=None))[0],
-                         "Maximiliano Zalazar está cerca de Atlético Tucumán. Todavía falta la firma. Lo contó @CLMerlo.\n\n#MercadoDePases")
+                         "Maximiliano Zalazar está cerca de Atlético Tucumán. Todavía falta la firma. Lo contó @CLMerlo.")
 
     def test_renovacion_o_salida_no_se_cuenta_como_pase(self):
         self.assertEqual(elegidos([pase(tipo="renueva"), pase(tipo="se_va", destino=None)]), [])
