@@ -60,7 +60,9 @@ Cuando arranque el Apertura vas a tener los resultados en vivo, las tablas, las 
 
 Es gratis y no te vamos a pedir que apuestes a nada. Bastante sufrís ya.
 
-Pasá, que recién abrimos: https://golgolgol.com.ar""",
+Pasá, que recién abrimos: https://golgolgol.com.ar
+
+#FutbolArgentino""",
      "2027-01-01-hola.png"),
     ("2027-01-03 19:00", """Domingo, asado familiar, juega tu equipo. Tenés el celu abajo de la mesa y tu suegra te está hablando.
 
@@ -68,7 +70,9 @@ Para eso estamos. En GOL GOL GOL activás los avisos de tu club y te llegan los 
 
 Y si podés mirar, está el partido en vivo, con el resto de la fecha al lado.
 
-Dejalo listo ahora, que el Apertura arranca en tres semanas y tu suegra ya está calentando: https://golgolgol.com.ar/alertas/""",
+Dejalo listo ahora, que el Apertura arranca en tres semanas y tu suegra ya está calentando: https://golgolgol.com.ar/alertas/
+
+#Apertura2027 #FutbolArgentino""",
      "2027-01-03-suegra.png"),
     ("2027-01-05 19:00", """Falta poco para que vuelva el fútbol y ya leíste tres veces que un 9 "está a detalles".
 
@@ -80,8 +84,44 @@ Mientras tanto, en GOL GOL GOL tenés:
 
 Y cuando arranque el torneo, resultados en vivo, tablas y formaciones.
 
-Todo gratis y en los colores de tu club. ¿De quién sos? https://golgolgol.com.ar/clubes/""",
+Todo gratis y en los colores de tu club. ¿De quién sos? https://golgolgol.com.ar/clubes/
+
+#FutbolArgentino""",
      "2027-01-05-detalles.png"),
+    ("2027-01-06 19:00", """Boca y River jugaron 65 superclásicos oficiales desde 2000. Boca ganó 22, River ganó 21 y empataron 22. Goles: 67 cada uno.
+
+O sea, más de 25 años a los gritos en el asado para terminar casi iguales. Igual el domingo tu cuñado te va a decir que no hay comparación.
+
+En GOL GOL GOL está el historial completo, partido por partido, para que discutas con pruebas. Y si lo tuyo es otro clásico, también está.
+
+Llevalo al asado: https://golgolgol.com.ar/historial/boca-juniors-vs-river-plate/
+
+#Boca #River""",
+     "2027-01-06-historial.png"),
+    ("2027-01-08 19:00", """Diccionario para sobrevivir al mercado de pases:
+
+"Hay interés": alguien vio un video suyo.
+"Hubo un llamado": no atendió nadie.
+"Gusta mucho": a nosotros también, y no por eso viene.
+"Se enfrió": nunca estuvo caliente.
+"Pasó la revisión médica": ahora sí, andá averiguando el precio de la camiseta.
+
+En GOL GOL GOL te contamos los pases de tu club y te decimos qué es rumor, qué está avanzado y qué es un hecho, con el periodista que lo contó. Así sabés cuándo ilusionarte y cuándo seguir con la siesta.
+
+https://golgolgol.com.ar/mercado/
+
+#MercadoDePases""",
+     "2027-01-08-diccionario.png"),
+    ("2027-01-10 19:00", """En 2026 los clubes argentinos ganaron nueve títulos y se los repartieron entre seis: Boca tres, River dos, y Lanús, Belgrano, Central y Estudiantes uno cada uno.
+
+Si el tuyo no está en la lista, bienvenido: somos 24 clubes y el asado lo hacemos igual.
+
+Lo bueno de enero es que hoy estamos todos a la misma distancia de la vuelta olímpica. Dura hasta la primera fecha, así que aprovechá.
+
+Los títulos de tu club, uno por uno, están en GOL GOL GOL: https://golgolgol.com.ar/palmares/
+
+#FutbolArgentino""",
+     "2027-01-10-nueve.png"),
 ]
 MAX_FINALES = 8  # por corrida; el plan gratis de Buffer guarda hasta 10 en cola
 GRANDES = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
@@ -157,12 +197,12 @@ def post_final(m):
 
 
 def programar_agenda():
-    """Deja en Buffer los tuits de AGENDA de las próximas 24 h, una sola vez cada uno."""
+    """Deja en Buffer los tuits de AGENDA de las próximas 96 h, una sola vez cada uno."""
     ahora = ahora_ar()
     for cuando, texto, imagen in AGENDA:
         momento = datetime.strptime(cuando, "%Y-%m-%d %H:%M").replace(tzinfo=AR)
         clave = f"gol-agenda-{cuando}"
-        if not ahora < momento <= ahora + timedelta(hours=24) or ya_hecho(clave):
+        if not ahora < momento <= ahora + timedelta(hours=96) or ya_hecho(clave):
             continue
         if publicar(CANAL, texto, momento, f"img/{imagen}" if imagen else None):
             marcar(clave)
