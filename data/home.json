@@ -1,28 +1,23 @@
 {
   "simulado": false,
-  "actualizado": "2026-12-31T07:09:00-03:00",
+  "actualizado": "2027-01-01T07:08:00-03:00",
   "hoy": {
-    "titular": "Mateo Retegui fue ofrecido a River y suena para volver al país",
+    "titular": "Gabriel Mercado desmintió que tiene un arreglo para jugar en Deportivo Madryn",
     "foto": {
       "id": "2026-09-17_semifinalista-de-america_3",
       "alt": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores."
     },
-    "resumen": "Mateo Retegui, ex jugador de Estudiantes, suena para regresar al fútbol argentino y fue ofrecido a River. La continuidad de Eros Mancuso en Estudiantes atraviesa horas decisivas debido a que Fortaleza de Brasil elevó sus pretensiones económicas por el lateral.",
+    "resumen": "El ex Estudiantes Gabriel Mercado salió al cruce tras los rumores que lo vinculaban con un regreso al fútbol argentino para defender al recién ascendido Deportivo Madryn. Santiago Arzamendia confirmó su alejamiento de Estudiantes de La Plata a través de sus redes sociales. El lateral por izquierda regresará a su Paraguay natal a préstamo para vestir los colores de Libertad hasta diciembre del 2027.",
     "siete": [
       {
-        "tema": "n-zl7sdy",
-        "titulo": "Mateo Retegui fue ofrecido a River y suena para volver al país",
-        "texto": "Mateo Retegui, ex jugador de Estudiantes, suena para regresar al fútbol argentino y fue ofrecido a River."
+        "tema": "n-iumqxl",
+        "titulo": "Gabriel Mercado desmintió que tiene un arreglo para jugar en Deportivo Madryn",
+        "texto": "El ex Estudiantes Gabriel Mercado salió al cruce tras los rumores que lo vinculaban con un regreso al fútbol argentino para defender al recién ascendido Deportivo Madryn."
       },
       {
-        "tema": "n-zwbkb7",
-        "titulo": "Eros Mancuso quiere seguir en Estudiantes pese al aumento de Fortaleza",
-        "texto": "La continuidad de Eros Mancuso en Estudiantes atraviesa horas decisivas debido a que Fortaleza de Brasil elevó sus pretensiones económicas por el lateral."
-      },
-      {
-        "tema": "n-1fgql4b",
-        "titulo": "Agustín Marchesín rechazó a Estudiantes y firmará con Independiente",
-        "texto": "El arquero Agustín Marchesín, de 38 años, decidió cambiar su destino y no se sumará a Estudiantes de La Plata."
+        "tema": "n-1uvdxy4",
+        "titulo": "Santiago Arzamendia deja Estudiantes para jugar en Libertad",
+        "texto": "Santiago Arzamendia confirmó su alejamiento de Estudiantes de La Plata a través de sus redes sociales. El lateral por izquierda regresará a su Paraguay natal a préstamo para vestir los colores de Libertad hasta diciembre del 2027."
       },
       {
         "tema": "n-nzt7vi",
@@ -30,22 +25,75 @@
         "texto": "Estudiantes de La Plata confirmó el miércoles la extensión del contrato de Alexis Castro, quien permanecerá en el club por dos temporadas más."
       },
       {
-        "tema": "n-wx1sov",
-        "titulo": "Estudiantes iniciará la construcción de los codos de UNO tras un acuerdo",
-        "texto": "Estudiantes de La Plata alcanzó un acuerdo con una empresa para financiar y comenzar la construcción de los codos de su estadio."
+        "tema": "n-lhi5ma",
+        "titulo": "Mauro Silvera es el principal apuntado para reforzar el arco de Estudiantes",
+        "texto": "Tras el retiro de Fernando Muslera, el Pincha busca un competidor para Fabricio Iacovich y puso la mira en el uruguayo Mauro Silvera."
       },
       {
-        "tema": "n-jp0uve",
-        "titulo": "Estudiantes sondea a Elías Gómez para reforzar la banda izquierda",
-        "texto": "Estudiantes de La Plata realizó una consulta inicial por Elías Gómez para reforzar el lateral izquierdo. El defensor de Vélez aparece en el radar del Pincha para cubrir las salidas de Benedetti y Santiago Arzamendia, en un contexto donde Tomás Palacios se encuentra lesionado."
+        "tema": "n-18t686m",
+        "titulo": "Gastón Benedetti está cerca de sumarse al Botafogo",
+        "texto": "Estudiantes de La Plata está a detalles de concretar la transferencia del lateral Gastón Benedetti al Botafogo de Brasil."
       },
       {
-        "tema": "n-ftzjfw",
-        "titulo": "Tiago Palacios suena para Atlético Mineiro por pedido de Eduardo Domínguez",
-        "texto": "Atlético Mineiro se sumó como interesado en Tiago Palacios por pedido de Eduardo Domínguez, quien dirigió al atacante en su ciclo anterior en el Pincha."
+        "tema": "n-zl7sdy",
+        "titulo": "Mateo Retegui fue ofrecido a River y suena para volver al país",
+        "texto": "Mateo Retegui, ex jugador de Estudiantes, suena para regresar al fútbol argentino y fue ofrecido a River."
+      },
+      {
+        "tema": "n-ld3nhn",
+        "titulo": "Agustín Marchesín rechazó a Estudiantes y arregló su llegada a Independiente",
+        "texto": "El arquero Agustín Marchesín, quien terminó su contrato con Boca, tenía un acuerdo de palabra con Estudiantes para sumarse por dos temporadas."
       }
     ],
     "linea": [
+      {
+        "hora": "2026-12-31T19:45:00-03:00",
+        "texto": "\"Nos vemos a la vuelta\": Santiago Arzamendia se despidió de Estudiantes antes de irse a préstamo a Paraguay",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/nos-vemos-la-vuelta-santiago-arzamendia-se-despidio-estudiantes-antes-irse-prestamo-paraguay-n139819"
+      },
+      {
+        "hora": "2026-12-31T15:42:00-03:00",
+        "texto": "“Toca irme con el corazón dolido”: Santiago Arzamendia confirmó su salida de Estudiantes",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/toca-irme-con-el-corazon-dolido-santiago-arzamendia-confirmo-su-salida-de-estudiantes-deportes_1798742547"
+      },
+      {
+        "hora": "2026-12-31T15:30:00-03:00",
+        "texto": "Agustín Marchesín deja Boca Juniors y se convierte en nuevo arquero de Independiente tras descartar a Estudiantes de La Plata",
+        "fuente": "Pulzo",
+        "url": "https://www.pulzo.com/deportes/futbol/marchesin-firma-con-independiente-y-rechaza-estudiantes-el-inesperado-giro-en-argentina-PP5391730A"
+      },
+      {
+        "hora": "2026-12-31T12:28:00-03:00",
+        "texto": "Paredes fue votado como \"Rey de América 2026\" y un jugador de Estudiantes quedó en el top",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/paredes-fue-votado-como-rey-de-america-2026-y-un-jugador-de-estudiantes-quedo-en-el-top-deportes_1798730882"
+      },
+      {
+        "hora": "2026-12-31T11:47:00-03:00",
+        "texto": "Anularon el juicio oral que condenó a Diego García en La Plata por abuso sexual y recuperó la libertad",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/la-plata/anularon-el-juicio-oral-que-condeno-diego-garcia-la-plata-abuso-sexual-y-recupero-la-libertad-n139804"
+      },
+      {
+        "hora": "2026-12-31T09:30:00-03:00",
+        "texto": "Estudiantes bordó su estrella 20, volvió a la final de la Copa Libertadores y dividió opiniones",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/estudiantes-bordo-su-estrella-20-volvio-la-final-la-copa-libertadores-y-dividio-opiniones-n138634"
+      },
+      {
+        "hora": "2026-12-31T08:22:00-03:00",
+        "texto": "De Estudiantes a Gimnasia: la historia de los africanos en el fútbol argentino",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/de-estudiantes-a-gimnasia-la-historia-de-los-africanos-en-el-futbol-argentino/"
+      },
+      {
+        "hora": "2026-12-31T07:56:00-03:00",
+        "texto": "Estudiantes con todo confirmado para su pretemporada en Uruguay",
+        "fuente": "Punto Capital",
+        "url": "https://www.puntocapitalnoticias.com/estudiantes-con-todo-confirmado-para-su-pretemporada-en-uruguay/"
+      },
       {
         "hora": "2026-12-31T02:25:00-03:00",
         "texto": "Estudiantes sigue con los trabajos en City Bell",
@@ -53,40 +101,10 @@
         "url": "https://www.eldia.com/deportes/estudiantes-sigue-con-los-trabajos-en-city-bell-deportes_1798694711"
       },
       {
-        "hora": "2026-12-31T02:24:00-03:00",
-        "texto": "Alexis Castro renovó con el Pincha hasta 2028",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/alexis-castro-renovo-con-el-pincha-hasta-2028-deportes_1798694651"
-      },
-      {
-        "hora": "2026-12-31T02:03:00-03:00",
-        "texto": "Un maestro Presidente por los estudiantes",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/opinion/un-maestro-presidente-por-los-estudiantes-opinion_1798693385"
-      },
-      {
-        "hora": "2026-12-30T19:39:00-03:00",
-        "texto": "La continuidad de Eros Mancuso en Estudiantes se complica: ¿qué pasó?",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/deportes/la-continuidad-eros-mancuso-estudiantes-se-complica-que-paso-n139785"
-      },
-      {
         "hora": "2026-12-30T18:37:00-03:00",
         "texto": "Giro inesperado en el futuro de Agustín Marchesín: plantó a Estudiantes y jugará en otro “grande” tras su salida de Boca",
         "fuente": "Infobae",
         "url": "https://www.infobae.com/deportes/2026/12/30/giro-inesperado-en-el-futuro-de-agustin-marchesin-planto-a-estudiantes-y-jugara-en-otro-grande-tras-su-salida-de-boca/"
-      },
-      {
-        "hora": "2026-12-30T18:28:00-03:00",
-        "texto": "Matías Pellegrini se despidió de Vélez: ¿se puede ilusionar Estudiantes con su regreso?",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/deportes/matias-pellegrini-se-despidio-velez-se-puede-ilusionar-estudiantes-su-regreso-n139781"
-      },
-      {
-        "hora": "2026-12-30T15:59:00-03:00",
-        "texto": "Estudiantes anunció la renovación de Alexis Castro por dos años más",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-renovacion-alexis-castro-dos-anos-mas-n139778"
       },
       {
         "hora": "2026-12-30T15:58:00-03:00",
@@ -101,34 +119,16 @@
         "url": "https://www.lmneuquen.com/deportes/agustin-marchesin-planto-estudiantes-la-plata-y-atajara-uno-los-cinco-grandes-n1266814"
       },
       {
+        "hora": "2026-12-30T13:05:00-03:00",
+        "texto": "Agustín Marchesín plantó a Estudiantes de La Plata y arregló para sumarse a Independiente",
+        "fuente": "Yahoo",
+        "url": "https://es-us.noticias.yahoo.com/deportes/agust%C3%ADn-marches%C3%ADn-plant%C3%B3-estudiantes-plata-160500678.html"
+      },
+      {
         "hora": "2026-12-30T12:56:00-03:00",
         "texto": "Fixture de Boca en el Torneo Apertura 2026",
         "fuente": "La Nación",
         "url": "https://www.lanacion.com.ar/deportes/futbol/fixture-de-boca-en-el-torneo-apertura-2026-nid30122026/"
-      },
-      {
-        "hora": "2026-12-30T11:55:00-03:00",
-        "texto": "Gastón Benedetti El larroquense se despide de Estudiantes de La Plata y seguirá su carrera en Botafogo de Brasil",
-        "fuente": "www.examedia.com.ar",
-        "url": "https://www.examedia.com.ar/portada/post/88523597"
-      },
-      {
-        "hora": "2026-12-29T20:46:00-03:00",
-        "texto": "Éxodo en Estudiantes tras la final de la Libertadores: qué jugadores podrían salir",
-        "fuente": "Olé",
-        "url": "https://www.ole.com.ar/estudiantes/estudiantes-salidas-bajas-benedetti-arzamendia-pincha-mansilla_0_yiO8BmkYGQ.html"
-      },
-      {
-        "hora": "2026-12-29T06:02:00-03:00",
-        "texto": "Estudiantes La Plata cede a un jugador clave en la Libertadores a Botafogo",
-        "fuente": "El Intransigente",
-        "url": "https://elintransigente.com/2026/12/29/estudiantes-plata-cede-jugador-clave-libertadores-botafogo/"
-      },
-      {
-        "hora": "2026-12-28T21:11:00-03:00",
-        "texto": "Gastón Benedetti deja Estudiantes de La Plata y se suma a Botafogo",
-        "fuente": "La Nación",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/"
       }
     ]
   },

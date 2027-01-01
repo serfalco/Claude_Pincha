@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-17_semifinalista-de-america_3",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
+      "en": "The Estudiantes players celebrate on the pitch qualifying for the semi-finals of the Copa Libertadores.",
+      "pt": "Os jogadores do Estudiantes comemoram no gramado a classificação para as semifinais da Copa Libertadores."
+    }
+  },
   "siete": [
     {
       "tema": "n-zl7sdy",
@@ -112,22 +120,94 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-17_semifinalista-de-america_3",
-    "alt": {
-      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
-      "en": "The Estudiantes players celebrate on the pitch qualifying for the semi-finals of the Copa Libertadores.",
-      "pt": "Os jogadores do Estudiantes comemoram no gramado a classificação para as semifinais da Copa Libertadores."
-    }
-  },
   "linea": [
+    {
+      "hora": "2026-12-31T19:45:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/nos-vemos-la-vuelta-santiago-arzamendia-se-despidio-estudiantes-antes-irse-prestamo-paraguay-n139819",
+      "texto": {
+        "es": "\"Nos vemos a la vuelta\": Santiago Arzamendia se despidió de Estudiantes antes de irse a préstamo a Paraguay",
+        "en": "\"See you when I get back\": Santiago Arzamendia bids farewell to Estudiantes before leaving on loan to Paraguay",
+        "pt": "\"A gente se vê na volta\": Santiago Arzamendia se despediu do Estudiantes antes de ir por empréstimo ao Paraguai"
+      }
+    },
+    {
+      "hora": "2026-12-31T15:42:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/toca-irme-con-el-corazon-dolido-santiago-arzamendia-confirmo-su-salida-de-estudiantes-deportes_1798742547",
+      "texto": {
+        "es": "“Toca irme con el corazón dolido”: Santiago Arzamendia confirmó su salida de Estudiantes",
+        "en": "\"I leave with a heavy heart\": Santiago Arzamendia confirms his departure from Estudiantes",
+        "pt": "“Chegou a hora de ir com o coração doído”: Santiago Arzamendia confirmou sua saída do Estudiantes"
+      }
+    },
+    {
+      "hora": "2026-12-31T15:30:00-03:00",
+      "fuente": "Pulzo",
+      "url": "https://www.pulzo.com/deportes/futbol/marchesin-firma-con-independiente-y-rechaza-estudiantes-el-inesperado-giro-en-argentina-PP5391730A",
+      "texto": {
+        "es": "Agustín Marchesín deja Boca Juniors y se convierte en nuevo arquero de Independiente tras descartar a Estudiantes de La Plata",
+        "en": "Agustín Marchesín leaves Boca Juniors to become Independiente's new goalkeeper after ruling out Estudiantes de La Plata",
+        "pt": "Agustín Marchesín deixa o Boca Juniors e é o novo goleiro do Independiente após descartar o Estudiantes de La Plata"
+      }
+    },
+    {
+      "hora": "2026-12-31T12:28:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/paredes-fue-votado-como-rey-de-america-2026-y-un-jugador-de-estudiantes-quedo-en-el-top-deportes_1798730882",
+      "texto": {
+        "es": "Paredes fue votado como \"Rey de América 2026\" y un jugador de Estudiantes quedó en el top",
+        "en": "Paredes is voted \"Rey de América 2026\" and an Estudiantes player makes the top ranking",
+        "pt": "Paredes foi eleito \"Rei da América 2026\" e jogador do Estudiantes ficou no top"
+      }
+    },
+    {
+      "hora": "2026-12-31T11:47:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/la-plata/anularon-el-juicio-oral-que-condeno-diego-garcia-la-plata-abuso-sexual-y-recupero-la-libertad-n139804",
+      "texto": {
+        "es": "Anularon el juicio oral que condenó a Diego García en La Plata por abuso sexual y recuperó la libertad",
+        "en": "Trial that convicted Diego García of sexual abuse in La Plata is overturned and he is released",
+        "pt": "Anularam o julgamento que condenou Diego García em La Plata por abuso sexual e ele recuperou a liberdade"
+      }
+    },
+    {
+      "hora": "2026-12-31T09:30:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/estudiantes-bordo-su-estrella-20-volvio-la-final-la-copa-libertadores-y-dividio-opiniones-n138634",
+      "texto": {
+        "es": "Estudiantes bordó su estrella 20, volvió a la final de la Copa Libertadores y dividió opiniones",
+        "en": "Estudiantes clinched their 20th star, returned to the Copa Libertadores final and divided opinion",
+        "pt": "Estudiantes bordou sua 20ª estrela, voltou à final da Copa Libertadores e dividiu opiniões"
+      }
+    },
+    {
+      "hora": "2026-12-31T08:22:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/de-estudiantes-a-gimnasia-la-historia-de-los-africanos-en-el-futbol-argentino/",
+      "texto": {
+        "es": "De Estudiantes a Gimnasia: la historia de los africanos en el fútbol argentino",
+        "en": "From Estudiantes to Gimnasia: the history of African players in Argentine football",
+        "pt": "Do Estudiantes ao Gimnasia: a história dos africanos no futebol argentino"
+      }
+    },
+    {
+      "hora": "2026-12-31T07:56:00-03:00",
+      "fuente": "Punto Capital",
+      "url": "https://www.puntocapitalnoticias.com/estudiantes-con-todo-confirmado-para-su-pretemporada-en-uruguay/",
+      "texto": {
+        "es": "Estudiantes con todo confirmado para su pretemporada en Uruguay",
+        "en": "Estudiantes confirm all details for their pre-season in Uruguay",
+        "pt": "Estudiantes tem tudo confirmado para sua pré-temporada no Uruguai"
+      }
+    },
     {
       "hora": "2026-12-31T02:25:00-03:00",
       "fuente": "El Día",
       "url": "https://www.eldia.com/deportes/estudiantes-sigue-con-los-trabajos-en-city-bell-deportes_1798694711",
       "texto": {
         "es": "Estudiantes sigue con los trabajos en City Bell",
-        "en": "Estudiantes continue training at City Bell",
+        "en": "Estudiantes continue work in City Bell",
         "pt": "Estudiantes segue com os trabalhos em City Bell"
       }
     },
