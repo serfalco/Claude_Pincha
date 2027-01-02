@@ -122,6 +122,104 @@ Los títulos de tu club, uno por uno, están en GOL GOL GOL: https://golgolgol.c
 
 #FutbolArgentino""",
      "2027-01-10-nueve.png"),
+    # Los diez del 12 al 22/1 (OK de Tres 31/12/2026).
+    ("2027-01-12 19:00", """Hay preguntas importantes en la vida: ¿me querés?, ¿tenemos hijos?, ¿de qué trabajás? Y después está la que hacemos todas las semanas: ¿a qué hora juega?
+
+En GOL GOL GOL cada club tiene su página con esa respuesta y nada de vueltas: día, rival, de local o de visitante, y los partidos que siguen. Cuando confirman la hora, aparece sola.
+
+También te dice cuándo es el clásico, para que nadie te arme un casamiento ese domingo.
+
+La de Boca, que es la que más nos piden: https://golgolgol.com.ar/clubes/boca-juniors/cuando-juega/
+
+#Boca #Apertura2027""",
+     "2027-01-12-cuando.png"),
+    ("2027-01-13 19:00", """Belgrano y Talleres jugaron 43 clásicos oficiales desde 2000. Talleres ganó 11, Belgrano 10 y los otros 22 fueron empates.
+
+Más de la mitad de las veces, en Córdoba nadie pudo gastar a nadie al día siguiente. Para un cordobés eso no es un empate, es una tortura.
+
+El historial completo, partido por partido, está en GOL GOL GOL. Úsese con responsabilidad y con fernet: https://golgolgol.com.ar/historial/belgrano-vs-talleres/
+
+#Belgrano #Talleres""",
+     "2027-01-13-cordoba.png"),
+    ("2027-01-14 19:00", """El amistoso de verano no vale nada. Por eso lo vamos a mirar entero, vamos a insultar al lateral nuevo a los diez minutos y vamos a decir que un pibe de la reserva es el próximo diez de la Selección.
+
+Lo que se viene: mañana Estudiantes contra Banfield, el sábado Gimnasia contra Colo Colo y el martes River contra Inter Miami.
+
+En GOL GOL GOL están los amistosos con día y hora. Los que se confirman se van sumando: https://golgolgol.com.ar/envivo/
+
+#FutbolArgentino""",
+     "2027-01-14-amistoso.png"),
+    ("2027-01-16 19:00", """Todos tenemos un tío que cuenta como título un cuadrangular en Mar del Plata.
+
+En GOL GOL GOL no contamos copas falopas. El palmarés tiene 316 títulos oficiales en 26 competiciones, cada uno con su año y su fuente. Amistosos, cuadrangulares y copas de verano quedan afuera, aunque el tío llore.
+
+Buscá tu club y llevá el número a la próxima discusión. Si te da bajo, siempre podés decir que lo importante es el sentimiento: https://golgolgol.com.ar/palmares/
+
+#FutbolArgentino""",
+     "2027-01-16-falopas.png"),
+    ("2027-01-17 19:00", """En 2027 hay trece equipos argentinos en las copas.
+
+🏆 Libertadores: Boca, River, Belgrano, Platense, Central, Argentinos e Independiente Rivadavia, que arranca en la fase previa.
+🏆 Sudamericana: Gimnasia, Vélez, Instituto, Lanús, Estudiantes y Barracas.
+
+Sumale el torneo y la Copa Argentina, y vas a tener fútbol casi toda la semana. Andá avisando en el trabajo que este año venís flojo de defensas.
+
+Quién juega qué, y por qué se clasificó, está en GOL GOL GOL: https://golgolgol.com.ar/copas/
+
+#Libertadores #Sudamericana""",
+     "2027-01-17-copas.png"),
+    ("2027-01-18 19:00", """Falta menos de una semana para que arranque el Apertura. Tu cuñado ya tiene el once. El del kiosco tiene el once. El único que todavía duda es el técnico, que es al que le pagan.
+
+En GOL GOL GOL podés armar el tuyo: elegís tu club, ponés a tus once y te queda una imagen para mandarla al grupo de WhatsApp y que te digan que no sabés nada.
+
+Dale, demostrá que el problema siempre fue que no te llamaron a vos: https://golgolgol.com.ar/once/
+
+#Apertura2027 #FutbolArgentino""",
+     "2027-01-18-once.png"),
+    ("2027-01-19 12:00", """Hoy a las 20 River recibe a Inter Miami en el Monumental. Es un amistoso, así que el hincha ya tiene las dos frases preparadas.
+
+Si gana: "este equipo está para todo".
+Si pierde: "era un amistoso, había que probar".
+
+Las dos son válidas y ninguna se puede discutir hasta el domingo, cuando arranca el Apertura contra Gimnasia.
+
+El próximo partido de River y todos los que siguen están en GOL GOL GOL: https://golgolgol.com.ar/clubes/river-plate/cuando-juega/
+
+#River #InterMiami""",
+     "2027-01-19-miami.png"),
+    ("2027-01-20 19:00", """Vuelve el fútbol. En la primera fecha del Apertura hay Estudiantes contra Boca, River contra Gimnasia, Racing contra Godoy Cruz, Lanús contra San Lorenzo, Tigre contra Vélez y partido para todos los demás.
+
+Después de un verano entero leyendo rumores y mirando amistosos, por fin tenemos una excusa seria para no ir a ningún cumpleaños.
+
+Andá avisando en tu casa. Mejor hoy, con flores, que el domingo, con el televisor prendido.
+
+La fecha completa está en GOL GOL GOL, y cuando ruede la pelota la seguís en vivo desde ahí: https://golgolgol.com.ar/fecha/
+
+#Apertura2027 #LigaProfesional""",
+     "2027-01-20-finde.png"),
+    ("2027-01-21 19:00", """Atención: en este momento tu equipo está puntero.
+
+Cero puntos, cero derrotas y el arco invicto. No importa de quién seas, ni lo que pasó el año pasado, ni ese 9 que no llegó. Hoy estás primero.
+
+Sacale captura, porque hay otros 29 en la misma y esto no dura. Cuando arranque la fecha vas a tener la tabla actualizada en GOL GOL GOL, para mirarla con orgullo o para hacerte el que no la viste.
+
+Elegí tu club y disfrutá mientras puedas: https://golgolgol.com.ar/clubes/
+
+#Apertura2027 #LigaProfesional""",
+     "2027-01-21-puntero.png"),
+    ("2027-01-22 12:00", """Repaso antes de que arranque el Apertura:
+
+✅ La camiseta de la suerte, sin lavar desde la última vez que ganaron.
+✅ El lugar del sillón. Si te movés y nos hacen un gol, es culpa tuya.
+✅ El que trae mala suerte, invitado a mirar el partido en otra casa.
+❓ Los avisos de GOL GOL GOL, para enterarte de los goles, las rojas y el resultado aunque te toque bautismo.
+
+Lo último se arregla en un minuto, gratis y sin crear una cuenta: https://golgolgol.com.ar/alertas/
+
+Lo de la camiseta, consultalo con quien convivas.
+
+#Apertura2027 #FutbolArgentino""",
+     "2027-01-22-listo.png"),
 ]
 MAX_FINALES = 8  # por corrida; el plan gratis de Buffer guarda hasta 10 en cola
 GRANDES = ["boca-juniors", "river-plate", "racing-club", "independiente", "san-lorenzo",
