@@ -1,0 +1,155 @@
+{
+  "fecha": "2027-01-02",
+  "titular": {
+    "es": "Santiago Arzamendia se fue de Estudiantes a préstamo a Libertad de Paraguay",
+    "en": "Santiago Arzamendia joins Libertad of Paraguay on loan from Estudiantes",
+    "pt": "Santiago Arzamendia deixa o Estudiantes por empréstimo ao Libertad do Paraguai"
+  },
+  "resumen": {
+    "es": "Santiago Arzamendia fue presentado oficialmente como nuevo refuerzo de Libertad de Paraguay para disputar las competencias de la temporada 2027. El lateral izquierdo Gastón Benedetti dejó Estudiantes de La Plata para sumarse a Botafogo, club que busca el ascenso a la máxima categoría del fútbol brasileño.",
+    "en": "Santiago Arzamendia was officially unveiled as Libertad of Paraguay's new signing for the 2027 season. Left-back Gastón Benedetti has left Estudiantes de La Plata to join Botafogo, who are seeking promotion to the top flight of Brazilian football.",
+    "pt": "Santiago Arzamendia foi apresentado oficialmente como novo reforço do Libertad do Paraguai para disputar as competições da temporada 2027. O lateral-esquerdo Gastón Benedetti deixou o Estudiantes de La Plata para se juntar ao Botafogo, clube que busca o acesso à divisão de elite do futebol brasileiro."
+  },
+  "ultimo": {
+    "rival": "Palmeiras",
+    "golesPropios": 0,
+    "golesRival": 1,
+    "fecha": "2026-11-28T17:00:00-03:00",
+    "torneo": "Copa Libertadores · Final",
+    "condicion": "neutral",
+    "goles": []
+  },
+  "siete": [
+    {
+      "tema": "n-1ev1bqx",
+      "titulo": {
+        "es": "Santiago Arzamendia se fue de Estudiantes a préstamo a Libertad de Paraguay",
+        "en": "Santiago Arzamendia joins Libertad of Paraguay on loan from Estudiantes",
+        "pt": "Santiago Arzamendia deixa o Estudiantes por empréstimo ao Libertad do Paraguai"
+      },
+      "texto": {
+        "es": "Santiago Arzamendia fue presentado oficialmente como nuevo refuerzo de Libertad de Paraguay para disputar las competencias de la temporada 2027.",
+        "en": "Santiago Arzamendia was officially unveiled as Libertad of Paraguay's new signing to compete in the 2027 season's competitions.",
+        "pt": "Santiago Arzamendia foi apresentado oficialmente como novo reforço do Libertad do Paraguai para disputar as competições da temporada 2027."
+      }
+    },
+    {
+      "tema": "n-18t686m",
+      "titulo": {
+        "es": "Gastón Benedetti fue presentado como nuevo refuerzo de Botafogo en Brasil",
+        "en": "Gastón Benedetti is unveiled as Botafogo's new signing in Brazil",
+        "pt": "Gastón Benedetti foi apresentado como novo reforço do Botafogo no Brasil"
+      },
+      "texto": {
+        "es": "El lateral izquierdo Gastón Benedetti dejó Estudiantes de La Plata para sumarse a Botafogo, club que busca el ascenso a la máxima categoría del fútbol brasileño.",
+        "en": "Left-back Gastón Benedetti has left Estudiantes de La Plata to join Botafogo, who are seeking promotion to the top tier of Brazilian football.",
+        "pt": "O lateral-esquerdo Gastón Benedetti deixou o Estudiantes de La Plata para se juntar ao Botafogo, clube que busca o acesso à divisão de elite do futebol brasileiro."
+      }
+    },
+    {
+      "tema": "n-3fik9w",
+      "titulo": {
+        "es": "Jalil Elías suena para irse a Independiente tras el interés del Rojo",
+        "en": "Jalil Elías is linked with a move to Independiente following interest from El Rojo",
+        "pt": "Jalil Elías é cotado no Independiente após interesse do Rojo"
+      },
+      "texto": {
+        "es": "Independiente retomó las conversaciones con la dirigencia de Estudiantes de La Plata para conocer las condiciones de una posible salida de Jalil Elías.",
+        "en": "Independiente have resumed talks with the Estudiantes de La Plata board to learn the terms of a potential departure for Jalil Elías.",
+        "pt": "O Independiente retomou as conversas com a diretoria do Estudiantes de La Plata para saber as condições de uma possível saída de Jalil Elías."
+      }
+    },
+    {
+      "tema": "n-nzt7vi",
+      "titulo": {
+        "es": "Alexis Castro renovó su contrato con Estudiantes hasta diciembre de 2028",
+        "en": "Alexis Castro extends Estudiantes contract until December 2028",
+        "pt": "Alexis Castro renovou seu contrato com o Estudiantes até dezembro de 2028"
+      },
+      "texto": {
+        "es": "Estudiantes de La Plata confirmó el miércoles la extensión del contrato de Alexis Castro, quien permanecerá en el club por dos temporadas más.",
+        "en": "Estudiantes de La Plata confirmed on Wednesday the contract extension of Alexis Castro, who will remain at the club for two more seasons.",
+        "pt": "O Estudiantes de La Plata confirmou na quarta-feira a prorrogação do contrato de Alexis Castro, que permanecerá no clube por mais duas temporadas."
+      }
+    },
+    {
+      "tema": "n-lhi5ma",
+      "titulo": {
+        "es": "Mauro Silvera es el principal apuntado para reforzar el arco de Estudiantes",
+        "en": "Mauro Silvera is the primary target to bolster Estudiantes in goal",
+        "pt": "Mauro Silvera é o principal alvo para reforçar o gol do Estudiantes"
+      },
+      "texto": {
+        "es": "Tras el retiro de Fernando Muslera, el Pincha busca un competidor para Fabricio Iacovich y puso la mira en el uruguayo Mauro Silvera.",
+        "en": "Following Fernando Muslera's retirement, the Pincha are looking for competition for Fabricio Iacovich and have set their sights on Uruguayan Mauro Silvera.",
+        "pt": "Após a aposentadoria de Fernando Muslera, o Pincha busca um concorrente para Fabricio Iacovich e mira o uruguaio Mauro Silvera."
+      }
+    },
+    {
+      "tema": "n-zl7sdy",
+      "titulo": {
+        "es": "Mateo Retegui fue ofrecido a River y suena para volver al país",
+        "en": "Mateo Retegui is offered to River amid talk of return to the country",
+        "pt": "Mateo Retegui foi oferecido ao River e surge como opção para voltar ao país"
+      },
+      "texto": {
+        "es": "Mateo Retegui, ex jugador de Estudiantes, suena para regresar al fútbol argentino y fue ofrecido a River.",
+        "en": "Former Estudiantes player Mateo Retegui is linked with a return to Argentine football and has been offered to River.",
+        "pt": "Mateo Retegui, ex-jogador do Estudiantes, é cotado para voltar ao futebol argentino e foi oferecido ao River."
+      }
+    },
+    {
+      "tema": "n-iumqxl",
+      "titulo": {
+        "es": "Gabriel Mercado desmintió que tiene un arreglo para jugar en Deportivo Madryn",
+        "en": "Gabriel Mercado denies agreement to play for Deportivo Madryn",
+        "pt": "Gabriel Mercado nega ter acerto para jogar no Deportivo Madryn"
+      },
+      "texto": {
+        "es": "El ex Estudiantes Gabriel Mercado salió al cruce tras los rumores que lo vinculaban con un regreso al fútbol argentino para defender al recién ascendido Deportivo Madryn.",
+        "en": "Former Estudiantes man Gabriel Mercado hit back at rumours linking him with a return to Argentine football to play for newly-promoted Deportivo Madryn.",
+        "pt": "O ex-Estudiantes Gabriel Mercado se manifestou após os rumores que o ligavam a um retorno ao futebol argentino para defensor o recém-promovido Deportivo Madryn."
+      }
+    }
+  ],
+  "foto": {
+    "id": "2026-10-23_maracanazo-y-a-la-final_1",
+    "alt": {
+      "es": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo.",
+      "en": "Estudiantes' starting XI pose at the Maracaná before the semi-final against Flamengo.",
+      "pt": "Os titulares do Estudiantes posam no Maracaná antes da semifinal com o Flamengo."
+    }
+  },
+  "linea": [
+    {
+      "hora": "2027-01-02T02:47:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/estudiantes-tiene-claro-donde-reforzar-con-el-inicio-del-mercado-de-pases-deportes_1798843668",
+      "texto": {
+        "es": "Cómo quedó el Pincha perfilado en el mercado de pases",
+        "en": "How the Pincha are shaping up in the transfer window",
+        "pt": "Como o Pincha ficou posicionado no mercado da bola"
+      }
+    },
+    {
+      "hora": "2027-01-02T02:46:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/fortaleza-quiere-a-mancuso-y-amarga-los-planes-de-estudiantes-por-retenerlo-deportes_1798675957",
+      "texto": {
+        "es": "Fortaleza quiere a Mancuso y amarga los planes de Estudiantes por retenerlo",
+        "en": "Fortaleza want Mancuso and disrupt Estudiantes' plans to keep him",
+        "pt": "Fortaleza quer Mancuso e frustra os planos do Estudiantes para segurá-lo"
+      }
+    },
+    {
+      "hora": "2027-01-02T02:43:00-03:00",
+      "fuente": "El Día",
+      "url": "https://www.eldia.com/deportes/asi-pasaron-ano-nuevo-los-jugadores-de-gimnasia-y-estudiantes-en-vista-a-los-desafios-del-2027-deportes_1798837811",
+      "texto": {
+        "es": "Así pasaron Año Nuevo los jugadores de Gimnasia y Estudiantes en vista a los desafíos del 2027",
+        "en": "How Gimnasia and Estudiantes players spent New Year looking ahead to the challenges of 2027",
+        "pt": "Assim os jogadores de Gimnasia e Estudiantes passaram o Ano-Novo de olho nos desafios de 2027"
+      }
+    }
+  ]
+}

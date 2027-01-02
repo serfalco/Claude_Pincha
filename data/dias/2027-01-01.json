@@ -19,6 +19,14 @@
     "condicion": "neutral",
     "goles": []
   },
+  "foto": {
+    "id": "2026-09-17_semifinalista-de-america_3",
+    "alt": {
+      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
+      "en": "Estudiantes players celebrate on the pitch after qualifying for the semi-finals of the Copa Libertadores.",
+      "pt": "Os jogadores do Estudiantes comemoram no gramado a classificação para as semifinais da Copa Libertadores."
+    }
+  },
   "siete": [
     {
       "tema": "n-iumqxl",
@@ -112,13 +120,56 @@
       }
     }
   ],
-  "foto": {
-    "id": "2026-09-17_semifinalista-de-america_3",
-    "alt": {
-      "es": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores.",
-      "en": "Estudiantes players celebrate on the pitch after qualifying for the semi-finals of the Copa Libertadores.",
-      "pt": "Os jogadores do Estudiantes comemoram no gramado a classificação para as semifinais da Copa Libertadores."
+  "linea": [
+    {
+      "hora": "2027-01-01T18:42:00-03:00",
+      "fuente": "VAVEL.com",
+      "url": "https://www.vavel.com/ar/futbol-argentino/2027/01/01/estudiantes/1285793-gaston-benedetti-dejo-estudiantes-y-fue-presentado-en-botafogo.html",
+      "texto": {
+        "es": "Los 150 partidos y seis títulos con los que Gastón Benedetti cierra su ciclo en el Pincha",
+        "en": "The 150 appearances and six titles with which Gastón Benedetti ends his spell at the Pincha",
+        "pt": "Os 150 jogos e seis títulos com os quais Gastón Benedetti encerra seu ciclo no Pincha"
+      }
+    },
+    {
+      "hora": "2027-01-01T18:10:00-03:00",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/deportes/2027/01/01/murio-a-los-77-anos-ramon-chango-pena-ex-futbolista-de-boca-juniors-que-gano-tres-titulos-en-el-club/",
+      "texto": {
+        "es": "Murió a los 77 años Ramón “Chango” Peña, ex futbolista de Boca Juniors que ganó tres títulos en el club",
+        "en": "Ramón 'Chango' Peña, former Boca Juniors player who won three titles with the club, dies aged 77",
+        "pt": "Morre aos 77 anos Ramón “Chango” Peña, ex-jogador do Boca Juniors que conquistou três títulos pelo clube"
+      }
+    },
+    {
+      "hora": "2027-01-01T16:19:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-sorpresivo-mensaje-fin-ano-baltasar-rodriguez-que-hizo-reaccionar-los-hinchas-racing-n139843",
+      "texto": {
+        "es": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing",
+        "en": "Baltasar Rodríguez's unexpected end-of-year message prompts reaction from Racing supporters",
+        "pt": "A surpreendente mensagem de fim de ano de Baltasar Rodríguez que repercutiu entre os torcedores do Racing"
+      }
+    },
+    {
+      "hora": "2027-01-01T15:58:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/el-video-viral-tomas-palacios-y-su-fin-ano-puro-estudiantes-n139842",
+      "texto": {
+        "es": "El video viral de Tomás Palacios y su fin de año a puro Estudiantes",
+        "en": "The viral video of Tomás Palacios and his Estudiantes-themed New Year celebration",
+        "pt": "O vídeo viral de Tomás Palacios e seu fim de ano com clima total de Estudiantes"
+      }
+    },
+    {
+      "hora": "2027-01-01T15:03:00-03:00",
+      "fuente": "0221",
+      "url": "https://www.0221.com.ar/estudiantes/lejos-estudiantes-santiago-arzamendia-ya-fue-presentado-como-refuerzo-libertad-paraguay-n139839",
+      "texto": {
+        "es": "Lejos de Estudiantes, Santiago Arzamendia ya fue presentado como refuerzo de Libertad de Paraguay",
+        "en": "Away from Estudiantes, Santiago Arzamendia has already been unveiled as a new signing for Libertad of Paraguay",
+        "pt": "Longe do Estudiantes, Santiago Arzamendia já foi apresentado como reforço do Libertad do Paraguai"
+      }
     }
-  },
-  "linea": []
+  ]
 }

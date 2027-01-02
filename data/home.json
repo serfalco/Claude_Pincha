@@ -1,23 +1,28 @@
 {
   "simulado": false,
-  "actualizado": "2027-01-01T07:08:00-03:00",
+  "actualizado": "2027-01-02T07:09:00-03:00",
   "hoy": {
-    "titular": "Gabriel Mercado desmintió que tiene un arreglo para jugar en Deportivo Madryn",
+    "titular": "Santiago Arzamendia se fue de Estudiantes a préstamo a Libertad de Paraguay",
     "foto": {
-      "id": "2026-09-17_semifinalista-de-america_3",
-      "alt": "Los jugadores de Estudiantes festejan en la cancha el pase a las semifinales de la Copa Libertadores."
+      "id": "2026-10-23_maracanazo-y-a-la-final_1",
+      "alt": "Los titulares de Estudiantes posan en el Maracaná antes de la semifinal con Flamengo."
     },
-    "resumen": "El ex Estudiantes Gabriel Mercado salió al cruce tras los rumores que lo vinculaban con un regreso al fútbol argentino para defender al recién ascendido Deportivo Madryn. Santiago Arzamendia confirmó su alejamiento de Estudiantes de La Plata a través de sus redes sociales. El lateral por izquierda regresará a su Paraguay natal a préstamo para vestir los colores de Libertad hasta diciembre del 2027.",
+    "resumen": "Santiago Arzamendia fue presentado oficialmente como nuevo refuerzo de Libertad de Paraguay para disputar las competencias de la temporada 2027. El lateral izquierdo Gastón Benedetti dejó Estudiantes de La Plata para sumarse a Botafogo, club que busca el ascenso a la máxima categoría del fútbol brasileño.",
     "siete": [
       {
-        "tema": "n-iumqxl",
-        "titulo": "Gabriel Mercado desmintió que tiene un arreglo para jugar en Deportivo Madryn",
-        "texto": "El ex Estudiantes Gabriel Mercado salió al cruce tras los rumores que lo vinculaban con un regreso al fútbol argentino para defender al recién ascendido Deportivo Madryn."
+        "tema": "n-1ev1bqx",
+        "titulo": "Santiago Arzamendia se fue de Estudiantes a préstamo a Libertad de Paraguay",
+        "texto": "Santiago Arzamendia fue presentado oficialmente como nuevo refuerzo de Libertad de Paraguay para disputar las competencias de la temporada 2027."
       },
       {
-        "tema": "n-1uvdxy4",
-        "titulo": "Santiago Arzamendia deja Estudiantes para jugar en Libertad",
-        "texto": "Santiago Arzamendia confirmó su alejamiento de Estudiantes de La Plata a través de sus redes sociales. El lateral por izquierda regresará a su Paraguay natal a préstamo para vestir los colores de Libertad hasta diciembre del 2027."
+        "tema": "n-18t686m",
+        "titulo": "Gastón Benedetti fue presentado como nuevo refuerzo de Botafogo en Brasil",
+        "texto": "El lateral izquierdo Gastón Benedetti dejó Estudiantes de La Plata para sumarse a Botafogo, club que busca el ascenso a la máxima categoría del fútbol brasileño."
+      },
+      {
+        "tema": "n-3fik9w",
+        "titulo": "Jalil Elías suena para irse a Independiente tras el interés del Rojo",
+        "texto": "Independiente retomó las conversaciones con la dirigencia de Estudiantes de La Plata para conocer las condiciones de una posible salida de Jalil Elías."
       },
       {
         "tema": "n-nzt7vi",
@@ -30,57 +35,64 @@
         "texto": "Tras el retiro de Fernando Muslera, el Pincha busca un competidor para Fabricio Iacovich y puso la mira en el uruguayo Mauro Silvera."
       },
       {
-        "tema": "n-18t686m",
-        "titulo": "Gastón Benedetti está cerca de sumarse al Botafogo",
-        "texto": "Estudiantes de La Plata está a detalles de concretar la transferencia del lateral Gastón Benedetti al Botafogo de Brasil."
-      },
-      {
         "tema": "n-zl7sdy",
         "titulo": "Mateo Retegui fue ofrecido a River y suena para volver al país",
         "texto": "Mateo Retegui, ex jugador de Estudiantes, suena para regresar al fútbol argentino y fue ofrecido a River."
       },
       {
-        "tema": "n-ld3nhn",
-        "titulo": "Agustín Marchesín rechazó a Estudiantes y arregló su llegada a Independiente",
-        "texto": "El arquero Agustín Marchesín, quien terminó su contrato con Boca, tenía un acuerdo de palabra con Estudiantes para sumarse por dos temporadas."
+        "tema": "n-iumqxl",
+        "titulo": "Gabriel Mercado desmintió que tiene un arreglo para jugar en Deportivo Madryn",
+        "texto": "El ex Estudiantes Gabriel Mercado salió al cruce tras los rumores que lo vinculaban con un regreso al fútbol argentino para defender al recién ascendido Deportivo Madryn."
       }
     ],
     "linea": [
       {
-        "hora": "2026-12-31T19:45:00-03:00",
-        "texto": "\"Nos vemos a la vuelta\": Santiago Arzamendia se despidió de Estudiantes antes de irse a préstamo a Paraguay",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/nos-vemos-la-vuelta-santiago-arzamendia-se-despidio-estudiantes-antes-irse-prestamo-paraguay-n139819"
-      },
-      {
-        "hora": "2026-12-31T15:42:00-03:00",
-        "texto": "“Toca irme con el corazón dolido”: Santiago Arzamendia confirmó su salida de Estudiantes",
+        "hora": "2027-01-02T02:47:00-03:00",
+        "texto": "Cómo quedó el Pincha perfilado en el mercado de pases",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/toca-irme-con-el-corazon-dolido-santiago-arzamendia-confirmo-su-salida-de-estudiantes-deportes_1798742547"
+        "url": "https://www.eldia.com/deportes/estudiantes-tiene-claro-donde-reforzar-con-el-inicio-del-mercado-de-pases-deportes_1798843668"
       },
       {
-        "hora": "2026-12-31T15:30:00-03:00",
-        "texto": "Agustín Marchesín deja Boca Juniors y se convierte en nuevo arquero de Independiente tras descartar a Estudiantes de La Plata",
-        "fuente": "Pulzo",
-        "url": "https://www.pulzo.com/deportes/futbol/marchesin-firma-con-independiente-y-rechaza-estudiantes-el-inesperado-giro-en-argentina-PP5391730A"
-      },
-      {
-        "hora": "2026-12-31T12:28:00-03:00",
-        "texto": "Paredes fue votado como \"Rey de América 2026\" y un jugador de Estudiantes quedó en el top",
+        "hora": "2027-01-02T02:46:00-03:00",
+        "texto": "Fortaleza quiere a Mancuso y amarga los planes de Estudiantes por retenerlo",
         "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/paredes-fue-votado-como-rey-de-america-2026-y-un-jugador-de-estudiantes-quedo-en-el-top-deportes_1798730882"
+        "url": "https://www.eldia.com/deportes/fortaleza-quiere-a-mancuso-y-amarga-los-planes-de-estudiantes-por-retenerlo-deportes_1798675957"
       },
       {
-        "hora": "2026-12-31T11:47:00-03:00",
-        "texto": "Anularon el juicio oral que condenó a Diego García en La Plata por abuso sexual y recuperó la libertad",
-        "fuente": "0221",
-        "url": "https://www.0221.com.ar/la-plata/anularon-el-juicio-oral-que-condeno-diego-garcia-la-plata-abuso-sexual-y-recupero-la-libertad-n139804"
+        "hora": "2027-01-02T02:43:00-03:00",
+        "texto": "Así pasaron Año Nuevo los jugadores de Gimnasia y Estudiantes en vista a los desafíos del 2027",
+        "fuente": "El Día",
+        "url": "https://www.eldia.com/deportes/asi-pasaron-ano-nuevo-los-jugadores-de-gimnasia-y-estudiantes-en-vista-a-los-desafios-del-2027-deportes_1798837811"
       },
       {
-        "hora": "2026-12-31T09:30:00-03:00",
-        "texto": "Estudiantes bordó su estrella 20, volvió a la final de la Copa Libertadores y dividió opiniones",
+        "hora": "2027-01-01T18:42:00-03:00",
+        "texto": "Los 150 partidos y seis títulos con los que Gastón Benedetti cierra su ciclo en el Pincha",
+        "fuente": "VAVEL.com",
+        "url": "https://www.vavel.com/ar/futbol-argentino/2027/01/01/estudiantes/1285793-gaston-benedetti-dejo-estudiantes-y-fue-presentado-en-botafogo.html"
+      },
+      {
+        "hora": "2027-01-01T18:10:00-03:00",
+        "texto": "Murió a los 77 años Ramón “Chango” Peña, ex futbolista de Boca Juniors que ganó tres títulos en el club",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/deportes/2027/01/01/murio-a-los-77-anos-ramon-chango-pena-ex-futbolista-de-boca-juniors-que-gano-tres-titulos-en-el-club/"
+      },
+      {
+        "hora": "2027-01-01T16:19:00-03:00",
+        "texto": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing",
         "fuente": "0221",
-        "url": "https://www.0221.com.ar/estudiantes/estudiantes-bordo-su-estrella-20-volvio-la-final-la-copa-libertadores-y-dividio-opiniones-n138634"
+        "url": "https://www.0221.com.ar/estudiantes/el-sorpresivo-mensaje-fin-ano-baltasar-rodriguez-que-hizo-reaccionar-los-hinchas-racing-n139843"
+      },
+      {
+        "hora": "2027-01-01T15:58:00-03:00",
+        "texto": "El video viral de Tomás Palacios y su fin de año a puro Estudiantes",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/el-video-viral-tomas-palacios-y-su-fin-ano-puro-estudiantes-n139842"
+      },
+      {
+        "hora": "2027-01-01T15:03:00-03:00",
+        "texto": "Lejos de Estudiantes, Santiago Arzamendia ya fue presentado como refuerzo de Libertad de Paraguay",
+        "fuente": "0221",
+        "url": "https://www.0221.com.ar/estudiantes/lejos-estudiantes-santiago-arzamendia-ya-fue-presentado-como-refuerzo-libertad-paraguay-n139839"
       },
       {
         "hora": "2026-12-31T08:22:00-03:00",
@@ -93,12 +105,6 @@
         "texto": "Estudiantes con todo confirmado para su pretemporada en Uruguay",
         "fuente": "Punto Capital",
         "url": "https://www.puntocapitalnoticias.com/estudiantes-con-todo-confirmado-para-su-pretemporada-en-uruguay/"
-      },
-      {
-        "hora": "2026-12-31T02:25:00-03:00",
-        "texto": "Estudiantes sigue con los trabajos en City Bell",
-        "fuente": "El Día",
-        "url": "https://www.eldia.com/deportes/estudiantes-sigue-con-los-trabajos-en-city-bell-deportes_1798694711"
       },
       {
         "hora": "2026-12-30T18:37:00-03:00",
@@ -123,12 +129,6 @@
         "texto": "Agustín Marchesín plantó a Estudiantes de La Plata y arregló para sumarse a Independiente",
         "fuente": "Yahoo",
         "url": "https://es-us.noticias.yahoo.com/deportes/agust%C3%ADn-marches%C3%ADn-plant%C3%B3-estudiantes-plata-160500678.html"
-      },
-      {
-        "hora": "2026-12-30T12:56:00-03:00",
-        "texto": "Fixture de Boca en el Torneo Apertura 2026",
-        "fuente": "La Nación",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/fixture-de-boca-en-el-torneo-apertura-2026-nid30122026/"
       }
     ]
   },
